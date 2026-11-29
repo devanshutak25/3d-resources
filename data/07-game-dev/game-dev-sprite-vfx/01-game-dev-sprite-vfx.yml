@@ -689,3 +689,24 @@ entries:
     readme_tags:
       - AI
       - Sprites
+  - name: PixelFx Studio
+    url: https://pixelfx.io/
+    added_at: '2026-11-29T09:19:00.000Z'
+    description: Free browser library and customizer for 244 MIT-licensed animated pixel art VFX (based on Patch's open-source pixelfx) with live palette/timing controls and PNG sprite sheet + JSON export.
+    license: Open Source
+    entry_type: tool
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      workflow:
+        - fx
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Pixel VFX
+      - Sprite Sheets
+      - MIT
+    url_last_verified: '2026-11-29'
+    url_status: ok
