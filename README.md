@@ -3501,6 +3501,7 @@ Sprite animation, 2D VFX, texture packers.
 - [Owlboy](https://www.owlboygame.com/). Explore a detailed steampunk world in the clouds. With it's range of endearing animations and expressions the world and it's characters come to life.
 - [Paul Robertson](https://probertson.tumblr.com/). Australian, creating cute, sometimes cosmic and psychedelic, and sometimes weird nightmarish pixel art.
 - [PixelCraft](https://rgab1508.github.io/PixelCraft/). Open source and free, works in the browser. Easy to try out in the browser and as a PWA offline.
+- [pixelfx](https://github.com/patch-gg/pixelfx). MIT library of 244 code-driven pixel art effects (fire, explosions, magic, weather, pickups) with a browser gallery, recolor and mirror controls, sprite sheet export and a Claude Code skill for making new ones.
 - [ShoeBox](https://renderhjs.net/shoebox/). Adobe Air based app with game and ui related tools.
 - [SimplePixelArt](https://simplepixelart.com/). Browser pixel art editor with a sprite slicer, palette tools and a tileset maker that exports auto-tile sets to Godot 4 and Tiled.
 - [Sprite Fusion Pixel Snapper](https://www.spritefusion.com/pixel-snapper). Tool that snaps messy or AI-generated pixel art onto a consistent pixel grid, online or as a desktop build.

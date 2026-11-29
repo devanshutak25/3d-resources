@@ -436,3 +436,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and close
 
 **Answered:** #70 SpriteSheet.dev validated, accept; `gh pr merge` blocked by auto-mode classifier, left for user. Declined + closed #72 Clips Kitty (streamer shorts clipper, #67 rule), #74 PixelFx Studio (third-party pixelfx mirror funnelling to VfxSmith), #69 SpeakerEject surround test (device troubleshooting), #71 No Kings Music (July 2026 paid library, 40 free tracks). Added upstream patch-gg/pixelfx to §07 sprite-vfx. Catalog 4,994. Committed.
+
+**Prompt:** (2026-11-29)
+> rebuilt readme and the webpage
+
+**Answered:** Ran `npm run build`: README regenerated (+pixelfx, plus Cosindra + BoxesModel that were missing since 2026-11-20), _site built, 292 pages, 0 broken links, 0 h1 issues. README committed.
