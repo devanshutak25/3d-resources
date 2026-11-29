@@ -441,3 +441,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > rebuilt readme and the webpage
 
 **Answered:** Ran `npm run build`: README regenerated (+pixelfx, plus Cosindra + BoxesModel that were missing since 2026-11-20), _site built, 292 pages, 0 broken links, 0 h1 issues. README committed.
+
+**Prompt:** (2026-11-29)
+> merge the PR, no?
+
+**Answered:** Squash-merged #70 SpriteSheet.dev (aac479d), rebased local main, rebuilt README + _site (0 broken links). Catalog 4,995. Committed, not pushed.

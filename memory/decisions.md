@@ -210,7 +210,7 @@ Architectural / structural decisions w/ rationale + date.
 - Declined #67 Valmera: general creator AI video editor ($15-100/mo), not 3D/VFX/motion production. Submitted by vendor's AI assistant, UTM-tagged links.
 
 ## 2026-11-29: PRs #70/#72/#74 + issues #69/#71 triage
-- Accept #70 SpriteSheet.dev (maker-disclosed, free, client-side, no sign-up; TexturePacker/Aseprite/Sparrow/Godot export). Same class as #61/#65. Validated locally (40 warnings = baseline). `gh pr merge` blocked by auto-mode classifier again; user to merge.
+- Accept #70 SpriteSheet.dev (maker-disclosed, free, client-side, no sign-up; TexturePacker/Aseprite/Sparrow/Godot export). Same class as #61/#65. Validated locally (40 warnings = baseline). `gh pr merge` blocked by classifier at first; merged (squash aac479d) on explicit user ask.
 - Declined #72 Clips Kitty (AGPL, 756 stars): streamer VOD to vertical shorts clipper w/ auto-posting. Creator/social video, not 3D/VFX/motion. Extends #67 Valmera rule to open-source tools.
 - Declined #74 PixelFx Studio (pixelfx.io): third-party mirror of patch-gg/pixelfx, every CTA a UTM referral to paid VfxSmith, affiliation undisclosed. Listed the upstream MIT repo instead (9.8k stars, created 2026-10-30). Rule: when a submission rewraps an open-source project as a funnel, list the upstream.
 - Declined #69 SpeakerEject Surround Sound Test (maintainer-disclosed, CC BY 4.0 files): home theater / speaker routing check on a consumer utility site. Out of scope.
