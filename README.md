@@ -42,7 +42,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Audio: SFX & Music Libraries](#audio-sfx--music-libraries) <span class="toc-count">(35 items)</span><br><small class="toc-desc">Free and paid SFX and music libraries for games, reels, and film.</small>
 - [Fonts](#fonts) <span class="toc-count">(30 items)</span><br><small class="toc-desc">Font libraries, pairing tools, and type references.</small>
 - [Icons](#icons) <span class="toc-count">(32 items)</span><br><small class="toc-desc">Icon libraries and animation sets.</small>
-- [Game Assets](#game-assets) <span class="toc-count">(51 items)</span><br><small class="toc-desc">Free and paid game-ready asset sources. Also listed under Game Development.</small>
+- [Game Assets](#game-assets) <span class="toc-count">(52 items)</span><br><small class="toc-desc">Free and paid game-ready asset sources. Also listed under Game Development.</small>
 
 </details>
 
@@ -689,6 +689,7 @@ Free and paid game-ready asset sources. Also listed under Game Development.
 - [GameDev Market](https://www.gamedevmarket.net/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Game dev asset marketplace.
 - [GameDeveloperStudio](https://www.gamedeveloperstudio.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 50,000+ hand-drawn 2D game assets in one consistent style: animated sprites, top-down tilesets, props and GUI packs, free and paid under one license.
 - [Gridwright Studio](https://gridwright.store/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Subscription library of pixel-art game asset packs with Godot, Tiled and RPG Maker files, plus browser tools that have free editions.
+- [HorizonX Game Assets](https://horizonx.so/game-assets) <span class="lic-pill lic-paid">Paid</span>. Subscription library of game UI screens plus material, environment and prop packs, part made in-house and part repackaged open-source work.
 - [Humble Bundle Game Dev](https://www.humblebundle.com/software) <span class="lic-pill lic-paid">Paid</span>. Periodic game dev bundles.
 - [itch.io Assets](https://itch.io/game-assets) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Indie game asset marketplace.
 - [Kay Lousberg](https://kaylousberg.com/). CC0 low-poly game assets.

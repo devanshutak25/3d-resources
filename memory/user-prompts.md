@@ -451,3 +451,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > okay, yes add it
 
 **Answered:** Added HorizonX Game Assets (vendor-emailed suggestion, reviewed prior turn) to Assets: Game Assets chunk 02, license Paid, caveats in notes. Validated. Catalog 4,996. Not committed.
+
+**Prompt:** (2026-11-30)
+> commit and rebuild
+
+**Answered:** Committed HorizonX entry, re-rendered README, full build.sh passed (0 broken links). Committed README. Not pushed.
