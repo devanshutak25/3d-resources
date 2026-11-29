@@ -54,6 +54,28 @@ entries:
         - win
       tech:
         - opensource-alt
+  - name: pixelfx
+    url: https://github.com/patch-gg/pixelfx
+    added_at: '2026-11-29T12:00:00.000Z'
+    description: MIT library of 244 code-driven pixel art effects (fire, explosions, magic, weather, pickups) with a browser gallery, recolor and mirror controls, sprite sheet export and a Claude Code skill for making new ones.
+    license: Open Source
+    entry_type: asset-source
+    url_last_verified: '2026-11-29'
+    url_status: ok
+    notes: Gallery at patch-gg.github.io/pixelfx. pixelfx.io is a third-party mirror that funnels to paid VfxSmith packs (PR #74 declined).
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      workflow:
+        - fx
+        - animation
+      tech:
+        - opensource-alt
+    readme_tags:
+      - Pixel VFX
+      - Sprites
   - name: Sprite Sheet Maker
     url: https://isometric8.itch.io/sprite-sheet-maker
     added_at: '2026-04-16T21:13:44.000Z'

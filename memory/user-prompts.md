@@ -431,3 +431,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > go ahead and merge please
 
 **Answered:** Squash-merged #65 STLPal + #68 Mint (gh pr merge worked on explicit user ask). Added url_status/url_last_verified on main, catalog 4,993. Pushed main incl. 5 earlier unpushed commits.
+
+**Prompt:** (2026-11-29)
+> check issues & PRs and close
+
+**Answered:** #70 SpriteSheet.dev validated, accept; `gh pr merge` blocked by auto-mode classifier, left for user. Declined + closed #72 Clips Kitty (streamer shorts clipper, #67 rule), #74 PixelFx Studio (third-party pixelfx mirror funnelling to VfxSmith), #69 SpeakerEject surround test (device troubleshooting), #71 No Kings Music (July 2026 paid library, 40 free tracks). Added upstream patch-gg/pixelfx to §07 sprite-vfx. Catalog 4,994. Committed.
