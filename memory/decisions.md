@@ -216,3 +216,6 @@ Architectural / structural decisions w/ rationale + date.
 - Declined #69 SpeakerEject Surround Sound Test (maintainer-disclosed, CC BY 4.0 files): home theater / speaker routing check on a consumer utility site. Out of scope.
 - Declined #71 No Kings Music (co-founder-disclosed): ~550 tracks, first product 2026-07-06, terms 2026-10-23, 40 free tracks w/ credit, rest £7.99/track or £20/mo. #56/#58 freshness rule (new paid); slot covered by Uppbeat, incompetech, FMA. Resubmit invited.
 - pixelfx inserted mid-file (after Ez Sprite Sheet), not appended, so #70's append still merges clean.
+
+## 2026-11-30: HorizonX Game Assets (vendor email)
+- Added to `01-assets/game-assets/02-game-assets.yml` on user ask, after flagging it weak: subscription ($24.99-99.99/mo), 75 game items mostly UI screens + materials/environments/props, only Figma/HTML formats named, provenance (in-house vs repackaged OSS) not per asset. Caveats kept in `notes:`; `best_for: Game UI mockups`.

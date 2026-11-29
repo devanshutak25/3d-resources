@@ -446,3 +446,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > merge the PR, no?
 
 **Answered:** Squash-merged #70 SpriteSheet.dev (aac479d), rebased local main, rebuilt README + _site (0 broken links). Catalog 4,995. Committed, not pushed.
+
+**Prompt:** (2026-11-30)
+> okay, yes add it
+
+**Answered:** Added HorizonX Game Assets (vendor-emailed suggestion, reviewed prior turn) to Assets: Game Assets chunk 02, license Paid, caveats in notes. Validated. Catalog 4,996. Not committed.

@@ -18,3 +18,25 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     pricing_last_verified: '2026-11-05'
+  - name: HorizonX Game Assets
+    url: https://horizonx.so/game-assets
+    added_at: '2026-11-30T00:00:00Z'
+    description: Subscription library of game UI screens plus material, environment and prop packs, part made in-house and part repackaged open-source work.
+    license: Paid
+    entry_type: asset-source
+    pricing: Starter $24.99/mo, Pro $39.99/mo, Max $99.99/mo; 5 to 25 premium downloads/mo, no single-asset purchase
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - subscription
+    readme_tags:
+      - Paid
+      - Subscription
+    best_for: Game UI mockups
+    notes: Vendor-submitted (HorizonX team, 2026-11-30). Site names only Figma and HTML/CSS formats; no FBX/GLB/engine packages listed. Per-asset provenance and AI-training/redistribution terms not stated.
+    url_status: ok
+    url_last_verified: '2026-11-30'
+    pricing_last_verified: '2026-11-30'
