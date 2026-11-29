@@ -126,7 +126,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Game Dev Tools: Dialogue & Narrative](#game-dev-tools-dialogue--narrative) <span class="toc-count">(14 items)</span><br><small class="toc-desc">Dialogue, narrative scripting, and IF tools.</small>
 - [Game Dev Tools: Audio Middleware](#game-dev-tools-audio-middleware) <span class="toc-count">(9 items)</span><br><small class="toc-desc">Adaptive audio and spatial audio middleware.</small>
 - [Game Dev Tools: Networking & Multiplayer](#game-dev-tools-networking--multiplayer) <span class="toc-count">(19 items)</span><br><small class="toc-desc">Multiplayer frameworks and game servers.</small>
-- [Game Dev Tools: Sprite & VFX](#game-dev-tools-sprite--vfx) <span class="toc-count">(51 items)</span><br><small class="toc-desc">Sprite animation, 2D VFX, texture packers.</small>
+- [Game Dev Tools: Sprite & VFX](#game-dev-tools-sprite--vfx) <span class="toc-count">(52 items)</span><br><small class="toc-desc">Sprite animation, 2D VFX, texture packers.</small>
 - [Game Dev Tools: AI & Procedural Generation](#game-dev-tools-ai--procedural-generation) <span class="toc-count">(18 items)</span><br><small class="toc-desc">WFC, noise, procedural pipelines, economy design.</small>
 - [Game Dev Tools: Physics Engines](#game-dev-tools-physics-engines) <span class="toc-count">(16 items)</span><br><small class="toc-desc">Open-source physics engines.</small>
 - [Game Dev Tools: Version Control](#game-dev-tools-version-control) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Version control for binary-heavy game projects.</small>
@@ -3508,6 +3508,7 @@ Sprite animation, 2D VFX, texture packers.
 - [SpriteLib](https://www.widgetworx.com/projects/sl.html). Collection of static and animated graphic objects (also commonly known as sprites).
 - [SpriteLoop](https://balkanramgames.itch.io/spriteloop). Cut-out 2D animation tool that rigs PNG parts with skins and variants, exporting spritesheets, PNG sequences, GIF and WebP; early alpha.
 - [SpritePaint](https://spritepaint.com/). Browser pixel art editor with layers, onion-skinned frame animation up to 100 frames, and PNG, GIF, sprite sheet or MP4 export.
+- [SpriteSheet.dev](https://spritesheet.dev/). Browser tool that packs frames or a GIF into a sprite sheet with TexturePacker JSON, Aseprite JSON or Sparrow XML, and cuts existing sheets back into frames.
 - [SpriteShip](https://spriteship.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. AI 2D game art workspace that generates character sprite sheets, tilesets and backgrounds, with editing tools, exports for Phaser, Godot, Unity, GameMaker and Tiled, and MCP/API access.<br><small class="see-also">See also: <a href="#ai-image--texture-generation-software">Software Reference → AI Image & Texture Generation Software</a></small>
 - [SpriteUV2](https://www.spriteuv.com/) <span class="lic-pill lic-paid">Paid</span>. Tool for creating optimal meshes for textures/sprites and packing them into an atlas.
 - [Starbound](https://playstarbound.com/). Travel across vibrant, colorful and expansive galaxies, including creative dynamic animations.
