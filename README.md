@@ -119,7 +119,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Godot: Key Plugins & Addons](#godot-key-plugins--addons) <span class="toc-count">(36 items)</span><br><small class="toc-desc">Essential Godot addons.</small>
 - [Godot: Learning](#godot-learning) <span class="toc-count">(11 items)</span><br><small class="toc-desc">Godot-focused learning channels and courses.</small>
 - [Godot: Communities](#godot-communities) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Godot forums and chat.</small>
-- [Unity Engine: Resources](#unity-engine-resources) <span class="toc-count">(460 items)</span><br><small class="toc-desc">Unity community add-ons, tools, and learning resources.</small>
+- [Unity Engine: Resources](#unity-engine-resources) <span class="toc-count">(461 items)</span><br><small class="toc-desc">Unity community add-ons, tools, and learning resources.</small>
 - [XR, AR & VR: Resources](#xr-ar--vr-resources) <span class="toc-count">(61 items)</span><br><small class="toc-desc">AR/VR/XR SDKs, frameworks, tools, and references across ARKit, ARCore, WebXR, and VR platforms.</small>
 - [Unreal Engine: Resources](#unreal-engine-resources) <span class="toc-count">(205 items)</span><br><small class="toc-desc">Unreal Engine resources and marketplace picks.</small>
 - [Game Dev Tools: Level Design](#game-dev-tools-level-design) <span class="toc-count">(18 items)</span><br><small class="toc-desc">Level editors and blockout tools.</small>
@@ -2870,6 +2870,7 @@ Unity community add-ons, tools, and learning resources.
 - [Spine Runtimes](https://github.com/EsotericSoftware/spine-runtimes). Spine 2D animation runtimes, including a Unity runtime.
 - [SpriteDicing](https://github.com/Elringus/SpriteDicing). Unity extension for reusing sprite texture areas to cut memory.
 - [SpriteMaker](https://github.com/KPDwyer/SpriteMaker). Tool for making sprites inside Unity.
+- [SpriteStudio Player for Unity](https://github.com/cri-middleware/SSPlayerForUnity). Unity 6.3+ plugin that plays animations made in SpriteStudio, a 2D animation tool that adds bones, mesh deformation and effects to illustrations, in scenes and on uGUI canvases.
 - [Sproto Unity](https://github.com/m2q1n9/sproto-Unity). Demo of using sproto-csharp in Unity.
 - [Static Blured Screen](https://github.com/mob-sakai/StaticBluredScreen). Static (non-realtime) screen blur for Unity, handy as a dialog background.
 - [Strange Io C](https://strangeioc.github.io/strangeioc/). Lightweight extensible inversion-of-control (IoC) framework for C# and Unity.
