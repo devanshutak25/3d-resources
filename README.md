@@ -116,7 +116,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <summary><a href="#game-development">Game Development</a> <span class="toc-featured">Unity · Unreal Engine · Godot</span></summary>
 
 - [Godot: Official Resources](#godot-official-resources) <span class="toc-count">(9 items)</span><br><small class="toc-desc">Official documentation and asset libraries.</small>
-- [Godot: Key Plugins & Addons](#godot-key-plugins--addons) <span class="toc-count">(36 items)</span><br><small class="toc-desc">Essential Godot addons.</small>
+- [Godot: Key Plugins & Addons](#godot-key-plugins--addons) <span class="toc-count">(37 items)</span><br><small class="toc-desc">Essential Godot addons.</small>
 - [Godot: Learning](#godot-learning) <span class="toc-count">(11 items)</span><br><small class="toc-desc">Godot-focused learning channels and courses.</small>
 - [Godot: Communities](#godot-communities) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Godot forums and chat.</small>
 - [Unity Engine: Resources](#unity-engine-resources) <span class="toc-count">(461 items)</span><br><small class="toc-desc">Unity community add-ons, tools, and learning resources.</small>
@@ -2580,6 +2580,7 @@ Essential Godot addons.
 - [Sky3D](https://github.com/TokisanGames/Sky3D). Day/night cycle for Godot 4 with rotating sun, moon and stars, moon phases, and fog and clouds that follow the time of day.
 - [SmartShape2D](https://github.com/SirRamEsq/SmartShape2D). Intelligent 2D terrain/shape tool.
 - [Spatial Gardener](https://github.com/dreadpon/godot_spatial_gardener). Godot plugin for painting foliage and props onto any 3D surface without heightmap terrain.
+- [SpriteStudio Player for Godot](https://github.com/cri-middleware/SSPlayerForGodot). Godot 4.7+ extension that plays animations made in SpriteStudio, a 2D animation tool that adds bones, mesh deformation and effects to illustrations, as scene nodes driven from GDScript.
 - [Terrain3D](https://github.com/TokisanGames/Terrain3D). C++ GDExtension terrain system for Godot 4 with sculpting and painting, scaling from 64 m to 65.5 km regions.
 - [Unibuilder](https://www.unibuilder.dev/) <span class="lic-pill lic-paid">Paid</span>. ProBuilder-style in-editor 3D level modeling plugin for Godot 4.7+ in pure GDScript, with parametric shapes, mesh ops, UV editor and glTF export.<br><small class="see-also">See also: <a href="#game-dev-tools-level-design">Game Development → Game Dev Tools: Level Design</a></small>
 - [Wwise Godot Integration](https://github.com/alessandrofama/wwise-godot-integration). Integration of Audiokinetic Wwise for Godot covering Windows, macOS, Linux, Android, iOS and experimental web.<br><small class="see-also">See also: <a href="#game-dev-tools-audio-middleware">Game Development → Game Dev Tools: Audio Middleware</a></small>
