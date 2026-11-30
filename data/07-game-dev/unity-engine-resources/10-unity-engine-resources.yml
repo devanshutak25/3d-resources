@@ -628,3 +628,22 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.362Z'
+  - name: SpriteStudio Player for Unity
+    url: https://github.com/cri-middleware/SSPlayerForUnity
+    description: Unity 6.3+ plugin that plays animations made in SpriteStudio, a 2D animation tool that adds bones, mesh deformation and effects to illustrations, in scenes and on uGUI canvases.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (BSD-3-Clause)
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - ios
+        - android
+        - web
+    added_at: '2026-11-30T15:34:44.708Z'
