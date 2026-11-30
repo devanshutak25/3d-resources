@@ -456,3 +456,13 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > commit and rebuild
 
 **Answered:** Committed HorizonX entry, re-rendered README, full build.sh passed (0 broken links). Committed README. Not pushed.
+
+**Prompt:** (2026-11-30)
+> check for open issues and close
+
+**Answered:** 1 open issue (#75 destiny-verify CAD). Declined + closed with comment: grab-bag CLI, fresh 0-star repo, undisclosed self-submission. No data change.
+
+**Prompt:** (2026-11-30)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** 0 open issues. Squash-merged #76 SpriteStudio Player for Unity + #77 SpriteStudio Player for Godot (official CRI Middleware BSD-3 runtimes, claims checked vs READMEs). Rebased local main, validation passed. Catalog 4,998. README not rebuilt.

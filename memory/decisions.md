@@ -219,3 +219,9 @@ Architectural / structural decisions w/ rationale + date.
 
 ## 2026-11-30: HorizonX Game Assets (vendor email)
 - Added to `01-assets/game-assets/02-game-assets.yml` on user ask, after flagging it weak: subscription ($24.99-99.99/mo), 75 game items mostly UI screens + materials/environments/props, only Figma/HTML formats named, provenance (in-house vs repackaged OSS) not per asset. Caveats kept in `notes:`; `best_for: Game UI mockups`.
+
+## 2026-11-30: issue #75 triage
+- Declined + closed #75 destiny-verify CAD (nandai.org). `cad` is 1 of ~34 subcommands in a grab-bag CLI (SBOM, HTTP headers, llms.txt, Gatekeeper, MDM); repo created 2026-11-23, 0 stars; owner self-submitted with "not affiliate" ticked; URL is a marketing audit page. Rule: multi-purpose suites with a minor 3D mode are out of scope. glTF Validator + MeshLab cover the slot.
+
+## 2026-11-30: PRs #76 + #77 SpriteStudio players
+- Squash-merged #76 SpriteStudio Player for Unity (Unity Engine: Resources) + #77 SpriteStudio Player for Godot (Godot: Key Plugins). Official CRI Middleware runtimes, BSD-3, active (v7.0.0-beta.1 2026-11-18), author disclosed affiliation. Same slot as Spine Runtimes / Live2D. Low stars ok: vendor runtime for an established commercial tool.
