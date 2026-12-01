@@ -225,3 +225,6 @@ Architectural / structural decisions w/ rationale + date.
 
 ## 2026-11-30: PRs #76 + #77 SpriteStudio players
 - Squash-merged #76 SpriteStudio Player for Unity (Unity Engine: Resources) + #77 SpriteStudio Player for Godot (Godot: Key Plugins). Official CRI Middleware runtimes, BSD-3, active (v7.0.0-beta.1 2026-11-18), author disclosed affiliation. Same slot as Spine Runtimes / Live2D. Low stars ok: vendor runtime for an established commercial tool.
+
+## 2026-12-01: PR #78 triage
+- Declined + closed #78 Offline GIF Editor (Sprite Sheet Maker), maker-disclosed, free, client-side. Site is a general GIF suite (~35 SEO tool pages: Discord stickers, Twitch emotes, meme captions); sprite sheet maker is one page. Domain registered 2026-11-26 (5 days). Slot covered by SpriteSheet.dev (#70), which exports more formats. Applies #75 grab-bag-suite rule. Resubmit invited if it becomes a dedicated game-dev tool.

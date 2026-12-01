@@ -466,3 +466,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and merge & close. If ok
 
 **Answered:** 0 open issues. Squash-merged #76 SpriteStudio Player for Unity + #77 SpriteStudio Player for Godot (official CRI Middleware BSD-3 runtimes, claims checked vs READMEs). Rebased local main, validation passed. Catalog 4,998. README not rebuilt.
+
+**Prompt:** (2026-12-01)
+> check issues & PRs and merge & close.
+
+**Answered:** 0 open issues, 1 PR. Declined + closed #78 Offline GIF Editor sprite sheet page: general GIF suite (#75 rule), domain 5 days old, slot covered by SpriteSheet.dev. No data change.
