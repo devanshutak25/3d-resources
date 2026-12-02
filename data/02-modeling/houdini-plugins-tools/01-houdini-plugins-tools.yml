@@ -704,6 +704,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.944Z'
+    stale: true
+    last_pushed: '2024-10-27'
   - name: egMatLib
     url: https://github.com/eglaubauf/egMatLib
     description: Material library panel for Houdini that stores and loads Karma, Mantra, Redshift, Arnold and Octane shader networks.

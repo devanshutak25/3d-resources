@@ -108,6 +108,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.720Z'
+    stale: true
+    last_pushed: '2024-08-13'
   - name: miniaudio
     url: https://miniaud.io/
     description: Single-file C/C++ audio playback and capture library with node-graph mixing, streaming resource manager and 3D spatialization for desktop, mobile and web.

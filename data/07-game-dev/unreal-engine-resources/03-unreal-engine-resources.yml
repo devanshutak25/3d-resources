@@ -919,6 +919,8 @@ entries:
     readme_tags:
       - zip
       - compression
+    stale: true
+    last_pushed: '2024-12-05'
   - name: Unreal Library
     url: https://github.com/EliotVU/Unreal-Library
     added_at: '2026-04-19T17:29:43.000Z'

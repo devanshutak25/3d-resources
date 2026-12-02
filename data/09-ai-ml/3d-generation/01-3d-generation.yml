@@ -17,6 +17,8 @@ entries:
         - win
         - mac
         - linux
+    stale: true
+    last_pushed: '2024-12-16'
   - name: Pixal3D
     url: https://github.com/TencentARC/Pixal3D
     added_at: '2026-05-18T15:42:40.000Z'

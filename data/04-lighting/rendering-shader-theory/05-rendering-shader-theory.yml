@@ -744,6 +744,8 @@ entries:
     added_at: '2026-11-10T11:10:44.616Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    stale: true
+    last_pushed: '2022-03-08'
   - name: Sketching with Math and Quasi Physics
     url: https://www.kynd.info/p5sketches/index.html
     description: 'Illustrated notes on math and simple physics for code sketching: randomness, easing, waves, collision, light paths and ragdolls.'

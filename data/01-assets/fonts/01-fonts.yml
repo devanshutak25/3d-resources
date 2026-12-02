@@ -516,3 +516,5 @@ entries:
     added_at: '2026-11-10T11:10:44.465Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    stale: true
+    last_pushed: '2022-08-12'

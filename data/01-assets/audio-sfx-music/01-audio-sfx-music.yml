@@ -240,8 +240,6 @@ entries:
         - win
         - mac
         - linux
-    stale: true
-    last_pushed: '2021-12-22'
   - name: Mixkit
     url: https://mixkit.co/
     added_at: '2026-06-21T19:32:23.000Z'

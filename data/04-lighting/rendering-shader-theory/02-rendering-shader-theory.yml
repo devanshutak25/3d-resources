@@ -58,8 +58,6 @@ entries:
         - linux
       tech:
         - opensource-alt
-    stale: true
-    last_pushed: '2020-05-14'
   - name: ShaderForge
     url: https://github.com/FreyaHolmer/ShaderForge
     added_at: '2026-04-19T17:15:03.000Z'

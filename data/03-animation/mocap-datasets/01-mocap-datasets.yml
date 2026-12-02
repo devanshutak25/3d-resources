@@ -557,8 +557,6 @@ entries:
     year: 2022
     url_last_verified: '2026-12-02'
     url_status: ok
-    stale: true
-    last_pushed: '2023-08-16'
   - name: MANN Dog Motion Capture (AI4Animation)
     url: https://github.com/sebastianstarke/AI4Animation/tree/master/AI4Animation/SIGGRAPH_2018
     added_at: '2026-10-05T12:00:00.000Z'

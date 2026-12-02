@@ -940,6 +940,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.274Z'
+    stale: true
+    last_pushed: '2024-12-18'
   - name: MeshAnything V2
     url: https://github.com/buaacyw/MeshAnythingV2
     description: Model that converts scans, generated meshes or point clouds into artist-style meshes via adjacent mesh tokenization. ICCV 2025.

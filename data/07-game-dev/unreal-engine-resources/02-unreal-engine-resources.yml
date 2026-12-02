@@ -643,6 +643,8 @@ entries:
         - opensource-alt
       workflow:
         - modeling
+    stale: true
+    last_pushed: '2024-12-10'
   - name: OpenLand
     url: https://github.com/GameDev4K/unreal-open-land
     added_at: '2026-04-19T17:29:43.000Z'
@@ -1073,6 +1075,8 @@ entries:
       tech:
         - unreal-plugin
         - opensource-alt
+    stale: true
+    last_pushed: '2024-12-05'
   - name: MobileUtils
     url: https://github.com/gameDNAstudio/MobileUtils
     added_at: '2026-04-19T17:29:43.000Z'

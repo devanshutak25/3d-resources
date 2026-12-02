@@ -317,8 +317,6 @@ entries:
       tech:
         - unreal-plugin
         - opensource-alt
-    stale: true
-    last_pushed: '2022-07-03'
   - name: Unreal Version Changer
     url: https://github.com/Gradess2019/UnrealVersionChanger
     added_at: '2026-04-19T17:29:43.000Z'

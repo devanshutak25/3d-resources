@@ -132,6 +132,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.278Z'
+    stale: true
+    last_pushed: '2024-07-26'
   - name: ComfyUI-3D-Pack
     url: https://github.com/MrForExample/ComfyUI-3D-Pack
     description: Node suite that lets ComfyUI process meshes and UV textures with 3DGS, NeRF and image-to-3D models such as InstantMesh, CRM and TripoSR.

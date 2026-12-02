@@ -211,6 +211,8 @@ entries:
     added_at: '2026-11-10T11:10:44.408Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    stale: true
+    last_pushed: '2016-09-06'
   - name: Game Narrative Resources
     url: https://sashakirlee.com/game-narrative-resources
     description: Curated list of books, tools, videos, job-hunting advice and Discord communities for narrative designers and game writers.
