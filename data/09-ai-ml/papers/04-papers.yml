@@ -5,7 +5,7 @@ entries:
     description: Du et al., ICCV 2021. Learns a 4D radiance and flow field for view synthesis and video processing such as denoising and super-resolution.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -24,7 +24,7 @@ entries:
     description: Fan et al., ICLR 2023. Self-supervised object segmentation that works from any view of complex real-world scenes using NeRF.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -41,7 +41,7 @@ entries:
     description: Wang et al., CVPR 2021. Hybrid voxel and MLP radiance field for rendering dynamic human heads with fine detail.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -61,7 +61,7 @@ entries:
     description: Lin et al., SIGGRAPH Asia 2022. Generalizable NeRF using cascaded cost volumes for interactive free-viewpoint video of dynamic scenes.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -80,7 +80,7 @@ entries:
     description: Peng et al., ICCV 2021. Builds animatable NeRF human models from multi-view video using skeleton-driven deformation fields.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -100,7 +100,7 @@ entries:
     description: Wang et al., CVPR 2023. Diffusion model that generates 3D digital avatars as neural radiance fields, including from text or a photo.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -120,7 +120,7 @@ entries:
     description: Yu et al., ICCV 2021. Bakes NeRFs into octrees of spherical harmonics for real-time rendering.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -140,7 +140,7 @@ entries:
     description: Wen et al., CVPR 2023. Jointly tracks the 6-DoF pose of an unknown object and reconstructs its 3D shape from RGB-D video.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -160,7 +160,7 @@ entries:
     description: Mohammad Shafiei et al., BMVC 2021.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -181,7 +181,7 @@ entries:
     description: Yu et al., CVPR 2023. Extends light field networks to dynamic scenes for fast rendering of deforming content.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -201,7 +201,7 @@ entries:
     description: Li et al., CVPR 2023. Image-based rendering method for novel view synthesis from long monocular videos of dynamic scenes.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -221,7 +221,7 @@ entries:
     description: Chen et al., CVPR 2023. Encodes human performances in UV volumes so free-view video renders in real time and can be retextured.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -241,7 +241,7 @@ entries:
     description: Wang et al., CVPR 2021. Learns to blend nearby source views for image-based rendering that generalizes to unseen scenes.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -261,7 +261,7 @@ entries:
     description: Fang et al., SIGGRAPH Asia 2022. Time-aware voxel features that train dynamic radiance fields in minutes.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -281,7 +281,7 @@ entries:
     description: Liu et al., CVPR 2022. Image-based rendering that predicts visibility per ray to handle occlusions when synthesizing novel views.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -301,7 +301,7 @@ entries:
     description: Li et al., CVPR 2022. Dynamic NeRF conditioned on latent codes that renders novel views of multi-view video.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -321,7 +321,7 @@ entries:
     description: Huang et al., ICCV 2023. Pre-trains point cloud encoders by rendering color and depth images through differentiable neural rendering.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -339,8 +339,8 @@ entries:
     description: Bhalgat et al., NeurIPS 2023 (**Spotlight**)
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
     tags:
       tech:
         - gaussian-splatting
@@ -357,7 +357,7 @@ entries:
     description: Xu et al., NeurIPS 2021. Combines occupancy and radiance fields in a 3D-aware GAN for more accurate surfaces.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -377,7 +377,7 @@ entries:
     description: Raj et al., CVPR 2021. Builds volumetric head avatars from a few input views using pixel-aligned features.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -397,7 +397,7 @@ entries:
     description: 'Pan et al., NeurIPS 2021. ShadeGAN: 3D-aware GAN with explicit lighting and shading for more accurate generated shapes.'
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -417,7 +417,7 @@ entries:
     description: Peng et al., CVPR 2021. Anchors latent codes to a deformable body mesh to render dynamic humans from sparse multi-view video.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -437,7 +437,7 @@ entries:
     description: SIGGRAPH 1998 paper founding image-based lighting.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -456,7 +456,7 @@ entries:
     description: SIGGRAPH 1997 paper. Original HDR-from-bracketed-exposures recovery method.
     entry_type: paper
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -491,7 +491,7 @@ entries:
       - Code
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.830Z'
   - name: 'InfiniteDiffusion: Open-World Terrain Generation'
     url: https://xandergos.github.io/terrain-diffusion/
@@ -517,7 +517,7 @@ entries:
       - game-development/game-dev-ai-procedural
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.831Z'
   - name: 'AniGen: Unified S³ Fields for Animatable 3D Asset Generation'
     url: https://yihua7.github.io/AniGen_web/
@@ -540,7 +540,7 @@ entries:
       - Image-to-3D
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.832Z'
   - name: Gaussian Point Splatting
     url: https://jorisar.nl/gaussian_point_splatting/
@@ -564,7 +564,7 @@ entries:
       - 3DGS
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.833Z'
   - name: 'SegviGen: Repurposing 3D Generative Model for Part Segmentation'
     url: https://fenghora.github.io/SegviGen-Page/
@@ -588,7 +588,7 @@ entries:
       - Part Segmentation
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.834Z'
   - name: 'SIMART: Decomposing Monolithic Meshes into Sim-ready Articulated Assets via MLLM'
     url: https://simart-mllm.github.io/
@@ -613,7 +613,7 @@ entries:
       - Articulation
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.835Z'
   - name: 'MeshFlow: Mesh Generation with Equivariant Flow Matching'
     url: https://qiisun.github.io/MeshFlow/
@@ -636,7 +636,7 @@ entries:
       - Mesh Generation
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.836Z'
   - name: 'A LoD of Gaussians: Out-of-Core Training and Rendering for Ultra-Large Scenes'
     url: https://felixwindisch.github.io/ALoDOfGaussians/
@@ -658,7 +658,7 @@ entries:
       - LOD
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.837Z'
   - name: Faster 3D Gaussian Splatting Convergence via Structure-Aware Densification
     url: https://vcai.mpi-inf.mpg.de/projects/SAD-GS/
@@ -681,7 +681,7 @@ entries:
       - 3DGS
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.838Z'
   - name: Dual Contouring of Signed Distance Data
     url: https://gatc.cs.columbia.edu/projects/dual-contouring-of-signed-distance-data.html
@@ -704,7 +704,7 @@ entries:
       - SDF
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.839Z'
   - name: 'ReSTCV: Spatio-Temporal Control Variates with ReSTIR for Real-Time Rendering'
     url: https://hercier.github.io/restcv/
@@ -730,7 +730,7 @@ entries:
       - lighting-rendering-shaders/rendering-shader-theory
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.840Z'
   - name: 'The Antipodal Method: Fast 3D Generalized Winding Numbers'
     url: https://cedricmartens.com/publications/antipodal_wn
@@ -753,7 +753,7 @@ entries:
       - Geometry
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.841Z'
   - name: Locality-Aware Automatic Differentiation on the GPU for Mesh-Based Computations
     url: https://arxiv.org/abs/2509.00406
@@ -777,7 +777,7 @@ entries:
       - RXMesh
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.842Z'
   - name: Gaussian Light Transport
     url: https://patrick-attimont.com/projects/gaussian-light-transport/
@@ -801,7 +801,7 @@ entries:
       - Global Illumination
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.843Z'
   - name: 'MLP Splatting: Object-Centric Neural Fields'
     url: https://www.shinjeongkim.com/mlp-splatting/
@@ -825,7 +825,7 @@ entries:
       - Neural Fields
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.844Z'
   - name: 'SwitchSplat: Learning Discrete Object States from Casually Captured Scenes'
     url: https://arxiv.org/abs/2610.24812
@@ -849,7 +849,7 @@ entries:
       - Code
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.845Z'
   - name: 'SplatLab: Autonomous Scientific Discovery for 3DGS Research'
     url: https://seemandharjain.com/splatlab/
@@ -872,7 +872,7 @@ entries:
       - Agents
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.846Z'
   - name: 'InfiniSplat: Implicit Gaussian Decoding for Large-Baseline Monocular View Synthesis'
     url: https://arxiv.org/abs/2608.02437
@@ -893,7 +893,7 @@ entries:
       - Image-to-3DGS
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.847Z'
   - name: 'Heat Kernel Textures: the Geodesic Gaussians That Do Not Splat'
     url: https://circle-group.github.io/research/HeatKernelTextures
@@ -917,8 +917,8 @@ entries:
       - ECCV 2026
       - UV-Free
     year: 2026
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.870Z'
   - name: 'RigMo: Unifying Rig and Motion Learning for Generative Animation'
     url: https://github.com/haoz19/RigMo
@@ -945,7 +945,7 @@ entries:
       - animation-rigging/ai-motion-capture
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.920Z'
   - name: 'Advances in Neural 3D Mesh Texturing: A Survey'
     url: https://arxiv.org/abs/2606.00137
@@ -959,6 +959,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.112Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: 'Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models'
     url: https://arxiv.org/abs/2607.01222
     description: ECCV 2026. Uses video generative models to produce 3D assets that reproduce intricate textures from reference images.
@@ -972,6 +974,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.123Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Multi-view Consistent 3D Gaussian Head Avatars 'without' Multi-view Generation
     url: https://arxiv.org/abs/2605.25220
     description: CVPR 2026. MVCHead learns 3D Gaussian head avatar generation from single 2D images, with no multi-view data or 3D supervision.
@@ -985,3 +989,5 @@ entries:
         - gaussian-splatting
         - ai-generative
     added_at: '2026-11-10T11:10:44.128Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

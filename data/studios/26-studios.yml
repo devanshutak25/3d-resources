@@ -22,7 +22,7 @@ studios:
       - Mumbo Jumbo
       - Rosa and the Stone Troll
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.825Z'
   - name: Gimpville
     url: https://www.gimpville.no/
@@ -50,7 +50,7 @@ studios:
       youtube: https://www.youtube.com/user/gimpville
       linkedin: https://www.linkedin.com/company/gimpville/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.932Z'
   - name: Cinemon Entertainment
     url: https://cinemon.hu/
@@ -66,8 +66,8 @@ studios:
       - advertising
     notable:
       - Four Souls of Coyote
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.184Z'
   - name: Grafi2000
     url: https://www.grafi2000.com/
@@ -92,8 +92,8 @@ studios:
       linkedin: http://www.linkedin.com/company/grafi2000-produksiyon
       youtube: https://www.youtube.com/user/grafi2000
       instagram: https://instagram.com/grafi2000
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.220Z'
   - name: ZVVIKS
     url: https://www.zvviks.net/
@@ -114,8 +114,8 @@ studios:
     social:
       vimeo: https://vimeo.com/zvviks
       youtube: https://www.youtube.com/user/ZVVIKS
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.366Z'
   - name: Ciclope Filmes
     url: https://www.ciclopefilmes.com/
@@ -130,7 +130,7 @@ studios:
       - Tragic Story with Happy Ending
       - Kali the Little Vampire
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.402Z'
   - name: Mondo TV
     url: https://www.mondotv.it/
@@ -151,7 +151,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/mondo-tv-group/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.439Z'
   - name: Animaccord
     url: https://animaccord.com/
@@ -172,7 +172,7 @@ studios:
       linkedin: https://www.linkedin.com/company/animaccord/
       instagram: https://www.instagram.com/animaccordgroup/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.476Z'
   - name: Zinkia Entertainment
     url: https://www.zinkia.com/
@@ -191,8 +191,8 @@ studios:
     social:
       x: https://twitter.com/zinkia
       linkedin: https://www.linkedin.com/company/zinkia-entertainment
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.514Z'
   - name: StaticVFX
     url: https://www.staticvfx.com/
@@ -218,7 +218,7 @@ studios:
       linkedin: https://www.linkedin.com/company/staticvfx-studio/
       instagram: https://www.instagram.com/staticvfx.studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.705Z'
   - name: Stim Studio
     url: https://www.stimstudio.com/
@@ -243,8 +243,8 @@ studios:
       instagram: https://www.instagram.com/stim.studio/
       linkedin: https://www.linkedin.com/company/studio-stim/
       youtube: https://www.youtube.com/c/StimStudio
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.741Z'
   - name: Pirogy Studios
     url: https://www.pirogystudios.com/
@@ -267,7 +267,7 @@ studios:
       linkedin: https://cz.linkedin.com/company/pirogystudios
       x: https://x.com/PirogyStudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.777Z'
   - name: Studio Dashak
     url: https://studiodashak.com/
@@ -289,7 +289,7 @@ studios:
       instagram: https://www.instagram.com/studiodashak
       linkedin: https://www.linkedin.com/company/studio-dashak/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.814Z'
   - name: Safe Frame
     url: https://www.safe-frame.com/
@@ -312,7 +312,7 @@ studios:
       - Ceva
       - Planet (2025)
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:48.889Z'
   - name: Job, Joris & Marieke
     url: https://www.jobjorisenmarieke.nl/
@@ -334,7 +334,7 @@ studios:
       - Quota (2024)
       - MUTE
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.001Z'
   - name: Animanostra
     url: https://www.animanostra.pt/
@@ -353,7 +353,7 @@ studios:
     social:
       vimeo: https://vimeo.com/user2418238
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.115Z'
   - name: Fatboy Animations
     url: https://www.fatboyanimations.com/
@@ -375,7 +375,7 @@ studios:
       x: https://twitter.com/fatboykenya
       youtube: https://www.youtube.com/user/fatboyanimation
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.154Z'
   - name: Gruppo Alcuni
     url: https://studios.alcuni.it/
@@ -400,8 +400,8 @@ studios:
       instagram: http://instagram.com/gruppo_alcuni/
       linkedin: https://www.linkedin.com/company/gruppo-alcuni-s.r.l.
       vimeo: https://vimeo.com/gruppoalcunisrl
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.304Z'
   - name: Ambassadors
     url: https://www.ambassadors.com/
@@ -427,8 +427,8 @@ studios:
       vimeo: https://vimeo.com/ambassadorsstudio
       instagram: https://www.instagram.com/ambassadors.studio/
       linkedin: https://www.linkedin.com/company/ambassadorsstudio
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.342Z'
   - name: Ánima Kitchent
     url: https://www.animakitchent.com/
@@ -452,7 +452,7 @@ studios:
       x: https://twitter.com/animakitchent
       linkedin: https://www.linkedin.com/company/%C3%A1nima-kitchent
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.381Z'
   - name: A Film Estonia
     url: https://www.afilm.ee/
@@ -475,7 +475,7 @@ studios:
       - Asterix and the Vikings
       - 'Titeuf: The Movie'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.419Z'
   - name: Ingreme
     url: https://www.ingreme.com/
@@ -494,7 +494,7 @@ studios:
       - 'EDP: Zero pelo planeta'
       - 'Super Bock: Sky'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.458Z'
   - name: Ubongo
     url: https://www.ubongo.org/
@@ -515,7 +515,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ubongo-limited
       x: https://twitter.com/ubongotz
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:49.575Z'
   - name: Saigon Dragon Studios
     url: https://saigondragonstudios.com/
@@ -535,5 +535,5 @@ studios:
       artstation: https://www.artstation.com/saigondragonstudios
     size: small
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:12.995Z'

@@ -21,7 +21,7 @@ studios:
       instagram: https://www.instagram.com/arkadiumgames/
     added_at: '2026-11-05T18:39:02.624Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Code This Lab
     url: https://www.codethislab.com/
     description: Developer of HTML5 and mobile casual games such as Master Chess and Scopa, licensed to web portals and app stores.
@@ -48,8 +48,8 @@ studios:
       x: https://x.com/CodeThisLab
       linkedin: https://it.linkedin.com/company/codethislab
     added_at: '2026-11-05T18:39:02.626Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Easybrain
     url: https://easybrain.com/
     description: Mobile puzzle game developer and publisher behind Sudoku.com, Blockudoku and Nonogram.com.
@@ -78,7 +78,7 @@ studios:
       instagram: https://instagram.com/easybrainteam/
     added_at: '2026-11-05T18:39:02.627Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Candywriter
     url: https://www.candywriter.com/
     description: Mobile game developer behind the text-based life simulator BitLife and word puzzle games.
@@ -98,8 +98,8 @@ studios:
       instagram: https://instagram.com/candywriter
       linkedin: https://linkedin.com/company/candywriter-llc/
     added_at: '2026-11-05T18:39:02.628Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Lessmore
     url: https://lessmore.games/
     description: Mobile game studio making hybrid-casual games such as Eatventure, Forge Master and We Are Warriors.
@@ -118,7 +118,7 @@ studios:
       - Arrows - Puzzle Escape
     added_at: '2026-11-05T18:39:02.629Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Burny Games
     url: https://www.burny.games/
     description: Mobile puzzle game studio behind the Colorwood series and Playdoku.
@@ -138,7 +138,7 @@ studios:
       - Colorwood Blocks
     added_at: '2026-11-05T18:39:02.630Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Oreville Studios
     url: https://www.orevillestudios.com/
     description: Minecraft Marketplace partner making licensed DLC, add-ons and maps such as Superman, The Incredibles and Villager News.
@@ -164,7 +164,7 @@ studios:
       linkedin: https://linkedin.com/company/orevillestudios
     added_at: '2026-11-05T18:39:02.632Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Look North World
     url: https://looknorth.world/
     description: Remote studio founded by AAA veterans making Fortnite UEFN islands and Roblox games, including the extraction shooter Drifters.
@@ -181,7 +181,7 @@ studios:
       - Outlaw Corral
     added_at: '2026-11-05T18:39:02.635Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Playsaurus
     url: https://playsaurus.com/
     description: Developer and publisher of idle and incremental games such as Clicker Heroes, playable in the browser and on Steam.
@@ -207,7 +207,7 @@ studios:
       linkedin: https://www.linkedin.com/company/playsaurus-inc
     added_at: '2026-11-05T18:39:02.636Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Loom Games
     url: https://www.loomgames.com/
     description: Mobile studio behind the hybrid-casual puzzle game Pixel Flow!
@@ -226,7 +226,7 @@ studios:
       linkedin: https://linkedin.com/company/loomgames
     added_at: '2026-11-05T18:39:02.637Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Circle Games
     url: https://circle.gs/
     description: Mobile studio making puzzle games such as Sort Express and Jelly Escape.
@@ -244,7 +244,7 @@ studios:
       linkedin: https://linkedin.com/company/circle-games
     added_at: '2026-11-05T18:39:02.638Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: SuperGears Games
     url: https://supergears.games/
     description: Mobile racing game studio behind Racing Kingdom, a drag racing game for iOS and Android.
@@ -260,7 +260,7 @@ studios:
       - Racing Kingdom
     added_at: '2026-11-05T18:39:02.639Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 3AM Experiences
     url: https://www.3amexperiences.com/
     description: Studio running browser .io games such as Diep.io and Mope.io and building Roblox experiences.
@@ -284,7 +284,7 @@ studios:
       linkedin: https://linkedin.com/company/3am-experiences/
     added_at: '2026-11-05T18:39:02.640Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Grand Games
     url: https://grand.gs/
     description: Mobile studio making hybrid-casual puzzle games such as Magic Sort and Car Match.
@@ -303,7 +303,7 @@ studios:
       linkedin: https://linkedin.com/company/grandgames
     added_at: '2026-11-05T18:39:02.641Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: h8games
     url: https://h8games.com/
     description: Mobile game studio behind the hypercasual game Helix Jump and the idle game Little Farm Story.
@@ -322,8 +322,8 @@ studios:
     social:
       linkedin: http://linkedin.com/company/h8games
     added_at: '2026-11-05T18:39:02.642Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: The Brotherhood
     url: https://thebrotherhoodgames.com/
     description: Indie studio making isometric sci-fi adventure and horror games for PC and consoles.
@@ -344,7 +344,7 @@ studios:
       youtube: https://www.youtube.com/user/STASISGame
     added_at: '2026-11-05T21:33:58.415Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Pineapple On Pizza Studios
     url: https://www.popstudiosza.com/
     description: Small indie studio making mobile and PC games with South African themes, plus game art services.
@@ -367,7 +367,7 @@ studios:
       x: https://twitter.com/POPStudiosZA
     added_at: '2026-11-05T21:33:58.416Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Vetkoek Studios
     url: https://vetkoekstudios.co.za/
     description: Youth-owned studio making free mobile games and Roblox experiences with African themes.
@@ -385,7 +385,7 @@ studios:
       - Aquabots
     added_at: '2026-11-05T21:33:58.417Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: SpaceSalad Studios
     url: https://www.spacesaladstudios.com/
     description: Indie game studio making PC and mobile games, plus event apps and interactive broadcast work.
@@ -407,7 +407,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCvnYdT92bTbZlxhwQuxkpOg
     added_at: '2026-11-05T21:33:58.418Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Deluxe Entertainment Studios
     url: https://www.deluxecreation.com/
     description: Independent studio making mobile and PC games rooted in African culture, plus animation and brand work.
@@ -428,7 +428,7 @@ studios:
       - 'Dambe: Spear & Shield'
     added_at: '2026-11-05T21:33:58.419Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Gbrossoft
     url: https://gbrossoft.com/
     description: Indie studio making African-themed action and horror games for PC.
@@ -443,7 +443,7 @@ studios:
       - 'Outliver: Tribulation'
     added_at: '2026-11-05T21:33:58.420Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Raven Illusion Studio
     url: https://www.ravenillusion.studio/
     description: Game developer and publisher making mobile survival and RPG titles from studios in Lagos, Atlanta and Doha.
@@ -471,7 +471,7 @@ studios:
       x: https://x.com/Raven_illusion
     added_at: '2026-11-05T21:33:58.421Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Jiwe Studios
     url: https://jiwe.studio/
     description: Game developer and publisher making narrative and educational mobile games drawn from African history and culture.
@@ -493,7 +493,7 @@ studios:
       x: https://twitter.com/Jiwe_IO
     added_at: '2026-11-05T21:33:58.422Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Mekan Games
     url: https://mekangames.com/
     description: Mobile game studio making casual humor titles, best known for the hit The President.
@@ -512,7 +512,7 @@ studios:
       x: https://x.com/MekanGames
     added_at: '2026-11-05T21:33:58.423Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Weza Interactive Entertainment
     url: https://www.weza.africa/
     description: Game studio making mobile platformer and rhythm games built on African mythology.
@@ -531,8 +531,8 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UC5jbDdzXRZB3a1FrZeH908g
     added_at: '2026-11-05T21:33:58.424Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: ARUDEM
     url: https://arudem.com/
     description: Game studio making social multiplayer games, with a live Fortnite island and a standalone game in development.
@@ -555,7 +555,7 @@ studios:
       x: https://x.com/arudemgaming
     added_at: '2026-11-05T21:33:58.425Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Enechawet Games
     url: https://enechawetgames.com/
     description: Mobile game studio making Ethiopian story and language-learning games for Android and iOS.
@@ -574,7 +574,7 @@ studios:
       - Guzo Ge'ez
     added_at: '2026-11-05T21:33:58.426Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kayfo Games
     url: https://www.kayfo.games/
     description: Game studio making casual web and mobile games with African settings, run through its own Kayfo Play portal.
@@ -593,7 +593,7 @@ studios:
       - Afro Racers
     added_at: '2026-11-05T21:33:58.427Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ubuntu Universe
     url: https://ubuntu-universe.com/
     description: Impact game studio making the children's learning game Soraha plus multiplayer room games for companies and events.
@@ -611,7 +611,7 @@ studios:
       - Jibu
     added_at: '2026-11-05T21:33:58.428Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: LogicDev Studios
     url: https://logicdevstudio.com/
     description: Game studio making African-inspired action games, including the mobile shooter Blind Spot and the RPG Otite Reborn.
@@ -634,7 +634,7 @@ studios:
       youtube: https://www.youtube.com/@LogicDev_Studio
     added_at: '2026-11-05T21:33:58.429Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: RuneStorm
     url: https://www.runestorm.com/
     description: Independent PC game developer behind the Viscera Cleanup Detail series, now making its sequel.
@@ -650,7 +650,7 @@ studios:
       - Ballistic Weapons (UT2004 mod)
     added_at: '2026-11-05T21:33:58.430Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Team Lazerbeam
     url: https://www.teamlazerbeam.com/
     description: Small indie team making PC games, including the deckbuilder roguelike Shroom and Gloom published by Devolver Digital.
@@ -669,7 +669,7 @@ studios:
       instagram: http://instagram.com/teamlazerbeam/
     added_at: '2026-11-05T21:33:58.431Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Gazuntype Entertainment
     url: https://gazuntype.com/
     description: Independent studio of developer Tade Ajiboye, making story-driven exploration games for PC and Xbox.
@@ -685,7 +685,7 @@ studios:
       - Go North
     added_at: '2026-11-05T21:33:58.432Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Lighthouse Games Studio
     url: https://www.lighthousegamesstudio.com/
     description: Two-person indie studio making the Death in the Water underwater survival games plus casual mobile titles.
@@ -710,7 +710,7 @@ studios:
       x: https://twitter.com/lighthousegames
     added_at: '2026-11-05T21:33:58.433Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ingozi Games
     url: https://www.ingozigames.com/
     description: 'One-person indie studio making Poached: Hunt The Hunter, an open-world anti-poaching FPS set in South Africa.'
@@ -729,7 +729,7 @@ studios:
       x: https://x.com/ingozigames
     added_at: '2026-11-05T21:33:58.434Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Rockbite Games
     url: https://rockbitegames.com/
     description: Mobile and PC game developer behind Deep Town and the factory adventure Sandship.
@@ -750,7 +750,7 @@ studios:
       youtube: https://www.youtube.com/@RockbiteGames
     added_at: '2026-11-05T21:33:58.435Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Noor Games
     url: https://noorgames.com/
     description: Mobile game developer offering full-cycle development, known for the Voodoo-published hit Lumbercraft.
@@ -770,7 +770,7 @@ studios:
       youtube: https://www.youtube.com/NoorGames
     added_at: '2026-11-05T21:33:58.436Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Triada Studio Games
     url: https://www.triadastudiogames.com/
     description: Game studio spun out of the Triada animation and VFX studio, maker of the shadow puzzle game Shadowmatic.
@@ -789,7 +789,7 @@ studios:
       linkedin: https://am.linkedin.com/company/triada-studio-games
     added_at: '2026-11-05T21:33:58.437Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: KIPI Interactive
     url: https://kipiinteractive.com/
     description: Small independent studio of AAA veterans behind the 2D action-adventure SunderBound, also doing client work.
@@ -805,7 +805,7 @@ studios:
       - SunderBound
     added_at: '2026-11-05T21:33:58.438Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Big Loop Studios
     url: https://bigloopstudios.com/
     description: 'Cross-platform puzzle game developer behind Doors: Paradox and Boxes: Lost Fragments, with 15+ games released.'
@@ -826,7 +826,7 @@ studios:
       - 'Escape Machine City: Airborne'
     added_at: '2026-11-05T21:33:58.439Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Black Sea Games
     url: https://www.blackseagames.com/
     description: 'Independent studio behind the medieval grand strategy game Knights of Honor II: Sovereign.'
@@ -842,7 +842,7 @@ studios:
       - 'Knights of Honor II: Sovereign'
     added_at: '2026-11-05T21:33:58.440Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dreamteck
     url: https://dreamteck.io/
     description: Game studio making its own games, such as the hoverboard roguelike OVERRIDER, plus Unity plugins and outsourcing.
@@ -861,7 +861,7 @@ studios:
       instagram: https://www.instagram.com/dreamteckstudio
     added_at: '2026-11-05T21:33:58.441Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Seven Bulls Games
     url: https://sevenbullsgames.com/
     description: Mobile developer behind the multiplayer FPS Counter Attack, with 15 million+ users.
@@ -875,7 +875,7 @@ studios:
       - Counter Attack
     added_at: '2026-11-05T21:33:58.442Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Studio Mechka
     url: https://studiomechka.com/
     description: 'Game studio making stylized story games rooted in Balkan folklore, such as Marko: Beyond Brave, plus co-development.'
@@ -897,7 +897,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studio-mechka/
     added_at: '2026-11-05T21:33:58.443Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ChibiPhoenix
     url: https://www.chibiphoenix.com/
     description: Webtoon platform and game maker producing story-driven mobile and PC games such as Manga RPG.
@@ -915,7 +915,7 @@ studios:
       - Amour Agent
     added_at: '2026-11-05T21:33:58.444Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: The Sixth Hammer
     url: https://thesixthhammer.com/
     description: Full-cycle game studio doing co-development and console porting alongside its own titles.
@@ -930,7 +930,7 @@ studios:
       - console
     added_at: '2026-11-05T21:33:58.445Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: FoumartGames
     url: https://www.foumartgames.com/
     description: One-person game workshop making tactical RPG RogueVerse and retro puzzle games.
@@ -945,7 +945,7 @@ studios:
       - The Unicorn and the Foul Pattern
     added_at: '2026-11-05T21:33:58.446Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: XREAL Games
     url: https://xrealgames.com/
     description: Indie VR studio making Unreal Engine shooters such as Zero Caliber for Meta Quest, Steam and PlayStation.
@@ -966,7 +966,7 @@ studios:
       youtube: https://www.youtube.com/@XREALGamesVR
     added_at: '2026-11-05T21:33:58.447Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Lost Pilgrims Studio
     url: https://vagrus.com/
     description: 'Indie studio behind Vagrus: The Riven Realms, a dark fantasy RPG about leading a travelling company.'
@@ -984,7 +984,7 @@ studios:
       instagram: https://www.instagram.com/lostpilgrims/
     added_at: '2026-11-05T21:33:58.448Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Abelix Games
     url: https://abelixgames.com/
     description: Solo indie studio that has shipped several Steam and Xbox games, including Drift King and A Difficult Game About Letters.
@@ -1002,4 +1002,4 @@ studios:
       - Alter World
     added_at: '2026-11-05T21:33:58.449Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'

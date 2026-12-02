@@ -16,7 +16,7 @@ studios:
       youtube: https://www.youtube.com/@flypenguininc.903
     added_at: '2026-11-08T22:14:00.563Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Headlock
     url: https://headlock.jp/
     description: Tokyo developer and operator of online games, building on server technology from its early MMORPG work.
@@ -31,7 +31,7 @@ studios:
     founded: 1999
     added_at: '2026-11-08T22:14:00.564Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Logicalbeat
     url: https://logicalbeat.co.jp/
     description: Yokohama game developer providing programming and full development for console and mobile titles.
@@ -48,7 +48,7 @@ studios:
       x: https://x.com/logicalbeat_jp
     added_at: '2026-11-08T22:14:00.565Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: One or Eight
     url: https://one-or-eight.co.jp/
     description: Tokyo developer of its own games such as Earth Wars, with a branch in Nagoya.
@@ -70,7 +70,7 @@ studios:
       x: https://twitter.com/OneorEightINC
     added_at: '2026-11-08T22:14:00.566Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Accord Seven
     url: https://www.accordseven.co.jp/
     description: Kyoto developer of console and smartphone games for publishers.
@@ -87,7 +87,7 @@ studios:
       x: https://twitter.com/accordseveninc
     added_at: '2026-11-08T22:14:00.567Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Ullucus Heaven
     url: https://www.ullucus.com/
     description: Suita-based developer of smartphone apps and handheld games, part of the Alvion group.
@@ -107,7 +107,7 @@ studios:
       youtube: https://www.youtube.com/user/ULLUCUSHEAVEN
     added_at: '2026-11-08T22:14:00.568Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Indie-us Games
     url: https://indie-us-games.co.jp/
     description: Osaka studio specialising in Unreal Engine game development, VR and video, plus Unreal training for students and pros.
@@ -125,7 +125,7 @@ studios:
       x: https://x.com/IndieusGames
     added_at: '2026-11-08T22:14:00.569Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: G CHOICE
     url: https://gchoice.co.jp/
     description: Tokyo developer of PC and console games and mobile content.
@@ -145,7 +145,7 @@ studios:
       youtube: https://www.youtube.com/@gchoiceinfo
     added_at: '2026-11-08T22:14:00.570Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: iMel
     url: https://imel.co.jp/
     description: Tokyo developer and publisher of adventure games for consoles, smartphones and PC.
@@ -161,7 +161,7 @@ studios:
     founded: 2011
     added_at: '2026-11-08T22:14:00.571Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: VRIDGE
     url: https://www.vridge.co.jp/
     description: Developer of console games and smartphone content that also takes on partial development work for other studios.
@@ -177,6 +177,8 @@ studios:
     social:
       x: https://twitter.com/OfficialVRIDGE
     added_at: '2026-11-08T22:14:00.572Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Riz
     url: https://www.riz.co.jp/
     description: Tokyo developer of smartphone, console and PC games that also produces 3D animation, VR and interactive content.
@@ -194,7 +196,7 @@ studios:
       x: https://x.com/rizinc_official
     added_at: '2026-11-08T22:14:00.573Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Witchcraft
     url: http://www.witch-craft.co.jp/
     description: Tokyo game developer handling planning, scenario, 2D and 3D art and sound for publisher titles.
@@ -209,7 +211,7 @@ studios:
     founded: 2008
     added_at: '2026-11-08T22:14:00.574Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SRD
     url: https://www.srd.co.jp/
     description: Nintendo subsidiary in Kyoto doing contract development of games and web systems for Nintendo platforms.
@@ -228,7 +230,7 @@ studios:
       - Animal Crossing series
     added_at: '2026-11-08T22:14:00.575Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mutan
     url: https://www.mutan.co.jp/
     description: Tokyo developer of console and social games and CG art for publishers such as Atlus, Koei Tecmo and Square Enix.
@@ -244,7 +246,7 @@ studios:
     founded: 2007
     added_at: '2026-11-08T22:14:00.576Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Wizcorp
     url: https://www.wizcorp.jp/
     description: Tokyo game studio offering core engineering, prototyping, porting and full game development. Part of Keywords Studios.
@@ -263,7 +265,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wizcorp
     added_at: '2026-11-08T22:14:00.577Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rabbit & Bear Studios
     url: https://rabbitandbearstudios.com/
     description: Tokyo studio founded by veteran JRPG creators, developer of the Eiyuden Chronicle games.
@@ -281,7 +283,7 @@ studios:
       - 'Eiyuden Chronicle: Rising'
     added_at: '2026-11-08T22:14:00.578Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: CommSeed
     url: https://www.commseed.net/
     description: Tokyo developer and operator of mobile and social games.
@@ -295,7 +297,7 @@ studios:
     founded: 1991
     added_at: '2026-11-08T22:14:00.579Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SilverStar Japan
     url: https://www.silverstar.co.jp/
     description: Gifu developer of game and utility software, with contract work for Nintendo, Sony Interactive and Sega.
@@ -312,7 +314,7 @@ studios:
       x: https://twitter.com/silverstarjapan
     added_at: '2026-11-08T22:14:00.580Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: CA Production
     url: https://www.caproduction.co.jp/
     description: Omura-based studio developing home console games, with Nintendo and NDcube as main clients.
@@ -326,7 +328,7 @@ studios:
     founded: 1993
     added_at: '2026-11-08T22:14:00.581Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spicysoft
     url: https://www.spicysoft.com/
     description: Tokyo mobile game studio behind the Chari-so cycling runner series, also running an engineering services arm.
@@ -341,7 +343,7 @@ studios:
       - Chari-so series
     added_at: '2026-11-08T22:14:00.582Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cosmo Machia
     url: https://www.cosmomachia.co.jp/
     description: Tokyo developer of online games for smartphone and PC, and of console titles.
@@ -359,7 +361,7 @@ studios:
       x: https://twitter.com/cosmo_machia
     added_at: '2026-11-08T22:14:00.583Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: favary
     url: https://favary.co.jp/
     description: Tokyo studio making novel games and apps aimed at women, both original titles and contract work.
@@ -380,7 +382,7 @@ studios:
       x: https://twitter.com/favary_Apps
     added_at: '2026-11-08T22:14:00.584Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Altplus
     url: https://www.altplus.co.jp/
     description: Tokyo developer and operator of mobile games, with a development studio in Kochi.
@@ -399,7 +401,7 @@ studios:
       x: https://twitter.com/Altplus_PR
     added_at: '2026-11-08T22:14:00.585Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: ArtPlay
     url: https://artplay.co.jp/
     description: Tokyo studio behind the Bloodstained series of gothic side-scrolling action games.
@@ -421,7 +423,7 @@ studios:
       linkedin: https://www.linkedin.com/company/artplaygames
     added_at: '2026-11-08T22:14:00.586Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Grenge
     url: https://www.grenge.co.jp/
     description: Tokyo developer and operator of smartphone games such as Pokoron Dungeons.
@@ -436,7 +438,7 @@ studios:
       - Pokoron Dungeons
     added_at: '2026-11-08T22:14:00.587Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cross Field
     url: https://crossfd.co.jp/
     description: Tokyo company planning, developing and operating smartphone games.
@@ -450,7 +452,7 @@ studios:
     founded: 2009
     added_at: '2026-11-08T22:14:00.588Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: TENKY
     url: https://www.tenky.co.jp/
     description: Tokyo game company handling game design, illustration and development, plus card and board games.
@@ -468,7 +470,7 @@ studios:
       - Kyoukai Senjou no Horizon Portable
     added_at: '2026-11-08T22:14:00.589Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Metro
     url: https://www.metro-japan.com/
     description: Osaka developer of arcade, console and smartphone games, with a development office in Tokyo.
@@ -486,7 +488,7 @@ studios:
     founded: 1987
     added_at: '2026-11-08T22:14:00.590Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: COMPILE-O
     url: https://compile-o.com/
     description: Small Matsudo studio making puzzle games such as Nyoki Nyoki for Nintendo Switch.
@@ -504,7 +506,7 @@ studios:
       x: https://twitter.com/compile_o
     added_at: '2026-11-08T22:14:00.591Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Infinity Vector
     url: https://www.infinityvector.com/
     description: Tokyo studio behind Assoluto Racing, a racing simulation for mobile with over 20 million downloads.
@@ -521,7 +523,7 @@ studios:
       - Assoluto Racing
     added_at: '2026-11-08T22:14:00.592Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Will
     url: http://www.will-net.co.jp/
     description: Saitama developer of console, smartphone and arcade game software, including co-development on Nintendo titles.
@@ -538,7 +540,7 @@ studios:
       - 'Super Mario Party Jamboree: Nintendo Switch 2 Edition + Jamboree TV'
     added_at: '2026-11-08T22:14:00.593Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: POISOFT
     url: https://poisoft.jp/
     description: Three-person Fukuoka indie studio making strategy and action games, also doing development support for other studios.
@@ -558,7 +560,7 @@ studios:
       youtube: https://www.youtube.com/user/POISOFT/featured
     added_at: '2026-11-08T22:14:00.594Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tenda Games
     url: https://tendagames.co.jp/
     description: Tokyo studio developing console and online games in full or in part for publishers, and publishing its own titles.
@@ -577,7 +579,7 @@ studios:
       - KOKUTOTO
     added_at: '2026-11-08T22:14:00.595Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: room6
     url: https://www.room6.net/
     description: Kyoto indie studio that develops, ports and publishes games for Switch, Steam and mobile.
@@ -597,7 +599,7 @@ studios:
       x: https://twitter.com/room6_pr
     added_at: '2026-11-08T22:14:00.596Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: RENGAME
     url: https://rengame.co.jp/
     description: Osaka game developer formed in 2024 around a core team of former SNK staff, working on titles for publishers.
@@ -612,7 +614,7 @@ studios:
     founded: 2024
     added_at: '2026-11-08T22:14:00.597Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Pikii
     url: https://www.pikii.jp/
     description: Niigata company planning, porting and publishing console games from Japanese and overseas creators.
@@ -629,7 +631,7 @@ studios:
       x: https://twitter.com/PikiiGK
     added_at: '2026-11-08T22:14:00.598Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: LIONA
     url: https://www.liona.co.jp/
     description: Tokyo game developer offering one-stop development for console and mobile titles, plus gamified business projects.
@@ -650,7 +652,7 @@ studios:
       x: https://x.com/official_LIONA
     added_at: '2026-11-08T22:14:00.599Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Metasla
     url: https://www.metasla.net/
     description: Nagoya indie studio making PC and mobile games such as Sea Fantasy.
@@ -668,7 +670,7 @@ studios:
       - Mana Alchemy
     added_at: '2026-11-08T22:14:00.600Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Yaneura Games
     url: https://yaneuragames.com/
     description: Tokyo studio of former CyberAgent producers and directors, making original games and supporting partner titles.
@@ -683,7 +685,7 @@ studios:
     founded: 2023
     added_at: '2026-11-08T22:14:00.601Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Black Tower Studios
     url: https://www.blacktower.jp/
     description: Tokyo studio founded by former Acquire developers, making console games and Fortnite UEFN experiences.
@@ -701,7 +703,7 @@ studios:
       - STELLAR IN FORTNITE
     added_at: '2026-11-08T22:14:00.602Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: KITERETSU
     url: https://kiteretsu.jp/en/
     description: Tokyo developer and operator of puzzle games, best known for the Zookeeper series, with game offices in Sendai and Osaka.
@@ -725,7 +727,7 @@ studios:
       - 'Zookeeper: Blast Quest'
     added_at: '2026-11-08T22:14:00.603Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Ecole Software
     url: https://www.e56.info/
     description: Arcade and console game developer known for Death Crimson and the arcade versions of Melty Blood, with a new studio in Fujisawa.
@@ -747,7 +749,7 @@ studios:
       - 'Dengeki Bunko: Fighting Climax'
     added_at: '2026-11-08T22:14:00.604Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kuusoukagaku
     url: https://kuusoukagaku.co.jp/
     description: Software house on Amami Oshima making smartphone puzzle and mahjong games, with past console and arcade work such as RPG Maker.
@@ -769,7 +771,7 @@ studios:
       x: https://x.com/kuusoukagakucom
     added_at: '2026-11-08T22:14:00.605Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Sonzai Games
     url: https://www.sonzaigames.com/
     description: Independent Osaka studio making original games and taking on collaborative development.
@@ -788,7 +790,7 @@ studios:
       x: https://twitter.com/sonzaigames
     added_at: '2026-11-08T22:14:00.606Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SAT-BOX
     url: https://sat-box.jp/
     description: Nagoya developer of smartphone apps, VR and Nintendo Switch games, also doing contract work such as kids tablet apps.
@@ -813,7 +815,7 @@ studios:
       x: https://twitter.com/SAT_BOX_2011
     added_at: '2026-11-08T22:14:00.607Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: KAYAC Akiba Studio
     url: https://akiba.kayac.studio/
     description: Tokyo game developer for console, arcade, PC and mobile that has grown into xR and CG animation. Part of the Kayac group.
@@ -830,7 +832,7 @@ studios:
     founded: 2006
     added_at: '2026-11-08T22:14:00.608Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Gamedo
     url: https://gamedo.co.jp/
     description: Small Sapporo game development studio focused on UI planning, programming and design for client titles.
@@ -846,7 +848,7 @@ studios:
       x: https://x.com/gamedo_inc
     added_at: '2026-11-08T22:14:00.609Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Megg
     url: http://www.megg.co.jp/
     description: Miyazaki game company doing planning, scenario and direction for console and mobile titles.
@@ -864,7 +866,7 @@ studios:
       - Osawari Tantei Ozawa Rina Rising 3
     added_at: '2026-11-08T22:14:00.610Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Qmax
     url: https://qmax.co.jp/
     description: Fukuoka developer and operator of smartphone and PC games, also doing contract development and indie publishing.
@@ -881,7 +883,7 @@ studios:
       x: https://x.com/info_qmax
     added_at: '2026-11-08T22:14:00.611Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: unico
     url: https://unico-inc.jp/
     description: Tokyo game studio making its own titles such as Little Recollector and working for publishers including Sony Interactive and Square Enix.
@@ -899,4 +901,4 @@ studios:
       - Little Recollector
     added_at: '2026-11-08T22:14:00.612Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

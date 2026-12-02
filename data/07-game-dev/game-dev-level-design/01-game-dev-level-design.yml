@@ -19,7 +19,7 @@ entries:
     readme_tags:
       - Blender Addon
       - Tile-based 3D
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Tiled2Unity
     url: https://github.com/Seanba/Tiled2Unity
@@ -27,7 +27,7 @@ entries:
     description: Exports Tiled map editor TMX files into Unity prefabs with sprites and colliders.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -47,7 +47,7 @@ entries:
     description: A small library to import and render tilemap in Unity2D, only support TMX file format.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -67,7 +67,7 @@ entries:
     description: Work in progress prototype for the Chisel Level Editor, for Unity.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -90,7 +90,7 @@ entries:
     description: A runtime level editor for Unity3D.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -112,7 +112,7 @@ entries:
     description: Tile based level editor for Unity.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -134,7 +134,7 @@ entries:
     description: Blender add-on for building tile-based low-poly scenes with paint and map-editor tools.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -175,7 +175,7 @@ entries:
       - game-development/godot-plugins
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.688Z'
   - name: Scopa
     url: https://github.com/radiatoryang/scopa
@@ -195,7 +195,7 @@ entries:
       - TrenchBroom
       - Quake Maps
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.699Z'
   - name: HammUEr
     url: https://nte.itch.io/hammuer
@@ -217,7 +217,7 @@ entries:
       - Hammer
       - TrenchBroom
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.700Z'
   - name: Anvil Level Design
     url: https://github.com/alexjhetherington/anvil-level-design
@@ -242,7 +242,7 @@ entries:
       - modeling-sculpting-texturing/blender-plugins-addons
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.701Z'
   - name: The Level Design Book
     url: https://book.leveldesignbook.com/
@@ -260,5 +260,5 @@ entries:
     readme_tags:
       - Level Design
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.731Z'

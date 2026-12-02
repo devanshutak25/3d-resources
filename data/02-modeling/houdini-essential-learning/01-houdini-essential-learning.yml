@@ -8,8 +8,8 @@ entries:
     readme_tags:
       - Essential Reference
       - Matt Estela
-    url_last_verified: '2026-11-01'
-    url_status: ok
+    url_last_verified: '2026-12-02'
+    url_status: redirect
     tags:
       output:
         - film-vfx
@@ -28,7 +28,7 @@ entries:
     readme_tags:
       - Advanced
       - Design/Mograph
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       platform:
@@ -59,7 +59,7 @@ entries:
     readme_tags:
       - FX Focus
       - ILM Pro
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: SideFX Tutorials
     url: https://www.sidefx.com/learn/learning-library/tutorials/
@@ -70,7 +70,7 @@ entries:
     readme_tags:
       - Official
       - All Levels
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -90,7 +90,7 @@ entries:
     readme_tags:
       - Setups + Hips
       - Farmfield
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -110,7 +110,7 @@ entries:
     readme_tags:
       - Weekly Streams
       - FX + Code
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -141,7 +141,7 @@ entries:
         - intermediate
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Houdini Blueprints
     url: https://hdbp.io/browse
@@ -157,7 +157,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: unreachable
     deprecated: true
   - name: OdForce Tutorial .hip Library
@@ -173,8 +173,8 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
-    url_status: redirect
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
   - name: Houdini Hive
     url: https://www.sidefx.com/houdini-hive/houdini-hive-worldwide/
     added_at: '2026-06-17T07:16:34.000Z'
@@ -189,7 +189,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Houdini Gubbins
     url: https://houdinigubbins.wordpress.com/
@@ -205,7 +205,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: SOP Quick Reference
     url: https://jeremypaton.github.io/site/build/nodes/sop.html
@@ -221,7 +221,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Houdini Escapades (3Dmattias)
     url: https://github.com/3Dmattias/Houdini_Escapades/tree/main/hip
@@ -236,7 +236,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: HoudiniHowtos (jhorikawa)
     url: https://github.com/jhorikawa/HoudiniHowtos
@@ -251,7 +251,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: example_hips (dchow1992)
     url: https://github.com/dchow1992/example_hips
@@ -266,7 +266,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2021-12-22'
@@ -284,7 +284,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2022-08-05'
@@ -301,7 +301,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2023-03-14'
@@ -319,7 +319,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2024-02-01'
@@ -336,13 +336,15 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: SideFX Digital Learning Material
     url: https://docs.google.com/spreadsheets/d/11FbYBV_OV2INv3LCk38fmcgZbuVrgxYaZK-1KifCpyc/edit
     description: Spreadsheet index of SideFX tutorials and talks with type, date, instructor, Houdini version and tags.
     entry_type: reference
     added_at: '2026-11-10T11:10:44.244Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Luiz' Big List of Games Tutorials
     url: https://www.sidefx.com/tutorials/luiz-big-list-of-games-tutorials/
     description: Curated list of tutorials recommended to new users learning Houdini for game development.
@@ -355,3 +357,5 @@ entries:
       tech:
         - procedural
     added_at: '2026-11-10T11:10:44.246Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

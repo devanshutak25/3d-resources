@@ -5,7 +5,7 @@ entries:
     description: Free motion-capture dataset from Bandai Namco R&D for research and personal use.
     entry_type: asset-source
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -33,7 +33,7 @@ entries:
       - C3D
     notes: Free for all uses incl. commercial products; no resale of raw data. HTTP only (no https).
     year: 2003
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: AMASS
     url: https://amass.is.tue.mpg.de/
@@ -54,7 +54,7 @@ entries:
       - Archive
     notes: Registration required.
     year: 2019
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Human3.6M
     url: http://vision.imar.ro/human3.6m/
@@ -74,8 +74,8 @@ entries:
       - Video
     notes: Academic registration and approval required. HTTP only.
     year: 2014
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: redirect
   - name: HumanML3D
     url: https://github.com/EricGuo5513/HumanML3D
     added_at: '2026-10-05T12:00:00.000Z'
@@ -96,7 +96,7 @@ entries:
       - SMPL
     notes: Build scripts in repo; requires downloading AMASS under its license. Also ships processed KIT-ML.
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2024-08-18'
@@ -121,7 +121,7 @@ entries:
       - Text-to-Motion
     notes: Sourced partly from online video via pose estimation.
     year: 2023
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: LAFAN1 (Ubisoft La Forge)
     url: https://github.com/ubisoft/ubisoft-laforge-animation-dataset
@@ -142,7 +142,7 @@ entries:
       - In-Betweening
     notes: CC BY-NC-ND 4.0. No commercial use, no derivatives.
     year: 2020
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2022-09-10'
@@ -165,7 +165,7 @@ entries:
       - Locomotion
     notes: CC BY 4.0. Commercial use allowed with credit.
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: BEAT
     url: https://pantomatrix.github.io/BEAT/
@@ -186,7 +186,7 @@ entries:
       - BVH
     notes: Non-commercial license.
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: BEAT2 (EMAGE)
     url: https://pantomatrix.github.io/EMAGE/
@@ -207,7 +207,7 @@ entries:
       - SMPL-X
     notes: Hosted on Hugging Face; non-commercial license.
     year: 2024
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: AIST++ Dance Motion Dataset
     url: https://google.github.io/aistplusplus_dataset/
@@ -228,7 +228,7 @@ entries:
       - SMPL
     notes: Annotations CC BY 4.0; source AIST Dance videos have separate terms.
     year: 2021
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: KIT Motion-Language Dataset
     url: https://motion-annotation.humanoids.kit.edu/dataset/
@@ -248,7 +248,7 @@ entries:
     readme_tags:
       - Text-to-Motion
     year: 2016
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: KIT Whole-Body Human Motion Database
     url: https://motion-database.humanoids.kit.edu/
@@ -267,7 +267,7 @@ entries:
       - C3D
       - Robotics
     year: 2015
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: HDM05 Motion Capture Database
     url: https://resources.mpi-inf.mpg.de/HDM05/
@@ -286,7 +286,7 @@ entries:
       - C3D
       - ASF/AMC
     year: 2007
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: SFU Motion Capture Database
     url: https://mocap.cs.sfu.ca/
@@ -307,7 +307,7 @@ entries:
       - Dance
     notes: Site also hosts NUS mocap set.
     year: 2011
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: ACCAD Open Motion Project
     url: https://accad.osu.edu/research/motion-lab/mocap-system-and-data
@@ -330,7 +330,7 @@ entries:
     year: 2008
     dual_listed_in:
       - animation-rigging/mocap-libraries
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: TotalCapture
     url: https://cvssp.org/data/totalcapture/
@@ -350,7 +350,7 @@ entries:
       - Multi-View
     notes: Request access via form; academic use only.
     year: 2017
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: HumanEva
     url: https://is.mpg.de/ps/code/humaneva-datasets-i-and-ii
@@ -369,7 +369,7 @@ entries:
       - Pose Estimation
     notes: Download host humaneva.is.tue.mpg.de is slow/intermittent; registration required.
     year: 2006
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
   - name: CMU Panoptic Studio Dataset
     url: http://domedb.perception.cs.cmu.edu/
@@ -390,7 +390,7 @@ entries:
       - Hands
     notes: HTTP only.
     year: 2015
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Trinity Speech-Gesture Dataset
     url: https://trinityspeechgesture.scss.tcd.ie/
@@ -409,7 +409,7 @@ entries:
       - Gesture
       - BVH
     year: 2018
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: GENEA Challenge 2023 Dataset
     url: https://genea-workshop.github.io/2023/challenge/
@@ -429,7 +429,7 @@ entries:
       - BVH
     notes: Released on Zenodo; derived from Meta Talking With Hands 16.2M (CC BY-NC 4.0).
     year: 2023
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: TED Gesture Dataset
     url: https://github.com/youngwoo-yoon/youtube-gesture-dataset
@@ -448,7 +448,7 @@ entries:
       - Gesture
     notes: Poses estimated from video, not optical mocap. Source videos under YouTube terms.
     year: 2019
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2023-11-09'
@@ -469,7 +469,7 @@ entries:
       - SMPL
       - In-the-Wild
     year: 2018
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: BABEL
     url: https://babel.is.tue.mpg.de/
@@ -491,7 +491,7 @@ entries:
       - SMPL
     notes: Labels only; motion requires AMASS download. Registration required.
     year: 2021
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: InterHuman (InterGen)
     url: https://tr3e.github.io/intergen-page/
@@ -513,7 +513,7 @@ entries:
       - Interaction
       - Text-to-Motion
     year: 2023
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Motorica Dance Dataset
     url: https://github.com/simonalexanderson/MotoricaDanceDataset
@@ -534,7 +534,7 @@ entries:
       - BVH
     notes: Terms in README; music copyrights held separately. Non-commercial.
     year: 2023
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: ZEGGS Dataset (Ubisoft ZeroEGGS)
     url: https://github.com/ubisoft/ubisoft-laforge-ZeroEGGS
@@ -555,7 +555,7 @@ entries:
       - BVH
     notes: CC BY-NC-ND 4.0 for the dataset; code and model in same repo.
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2023-08-16'
@@ -578,7 +578,7 @@ entries:
       - BVH
     notes: Download link in folder README; AI4Animation repo is CC BY-NC 4.0.
     year: 2018
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: ARCTIC
     url: https://arctic.is.tue.mpg.de/
@@ -597,7 +597,7 @@ entries:
       - Hands
       - SMPL-X
     year: 2023
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: GRAB
     url: https://grab.is.tue.mpg.de/
@@ -616,7 +616,7 @@ entries:
       - Hands
       - SMPL-X
     year: 2020
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: FaceScape
     url: https://github.com/zhuhao-nju/facescape
@@ -636,7 +636,7 @@ entries:
       - Scans
     notes: Static expression scans, not temporal capture. License application via facescape.nju.edu.cn (site slow from outside China).
     year: 2020
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: DIP-IMU
     url: https://dip.is.tue.mpg.de/
@@ -655,7 +655,7 @@ entries:
       - IMU
       - SMPL
     year: 2018
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: RICH
     url: https://rich.is.tue.mpg.de/
@@ -674,7 +674,7 @@ entries:
       - SMPL-X
       - Contact
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Fit3D
     url: https://fit3d.imar.ro/
@@ -694,8 +694,8 @@ entries:
       - Multi-View
     notes: Academic registration required.
     year: 2022
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: CHI3D
     url: https://ci3d.imar.ro/
     added_at: '2026-10-05T12:00:00.000Z'
@@ -714,8 +714,8 @@ entries:
       - Contact
     notes: Academic registration required.
     year: 2022
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: EgoBody
     url: https://sanweiliti.github.io/egobody/egobody.html
     added_at: '2026-10-05T12:00:00.000Z'
@@ -733,7 +733,7 @@ entries:
       - Egocentric
       - SMPL-X
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Nymeria
     url: https://www.projectaria.com/datasets/nymeria/
@@ -752,8 +752,8 @@ entries:
       - Egocentric
       - BVH
     year: 2024
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: InterHand2.6M
     url: https://mks0601.github.io/InterHand2.6M/
     added_at: '2026-10-05T12:00:00.000Z'
@@ -772,7 +772,7 @@ entries:
       - MANO
     notes: CC BY-NC 4.0.
     year: 2020
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: FineDance
     url: https://github.com/li-ronghui/FineDance
@@ -792,7 +792,7 @@ entries:
       - Dance
       - SMPL
     year: 2023
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2024-06-10'
@@ -814,7 +814,7 @@ entries:
       - SMPL
     notes: Page redirects to caizhongang.com; S-LAB non-commercial license.
     year: 2022
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
   - name: MPI-INF-3DHP
     url: https://vcai.mpi-inf.mpg.de/3dhp-dataset/
@@ -833,7 +833,7 @@ entries:
       - Pose Estimation
       - Multi-View
     year: 2017
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: HumanAct12
     url: https://ericguo5513.github.io/action-to-motion/
@@ -854,7 +854,7 @@ entries:
       - Action Labels
       - SMPL
     year: 2020
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: NUS Motion Capture Database
     url: https://mocap.cs.sfu.ca/nusmocap.html
@@ -874,7 +874,7 @@ entries:
       - BVH
       - C3D
     year: 2011
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: SURREAL
     url: https://www.di.ens.fr/willow/research/surreal/
@@ -894,5 +894,5 @@ entries:
       - SMPL
     notes: Registration required; non-commercial license. Synthetic renders, not raw mocap.
     year: 2017
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok

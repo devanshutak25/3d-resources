@@ -7,7 +7,7 @@ entries:
     readme_tags:
       - Wiki
       - Reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: broken
     tags:
       workflow:
@@ -28,7 +28,7 @@ entries:
     readme_tags:
       - EXR
       - Multichannel
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -48,7 +48,7 @@ entries:
     readme_tags:
       - EXR
       - Fusion
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -80,7 +80,7 @@ entries:
       - DCTL
       - Color
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.355Z'
   - name: Utility DCTLs (Thatcher Freeman)
     url: https://github.com/thatcherfreeman/utility-dctls
@@ -101,7 +101,7 @@ entries:
       - DCTL
       - Fuse
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.357Z'
   - name: Shaderfuse
     url: https://github.com/nmbr73/Shaderfuse
@@ -124,7 +124,7 @@ entries:
       - Fuse
       - Shaders
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.358Z'
   - name: FFmpeg Encoder Plugin for DaVinci Resolve
     url: https://github.com/EdvinNilsson/ffmpeg_encoder_plugin
@@ -145,7 +145,7 @@ entries:
       - FFmpeg
       - Resolve
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.360Z'
   - name: Rembg-Fuse
     url: https://github.com/Akascape/Rembg-Fuse
@@ -167,7 +167,7 @@ entries:
       - Fuse
       - Background Removal
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.370Z'
   - name: Mononodes
     url: https://mononodes.com/
@@ -186,7 +186,7 @@ entries:
       - DCTL
       - OFX
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.425Z'
   - name: PixelTools
     url: https://pixeltoolspost.com/
@@ -205,7 +205,7 @@ entries:
       - DCTL
       - PowerGrades
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.426Z'
   - name: Resolve OpenCaptions
     url: https://github.com/david-ca6/Resolve-OpenCaptions
@@ -226,7 +226,7 @@ entries:
       - Captions
       - Text+
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.458Z'
   - name: Instancer 2D (noVFX)
     url: https://novfx.de/shop/instancer2d/
@@ -253,7 +253,7 @@ entries:
       - motion-graphics-video/motion-graphics-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.888Z'
   - name: Krokodove
     url: https://www.komkomdoorn.com/krokodove/
@@ -275,7 +275,7 @@ entries:
     readme_tags:
       - Fusion
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.900Z'
   - name: Paperwolf Plugins
     url: https://studio.paperwolf.it/en/
@@ -296,7 +296,7 @@ entries:
       - Resolve
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.901Z'
   - name: Puppet Pin (Tangenten)
     url: https://tangenten.gumroad.com/l/PuppetPinTool
@@ -313,7 +313,7 @@ entries:
       - Fusion
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.902Z'
   - name: InPaint Fusion Macro (Fixed in Post)
     url: https://www.fixedinpost.com/store/p/inpaint-fusion-studio-macro
@@ -332,5 +332,5 @@ entries:
       - Fusion
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.905Z'

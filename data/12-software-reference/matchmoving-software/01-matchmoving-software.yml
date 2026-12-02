@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - Matchmove
       - Pro
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
@@ -42,7 +42,7 @@ entries:
     readme_tags:
       - Lens Distortion
       - Pro
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
@@ -65,7 +65,7 @@ entries:
     readme_tags:
       - High-End
       - Studio Standard
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
@@ -89,7 +89,7 @@ entries:
     readme_tags:
       - Free
       - Blender Bridge
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
@@ -109,7 +109,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.434Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Subscription
@@ -139,7 +139,7 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.887Z'
   - name: GeoTracker for Houdini (KeenTools)
     url: https://keentools.io/products/geotracker-for-houdini
@@ -168,5 +168,5 @@ entries:
       - modeling-sculpting-texturing/houdini-plugins-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.921Z'

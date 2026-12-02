@@ -15,7 +15,7 @@ entries:
     readme_tags:
       - VFX Tutorials
       - Andrew Kramer
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: AEC4D
     url: https://aescripts.com/aec4d/
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - AE Bridge
       - Workflow
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -55,7 +55,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.091Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Subscription
@@ -79,7 +79,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.091Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -105,7 +105,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.828Z'
   - name: Plugins 4D
     url: https://plugins4d.com/
@@ -127,7 +127,7 @@ entries:
     readme_tags:
       - Plugin Store
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.951Z'
   - name: Nitro4D
     url: https://nitro4d.com/
@@ -149,7 +149,7 @@ entries:
     readme_tags:
       - Plugin Store
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.952Z'
   - name: Aturtur's Cinema 4D Scripts
     url: https://github.com/aturtur/cinema4d-scripts
@@ -171,7 +171,7 @@ entries:
       - Scripts
       - Python
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.953Z'
   - name: NeXus (Insydium)
     url: https://insydium.ltd/products/nexus/
@@ -202,7 +202,7 @@ entries:
     dual_listed_in:
       - modeling-sculpting-texturing/blender-plugins-addons
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.616Z'
   - name: C4Dzone Plugins
     url: https://www.c4dzone.com/en/shop/plug-ins-17/
@@ -223,7 +223,7 @@ entries:
     readme_tags:
       - Archviz
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.647Z'
   - name: WireTools (Cataclysm VFX)
     url: https://cataclysm-vfx.com/plugins
@@ -249,7 +249,7 @@ entries:
       - Redshift Nodes
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.660Z'
   - name: 3D Printer Simulator (C4D)
     url: https://lukasthorup.gumroad.com/l/c4d-3d-printer-simulator
@@ -273,7 +273,7 @@ entries:
       - 3D Print FX
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.665Z'
   - name: EDGY
     url: https://corneliusdammrich.gumroad.com/l/edgy
@@ -303,7 +303,7 @@ entries:
       - modeling-sculpting-texturing/blender-plugins-addons
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.668Z'
   - name: KeyTool Pro (Animoore)
     url: https://animoore.studio/articles/keytool-pro-v1-for-cinema4d
@@ -324,7 +324,7 @@ entries:
       - Keyframes
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.671Z'
   - name: CameraMatch AutoSetup
     url: https://jamiecardoso-mentalray.blogspot.com/2026/07/camera-match-autosetup-3d-script-for.html
@@ -346,7 +346,7 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.672Z'
   - name: Gausser
     url: https://aescripts.com/gausser/
@@ -374,3 +374,5 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     added_at: '2026-11-08T19:03:24.818Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

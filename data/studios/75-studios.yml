@@ -20,7 +20,7 @@ studios:
       linkedin: https://www.linkedin.com/company/immbrasil/
     added_at: '2026-11-09T00:44:05.411Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: IRRA Studio
     url: https://irra.studio/
     description: Animation and motion graphics studio making explainer and brand videos for companies across Brazil.
@@ -39,7 +39,7 @@ studios:
       vimeo: https://vimeo.com/irrastudio
     added_at: '2026-11-09T00:44:05.412Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Koi Factory
     url: https://koifactory.com/
     description: 2D and 3D animation and motion design studio making ads and content for brands and agencies.
@@ -62,7 +62,7 @@ studios:
       vimeo: https://vimeo.com/koifactory
     added_at: '2026-11-09T00:44:05.413Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Lunart
     url: https://lunart.com.br/
     description: Animation studio making kids series and commercials since 2000.
@@ -83,7 +83,7 @@ studios:
       instagram: https://www.instagram.com/lunart.estudiodeanimacao/
     added_at: '2026-11-09T00:44:05.414Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Muirak Studio
     url: https://muirak.com/
     description: 2D and 3D animation and motion design studio making ads, editorial work and projection-mapped shows.
@@ -104,8 +104,8 @@ studios:
     social:
       instagram: https://www.instagram.com/muirak_studio/
     added_at: '2026-11-09T00:44:05.415Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Studio Z
     url: https://studioz.com.br/
     description: 3D animation studio making ads, series and features, including the preschool series Babydino.
@@ -125,7 +125,7 @@ studios:
       vimeo: http://vimeo.com/studioz3d
     added_at: '2026-11-09T00:44:05.416Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: A-toon
     url: https://www.a-toon.com/
     description: 2D, 3D and AI animation studio making animation, motion graphics, illustration and game art.
@@ -144,7 +144,7 @@ studios:
       instagram: https://www.instagram.com/atoon_images/
     added_at: '2026-11-09T00:44:05.417Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Belli Studio
     url: https://www.bellistudio.com.br/
     description: Animation and theming studio making animated content and themed storytelling for parks and brands.
@@ -164,7 +164,7 @@ studios:
       instagram: https://www.instagram.com/belli.studio/
     added_at: '2026-11-09T00:44:05.418Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mandra Filmes
     url: https://www.mandra.com.br/
     description: Production company making animated series and shorts, live action and docs, with in-house VFX and finishing.
@@ -188,7 +188,7 @@ studios:
       instagram: https://www.instagram.com/mandrafilmes
     added_at: '2026-11-09T00:44:05.419Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Rocambole Produções
     url: https://www.rocamboleproducoes.com.br/
     description: Animation production company making shorts, series and the animated feature Teca e Tuti.
@@ -208,7 +208,7 @@ studios:
       instagram: https://www.instagram.com/rocamboleproducoes/
     added_at: '2026-11-09T00:44:05.420Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Spirit Animation Studios
     url: https://www.spiritanimation.com/
     description: 2D and 3D animation boutique making service work for streamers and game companies plus original series.
@@ -231,7 +231,7 @@ studios:
       vimeo: https://vimeo.com/spiritanimation
     added_at: '2026-11-09T00:44:05.421Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Valu Animation Studios
     url: https://www.valu.com.br/
     description: Animation studio making original kids series and animation for co-produced features.
@@ -250,8 +250,8 @@ studios:
     social:
       instagram: https://www.instagram.com/valustudios/
     added_at: '2026-11-09T00:44:05.422Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Viu Cine
     url: https://www.viucine.com/
     description: 2D animation studio and school making series and features, including Pernambuco's first animated feature.
@@ -271,7 +271,7 @@ studios:
       instagram: https://www.instagram.com/viucinestudio
     added_at: '2026-11-09T00:44:05.423Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: MOL
     url: https://estudiomol.tv/
     description: Full-service production studio making films, animation and AI content for advertising and brands.
@@ -290,7 +290,7 @@ studios:
       - Heinz UK
     added_at: '2026-11-09T00:44:05.424Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: AIR+ATOMO
     url: https://airatomo.com/
     description: Production studio making live action, animation, AI hybrid films and post-production for advertising.
@@ -315,7 +315,7 @@ studios:
       vimeo: https://vimeo.com/airatomo
     added_at: '2026-11-09T00:44:05.425Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SirCruX Studios
     url: https://sircrux.com/
     description: 3D studio making product animation, medical and biotech visualization and interactive 3D web experiences.
@@ -334,7 +334,7 @@ studios:
       linkedin: https://www.linkedin.com/company/sircrux
     added_at: '2026-11-09T00:44:05.426Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: StartAnima
     url: https://www.startanima.com.br/
     description: Animation studio with over 60 years in advertising, film and series production.
@@ -353,7 +353,7 @@ studios:
       vimeo: https://vimeo.com/startanima
     added_at: '2026-11-09T00:44:05.427Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: MSP Estúdios
     url: https://turmadamonica.uol.com.br/
     description: Studio behind Turma da Mônica, making comics, animated series, films, apps and licensed content.
@@ -375,7 +375,7 @@ studios:
       linkedin: https://linkedin.com/company/mspestudios/
     added_at: '2026-11-09T00:44:05.428Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mistika Pós-Produção
     url: https://www.mistika.com.br/
     description: Post-production house doing VFX, finishing, animation and deliveries for film, series and advertising.
@@ -393,7 +393,7 @@ studios:
       - O Grande Circo Místico
     added_at: '2026-11-09T00:44:05.429Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Picma Creative Post
     url: https://www.picmapost.com.br/
     description: Post-production and VFX studio doing compositing, 2D and 3D work for series, film and ads.
@@ -412,7 +412,7 @@ studios:
       - O Tempo Não Para (Globo)
     added_at: '2026-11-09T00:44:05.430Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Quanta
     url: https://quanta.works/pt/
     description: Audiovisual services group with stages, rental and a post-production and VFX unit for film, series and ads.
@@ -440,7 +440,7 @@ studios:
       - 3%
     added_at: '2026-11-09T00:44:05.431Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Leste
     url: https://lestebr.com/
     description: Creative studio making animation, installations, institutional video and cultural projects for brands.
@@ -459,7 +459,7 @@ studios:
       instagram: https://www.instagram.com/leste_br/
     added_at: '2026-11-09T00:44:05.432Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: 52 Animation Studio
     url: https://www.52animationstudio.com/
     description: Animation studio making original projects and work-for-hire animation.
@@ -473,7 +473,7 @@ studios:
       - episodic
     added_at: '2026-11-09T00:44:05.433Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: BlackHouse
     url: https://www.blackhouse.com.br/
     description: Real-time 3D animation studio making animated series and ads, with VFX and motion capture.
@@ -491,7 +491,7 @@ studios:
       - Heroes of Bible
     added_at: '2026-11-09T00:44:05.434Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Origem Content
     url: https://www.origemprodutora.com/
     description: Production company developing animated and live-action content for film and TV.
@@ -506,7 +506,7 @@ studios:
       - episodic
     added_at: '2026-11-09T00:44:05.435Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Estúdio Makako
     url: https://estudiomakako.com/
     description: Animation studio making ad campaigns and original content for brands.
@@ -528,7 +528,7 @@ studios:
       vimeo: http://vimeo.com/estudiomakako
     added_at: '2026-11-09T00:44:05.436Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Valente Estúdio
     url: https://valentestudio.com.br/
     description: Creative studio making animated films, games and digital education rooted in Northeast Brazil stories.
@@ -545,7 +545,7 @@ studios:
       - Sebastiana
     added_at: '2026-11-09T00:44:05.437Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Tecnokena
     url: https://tecnokena.com.br/
     description: Animation studio making TV series, films, games and books around its own characters.
@@ -565,7 +565,7 @@ studios:
       - Poing
     added_at: '2026-11-09T00:44:05.438Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Estúdio Ícone
     url: https://www.estudioicone.com/
     description: CGI and retouching studio making key visuals and campaign images for brands and agencies.
@@ -588,7 +588,7 @@ studios:
       vimeo: https://vimeo.com/estudioicone
     added_at: '2026-11-09T00:44:05.439Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Criatura Estúdio
     url: https://acriatura.com/
     description: Design, VFX and animation studio making mixed-media content for brands, agencies and music artists.
@@ -613,7 +613,7 @@ studios:
       instagram: https://www.instagram.com/criaturaestudio/
     added_at: '2026-11-09T00:44:05.440Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Clint
     url: https://clint.work/
     description: Motion and 3D studio making brand animation and campaign films for agencies and brands.
@@ -630,7 +630,7 @@ studios:
       vimeo: https://vimeo.com/clintstudio
     added_at: '2026-11-09T00:44:05.441Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Espacial Filmes
     url: https://www.espacialfilmes.com.br/
     description: Animation production company making features, shorts and animated docs with digital, stop-motion and rotoscope techniques.
@@ -650,7 +650,7 @@ studios:
       linkedin: https://www.linkedin.com/company/espacialfilmes/
     added_at: '2026-11-09T00:44:05.442Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bros Creative
     url: https://www.brosmotion.com/
     description: Motion graphics and animation studio making explainer and brand videos.
@@ -664,7 +664,7 @@ studios:
       - advertising
     added_at: '2026-11-09T00:44:05.443Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mold Studio
     url: https://www.moldstudio.com.br/
     description: Independent animation studio making kids series, films, 2D ads, animated docs and 2D and 3D cinematics.
@@ -683,6 +683,8 @@ studios:
     notable:
       - Caçadores de Botija
     added_at: '2026-11-09T00:44:05.444Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Studio Chifrezz
     url: https://www.studiochifrezz.com/
     description: Women-led animation studio making original TV series and short films.
@@ -697,7 +699,7 @@ studios:
     founded: 2021
     added_at: '2026-11-09T00:44:05.445Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: UPX Studio
     url: https://www.upxstudio.com.br/pt
     description: Studio making workplace safety films and 3D animation for industrial and energy companies.
@@ -716,7 +718,7 @@ studios:
       - Eneva
     added_at: '2026-11-09T00:44:05.446Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Otto Desenhos Animados
     url: https://www.ottodesenhos.com.br/
     description: Animation studio making auteur animated features and shorts for adult and family audiences.
@@ -731,8 +733,8 @@ studios:
       - Até que a Sbórnia Nos Separe
       - A Cidade dos Piratas
     added_at: '2026-11-09T00:44:05.447Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Mr. Plot
     url: https://www.mrplot.com.br/
     description: Studio behind Mundo Bita, making musical animated content for children.
@@ -747,7 +749,7 @@ studios:
       - Mundo Bita
     added_at: '2026-11-09T00:44:05.448Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bromelia Produções
     url: https://www.bromeliafilmes.com.br/
     description: Producer of the Galinha Pintadinha kids music animation franchise and its feature film.
@@ -765,7 +767,7 @@ studios:
       - 'Galinha Pintadinha: O Filme'
     added_at: '2026-11-09T00:44:05.449Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Frameone
     url: https://frameone.com.br/
     description: 3D rendering studio making product images and visuals for manufacturers and e-commerce.
@@ -779,7 +781,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.450Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Piloto
     url: https://piloto.tv/
     description: Production company combining film and animation for advertising and pop-culture content.
@@ -801,7 +803,7 @@ studios:
       - Natal Sem Fome 2025 (Artplan)
     added_at: '2026-11-09T00:44:05.451Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Pólen Estúdio
     url: https://polenfilmes.com.br/
     description: Animation studio making shorts and series for cinema, TV and new media.
@@ -818,7 +820,7 @@ studios:
       - Meu Melhor Amigo
     added_at: '2026-11-09T00:44:05.452Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Akwa Creative Lab
     url: https://somosakwa.com/
     description: Content studio developing 2D animated kids and family series about nature and Latin American culture.
@@ -833,7 +835,7 @@ studios:
       - The Desert of Ashankya
     added_at: '2026-11-09T00:44:05.453Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Inhamis Studio
     url: https://inhamis.com/
     description: Creative studio making animation and motion graphics for brands, plus its own projects.
@@ -847,7 +849,7 @@ studios:
       - advertising
     added_at: '2026-11-09T00:44:05.454Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Estúdio Animatório
     url: https://animatorio.com.br/
     description: Animation studio making 2D, stop-motion and motion work for advertising, NGOs and content.
@@ -861,8 +863,8 @@ studios:
       - advertising
       - brand
     added_at: '2026-11-09T00:44:05.455Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Dr.Smith!
     url: https://www.drsmith.com.br/
     description: Animation and illustration studio making ads, series, shorts and 3D billboard work.
@@ -880,7 +882,7 @@ studios:
       - Bradesco
     added_at: '2026-11-09T00:44:05.456Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Visorama
     url: https://www.visorama.tv/
     description: Motion graphics, animation and branded content studio working from Brazil and Portugal.
@@ -901,7 +903,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.457Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Artdaggers
     url: https://artdaggers.com/
     description: Art outsourcing studio making characters, environments and other game art for game developers.
@@ -917,7 +919,7 @@ studios:
       artstation: https://www.artstation.com/artdaggers
     added_at: '2026-11-09T00:44:05.458Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Pé Grande
     url: https://www.estudiopegrande.com.br/
     description: Animation studio making 2D, 3D and motion work for ads and international studios, plus original IP.
@@ -936,7 +938,7 @@ studios:
       - Arthur Snakewalker
     added_at: '2026-11-09T00:44:05.459Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Idé Productions
     url: https://ideproductions.com.br/
     description: Audiovisual producer making films, series, branded content and ads, with animation and VFX.
@@ -956,4 +958,4 @@ studios:
       - advertising
     added_at: '2026-11-09T00:44:05.460Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

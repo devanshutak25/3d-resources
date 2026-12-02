@@ -16,7 +16,7 @@ studios:
       linkedin: https://www.linkedin.com/company/beakus/
     added_at: '2026-11-08T20:25:13.880Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: KidsCave Studios
     url: https://www.kidscave.com/
     description: London IP development and production company making animated kids series such as Robozuna and Kitti Katz.
@@ -34,7 +34,7 @@ studios:
       instagram: https://www.instagram.com/kidscave_studios/
     added_at: '2026-11-08T20:25:13.881Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Lunar FX
     url: https://lunarfx.co.uk/
     description: Boutique VFX facility delivering matchmove, rotomation and layout for film and series.
@@ -54,7 +54,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lunar-fx/
     added_at: '2026-11-08T20:25:13.882Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Miaowito Animation
     url: https://www.miaowito.co.uk/
     description: Bristol indie animation studio developing and producing animated stories for children and families.
@@ -69,7 +69,7 @@ studios:
       linkedin: https://www.linkedin.com/company/miaowito-animation/
     added_at: '2026-11-08T20:25:13.883Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: The 2D Workshop
     url: https://www.the2dworkshop.com/
     description: Edinburgh 2D animation company covering design, storyboarding, animation and post for online, TV and film.
@@ -87,7 +87,7 @@ studios:
       linkedin: https://www.linkedin.com/company/the-2d-workshop
     added_at: '2026-11-08T20:25:13.884Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: V+ Animation
     url: https://www.vplusanimation.com/
     description: London 2D animation studio combining artists and AI tools for music videos and branded content.
@@ -105,7 +105,7 @@ studios:
       linkedin: https://www.linkedin.com/company/vplusanimation/
     added_at: '2026-11-08T20:25:13.885Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Eaglet Films
     url: https://eagletfilms.com/
     description: London kids animation production company behind the preschool series Piripenguins.
@@ -122,7 +122,7 @@ studios:
       linkedin: https://www.linkedin.com/company/eaglet-films/
     added_at: '2026-11-08T20:25:13.886Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Liddell
     url: https://studioliddell.com/
     description: UK creative technology studio making VR games, AR apps and animation for culture and education clients.
@@ -138,7 +138,7 @@ studios:
     founded: 2019
     added_at: '2026-11-08T20:25:13.887Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tinmouse Animation Studio
     url: https://www.tinmouseanimation.com/
     description: London 2D animation production company making commercials, explainers, social and internal comms films.
@@ -155,7 +155,7 @@ studios:
       linkedin: https://www.linkedin.com/company/tinmouse-animation
     added_at: '2026-11-08T20:25:13.888Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bonnie & Braw
     url: https://www.bonnieandbraw.co.uk/
     description: Edinburgh neurodivergent-led production company making animated cartoons and documentaries.
@@ -170,7 +170,7 @@ studios:
       instagram: https://www.instagram.com/thebonnieandbraw
     added_at: '2026-11-08T20:25:13.889Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Fudge Animation
     url: https://www.fudgeanimation.com/
     description: London animation studio making IP, kids and commercial animation, with an office in Farnham.
@@ -187,8 +187,8 @@ studios:
       - episodic
       - advertising
     added_at: '2026-11-08T20:25:13.890Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Koala FX
     url: https://www.koalafx.co.uk/
     description: London VFX studio making story-driven visual effects for feature films and series.
@@ -207,7 +207,7 @@ studios:
       linkedin: https://www.linkedin.com/company/koalafx/
     added_at: '2026-11-08T20:25:13.891Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spud Gun Studios
     url: https://www.spudgunstudios.com/
     description: UK animation studio behind the YouTube channel Mashed, making social-first animation, branded content and original IP.
@@ -221,7 +221,7 @@ studios:
       - games
     added_at: '2026-11-08T20:25:13.892Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Sun & Moon Studios
     url: https://sunandmoonstudios.co.uk/
     description: UK animation studio creating animated characters, worlds and games, plus IP development and courses.
@@ -240,7 +240,7 @@ studios:
       instagram: https://www.instagram.com/sunandmoon_animation/
     added_at: '2026-11-08T20:25:13.893Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tentacle Media
     url: https://www.tentaclemedia.co.uk/
     description: UK 2D animation production studio making educational, broadcast and online video content.
@@ -255,7 +255,7 @@ studios:
       instagram: https://www.instagram.com/tentacle_media/
     added_at: '2026-11-08T20:25:13.894Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: FixFX
     url: https://www.fixfx.uk/
     description: UK VFX company working on film and TV, MPAA and TPN security compliant.
@@ -270,7 +270,7 @@ studios:
       instagram: https://www.instagram.com/fixvfx/
     added_at: '2026-11-08T20:25:13.895Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Moodus Righteous Studios
     url: https://moodusrighteous.co.uk/
     description: UK independent animation studio making character-driven adult animation and original IP such as The Blib Factory.
@@ -286,7 +286,7 @@ studios:
       instagram: https://www.instagram.com/moodusrighteous/
     added_at: '2026-11-08T20:25:13.896Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Immersive Studio
     url: https://immersivestudio.co.uk/
     description: Kent studio making projection mapping, free-roam VR, interactive LED walls and real-time 3D for events and brands.
@@ -304,7 +304,7 @@ studios:
       linkedin: https://www.linkedin.com/company/immersivestudio/
     added_at: '2026-11-08T20:25:13.897Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Moose Brain Studio
     url: https://moosebrainstudio.com/
     description: Kent studio specialising in AI-animated micro-drama series.
@@ -317,7 +317,7 @@ studios:
       - episodic
     added_at: '2026-11-08T20:25:13.898Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Illusion CGI
     url: https://www.illusioncgi.com/
     description: UK studio making 3D and 4D animation, product visualisation and architectural rendering for architects, developers and brands.
@@ -332,7 +332,7 @@ studios:
       - brand
     added_at: '2026-11-08T20:25:13.899Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Motion Mapping
     url: https://www.motionmapping.co.uk/
     description: UK projection mapping and immersive technology studio creating projection experiences for brands and agencies.
@@ -343,8 +343,8 @@ studios:
     markets:
       - brand
     added_at: '2026-11-08T20:25:13.900Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Flood
     url: https://floodstudio.com/
     description: Film, 3D and experience studio making CGI, animation and immersive sales experiences for property developers and brands.
@@ -371,7 +371,7 @@ studios:
       instagram: https://instagram.com/floodstudio_
     added_at: '2026-11-08T22:14:00.402Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Vishus Productions
     url: https://vishusproductions.com/
     description: South Australian animation house making 2D and 3D animated content for film and television, e-learning, games and VR.
@@ -388,7 +388,7 @@ studios:
     founded: 2007
     added_at: '2026-11-08T22:14:00.403Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 12field
     url: https://12field.com.au/
     description: Melbourne animation studio making kids and family series such as The Flamin' Thongs and Dogstar, with work on Ludo Studio's The Strange Chores.
@@ -409,7 +409,7 @@ studios:
       vimeo: https://vimeo.com/12field
     added_at: '2026-11-08T22:14:00.404Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Chunk
     url: https://www.chunkmotion.design/
     description: Melbourne motion design and animation studio making commercial animation for brands and agencies.
@@ -429,7 +429,7 @@ studios:
       youtube: https://www.youtube.com/c/chunkmotion
     added_at: '2026-11-08T22:14:00.405Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: CHOP
     url: https://www.chop-studio.com/
     description: Animation studio in Northcote, Melbourne, taking television, film and digital projects from concept to finished animation.
@@ -448,7 +448,7 @@ studios:
       vimeo: https://vimeo.com/chopstudio
     added_at: '2026-11-08T22:14:00.406Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Soymilk Studio
     url: https://www.soymilk.studio/
     description: Stop-motion duo based in Melbourne and Bordeaux, making animated ads, PSAs and museum pieces for brands and public bodies.
@@ -470,7 +470,7 @@ studios:
       linkedin: https://www.linkedin.com/company/2981058
     added_at: '2026-11-08T22:14:00.407Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Double Jinx
     url: https://doublejinx.net/
     description: Melbourne motion design studio making animated videos for brands, ads, training and social content.
@@ -490,7 +490,7 @@ studios:
       instagram: https://www.instagram.com/studiodoublejinx
     added_at: '2026-11-08T22:14:00.408Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DAVE Enterprises
     url: https://www.dave-enterprises.com/
     description: Sydney pre-production and animation studio making design, storyboards and animatics for 2D and 3D TV series and features.
@@ -509,7 +509,7 @@ studios:
       youtube: https://www.youtube.com/@dave-enterprises
     added_at: '2026-11-08T22:14:00.409Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Arterra Interactive
     url: https://www.arterrainteractive.com.au/
     description: Sydney 3D visualisation studio making animations, photomontages and interactive media for infrastructure, government and property projects.
@@ -528,7 +528,7 @@ studios:
       linkedin: https://www.linkedin.com/company/arterra-interactive
     added_at: '2026-11-08T22:14:00.410Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Volume Vision
     url: https://volume.vision/
     description: Archviz studio making photoreal renders, animations, walkthroughs and sales presentation software for unbuilt residential projects.
@@ -551,7 +551,7 @@ studios:
       linkedin: https://www.linkedin.com/company/volumevision
     added_at: '2026-11-08T22:14:00.411Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Stab Studio
     url: https://stabstudio.com/
     description: Melbourne creative studio making realistic CGI imagery and films for property and architecture projects.
@@ -567,7 +567,7 @@ studios:
       instagram: https://www.instagram.com/stabstudio
     added_at: '2026-11-08T22:14:00.412Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Impact Multimedia
     url: https://impactmultimedia.com.au/
     description: Sydney 3D animation and multimedia studio for property, medical and defence clients.
@@ -585,7 +585,7 @@ studios:
       linkedin: https://www.linkedin.com/company/3558344
     added_at: '2026-11-08T22:14:00.413Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: AX2 Creative
     url: https://ax2studio.com/
     description: Sunshine Coast studio making renders, film and approval images for off-the-plan property marketing.
@@ -601,7 +601,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ax2-studio
     added_at: '2026-11-08T22:14:00.414Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Vizhouse
     url: https://vizhouse.com.au/
     description: Boutique Sydney archviz studio making stills, animations, photomontages and 360 tours for architects and developers.
@@ -616,7 +616,7 @@ studios:
       instagram: https://www.instagram.com/vizhouse_3d
     added_at: '2026-11-08T22:14:00.415Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Visual Render
     url: https://visualrender.com.au/
     description: Gold Coast archviz studio making renders, video walkthroughs and floor plans for architects, developers and builders.
@@ -632,7 +632,7 @@ studios:
       linkedin: https://linkedin.com/company/visualrenderaustralia
     added_at: '2026-11-08T22:14:00.416Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Illustrate
     url: https://www.illustrate.com.au/
     description: Brisbane product visualisation studio making 3D imagery and animation for retail and multi-channel marketing.
@@ -648,7 +648,7 @@ studios:
       - advertising
     added_at: '2026-11-08T22:14:00.417Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: rdvis
     url: https://www.rdvis.com/
     description: Gold Coast CGI studio making renders, films and interactive sales tools for property developers, builders and agencies.
@@ -666,7 +666,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rdvis
     added_at: '2026-11-08T22:14:00.418Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: RAMUS
     url: https://ramus.com.au/
     description: Melbourne studio designing light, digital and interactive art for public spaces, precincts and architecture.
@@ -683,7 +683,7 @@ studios:
       instagram: https://www.instagram.com/ramusstudio
     added_at: '2026-11-08T22:14:00.419Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Beau Immersive
     url: https://www.beau-immersive.com/
     description: Melbourne creative-tech studio making 3D renders, animations, VR tours and display suite apps for property projects.
@@ -701,7 +701,7 @@ studios:
       linkedin: https://www.linkedin.com/company/beau-immersive
     added_at: '2026-11-08T22:14:00.420Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Catalyst XR
     url: https://catalystvr.com.au/
     description: Sydney XR studio making VR, AR and MR experiences for brands, tourism, training and education.
@@ -718,7 +718,7 @@ studios:
       linkedin: https://www.linkedin.com/company/catalyst-xr
     added_at: '2026-11-08T22:14:00.421Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: The Electric Canvas
     url: https://www.theelectriccanvas.com.au/
     description: Sydney projection mapping specialist creating large-scale building projections for festivals, governments and events.
@@ -740,7 +740,7 @@ studios:
       youtube: https://www.youtube.com/theelectriccanvas
     added_at: '2026-11-08T22:14:00.422Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: emergeWorlds
     url: https://emergeworlds.com/
     description: Gold Coast VR studio making training simulations, visualisation and games, including the puzzle platformer DROS.
@@ -759,7 +759,7 @@ studios:
       - DROS
     added_at: '2026-11-08T22:14:00.423Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Showoff
     url: https://www.studioshowoff.com/
     description: Melbourne animation house making boutique ad campaigns and full TV series for children and adults.
@@ -777,7 +777,7 @@ studios:
       x: http://www.twitter.com/studioshowoff
     added_at: '2026-11-08T22:14:00.424Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Broken Yellow
     url: https://www.brokenyellow.com/
     description: Sydney design and animation studio making animated features and series, TV and online commercials, and show graphics.
@@ -799,7 +799,7 @@ studios:
       instagram: https://www.instagram.com/brokenyellow
     added_at: '2026-11-08T22:14:00.425Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Unlisted
     url: https://www.unlisted.tv/
     description: Melbourne animation, design, film and VFX production company with a Shanghai office, working with agencies, brands and artists.
@@ -822,7 +822,7 @@ studios:
       instagram: https://instagram.com/unlisted.tv
     added_at: '2026-11-08T22:14:00.426Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Gilay
     url: https://studiogilay.com/
     description: Sydney animation and design studio making kids content, title sequences and campaign films with communities, broadcasters and organisations.
@@ -844,7 +844,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studiogilay
     added_at: '2026-11-08T22:14:00.427Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Armchair Productions
     url: https://www.armchairproductions.com.au/
     description: Sydney animation and content studio making animated stories for business, government and education.
@@ -861,7 +861,7 @@ studios:
       instagram: https://www.instagram.com/armchairproductions
     added_at: '2026-11-08T22:14:00.428Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Explanimate
     url: https://explanimate.com.au/
     description: Brisbane design and animation studio making explainer videos and corporate animation.
@@ -879,7 +879,7 @@ studios:
       youtube: https://www.youtube.com/@Explanimate-studio
     added_at: '2026-11-08T22:14:00.429Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Vast Visual
     url: https://vastvisual.com.au/
     description: Perth creative studio making 3D animation for mining, safety training and complex project explainers.
@@ -896,4 +896,4 @@ studios:
       linkedin: https://www.linkedin.com/company/vast-visual-arts
     added_at: '2026-11-08T22:14:00.430Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

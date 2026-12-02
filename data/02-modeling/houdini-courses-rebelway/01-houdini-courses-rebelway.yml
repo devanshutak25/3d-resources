@@ -22,7 +22,7 @@ entries:
     readme_tags:
       - Course Hub
       - Free + Paid
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Hipflask
     url: https://www.hipflask.how/
@@ -48,7 +48,7 @@ entries:
     dual_listed_in:
       - modeling-sculpting-texturing/houdini-getting-started
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.555Z'
   - name: VFX Campus (The VFX School)
     url: https://thevfxschool.com/
@@ -72,5 +72,5 @@ entries:
       - Houdini FX
       - Free Archive
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.556Z'

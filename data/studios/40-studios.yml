@@ -13,7 +13,7 @@ studios:
       - advertising
     notes: Site is JS-rendered; city from Wikidata (Q-item for Animācijas brigāde, HQ Riga).
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Spotted Bird
     url: https://www.spottedbird.nl/
@@ -29,7 +29,7 @@ studios:
     founded: 2021
     notes: Producer; discipline not confirmed on site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Kedoo
     url: https://www.kedoo.com/
@@ -47,8 +47,8 @@ studios:
       - Food Puzzle
       - Sonya from Toastville
     notes: IP owner/producer more than a service studio; site footer 'Kedoo Entertainment DMCC'. HQ from Wikipedia.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Lunes
     url: https://www.estudiolunes.cl/
@@ -72,7 +72,7 @@ studios:
       youtube: https://www.youtube.com/@HomelessSerie
     notes: Listed on Animachi (Chilean animation association). Site says almost 20 years of activity; exact founding year not stated.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Niño Viejo
     url: http://ninoviejo.cl/
@@ -96,7 +96,7 @@ studios:
       x: https://x.com/NinoViejo
     notes: Animachi member. City not stated on site or Animachi profile, so hq.city omitted.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: AnimaxFYB Studios
     url: https://www.animaxfybstudios.com/
@@ -116,8 +116,8 @@ studios:
       - Osei Tutu
       - Jabari
     notes: Accra location from Graphic Showbiz / Pulse Ghana press on studio launch in East Legon, Accra. Homepage loads with title 'Animation & Visual Effects Studio' but little text.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Sketch In Motion
     url: https://www.sketchinmotion.com/
@@ -135,7 +135,7 @@ studios:
       - Halwasat
     notes: Halwasat credit from Jordan Times coverage; Street 13 (2022) from site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Artcoustic Studios
     url: https://www.artcoustic.ma/
@@ -155,7 +155,7 @@ studios:
       youtube: https://www.youtube.com/user/ArtcousticStudios
     notes: Homepage loads but says 'site web en construction' with address in Casablanca; work verified via Africanews (2022) and Bladi.net press on 2M/SNRT series. Founding year from Bladi.net.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Quadron Studios
     url: https://www.quadronstudios.com/
@@ -175,8 +175,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/28623233/
     notes: 'Address on site: Yaba, Lagos.'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: broken
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Mercury Visual Solutions
     url: https://www.mercuryvfx.com/
@@ -197,7 +197,7 @@ studios:
       vimeo: https://vimeo.com/mercuryvs
     notes: City from 3dvf.com studio directory; site title says Egypt.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Komotion Studios
     url: http://komotionstudios.com/
@@ -217,7 +217,7 @@ studios:
       - Dawn of Thunder
     notes: Lagos from The Native and Squid Mag press. Site copyright 2022; recent activity not confirmed.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: ISF Studios
     url: https://www.isfstudios.com/
@@ -240,7 +240,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCNejE03PzpBBfX9NNEVRLCQ
     notes: Gölbaşı, Ankara per site and Wikipedia (Rafadan Tayfa article). 3D technique inferred from series look, not stated on site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Animanya
     url: https://www.animanya.com/
@@ -258,8 +258,8 @@ studios:
       - advertising
     founded: 2008
     notes: Clients include TUSAŞ, Roketsan, Aselsan, Havelsan (defense sector). English site at animanyastudios.com.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Mandrill
     url: https://mandrill.tv/
@@ -287,7 +287,7 @@ studios:
       vimeo: https://vimeo.com/mandrillstudio
     notes: Animachi member. Site lists Santiago & Valparaíso.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Monstruosa
     url: https://monstruosa.cl/
@@ -307,7 +307,7 @@ studios:
       instagram: https://www.instagram.com/monstruosa_estudio
     notes: City from Animachi profile; small studio. Site serves a bot challenge (HTTP 202) to scripted link checks (2026-11-05).
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Pil Animation
     url: https://pilanimation.com/
@@ -330,7 +330,7 @@ studios:
       linkedin: https://www.linkedin.com/company/pilanimation/
       youtube: https://www.youtube.com/channel/UCKvQkCwZfTBEy79pVjhDB2A
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Estricnina Desenhos Animados
     url: https://www.estricnina.com.br/
@@ -352,8 +352,8 @@ studios:
       instagram: https://www.instagram.com/estricnina_desenhosanimados
       vimeo: https://vimeo.com/user3108315
     notes: 'Address on site: Pinheiros, São Paulo. Site copyright 2021; current activity not confirmed.'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Arik Boas Animation
     url: https://www.arikboas-animation.com/
@@ -375,7 +375,7 @@ studios:
       - Revolution 101
     notes: City from Dexigner directory and +972-3 phone on site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Snowball Studios
     url: http://www.snowballvfx.com/
@@ -396,8 +396,8 @@ studios:
       - advertising
       - film
     notes: Locations from Jerusalem Film Fund company page. Homepage loads (portfolio, TV series, showreel nav) but has no dates; recent activity not confirmed.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: KMER Studios
     url: https://wwwkmerstudios1.odoo.com/
@@ -414,7 +414,7 @@ studios:
       - Les histoires de Pa'a Tagni
     notes: Very small team (about 6) with a pilot project; site on an odoo subdomain. Include only if small studios are wanted.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Hola Combo
     url: https://www.holacombo.com/
@@ -438,7 +438,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCivRXbPMMuE1XJYIFl61wRw
     notes: Country from Premios Quirino 2024 nominations (Somos Pajaritos, México). City not confirmed.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: El Birque
     url: https://www.elbirque.com/
@@ -458,8 +458,8 @@ studios:
       instagram: https://www.instagram.com/elbirque/
       youtube: https://youtube.com/@elbirqueanimaciones7447
     notes: Country from Premios Quirino 2024 nominations. City not confirmed.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Estudio Teremim
     url: https://www.estudioteremim.com.br/
@@ -478,8 +478,8 @@ studios:
     social:
       vimeo: https://vimeo.com/estudioteremim
     notes: Country from Premios Quirino 2024. City not confirmed.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Nea Studio
     url: https://www.neastudio.xyz/
@@ -504,7 +504,7 @@ studios:
       behance: https://www.behance.net/neastudio
     notes: Also does branding and web; address on site in Medellín.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Digital Realism Studios
     url: https://www.digitalrealismstudios.com/
@@ -526,7 +526,7 @@ studios:
       linkedin: https://www.linkedin.com/company/digitalrealismstudios
       youtube: https://www.youtube.com/@digitalrealismstudios
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Tomandora
     url: https://www.tomandora.com/
@@ -550,7 +550,7 @@ studios:
       youtube: https://www.youtube.com/@tomandoraproductions
       x: https://x.com/tomandora
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Afrotoons
     url: https://www.afrotoons.com/
@@ -569,8 +569,8 @@ studios:
       linkedin: https://www.linkedin.com/company/afrotoons
       youtube: https://www.youtube.com/channel/UCzrjJ_MWeYihP03VRUhj_Gw
     notes: Accra launch from MyJoyOnline press; site has no address. 2D technique not confirmed.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: PATAKA
     url: https://www.pataka.studio/
@@ -589,7 +589,7 @@ studios:
       instagram: https://www.instagram.com/pataka.studio
     notes: Animachi member; You're My Morning was a 2024 Quirino nominee (Pataka Producciones, Chile). City not confirmed.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: 404 Motion
     url: https://404mo.com/
@@ -608,7 +608,7 @@ studios:
       - Desde las Cenizas (HypnosFest mapping)
     notes: Animachi member; says it was born in Chiloé and works fully remote, so no city given.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Bugbox Animation
     url: https://www.bugbox.co.za/
@@ -631,7 +631,7 @@ studios:
       vimeo: https://vimeo.com/user2389579bugbox
     notes: 'Clients listed: Kellogg''s, Coca-Cola, Nestlé, LEGO. Selected for 2026 UNDP Cape Town animation accelerator (Cape Town ETC).'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: BlackRhino VR
     url: https://www.blackrhinovr.com/
@@ -650,7 +650,7 @@ studios:
       instagram: https://www.instagram.com/blackrhinovr
     notes: 'Address on site: Westlands, Nairobi. Co-produced VR film Le Lac with Electric South.'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Pixcomm
     url: http://pixcomm.co.za/
@@ -667,7 +667,7 @@ studios:
       - Zizi and Hannibal
     notes: Site is mainly a Jabu's Jungle show page (copyright 2018); Cape Town and credits from Cape Town ETC (Oct 2026). Animation technique not confirmed.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Goon Valley
     url: https://www.goonvalley.com/
@@ -684,7 +684,7 @@ studios:
       - 'Aau''s Song (Star Wars: Visions, co-founder co-wrote/co-directed)'
     notes: City from Cape Town ETC press; site has no address. Aau's Song was produced by Triggerfish, credit is via co-founder Nadia Darries.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Scroll Entertainment
     url: http://scrollentertainment.com/
@@ -705,8 +705,8 @@ studios:
       linkedin: https://www.linkedin.com/company/scroll-comics
       youtube: https://www.youtube.com/channel/UCH_TH08np_0ez0l7M63cLLA
     notes: Site copyright 2022.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Behagerlij
     url: https://www.behagerlij.com/
@@ -722,7 +722,7 @@ studios:
       - brand
     notes: Trades as Behagerlij Advertising Company; animation is one service among design and branding. Described in press as one of Ethiopia's first animation studios (Habesha Creative Lab 2025).
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Anibera
     url: https://www.anibera.com/
@@ -744,8 +744,8 @@ studios:
       - 'Evliya Çelebi: Ölümsüzlük Suyu'
       - Taktik 6
     notes: 'Address on site: Maslak, Sarıyer, Istanbul. Site states a team of about 30 (size from site, not LinkedIn).'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Mano Animation Studios
     url: https://manoanimationstudios.com/
@@ -766,8 +766,8 @@ studios:
       youtube: https://www.youtube.com/@manoanimationstudios
       x: https://twitter.com/manostudios
     notes: Founded by Usman Riaz. Also credited on Wikipedia List of Pakistani animated films.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Blink Studios
     url: https://www.blinkstudios.ae/
@@ -800,7 +800,7 @@ studios:
       youtube: https://www.youtube.com/user/blinkstudiosonline
     notes: 'Address on site: Dubai Studio City. Founding year not stated.'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Careloko Producciones
     url: https://www.careloko.com/
@@ -822,8 +822,8 @@ studios:
       instagram: https://www.instagram.com/carelokoproducciones/
       youtube: https://www.youtube.com/channel/UC6dHUByOtWjZYbGS2ZnkYzQ
     notes: Site also lists event coverage and photography. Animation technique not confirmed.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Hierroanimación
     url: https://www.hierro.tv/
@@ -844,7 +844,7 @@ studios:
       vimeo: https://vimeo.com/channels/hierro
     notes: GEMA Colombia member. Site lists Colombian and Costa Rican phone numbers; city not confirmed. Techniques not confirmed.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Fosfenos Media
     url: http://www.fosfenosmedia.com/
@@ -862,8 +862,8 @@ studios:
       - El libro de Lila
       - León el camaleón
     notes: GEMA Colombia member. Founded by Marcela and Maritza Rincón; site says about 20 years of work.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: 3DADOS MEDIA
     url: https://3dadosmedia.com/
@@ -890,7 +890,7 @@ studios:
       youtube: https://www.youtube.com/@3DADOSMEDIA
     notes: GEMA Colombia member. Also trades as 3da2 Animation Studios.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Animatropo
     url: http://www.animatropo.com/
@@ -908,7 +908,7 @@ studios:
       - Anahí
     notes: GEMA Colombia member. City not stated on site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Doinmedia
     url: https://www.doinmedia.com/
@@ -931,7 +931,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCh-EdcQZeUihY26EyDmmTQA
     notes: GEMA Colombia member. Clients include Save the Children, UNODC, DHL.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Kiddigraph Studio
     url: https://www.k3dvfx.com/
@@ -953,7 +953,7 @@ studios:
       instagram: https://www.instagram.com/kiddigraphstudio
     notes: GEMA Colombia member (country). City not stated on site. Site also lists vendor credits on Riddick, Narnia, Watchmen and The Reef via other studios; not verified.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: La Mar Media Lab
     url: https://www.lamar.com.co/
@@ -975,8 +975,8 @@ studios:
       instagram: https://www.instagram.com/lamarmedialab
       linkedin: https://www.linkedin.com/company/la-mar-media-lab
     notes: GEMA Colombia member. City not stated on site.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Lanzcom Studio
     url: https://lanzcom.com/
@@ -999,7 +999,7 @@ studios:
       youtube: https://www.youtube.com/@lanzcomaudiovisual1539
     notes: GEMA Colombia member. Mixed animation/edtech/app shop.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Red Animation Studio
     url: https://redanima.com/
@@ -1024,7 +1024,7 @@ studios:
       x: https://x.com/redanimastudio
     notes: 'Address on site: Miraflores, Lima. Site says studio is 15 years old (about 2011). Listed by Peru Animation association (old domain redanimationstudio.pe).'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Bicicleta Casa Audiovisual
     url: https://bicicleta.com.pe/
@@ -1043,7 +1043,7 @@ studios:
       instagram: https://www.instagram.com/bicicletaav
     notes: 'Peru Animation association member. Address on site: Miraflores, Lima.'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'
   - name: Cenital Concept
     url: http://www.cenitalconcept.com/
@@ -1063,5 +1063,5 @@ studios:
       vimeo: https://vimeo.com/cenitalconcept
     notes: Peru Animation association member (country). City not stated on site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.146Z'

@@ -11,8 +11,8 @@ studios:
     markets:
       - medical-science
     added_at: '2026-11-09T02:47:52.341Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: SCINTILLA
     url: https://scintillaxp.com/
     description: Montreal creative studio making cinema and XR projects.
@@ -25,7 +25,7 @@ studios:
       - film
     added_at: '2026-11-09T02:47:52.342Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Supply & Demand
     url: https://supply-demand.ca/
     description: Montreal studio creating narrative multimedia experiences, projection shows and live events for attractions and IP holders.
@@ -40,8 +40,8 @@ studios:
       instagram: https://www.instagram.com/supply_and_demand_studio
       linkedin: https://www.linkedin.com/company/supply-demand-group
     added_at: '2026-11-09T02:47:52.343Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: L'Atelier Animation
     url: https://latelieranimation.com/
     description: Montreal CG animation studio making animated feature films, part of Cinesite since 2022.
@@ -59,7 +59,7 @@ studios:
       instagram: https://www.instagram.com/latelieranimation
     added_at: '2026-11-09T02:47:52.344Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Studio Singing Frog
     url: https://www.singingfrogstudio.com/
     description: Montreal studio providing 2D and 3D animation services, from storyboard to compositing, for feature films and TV series.
@@ -77,7 +77,7 @@ studios:
     careers: https://www.singingfrogstudio.com/carriere
     added_at: '2026-11-09T02:47:52.345Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Artifex Animation Studios
     url: https://www.aastudios.ca/
     description: Montreal VFX and 3D animation studio making effects for film and TV, plus 3D environments for science documentaries.
@@ -95,7 +95,7 @@ studios:
       linkedin: https://www.linkedin.com/company/artifex-animation-studios
     added_at: '2026-11-09T02:47:52.346Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: See Creature Productions
     url: https://www.seecreature.ca/
     description: Montreal stop-motion animation studio making ads, short films and animated sequences for documentaries.
@@ -112,7 +112,7 @@ studios:
       linkedin: https://www.linkedin.com/company/see-creature-animation
     added_at: '2026-11-09T02:47:52.347Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bon Jam Animation
     url: https://www.bonjam.ca/
     description: Montreal animation studio making custom animation for digital media, productions and advertising.
@@ -130,7 +130,7 @@ studios:
       vimeo: https://vimeo.com/user175884199
     added_at: '2026-11-09T02:47:52.348Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Colegram
     url: https://www.colegram.com/
     description: Montreal studio making animation and story content, including immersive shows such as Sweet Folie with OASIS immersion.
@@ -146,7 +146,7 @@ studios:
       - Sweet Folie (OASIS immersion)
     added_at: '2026-11-09T02:47:52.349Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Doberman Pictures
     url: https://www.dobermanpictures.ca/
     description: Vancouver animation studio handling storyboards, pre-production, direction and post for 2D and CG broadcast and streaming series.
@@ -164,7 +164,7 @@ studios:
       linkedin: https://www.linkedin.com/company/doberman-pictures
     added_at: '2026-11-09T02:47:52.350Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Dainty Productions
     url: https://daintyproductions.com/
     description: Ottawa animation studio doing storyboards, animatics and 2D animation for other studios' shows, plus web games, apps and original IP.
@@ -184,7 +184,7 @@ studios:
       instagram: http://instagram.com/daintyproductions
     added_at: '2026-11-09T02:47:52.351Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Switch VFX & Animation
     url: https://www.switchent.com/
     description: Toronto boutique studio making VFX and animated content for film, TV and streaming.
@@ -202,7 +202,7 @@ studios:
       linkedin: https://www.linkedin.com/company/switch-vfx-and-animation
     added_at: '2026-11-09T02:47:52.352Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: JED Lab
     url: https://www.jedlab.com/
     description: Montreal production company making ad campaigns and branded video with live action, VFX, 3D and AI visuals, with a Toronto office.
@@ -225,7 +225,7 @@ studios:
       linkedin: https://www.linkedin.com/company/jedlabmedia
     added_at: '2026-11-09T02:47:52.353Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Yowza! Animation
     url: https://yowzaanimation.com/
     description: Toronto animation studio providing classical, tradigital 2D and 2D/3D hybrid animation for feature films and TV series.
@@ -244,7 +244,7 @@ studios:
       linkedin: https://www.linkedin.com/company/yowza-animation
     added_at: '2026-11-09T02:47:52.354Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: VOLTA
     url: https://www.volta.ca/
     description: Québec City art studio, part of Keywords Studios, making 2D and 3D concept art and models for video games, film and toys.
@@ -266,7 +266,7 @@ studios:
       linkedin: https://www.linkedin.com/company/volta
     added_at: '2026-11-09T02:47:52.355Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: The Clayman
     url: https://theclayman.com/
     description: Vancouver stop-motion and claymation studio making ads and educational animation since 1999, also running animation workshops.
@@ -283,7 +283,7 @@ studios:
       instagram: https://www.instagram.com/the.clayman
     added_at: '2026-11-09T02:47:52.356Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Solis Animation
     url: https://www.solisanimation.com/
     description: Canadian animation studio combining hand-drawn 2D animation with 3D environments for series, films and clients since 2010.
@@ -299,7 +299,7 @@ studios:
       instagram: https://instagram.com/solisanimation
     added_at: '2026-11-09T02:47:52.357Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Solid Green
     url: https://www.solidgreen.net/
     description: Calgary studio doing VFX compositing, set extensions, show packages and 2D/3D animation for film, TV and broadcast.
@@ -317,7 +317,7 @@ studios:
       vimeo: https://vimeo.com/user10142667
     added_at: '2026-11-09T02:47:52.358Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Smiley Guy Studios
     url: http://smileyguystudios.com/
     description: Toronto animation and digital media studio making original and client animated TV, film and interactive projects since 1998.
@@ -337,7 +337,7 @@ studios:
       - Corner Gas Animated
     added_at: '2026-11-09T02:47:52.359Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Scarab Digital
     url: https://scarabdigital.com/
     description: Vancouver virtual production studio providing LED stage setups, real-time CG environments, previs, playback and motion graphics.
@@ -357,7 +357,7 @@ studios:
       linkedin: https://www.linkedin.com/company/scarab-digital-studios
     added_at: '2026-11-09T02:47:52.360Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Pulp Studios
     url: https://www.pulpstudios.ca/
     description: Edmonton boutique studio making animation, motion graphics, illustration and design.
@@ -375,7 +375,7 @@ studios:
       vimeo: http://vimeo.com/pulpstudios
     added_at: '2026-11-09T02:47:52.361Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: ON Animation Studios
     url: https://www.onanimationstudios.com/
     description: Montreal CG animation studio of ON Kids & Family, making animated feature films since 2015.
@@ -402,7 +402,7 @@ studios:
       linkedin: https://www.linkedin.com/company/on-animation-studio
     added_at: '2026-11-09T02:47:52.362Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Meditating Bunny Studio
     url: https://www.meditatingbunny.com/
     description: Vancouver boutique animation and documentary studio founded in 2001, also publishing children's books.
@@ -421,7 +421,7 @@ studios:
       instagram: http://www.instagram.com/meditatingbunny
     added_at: '2026-11-09T02:47:52.363Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Loogaroo
     url: https://www.loogaroo.com/
     description: Miramichi animation studio providing 2D animation services for web, TV, feature film and games.
@@ -437,7 +437,7 @@ studios:
       vimeo: https://vimeo.com/user1523621
     added_at: '2026-11-09T02:47:52.364Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Little Blackstone Studios
     url: https://www.littleblackstone.ca/
     description: Toronto boutique animation studio making 2D and 3D animation for film, TV, games and VR since 2009.
@@ -455,7 +455,7 @@ studios:
       linkedin: https://www.linkedin.com/company/little-blackstone-studios
     added_at: '2026-11-09T02:47:52.365Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Jesters Animation
     url: https://www.jestersanimation.com/
     description: Vancouver independent 2D animation studio making shorts, commercials, music videos and broadcast animation.
@@ -476,7 +476,7 @@ studios:
       linkedin: https://www.linkedin.com/company/jester-coyote-animation
     added_at: '2026-11-09T02:47:52.366Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: iMakerXR
     url: https://www.imakerxr.com/
     description: Vancouver studio making industrial 3D animation, digital twins and VR/AR training for mining, energy and manufacturing.
@@ -495,7 +495,7 @@ studios:
       vimeo: https://vimeo.com/imakerxr
     added_at: '2026-11-09T02:47:52.367Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: HHA Animation
     url: http://www.hhanimation.com/
     description: Atlantic Canada service studio producing 2D and 3D animation for TV cartoons, from storyboard to post.
@@ -512,7 +512,7 @@ studios:
       - episodic
     added_at: '2026-11-09T02:47:52.368Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Handmade Creative
     url: https://www.handmadecreative.ca/
     description: Montreal 3D animation and motion design studio making explainer and ad videos for advertising and healthcare clients.
@@ -527,7 +527,7 @@ studios:
       - medical-science
     added_at: '2026-11-09T02:47:52.369Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Creamy Animation
     url: https://creamyanimation.com/
     description: Vancouver studio making animated explainer, product and marketing videos in 2D, 3D and motion graphics for SaaS firms and nonprofits.
@@ -542,6 +542,8 @@ studios:
       - advertising
       - brand
     added_at: '2026-11-09T02:47:52.370Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Chuck Gammage Animation
     url: https://www.cganim.com/
     description: Toronto boutique 2D animation studio designing characters and backgrounds for animated TV series.
@@ -553,8 +555,8 @@ studios:
     markets:
       - episodic
     added_at: '2026-11-09T02:47:52.371Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Big Jump Entertainment
     url: https://bigjumpent.com/
     description: Ottawa 2D hybrid animation studio producing original and service cartoons, from pitch packages to delivery.
@@ -567,7 +569,7 @@ studios:
       - episodic
     added_at: '2026-11-09T02:47:52.372Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ambient Media
     url: https://www.ambientmedia.ca/
     description: Calgary interactive media firm building apps, XR, multimedia exhibits and 3D animation since 2003.
@@ -583,7 +585,7 @@ studios:
     founded: 2003
     added_at: '2026-11-09T02:47:52.373Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Unstandard Studio
     url: https://www.unstandardstudio.com/
     description: Québec City 3D animation studio making VR experiences, stylized short films and VFX.
@@ -598,7 +600,7 @@ studios:
       - film
     added_at: '2026-11-09T02:47:52.374Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Valente Productions
     url: https://valenteproductions.ca/
     description: Toronto immersive studio building real-time XR training simulations and serious games for critical care, humanitarian and hazardous work.
@@ -616,7 +618,7 @@ studios:
       linkedin: https://www.linkedin.com/company/valente-productions
     added_at: '2026-11-09T02:47:52.375Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: AVARA Media
     url: https://www.avaramedia.com/
     description: Toronto studio making augmented reality experiences about environmental and climate issues.
@@ -631,7 +633,7 @@ studios:
       instagram: https://www.instagram.com/avaramediainc
     added_at: '2026-11-09T02:47:52.376Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bioimmersive
     url: https://www.bioimmersivedesign.com/
     description: Toronto studio and lab developing VR and immersive experiences for environmental and social-cause organizations.
@@ -648,7 +650,7 @@ studios:
       linkedin: https://www.linkedin.com/company/bioimmersive
     added_at: '2026-11-09T02:47:52.377Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: That Animation Company
     url: https://thatanimationcompany.com/
     description: Halifax animation studio launched in 2025 by industry veterans, with a commercial division serving healthcare, government and tech clients.
@@ -664,7 +666,7 @@ studios:
     founded: 2025
     added_at: '2026-11-09T02:47:52.378Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Island of Misfits
     url: https://www.iom-media.com/
     description: Halifax studio making animated content and custom interactive interfaces.
@@ -684,7 +686,7 @@ studios:
       linkedin: https://www.linkedin.com/company/iom-media-ventures
     added_at: '2026-11-09T02:47:52.379Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Wind Sun Sky Entertainment
     url: https://windsunsky.com/
     description: Vancouver animation studio making 2D, 3D and real-time animation, games and virtual events for brands and audiences.
@@ -703,7 +705,7 @@ studios:
       instagram: https://www.instagram.com/windsunskyent
     added_at: '2026-11-09T02:47:52.380Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Next Pixel Entertainment
     url: https://www.nxtpxl.com/
     description: Vancouver animation studio creating original animated films, preschool series and story worlds, with teams in New Delhi, Nice and Beijing.
@@ -721,7 +723,7 @@ studios:
     careers: https://www.nxtpxl.com/jobs
     added_at: '2026-11-09T02:47:52.381Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mystic House Animation
     url: https://mystichouse.ca/
     description: Toronto 2D and 3D animation studio making original kids and family content and providing animation services to co-producers.
@@ -739,7 +741,7 @@ studios:
       linkedin: https://www.linkedin.com/company/mystichouse
     added_at: '2026-11-09T02:47:52.382Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Azar Animation Studio
     url: https://www.azaranimation.com/
     description: North Vancouver CG animation studio producing 3D animation for TV series, commercials and features since 2010.
@@ -758,7 +760,7 @@ studios:
       instagram: https://www.instagram.com/azaranimation
     added_at: '2026-11-09T02:47:52.383Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Final Version 2
     url: https://www.finalversion2.com/
     description: Vancouver boutique post-production studio doing motion design and finishing for documentary and fiction projects.
@@ -771,7 +773,7 @@ studios:
       - film
     added_at: '2026-11-09T02:47:52.384Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gazelle Studios
     url: https://gazellestudios.ca/
     description: Toronto film production studio combining puppets, model miniatures and animation, maker of the preschool series Go Togo.
@@ -791,7 +793,7 @@ studios:
       vimeo: https://vimeo.com/gazellestudios
     added_at: '2026-11-09T02:47:52.385Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: LUX VFX
     url: https://www.luxvfx.com/
     description: Squamish VFX studio doing compositing, face replacement, de-aging and upscaling for film and TV.
@@ -807,7 +809,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lux-visual-effects
     added_at: '2026-11-09T02:47:52.386Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Studio Horák
     url: https://studiohorak.com/
     description: Prague studio making architectural and product visualizations, animations and VR for developers and brands.
@@ -827,7 +829,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studio-horak
     added_at: '2026-11-09T02:47:52.387Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: ZAN studio
     url: https://www.zanstudio.cz/
     description: Prague architectural visualization studio making 3D stills and animations for architects and developers.
@@ -844,7 +846,7 @@ studios:
       linkedin: https://www.linkedin.com/company/zanstudio
     added_at: '2026-11-09T02:47:52.388Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Dousek-Zaborsky
     url: https://www.dousek-zaborsky.com/
     description: Czech studio making architectural CGI and 3D visualizations for architects and residential developers.
@@ -858,8 +860,8 @@ studios:
     social:
       instagram: https://www.instagram.com/dousek_zaborsky
     added_at: '2026-11-09T02:47:52.389Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: broken
+    url_last_verified: '2026-12-02'
   - name: Motionhouse
     url: https://www.motionhouse.cz/
     description: Brno motion design studio making animation and illustration for ads, film and TV.
@@ -877,4 +879,4 @@ studios:
       vimeo: https://vimeo.com/motionhouse
     added_at: '2026-11-09T02:47:52.390Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

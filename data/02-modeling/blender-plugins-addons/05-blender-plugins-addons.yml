@@ -20,7 +20,7 @@ entries:
       - Interop
       - .ma/.mb
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.856Z'
   - name: Polychase
     url: https://github.com/theartful/polychase
@@ -43,7 +43,7 @@ entries:
     readme_tags:
       - Tracking
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.858Z'
   - name: BlendCap
     url: https://github.com/Arcomade/BlendCap
@@ -69,7 +69,7 @@ entries:
     readme_tags:
       - Mocap
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.860Z'
   - name: Squishy Volumes
     url: https://github.com/Algebraic-UG/squishy_volumes
@@ -95,7 +95,7 @@ entries:
       - MPM
       - Simulation
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.861Z'
   - name: DeepBump
     url: https://github.com/HugoTini/DeepBump
@@ -121,7 +121,7 @@ entries:
     readme_tags:
       - Normal Maps
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.862Z'
   - name: Quick Menu
     url: https://github.com/passivestar/quickmenu
@@ -144,7 +144,7 @@ entries:
     readme_tags:
       - Productivity
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.863Z'
   - name: CC/iC Blender Tools
     url: https://github.com/soupday/cc_blender_tools
@@ -169,7 +169,7 @@ entries:
     readme_tags:
       - Character Creator
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.865Z'
   - name: Import 3dm
     url: https://github.com/jesterKing/import_3dm
@@ -194,7 +194,7 @@ entries:
       - Rhino
       - Import
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.866Z'
   - name: NijiGPen
     url: https://github.com/chsh2/nijiGPen
@@ -219,7 +219,7 @@ entries:
     readme_tags:
       - Grease Pencil
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.867Z'
   - name: Super IO
     url: https://github.com/atticus-lv/super_io
@@ -240,7 +240,7 @@ entries:
     readme_tags:
       - Import
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.868Z'
   - name: b3dsdf
     url: https://github.com/williamchange/b3dsdf
@@ -267,7 +267,7 @@ entries:
       - SDF
       - Shaders
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.870Z'
   - name: Drag and Drop Support
     url: https://github.com/mika-f/blender-drag-and-drop
@@ -288,7 +288,7 @@ entries:
     readme_tags:
       - Import
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.871Z'
   - name: Light Wrangler
     url: https://superhivemarket.com/products/light-wrangler
@@ -312,7 +312,7 @@ entries:
     readme_tags:
       - Lighting
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.872Z'
   - name: Fluent
     url: https://superhivemarket.com/products/fluent
@@ -336,7 +336,7 @@ entries:
     readme_tags:
       - Hard Surface
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.874Z'
   - name: Pie Menu Editor
     url: https://superhivemarket.com/products/pie-menu-editor
@@ -358,7 +358,7 @@ entries:
       - UI
       - Hotkeys
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.875Z'
   - name: True Terrain
     url: https://superhivemarket.com/products/true-terrain
@@ -384,7 +384,7 @@ entries:
     readme_tags:
       - Terrain
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.877Z'
   - name: Physics Dropper
     url: https://superhivemarket.com/products/physics-dropper
@@ -410,7 +410,7 @@ entries:
     readme_tags:
       - Physics
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.879Z'
   - name: Conform Object
     url: https://superhivemarket.com/products/conform-object
@@ -434,7 +434,7 @@ entries:
     readme_tags:
       - Modeling
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.880Z'
   - name: Random Flow
     url: https://superhivemarket.com/products/random-flow
@@ -459,7 +459,7 @@ entries:
     readme_tags:
       - Greebles
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.882Z'
   - name: UVgami
     url: https://superhivemarket.com/products/uvgami
@@ -484,7 +484,7 @@ entries:
       - UV
       - Auto Unwrap
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.884Z'
   - name: Meerkat
     url: https://github.com/arryllopez/meerkat
@@ -508,7 +508,7 @@ entries:
     readme_tags:
       - Collaboration
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.540Z'
   - name: CurioMesh
     url: https://github.com/CurioCrafter/CurioMesh
@@ -533,7 +533,7 @@ entries:
       - Retopology
       - Quads
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.608Z'
   - name: Spriteturn
     url: https://kedrem.itch.io/spriteturn
@@ -558,7 +558,7 @@ entries:
       - Sprite Sheets
       - Godot
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.624Z'
   - name: Game Rig Tools
     url: https://cgdive.itch.io/game-rig-tools
@@ -584,7 +584,7 @@ entries:
     readme_tags:
       - Game Rigs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.626Z'
   - name: Rigodotify
     url: https://felesmachina.itch.io/rigodotify
@@ -610,7 +610,7 @@ entries:
       - Rigify
       - Game Rigs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.637Z'
   - name: PSX Retro Tools
     url: https://fawkek.itch.io/psx-retro-tools
@@ -634,7 +634,7 @@ entries:
     readme_tags:
       - PS1 Style
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.639Z'
   - name: Animatica Marionette
     url: https://animatica.ai/marionette
@@ -661,7 +661,7 @@ entries:
       - Posing
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.609Z'
   - name: MetaWrap
     url: https://www.metawrap.ai/
@@ -689,7 +689,7 @@ entries:
       - game-development/unreal-engine-resources
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.610Z'
   - name: Ichno
     url: https://extensions.blender.org/add-ons/ichno/
@@ -715,7 +715,7 @@ entries:
       - Technical Drawings
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.611Z'
   - name: Physical Atmosphere²
     url: https://superhivemarket.com/products/physical-atmosphere
@@ -742,7 +742,7 @@ entries:
       - Sky System
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.618Z'
   - name: Modeling Toolkit (3DRedBox)
     url: https://www.3dredboxstudio.com/product/modeling-toolkit
@@ -769,7 +769,7 @@ entries:
       - SDF Modeling
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.641Z'
   - name: Hurricane (BeFX)
     url: https://superhivemarket.com/products/hurricane
@@ -797,7 +797,7 @@ entries:
       - Multiphysics
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.642Z'
   - name: 'Sculptools: Layers'
     url: https://extensions.blender.org/add-ons/sculptools-layers/
@@ -823,7 +823,7 @@ entries:
       - Sculpt Layers
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.648Z'
   - name: Devil Designer
     url: https://extensions.blender.org/add-ons/devil-designer/
@@ -851,7 +851,7 @@ entries:
       - Garments
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.649Z'
   - name: Mat-Baker
     url: https://extensions.blender.org/add-ons/mat-baker/
@@ -878,7 +878,7 @@ entries:
       - Baking
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.650Z'
   - name: Edit Layers
     url: https://extensions.blender.org/add-ons/edit-layers/
@@ -904,7 +904,7 @@ entries:
       - Non-Destructive
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.656Z'
   - name: Fusion to Blender Bridge
     url: https://github.com/inspace9018/fusion-to-blender-bridge
@@ -931,7 +931,7 @@ entries:
       - tools-pipeline-utilities/conversion-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.659Z'
   - name: Fumaris
     url: https://venousfx.gumroad.com/l/sszyf
@@ -959,7 +959,7 @@ entries:
       - Pyro
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.662Z'
   - name: Softie Collision System
     url: https://superhivemarket.com/products/softie-collision-system
@@ -988,7 +988,7 @@ entries:
       - Soft Collisions
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.674Z'
   - name: VRM Add-on for Blender
     url: https://github.com/saturday06/VRM-Addon-for-Blender
@@ -1018,7 +1018,7 @@ entries:
     dual_listed_in:
       - game-development/xr-ar-vr
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.783Z'
   - name: Molecular+
     url: https://github.com/u3dreal/molecular-plus
@@ -1038,6 +1038,8 @@ entries:
         - blender-addon
         - physics
     added_at: '2026-11-10T11:10:44.162Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Stop-motion-OBJ
     url: https://github.com/neverhood311/Stop-motion-OBJ
     description: Blender add-on that imports a sequence of OBJ, PLY or STL meshes as animation frames, for example cached simulations from other apps.
@@ -1055,6 +1057,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.166Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Sapling Tree Gen
     url: https://extensions.blender.org/add-ons/sapling-tree-gen/
     description: Blender extension that adds a parametric tree with leaves, an armature and wind animation.
@@ -1072,6 +1076,8 @@ entries:
         - blender-addon
         - procedural
     added_at: '2026-11-10T11:10:44.169Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: 3D Print Toolbox
     url: https://extensions.blender.org/add-ons/print3d-toolbox/
     description: Blender extension with utilities for checking and preparing meshes for 3D printing.
@@ -1088,6 +1094,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.172Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: SnapSplit
     url: https://github.com/Betakontext/snapsplit
     description: Blender add-on that splits models larger than the print bed into parts and generates matching pins, tenons, dovetails and sockets for assembly.
@@ -1104,6 +1112,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.175Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Blenvy
     url: https://github.com/kaosat-dev/Blenvy
     description: Blender add-on and Rust crates that let Blender act as a scene and component editor for the Bevy game engine through glTF. Alpha state.
@@ -1120,6 +1130,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.178Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: SourceIO
     url: https://github.com/REDxEYE/SourceIO
     description: Blender 4.0+ add-on that imports Valve Source engine textures, models and maps.
@@ -1138,6 +1150,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.181Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: DAZ Importer (Diffeomorphic)
     url: https://bitbucket.org/Diffeomorphic/import_daz
     description: Blender add-on that imports DAZ Studio assets, maintained alongside the MHX Runtime System and BVH Retargeter add-ons.
@@ -1155,6 +1169,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.195Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Leviate
     url: https://extensions.blender.org/add-ons/leviate/
     description: Blender extension for moving the 3D view or objects with hand tracking from a webcam or phone.
@@ -1169,6 +1185,8 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-11-10T11:10:44.198Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Node Pie
     url: https://github.com/strike-digital/node_pie
     description: Blender add-on that adds a pie menu for quickly adding nodes in the node editor.
@@ -1186,3 +1204,5 @@ entries:
         - blender-addon
         - node-based
     added_at: '2026-11-10T11:10:44.201Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

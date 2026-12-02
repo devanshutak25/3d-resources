@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - 12 Principles
       - GIF Breakdown
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Practice Curriculum
       - 51 Exercises
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -44,7 +44,7 @@ entries:
     readme_tags:
       - Action Reference
       - Browsable
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -60,7 +60,7 @@ entries:
     readme_tags:
       - Classic Archive
       - Frame Studies
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -87,7 +87,7 @@ entries:
     readme_tags:
       - Game Animation
       - Analysis
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: iAnimate Free Resources
     url: https://ianimate.net/free-resources
@@ -98,7 +98,7 @@ entries:
     readme_tags:
       - Disney/Pixar
       - Webinars
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     notes: Page now redirects to a 404.
     deprecated: true
@@ -118,7 +118,7 @@ entries:
     readme_tags:
       - Richard Williams
       - Timing Charts
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -142,7 +142,7 @@ entries:
     readme_tags:
       - Newsletter
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.513Z'
   - name: 11 Second Club
     url: https://www.11secondclub.com/
@@ -164,7 +164,7 @@ entries:
     readme_tags:
       - Monthly Challenge
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.525Z'
   - name: Deja View (Andreas Deja)
     url: https://andreasdeja.blogspot.com/
@@ -184,7 +184,7 @@ entries:
         - intermediate
         - advanced
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.532Z'
   - name: The Animator's Survival Kit Animated
     url: http://www.theanimatorssurvivalkit.com/
@@ -197,3 +197,5 @@ entries:
       platform:
         - ipad
     added_at: '2026-11-10T11:10:44.397Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

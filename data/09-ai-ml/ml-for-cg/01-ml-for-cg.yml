@@ -5,7 +5,7 @@ entries:
     description: Publishes technical articles on the theory, design, and applications of neural networks and related learning systems.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     notes: IEEE Xplore returns 418 to non-browser clients (bot protection). Do not auto-deprecate.
     tags:
@@ -19,7 +19,7 @@ entries:
     description: Meta FAIR library for 3D deep learning. Differentiable rendering, mesh ops, point cloud utils on PyTorch.
     license: Open Source
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -36,7 +36,7 @@ entries:
     description: Meta self-supervised vision features. Strong general-purpose image embeddings. Useful as backbone for CG ML tasks.
     license: Open Source
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -53,7 +53,7 @@ entries:
     description: Meta research pipeline for text-to-3D. Combines AssetGen geometry with TextureGen materials. Paper and results.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -72,7 +72,7 @@ entries:
     description: Resource repository for 3D machine learning.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -87,7 +87,7 @@ entries:
     description: Curated list of papers and resources on 3D human research, including face, body, hand and motion.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -100,7 +100,7 @@ entries:
     description: Free community course on generative AI fundamentals by iNeuron.
     license: Free
     entry_type: channel
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     url_status: broken
     tags:
       tech:
@@ -117,7 +117,7 @@ entries:
     description: Free generative AI course material by Aishwarya Naresh Reganti.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -150,7 +150,7 @@ entries:
       - PyTorch
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.848Z'
   - name: NeRFICG
     url: https://github.com/nerficg-project/nerficg
@@ -179,7 +179,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.849Z'
   - name: Nerfstudio
     url: https://github.com/nerfstudio-project/nerfstudio
@@ -205,7 +205,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2022
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.850Z'
   - name: Kaolin (NVIDIA)
     url: https://github.com/NVIDIAGameWorks/kaolin
@@ -231,7 +231,7 @@ entries:
       - NVIDIA
     year: 2019
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.851Z'
   - name: NVIDIA Warp
     url: https://github.com/NVIDIA/warp
@@ -260,7 +260,7 @@ entries:
       - Differentiable
     year: 2022
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.852Z'
   - name: nvdiffrast
     url: https://github.com/NVlabs/nvdiffrast
@@ -282,7 +282,7 @@ entries:
       - Differentiable Rendering
     year: 2020
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.853Z'
   - name: tiny-cuda-nn
     url: https://github.com/NVlabs/tiny-cuda-nn
@@ -305,7 +305,7 @@ entries:
       - Neural Fields
     year: 2021
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.854Z'
   - name: Viser
     url: https://viser.studio/
@@ -330,7 +330,7 @@ entries:
       - Python
       - Web Viewer
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.871Z'
   - name: Objaverse-XL
     url: https://github.com/allenai/objaverse-xl
@@ -352,7 +352,7 @@ entries:
       - 10M Objects
     year: 2023
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.873Z'
   - name: RTX Neural Texture Compression SDK
     url: https://github.com/NVIDIA-RTX/RTXNTC
@@ -378,7 +378,7 @@ entries:
     dual_listed_in:
       - lighting-rendering-shaders/rendering-shader-theory
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.874Z'
   - name: RTX Neural Shading SDK
     url: https://github.com/NVIDIA-RTX/RTXNS
@@ -404,7 +404,7 @@ entries:
     dual_listed_in:
       - lighting-rendering-shaders/rendering-shader-theory
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.875Z'
   - name: Awesome Generative AI (filipecalegario)
     url: https://github.com/filipecalegario/awesome-generative-ai
@@ -416,6 +416,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.160Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Kubric
     url: https://github.com/google-research/kubric
     description: Google Research data generation pipeline for rendering synthetic multi-object videos with instance segmentation masks, depth maps and optical flow.
@@ -432,3 +434,5 @@ entries:
         - physics
         - offline
     added_at: '2026-11-10T11:10:44.191Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

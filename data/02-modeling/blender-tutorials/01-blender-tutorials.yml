@@ -19,7 +19,7 @@ entries:
     readme_tags:
       - Hair
       - Course
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Texture Paint Manual
     url: https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/index.html
@@ -27,7 +27,7 @@ entries:
     description: Official Blender manual for the texture paint mode.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -47,7 +47,7 @@ entries:
     description: Free ebook on setting up a Python IDE to write Blender add-ons, worked through a sample plugin.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -66,7 +66,7 @@ entries:
     description: Blog of Blender Python snippets to get started with scripting.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -88,7 +88,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Manual
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -106,7 +106,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Rigging
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -124,7 +124,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Compositing
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -142,7 +142,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Tracking
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -160,7 +160,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Python API
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -178,7 +178,7 @@ entries:
     readme_tags:
       - Archviz
       - Blender Books
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -214,7 +214,7 @@ entries:
     dual_listed_in:
       - learning-community-industry/paid-tutorial-platforms
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.584Z'
   - name: Blender Fundamentals (Dev Null Productions)
     url: https://docs.google.com/document/d/1oWYIJWIGyjYJeQ9ZXnwKgS2uFzZ6K8jfILafHJdvg7M/edit
@@ -224,6 +224,8 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.221Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Blender Geometry Nodes Design Patterns
     url: https://docs.google.com/document/d/10c84Mg8OojWg2O7LiruQ_Cgb4kpMxSL4XRTPuQQPuDI/edit
     description: Free reference document of Geometry Nodes design patterns by Dev Null Productions.
@@ -237,6 +239,8 @@ entries:
         - procedural
         - node-based
     added_at: '2026-11-10T11:10:44.225Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Blender Material Design Patterns
     url: https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g/edit
     description: Free reference document of material and shader node design patterns in Blender by Dev Null Productions.
@@ -250,3 +254,5 @@ entries:
         - procedural
         - node-based
     added_at: '2026-11-10T11:10:44.227Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

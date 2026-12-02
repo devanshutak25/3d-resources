@@ -21,7 +21,7 @@ studios:
     founded: 1996
     careers: https://www.ubisoft.com/en-us/company/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.888Z'
   - name: Ubisoft San Francisco
     url: https://www.ubisoft.com/en-us/company/careers/locations/san-francisco
@@ -42,7 +42,7 @@ studios:
     founded: 2009
     careers: https://www.ubisoft.com/en-us/company/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.901Z'
   - name: Imangi Studios
     url: https://imangistudios.com/
@@ -60,7 +60,7 @@ studios:
     founded: 2008
     careers: https://imangistudios.com/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.913Z'
   - name: NimbleBit
     url: http://www.nimblebit.com/
@@ -77,8 +77,8 @@ studios:
       - Pocket Planes
       - Bit City
     founded: 2007
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.925Z'
   - name: Spry Fox
     url: https://spryfox.com/
@@ -102,7 +102,7 @@ studios:
     social:
       instagram: https://www.instagram.com/spryfoxgames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.938Z'
   - name: Aggro Crab
     url: https://aggrocrab.com/
@@ -124,7 +124,7 @@ studios:
     social:
       youtube: https://www.youtube.com/@aggrocrabgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.951Z'
   - name: System Era Softworks
     url: https://www.systemera.net/
@@ -144,7 +144,7 @@ studios:
     social:
       youtube: https://www.youtube.com/c/SystemEra
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.965Z'
   - name: Ska Studios
     url: https://ska-studios.com/
@@ -164,7 +164,7 @@ studios:
       - Charlie Murder
     founded: 2001
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.978Z'
   - name: InnerSloth
     url: https://www.innersloth.com/
@@ -187,7 +187,7 @@ studios:
       x: https://x.com/InnerslothDevs
       instagram: https://www.instagram.com/innerslothdevs/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.992Z'
   - name: Spiderweb Software
     url: https://www.spiderwebsoftware.com/
@@ -209,7 +209,7 @@ studios:
     social:
       x: https://x.com/spiderwebsoft
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.006Z'
   - name: Her Interactive
     url: https://www.herinteractive.com/
@@ -230,7 +230,7 @@ studios:
     social:
       youtube: https://www.youtube.com/user/HerInteractiveGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.019Z'
   - name: Crate Entertainment
     url: https://www.crateentertainment.com/
@@ -250,7 +250,7 @@ studios:
       youtube: https://www.youtube.com/c/crateentertainment
       x: https://x.com/CrateEnt
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.033Z'
   - name: Demiurge Studios
     url: https://demiurgestudios.com/
@@ -273,7 +273,7 @@ studios:
     founded: 2002
     careers: https://demiurgestudios.com/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.048Z'
   - name: Wadjet Eye Games
     url: https://wadjeteyegames.com/
@@ -295,7 +295,7 @@ studios:
     social:
       x: https://x.com/WadjetEyeGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.062Z'
   - name: Grove Street Games
     url: https://grovestreetgames.com/
@@ -316,7 +316,7 @@ studios:
     founded: 2007
     careers: https://grovestreetgames.com/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.076Z'
   - name: Shiver Entertainment
     url: https://shiver.net/
@@ -334,7 +334,7 @@ studios:
       - Scribblenauts Showdown
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.091Z'
   - name: Running With Scissors
     url: https://runningwithscissors.com/
@@ -353,7 +353,7 @@ studios:
       - 'Postal 4: No Regerts'
     founded: 1996
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.104Z'
   - name: Petroglyph Games
     url: https://petroglyphgames.com/
@@ -375,7 +375,7 @@ studios:
     social:
       x: https://x.com/petroglyphgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.119Z'
   - name: Airship Syndicate
     url: https://www.airshipsyndicate.com/
@@ -399,7 +399,7 @@ studios:
       x: https://x.com/airshipsyn
       instagram: https://www.instagram.com/airshipsyndicate/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.132Z'
   - name: KingsIsle Entertainment
     url: https://www.kingsisle.com/wp/
@@ -420,7 +420,7 @@ studios:
       x: https://x.com/kingsisle
       instagram: https://www.instagram.com/kingsisle/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.145Z'
   - name: Archetype Entertainment
     url: https://www.archetype-entertainment.com/en-US/
@@ -435,8 +435,8 @@ studios:
       - pc
     parent: Wizards of the Coast
     founded: 2019
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.159Z'
   - name: Vector Unit
     url: https://www.vectorunit.com/
@@ -459,7 +459,7 @@ studios:
       x: https://x.com/vectorunit
       instagram: https://www.instagram.com/vectorunit/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.173Z'
   - name: Oddworld Inhabitants
     url: https://www.oddworld.com/
@@ -484,7 +484,7 @@ studios:
       linkedin: https://www.linkedin.com/company/oddworld-inhabitants/
       instagram: https://www.instagram.com/oddworldinc/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.186Z'
   - name: Choice Provisions
     url: https://choiceprovisions.com/
@@ -506,7 +506,7 @@ studios:
       instagram: https://www.instagram.com/choiceprovisions/
       youtube: https://www.youtube.com/user/ChoiceProvisions
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.199Z'
   - name: Babaroga
     url: https://www.babaroga.com/
@@ -532,7 +532,7 @@ studios:
       linkedin: https://www.linkedin.com/company/babaroga/
       youtube: https://www.youtube.com/user/Babarogallc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.214Z'
   - name: WhiteMoon Dreams
     url: https://whitemoondreams.com/
@@ -554,7 +554,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/whitemoondreams/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.227Z'
   - name: Mega Crit
     url: https://www.megacrit.com/
@@ -575,7 +575,7 @@ studios:
       x: https://x.com/megacrit
       youtube: https://www.youtube.com/@MegaCrit
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.243Z'
   - name: ConcernedApe
     url: https://www.stardewvalley.net/
@@ -596,7 +596,7 @@ studios:
     social:
       x: https://x.com/concernedape
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.256Z'
   - name: PerBlue
     url: https://perblue.com/
@@ -616,7 +616,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/perblue/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.269Z'
   - name: Filament Games
     url: https://www.filamentgames.com/
@@ -638,7 +638,7 @@ studios:
       linkedin: https://www.linkedin.com/company/filament-games/
       instagram: https://www.instagram.com/filamentgames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.282Z'
   - name: Choice of Games
     url: https://www.choiceofgames.com/
@@ -658,7 +658,7 @@ studios:
     social:
       instagram: https://www.instagram.com/choiceofgames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.296Z'
   - name: BioWare
     url: https://www.bioware.com/
@@ -682,8 +682,8 @@ studios:
     social:
       x: https://x.com/BioWare
       instagram: https://www.instagram.com/bioware/
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.309Z'
   - name: Motive Studio
     url: https://www.ea.com/ea-studios/motive
@@ -708,7 +708,7 @@ studios:
       x: https://x.com/MotiveStudio
       instagram: https://www.instagram.com/ea.motivestudio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.323Z'
   - name: Full Circle
     url: https://www.ea.com/ea-studios/full-circle
@@ -730,7 +730,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/full-circle-ea-studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.338Z'
   - name: Eidos-Montréal
     url: https://www.eidosmontreal.com/
@@ -757,7 +757,7 @@ studios:
       x: https://x.com/EidosMontreal
       instagram: https://www.instagram.com/eidosmontreal/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.352Z'
   - name: Ubisoft Montréal
     url: https://montreal.ubisoft.com/
@@ -777,8 +777,8 @@ studios:
       - Far Cry 5
       - 'Prince of Persia: The Sands of Time'
     founded: 1997
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.366Z'
   - name: Ubisoft Québec
     url: https://quebec.ubisoft.com/
@@ -799,7 +799,7 @@ studios:
       - Immortals Fenyx Rising
     founded: 2005
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.380Z'
   - name: Ubisoft Toronto
     url: https://toronto.ubisoft.com/
@@ -819,7 +819,7 @@ studios:
       - 'Watch Dogs: Legion (co-dev)'
     founded: 2009
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.393Z'
   - name: Ubisoft Sherbrooke
     url: https://sherbrooke.ubisoft.com/
@@ -839,8 +839,8 @@ studios:
     founded: 2010
     social:
       instagram: https://www.instagram.com/ubisoftsherbrooke/
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.409Z'
   - name: Ubisoft Saguenay
     url: https://saguenay.ubisoft.com/en/
@@ -859,7 +859,7 @@ studios:
       - Assassin's Creed Shadows (co-dev)
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.424Z'
   - name: WB Games Montréal
     url: https://wbgamesmontreal.com/
@@ -884,7 +884,7 @@ studios:
       x: https://x.com/WBGamesMTL
       instagram: https://www.instagram.com/wbgamesmtl/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.438Z'
   - name: Relic Entertainment
     url: https://www.relic.com/
@@ -908,7 +908,7 @@ studios:
       instagram: https://www.instagram.com/relicentertainment/
       youtube: https://www.youtube.com/user/RelicCM
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.453Z'
   - name: The Coalition
     url: https://www.thecoalitionstudio.com/
@@ -932,7 +932,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/the-coalition-studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.467Z'
   - name: Compulsion Games
     url: https://compulsiongames.com/
@@ -957,7 +957,7 @@ studios:
       x: https://x.com/CompulsionGames
       instagram: https://www.instagram.com/compulsiongames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.481Z'
   - name: Next Level Games
     url: https://nextlevelgames.com/
@@ -978,7 +978,7 @@ studios:
     founded: 2002
     careers: https://nextlevelgames.com/jobs-at-next-level-games-subsidiary-of-nintendo-co-ltd/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.498Z'
   - name: Beenox
     url: https://beenox.com/
@@ -1001,8 +1001,8 @@ studios:
     social:
       instagram: https://www.instagram.com/beenoxteam/
       linkedin: https://www.linkedin.com/company/beenox/
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.512Z'
   - name: Digital Extremes
     url: https://www.digitalextremes.com/
@@ -1025,7 +1025,7 @@ studios:
     size: mid
     careers: https://www.digitalextremes.com/careers
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.526Z'
   - name: Klei Entertainment
     url: https://www.klei.com/
@@ -1050,7 +1050,7 @@ studios:
     social:
       instagram: https://www.instagram.com/kleientertainment/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.540Z'
   - name: Kabam
     url: https://kabam.com/
@@ -1069,7 +1069,7 @@ studios:
       - Disney Mirrorverse
     founded: 2006
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.556Z'
   - name: Ludia
     url: https://www.ludia.com/
@@ -1092,5 +1092,5 @@ studios:
       linkedin: https://www.linkedin.com/company/ludia/
       instagram: https://www.instagram.com/ludiagames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.570Z'

@@ -13,7 +13,7 @@ studios:
       - Occlude
     added_at: '2026-11-09T02:47:52.654Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Tundra Games
     url: https://www.tundragames.com/
     description: Independent studio based in Oxford and Colchester, founded in 2013, developer of Void War.
@@ -32,7 +32,7 @@ studios:
       - Void War
     added_at: '2026-11-09T02:47:52.655Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Valko Game Studios
     url: https://www.valkogames.com/
     description: Independent UK developer of Labyrinthine and CRYO.
@@ -48,7 +48,7 @@ studios:
       - 'Labyrinthine: Lost in the Sands'
     added_at: '2026-11-09T02:47:52.656Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Very Evil Demons
     url: https://veryevildemons.com/
     description: Worker-owned Dundee studio doing game development, prototyping, porting and consultancy, and making its own game Bean To Me!.
@@ -64,7 +64,7 @@ studios:
       - Bean To Me!
     added_at: '2026-11-09T02:47:52.657Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: a2z Interactive
     url: https://a2zinteractive.net/
     description: East Yorkshire indie studio behind the survival game Survive the Nights.
@@ -77,8 +77,8 @@ studios:
     notable:
       - Survive the Nights
     added_at: '2026-11-09T02:47:52.658Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Blue Mammoth Games
     url: https://bluemammoth.com/
     description: Ubisoft-owned studio that makes and runs Brawlhalla, a free-to-play platform fighter, and the browser MMO Dungeon Blitz.
@@ -99,7 +99,7 @@ studios:
       - Dungeon Blitz
     added_at: '2026-11-09T02:47:52.659Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: AEXLAB
     url: https://aexlab.com/
     description: VR studio behind VAIL VR, a competitive multiplayer shooter for PC VR and Meta Quest.
@@ -119,7 +119,7 @@ studios:
       youtube: https://www.youtube.com/@AEXLAB
     added_at: '2026-11-09T02:47:52.660Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bad Rhino Games
     url: https://www.badrhinogames.com/
     description: Independent Unreal Engine partner studio doing co-development and full-cycle game work, and making The Rotting Chronicles.
@@ -136,7 +136,7 @@ studios:
       - The Rotting Chronicles
     added_at: '2026-11-09T02:47:52.661Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Cosmo D Studios
     url: https://cosmod.net/
     description: Brooklyn indie studio making surreal, music-driven first-person games such as the Off-Peak series and Betrayal At Club Low.
@@ -154,7 +154,7 @@ studios:
       - Moves Of The Diamond Hand
     added_at: '2026-11-09T02:47:52.662Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Cubicorn Games
     url: https://cubicorngames.com/
     description: Small indie studio in Metro Detroit making PC games such as Down the Drain and the upcoming Super Cucumber.
@@ -174,7 +174,7 @@ studios:
       instagram: https://www.instagram.com/cubicorngames/
     added_at: '2026-11-09T02:47:52.663Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: DiG-iT! Games
     url: https://www.dig-itgames.com/
     description: Educational game developer making the Roterra puzzle series and game-based learning titles for schools.
@@ -195,8 +195,8 @@ studios:
       instagram: https://www.instagram.com/digitgames/
       linkedin: https://www.linkedin.com/company/dig-it-games/
     added_at: '2026-11-09T02:47:52.664Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Big Duck Games
     url: https://www.bigduckgames.com/
     description: Husband-and-wife mobile studio that makes the Flow Free puzzle series and Flow Fit word puzzles.
@@ -216,7 +216,7 @@ studios:
       x: https://www.twitter.com/BigDuckGames
     added_at: '2026-11-09T02:47:52.665Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Chazak Games
     url: https://chazakgames.com/
     description: Small Wisconsin studio making fast action games, including the roguelite FPS High Fructose.
@@ -233,7 +233,7 @@ studios:
       youtube: https://www.youtube.com/@ChazakGames
     added_at: '2026-11-09T02:47:52.666Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Concrete Software
     url: https://concretesoftware.com/
     description: Mobile sports game developer behind PBA Bowling Challenge, PGA TOUR golf games and NHRA Legends of Drag Racing.
@@ -255,7 +255,7 @@ studios:
       instagram: https://www.instagram.com/concretesoftware
     added_at: '2026-11-09T02:47:52.667Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Future Proof Games
     url: https://futureproofgames.com/
     description: 'Charlotte indie studio making narrative and hacking games such as Exploit: Zero Day and Ossuary.'
@@ -275,7 +275,7 @@ studios:
       x: https://twitter.com/PlayFutureProof
     added_at: '2026-11-09T02:47:52.668Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Graphite Lab
     url: https://www.graphitelab.com/
     description: St. Louis developer of console, PC and mobile games, including Hive Jump 2 and branded titles for partners.
@@ -298,8 +298,8 @@ studios:
       instagram: https://www.instagram.com/graphitelab/
       linkedin: https://www.linkedin.com/company/1668203
     added_at: '2026-11-09T02:47:52.669Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Gylee Games
     url: https://gyleegames.com/
     description: Small Ohio team behind Ra Ra BOOM, a co-op beat 'em up shooter.
@@ -312,8 +312,8 @@ studios:
     notable:
       - Ra Ra BOOM
     added_at: '2026-11-09T02:47:52.670Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: HypGames
     url: https://www.hypgames.com/
     description: Orlando mobile developer of sports games such as Ultimate Golf, PGA TOUR Pro Golf and Fishing Blitz.
@@ -331,7 +331,7 @@ studios:
       - Fishing Blitz
     added_at: '2026-11-09T02:47:52.671Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Howling Moon Software
     url: http://howlingmoonsoftware.com/
     description: Minnesota work-for-hire studio offering Unity, VR and physics programming for games, and makers of the Chipmunk2D physics library.
@@ -349,7 +349,7 @@ studios:
       - Chipmunk2D
     added_at: '2026-11-09T02:47:52.672Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Fun Train
     url: https://www.funtrainvr.com/
     description: Savannah VR studio making horror and sci-fi games for Meta Quest, including Exorcism of the Legion and BlackGate.
@@ -371,7 +371,7 @@ studios:
       instagram: https://www.instagram.com/funtrainvr/
     added_at: '2026-11-09T02:47:52.673Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Forklift Studios
     url: https://forkliftstudios.com/
     description: Brooklyn mobile and web game developer behind Tricky Bridge, a game that teaches bridge.
@@ -388,7 +388,7 @@ studios:
       - Tricky Bridge
     added_at: '2026-11-09T02:47:52.674Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: JollyCo
     url: https://www.jollyco.us/
     description: 'PC, VR and mobile game developer with a Florida office, maker of Sugar Mess: Let''s Play Jolly Battle.'
@@ -408,7 +408,7 @@ studios:
       instagram: https://www.instagram.com/jollyco.us
     added_at: '2026-11-09T02:47:52.675Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Loric Games
     url: https://www.loricgames.com/
     description: Arlington studio founded by Mythic Entertainment veterans, developer of the co-op action RPG Echoes of Elysium.
@@ -426,7 +426,7 @@ studios:
       linkedin: https://www.linkedin.com/company/loric-games/
     added_at: '2026-11-09T02:47:52.676Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mind's Eye Games
     url: https://www.minds-eye-games.com/
     description: New York indie developer of the action game INTO EVIL and the arena brawler Blast Brawl 2.
@@ -446,7 +446,7 @@ studios:
       instagram: https://www.instagram.com/mindseyegames/
     added_at: '2026-11-09T02:47:52.677Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mob Entertainment
     url: https://www.mobentertainment.com/
     description: Independent transmedia studio behind the Poppy Playtime horror series and its spin-off games and animation.
@@ -469,7 +469,7 @@ studios:
       linkedin: https://www.linkedin.com/company/mobentertainment/
     added_at: '2026-11-09T02:47:52.678Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mokuni Games
     url: https://mokuni.com/
     description: New York game and animation studio making cat games, including the mobile title Kitty in the Box.
@@ -491,7 +491,7 @@ studios:
       instagram: https://www.instagram.com/mokunigames/
     added_at: '2026-11-09T02:47:52.679Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Muse Games
     url: http://musegames.com/
     description: New York studio behind the airship combat game Guns of Icarus, Stars of Icarus and the survival game Wildmender.
@@ -512,7 +512,7 @@ studios:
       x: http://www.twitter.com/musegames
     added_at: '2026-11-09T02:47:52.680Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Neolithic
     url: https://neolithicdawn.com/
     description: Austin studio making Neolithic Dawn, a physics-driven Ice Age VR survival game for Meta Quest and Steam.
@@ -532,7 +532,7 @@ studios:
       instagram: https://www.instagram.com/neolithicvrgame
     added_at: '2026-11-09T02:47:52.681Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Oxide Games
     url: https://www.oxidegames.com/
     description: 'Timonium strategy game studio founded by former Firaxis developers, maker of Ara: History Untold and the Nitrous engine.'
@@ -552,7 +552,7 @@ studios:
       x: https://twitter.com/OxideGames
     added_at: '2026-11-09T02:47:52.682Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Palestar
     url: https://palestar.com/
     description: Austin studio that has run DarkSpace, a massively multiplayer space strategy game, on its own engine since 2001.
@@ -568,7 +568,7 @@ studios:
       - DarkSpace
     added_at: '2026-11-09T02:47:52.683Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Petricore
     url: https://www.petricoregames.com/
     description: Worcester game studio building games and XR apps for clients and its own titles on emerging platforms since 2015.
@@ -588,8 +588,8 @@ studios:
       instagram: https://www.instagram.com/petricoregames/
       linkedin: https://www.linkedin.com/company/petricore-inc/
     added_at: '2026-11-09T02:47:52.684Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Radiangames
     url: https://www.radiangames.com/
     description: One-person studio in Urbana, Illinois making arcade and puzzle games such as Rhythm Storm and the city builder Miniopolis.
@@ -611,7 +611,7 @@ studios:
       instagram: https://www.instagram.com/radiangames
     added_at: '2026-11-09T02:47:52.685Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Retrotainment Games
     url: https://www.retrotainmentgames.com/
     description: 'Pittsburgh developer of new NES cartridge games such as Haunted: Halloween ''85 and the upcoming Full Quiet.'
@@ -629,7 +629,7 @@ studios:
       - Full Quiet
     added_at: '2026-11-09T02:47:52.686Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Simcoach Games
     url: https://www.simcoachgames.com/
     description: 'Pittsburgh developer of serious games for learning, workforce skills and autism assessment, such as Booeys: Rip in the Rift.'
@@ -647,7 +647,7 @@ studios:
       linkedin: https://www.linkedin.com/company/simcoach-games/
     added_at: '2026-11-09T02:47:52.687Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Sinister Design
     url: https://sinisterdesign.net/
     description: Chicago indie studio making tactical RPGs and strategy games such as Telepath Tactics Liberated and Together in Battle.
@@ -668,7 +668,7 @@ studios:
       youtube: https://www.youtube.com/@sinisterdesign
     added_at: '2026-11-09T02:47:52.688Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Skymap Games
     url: https://skymap.com/
     description: Manchester, New Hampshire studio that makes its own games and partners with other developers on co-development.
@@ -687,7 +687,7 @@ studios:
       x: https://x.com/skymapgames
     added_at: '2026-11-09T02:47:52.689Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SplitSide Games
     url: https://www.splitsidegames.com/
     description: Small Philadelphia team behind Fling to the Finish, a co-op obstacle racing game for PC and consoles.
@@ -705,7 +705,7 @@ studios:
       x: https://twitter.com/SplitSideGames
     added_at: '2026-11-09T02:47:52.690Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Storm Flag Games
     url: https://stormflag.games/
     description: Boston team specializing in multiplayer game development and Roblox experiences for partners.
@@ -722,7 +722,7 @@ studios:
       linkedin: https://www.linkedin.com/company/storm-flag-games
     added_at: '2026-11-09T02:47:52.691Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Super Soul
     url: https://supersoul.co/
     description: Lexington studio making entertainment games, ports, VR and educational and health projects for clients.
@@ -743,7 +743,7 @@ studios:
       instagram: https://www.instagram.com/SuperSoulStudio/
     added_at: '2026-11-09T02:47:52.692Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Workinman Interactive
     url: https://www.workinman.com/
     description: Rochester work-for-hire studio designing games, educational apps, VR and interactive exhibits for entertainment brands.
@@ -762,7 +762,7 @@ studios:
       x: https://twitter.com/workinmangaming
     added_at: '2026-11-09T02:47:52.693Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Wraith Games
     url: https://www.wraithgames.com/
     description: Hamilton, Ohio indie collective making arcade games such as Collapsus and Radarkanoid, with a local studio space.
@@ -786,7 +786,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wraith-games/
     added_at: '2026-11-09T02:47:52.694Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Will Winn Games
     url: https://willwinn.games/
     description: 'Michigan indie studio from the MSU game program, maker of Plunder Panic and BlastBall: All-Stars.'
@@ -807,7 +807,7 @@ studios:
       linkedin: https://www.linkedin.com/company/will-winn-games
     added_at: '2026-11-09T02:47:52.695Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Zarfhome Software
     url: https://zarfhome.com/
     description: Boston interactive fiction studio of Andrew Plotkin, maker of Hadean Lands and other commercial text games.
@@ -826,7 +826,7 @@ studios:
       - The Beyond
     added_at: '2026-11-09T02:47:52.696Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Zenovia Interactive
     url: https://zenovia.io/
     description: New York-area studio founded in 2019, developer of the run-and-gun shooter Neon Inferno for PC and consoles.
@@ -845,7 +845,7 @@ studios:
       x: https://twitter.com/zenoviallc
     added_at: '2026-11-09T02:47:52.697Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: ZiMAD
     url: https://zimad.com/
     description: Mobile developer and publisher of casual puzzle games such as Magic Jigsaw Puzzles and Sudoku Quest, with a studio in Serbia.
@@ -869,7 +869,7 @@ studios:
       instagram: https://www.instagram.com/zimadgames/
     added_at: '2026-11-09T02:47:52.698Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Dragon Fractal Games
     url: https://www.dragonfractalgames.com/
     description: Four-person Austin indie co-op behind Draggin', a click-and-drag arcade roguelite.
@@ -887,7 +887,7 @@ studios:
       instagram: https://www.instagram.com/dragonfractalgames/
     added_at: '2026-11-09T02:47:52.699Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Drizzle Games
     url: https://drizzlegames.com/
     description: Two-person Greenville studio making mobile and PC games such as Gutsy the Guinea Pig and Killer Colors.
@@ -908,7 +908,7 @@ studios:
       x: https://x.com/drizzlegames
     added_at: '2026-11-09T02:47:52.700Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SWDTech Games
     url: https://www.swdtechgames.com/
     description: New Jersey indie developer of Pixel Noir, a retro detective RPG.
@@ -924,7 +924,7 @@ studios:
       youtube: https://www.youtube.com/@SWDTechGames1
     added_at: '2026-11-09T02:47:52.701Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SwordSwipe Studios
     url: https://swordswipestudios.com/
     description: Lansing indie studio making shoot-'em-ups such as Bot Gaiden and StarScalers.
@@ -942,7 +942,7 @@ studios:
       x: https://twitter.com/SwordSwipeGames
     added_at: '2026-11-09T02:47:52.702Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Thrill Switch Games
     url: https://thrillswitchgames.com/
     description: 'Michigan visual novel studio behind NIGHT/SHADE: You''re The Drug.'
@@ -959,4 +959,4 @@ studios:
       instagram: https://www.instagram.com/thrillswitchgames
     added_at: '2026-11-09T02:47:52.703Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

@@ -17,7 +17,7 @@ entries:
     readme_tags:
       - Motion Graphics
       - Toadstorm
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - learning-community-industry/communities-forums
@@ -30,7 +30,7 @@ entries:
     readme_tags:
       - Official
       - Extended Tools
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -51,7 +51,7 @@ entries:
     readme_tags:
       - Open Source
       - HDAs
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -72,7 +72,7 @@ entries:
     readme_tags:
       - Free Tools
       - MvM
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -93,7 +93,7 @@ entries:
     readme_tags:
       - Pipeline
       - Oliver Hotz
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -124,7 +124,7 @@ entries:
     readme_tags:
       - UE Bridge
       - Performance
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: EarthMesh Houdini
     url: https://github.com/xjorma/EarthMeshHoudini
@@ -135,7 +135,7 @@ entries:
     readme_tags:
       - Google Earth
       - Real-world
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -168,7 +168,7 @@ entries:
     readme_tags:
       - Sparse Fluids
       - GPU
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Tighe Rzankowski's Tools
     url: https://trzanko.gumroad.com/
@@ -179,7 +179,7 @@ entries:
     readme_tags:
       - Feathers
       - Grooming
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -199,7 +199,7 @@ entries:
     readme_tags:
       - Animation Tools
       - Valve Alum
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -221,7 +221,7 @@ entries:
     readme_tags:
       - Misc Tools
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -242,8 +242,8 @@ entries:
     readme_tags:
       - Flipbook→MP4
       - CLI
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: ok
     tags:
       output:
         - film-vfx
@@ -264,7 +264,7 @@ entries:
     readme_tags:
       - Fractals
       - Generative
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -290,7 +290,7 @@ entries:
     readme_tags:
       - Node-based
       - Physics
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -315,7 +315,7 @@ entries:
     readme_tags:
       - Tech Art
       - SideFX
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -335,7 +335,7 @@ entries:
     readme_tags:
       - Toolkit
       - JDB
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -356,7 +356,7 @@ entries:
     readme_tags:
       - Cheatsheet
       - Attributes
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -376,7 +376,7 @@ entries:
     readme_tags:
       - VDB
       - Painter
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -409,7 +409,7 @@ entries:
         - win
         - mac
         - linux
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: CamRig Pro
     url: https://shirmanor.gumroad.com/l/camrigpro
@@ -431,7 +431,7 @@ entries:
         - win
         - mac
         - linux
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: VEX Manager
     url: https://shirmanor.gumroad.com/l/vex_manager_v1
@@ -456,7 +456,7 @@ entries:
         - vex
     dual_listed_in:
       - modeling-sculpting-texturing/houdini-vex-coding
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Wormhole Content Browser
     url: https://wormholetools.gumroad.com/l/whbrowser
@@ -464,7 +464,7 @@ entries:
     description: Custom Houdini UI for browsing, previewing, and importing content.
     entry_type: tool
     license: Paid
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -493,7 +493,7 @@ entries:
       tech:
         - houdini
         - houdini-addon
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Houdini-scripts (JoseZalez)
     url: https://github.com/JoseZalez/Houdini-scripts
@@ -509,7 +509,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2022-09-26'
@@ -536,7 +536,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.823Z'
   - name: HoudiniMCP
     url: https://github.com/capoomgit/houdini-mcp
@@ -558,7 +558,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.826Z'
   - name: GSOPs
     url: https://github.com/cgnomads/GSOPs
@@ -583,7 +583,7 @@ entries:
     readme_tags:
       - Gaussian Splats
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.934Z'
   - name: MotionCOPs
     url: https://github.com/Boning1011/motion-cops
@@ -609,7 +609,7 @@ entries:
       - Copernicus
       - COPs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.936Z'
   - name: Houdini VBD
     url: https://github.com/MysteryPancake/Houdini-VBD
@@ -636,7 +636,7 @@ entries:
       - Solver
       - OpenCL
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.938Z'
   - name: NodebookMD
     url: https://nodebook.md/
@@ -656,7 +656,7 @@ entries:
     readme_tags:
       - Docs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.940Z'
   - name: hpaste
     url: https://github.com/permahorse/hpaste
@@ -677,7 +677,7 @@ entries:
     readme_tags:
       - Snippets
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.942Z'
   - name: HPaint
     url: https://github.com/aaronsmithtv/hpaint
@@ -702,7 +702,7 @@ entries:
     readme_tags:
       - Drawing
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.944Z'
   - name: egMatLib
     url: https://github.com/eglaubauf/egMatLib
@@ -727,7 +727,7 @@ entries:
     readme_tags:
       - Materials
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.946Z'
   - name: ZENV
     url: https://github.com/CorvaeOboro/zenv
@@ -753,7 +753,7 @@ entries:
       - HDA
       - Environments
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.948Z'
   - name: Modeler for Houdini
     url: https://alexeyvanzhula.gumroad.com/l/btsuc
@@ -775,7 +775,7 @@ entries:
     readme_tags:
       - Hard Surface
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.615Z'
   - name: Golaem for Houdini
     url: https://github.com/Autodesk/GolaemForHoudini
@@ -798,7 +798,7 @@ entries:
       - Crowds
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.624Z'
   - name: Procedural Canvas for Houdini
     url: https://alexanderklymak.com/tools/procedural-canvas/
@@ -824,7 +824,7 @@ entries:
       - Ref Board
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.637Z'
   - name: Fibric Toolset
     url: https://www.fibrictoolset.com/
@@ -848,7 +848,7 @@ entries:
       - Procedural Cloth
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.638Z'
   - name: Gaussian Splat Cleanup HDA (NodeConnector)
     url: https://nodeconnector.gumroad.com/l/mrdwo
@@ -874,7 +874,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.877Z'
   - name: Simple Tree Tools
     url: https://nwestfelt.gumroad.com/l/nEGYe
@@ -889,6 +889,8 @@ entries:
         - houdini-addon
         - procedural
     added_at: '2026-11-10T11:10:44.235Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Houdini Layout
     url: https://github.com/beatreichenbach/houdini-layout
     description: Solaris LOP HDA for transforming and duplicating stage primitives, with edits stored in editable parameters.
@@ -902,6 +904,8 @@ entries:
         - houdini-addon
         - usd
     added_at: '2026-11-10T11:10:44.284Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Meadow
     url: https://github.com/beatreichenbach/houdini-meadow
     description: Scattering node toolkit for environment creation in Houdini, installed as a Houdini package.
@@ -917,3 +921,5 @@ entries:
         - houdini-addon
         - procedural
     added_at: '2026-11-10T11:10:44.287Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - General
       - Online
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -24,7 +24,7 @@ entries:
     readme_tags:
       - Browser
       - Converter
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -40,7 +40,7 @@ entries:
     readme_tags:
       - Free Web
       - Multi-tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -56,7 +56,7 @@ entries:
     readme_tags:
       - 200+ Formats
       - API
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -73,7 +73,7 @@ entries:
     readme_tags:
       - Multi-format
       - Web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -89,7 +89,7 @@ entries:
     readme_tags:
       - Web
       - General
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -105,7 +105,7 @@ entries:
     readme_tags:
       - Free
       - Web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -121,7 +121,7 @@ entries:
     readme_tags:
       - 3D Import Lib
       - 40+ Formats
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -141,7 +141,7 @@ entries:
     readme_tags:
       - FBX→glTF
       - CLI
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -171,7 +171,7 @@ entries:
     readme_tags:
       - OBJ→glTF
       - PBR
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: glTF Transform
     url: https://gltf-transform.dev/
@@ -182,7 +182,7 @@ entries:
     readme_tags:
       - glTF Tools
       - Optimizer
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -203,7 +203,7 @@ entries:
     readme_tags:
       - glTF
       - Optimize
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -223,7 +223,7 @@ entries:
     readme_tags:
       - glTF/GLB
       - Pipeline
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -243,7 +243,7 @@ entries:
     readme_tags:
       - Validator
       - Khronos
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -264,7 +264,7 @@ entries:
     readme_tags:
       - glTF Viewer
       - Web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -282,7 +282,7 @@ entries:
     readme_tags:
       - CLI
       - 200+ Formats
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -302,7 +302,7 @@ entries:
     readme_tags:
       - Google
       - Modern Formats
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -320,7 +320,7 @@ entries:
     readme_tags:
       - PNG/JPEG
       - Lossy
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -336,7 +336,7 @@ entries:
     readme_tags:
       - CLI
       - PNG
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -357,7 +357,7 @@ entries:
     readme_tags:
       - Audio CLI
       - Batch
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - software-reference/audio-software
@@ -390,7 +390,7 @@ entries:
     readme_tags:
       - ASWF
       - Pipeline Standard
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/pipeline-standards
@@ -400,7 +400,7 @@ entries:
     description: Unofficial fSpy to USD converter.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -420,7 +420,7 @@ entries:
     description: Image-to-Pixel Art converter.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -433,7 +433,7 @@ entries:
     description: A lightweight tool that lets you browse and extract the contents of unitypackage files without opening Unity.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -448,7 +448,7 @@ entries:
     description: Web tool to retarget Mixamo animations.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     notes: Tool page removed; redirects to terribilisstudio.fr home.
     deprecated: true
@@ -465,7 +465,7 @@ entries:
     description: Format conversion tool for 3D Gaussian Splatting data.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -493,7 +493,7 @@ entries:
     readme_tags:
       - USD/USDZ
       - Web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: unreachable
     notes: TLS certificate expired as of 2026-10-05; recheck next run.
   - name: GLTF Report
@@ -502,7 +502,7 @@ entries:
     description: Web app to diagnose and optimize glTF files. Inspector supports BASIS/KTX2 textures. By Don McCurdy.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -518,7 +518,7 @@ entries:
     description: A portable Open-Source library to import various well-known 3D model formats in a uniform manner.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -547,7 +547,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.421Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -568,7 +568,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.422Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Freemium
@@ -590,7 +590,7 @@ entries:
       platform:
         - win
     added_at: '2026-10-05T08:51:07.425Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -610,7 +610,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.427Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -632,7 +632,7 @@ entries:
         - generalist
       platform:
         - web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     pricing_last_verified: '2026-10-05'
   - name: Bekuto 3D
@@ -651,7 +651,7 @@ entries:
     readme_tags:
       - SVG to 3D
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.520Z'
   - name: gltfjsx
     url: https://gltf.pmnd.rs/
@@ -672,7 +672,7 @@ entries:
       - glTF
       - R3F
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.551Z'
   - name: spark.js (Ludicon)
     url: https://ludicon.com/sparkjs
@@ -694,8 +694,8 @@ entries:
         - gpu
     readme_tags:
       - Texture Compression
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.568Z'
   - name: Printproof
     url: https://samisalah221.github.io/3mf-to-glb/
@@ -716,7 +716,7 @@ entries:
       - 3MF
       - GLB
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.603Z'
   - name: OpenSKP
     url: https://github.com/iamahsanmehmood/openskp
@@ -738,7 +738,7 @@ entries:
       - SketchUp
       - Converter
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.605Z'
   - name: Ultimate Voxel Optimizer
     url: https://nateonus.itch.io/ultimate-voxel-optimizer
@@ -758,7 +758,7 @@ entries:
       - Voxel
       - Export
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.641Z'
   - name: 3D to SVG
     url: https://greglinscheid.com/tools/3d-to-svg/
@@ -778,7 +778,7 @@ entries:
       - SVG
       - Icons
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.659Z'
   - name: Trify3D STL Editor
     url: https://trify3d.com/tools/stl-editor/
@@ -797,8 +797,8 @@ entries:
     readme_tags:
       - STL
       - Repair
-    url_status: ok
-    url_last_verified: '2026-11-07'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-07T09:03:11Z'
   - name: FabRapid 3D
     url: https://3d-tools.fabrapid.com/
@@ -818,7 +818,7 @@ entries:
       - STEP to Mesh
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.612Z'
   - name: DDS Tools
     url: https://ddstools.com/
@@ -834,6 +834,8 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.311Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Unitypackage Extractor Online
     url: https://extractunitypackage.com/
     description: Opens .unitypackage files in the browser without Unity, extracts the original files and exports models as textured GLB.
@@ -846,13 +848,15 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.326Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: STLPal
     url: https://stlpal.com/
     description: Browser tools that resize, repair and convert STL, 3MF, OBJ, GLB and FBX files for 3D printing, with files processed on your device.
     pricing: Free
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-25'
+    url_last_verified: '2026-12-02'
     url_status: ok
     best_for: Fixing and converting models before slicing
     tags:

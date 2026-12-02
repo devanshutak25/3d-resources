@@ -20,7 +20,7 @@ entries:
     readme_tags:
       - Procedural
       - WFC
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Fast Noise Lite
     url: https://github.com/Auburn/FastNoiseLite
@@ -43,7 +43,7 @@ entries:
     readme_tags:
       - Noise
       - Fast
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Machinations
     url: https://machinations.io/
@@ -61,7 +61,7 @@ entries:
     readme_tags:
       - Economy Sim
       - Design Tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Procedural GL JS
     url: https://github.com/felixpalmer/procedural-gl-js
@@ -69,7 +69,7 @@ entries:
     description: Based on Three.js, this framework is dedicated to generating a 3D Map experience on a web service.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -89,7 +89,7 @@ entries:
     description: A port of Recast & Detour, navigation mesh toolset for games, Unity3D, servers, C#.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -124,7 +124,7 @@ entries:
       - Terrain
       - Heightmap
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.500Z'
   - name: Planet Workshop
     url: https://carlpilot.itch.io/planet-workshop
@@ -148,7 +148,7 @@ entries:
       - Planets
       - Procedural
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.633Z'
   - name: EZ-Tree
     url: https://www.eztree.dev/
@@ -172,7 +172,7 @@ entries:
       - Trees
       - Procedural
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.651Z'
   - name: htn_planner
     url: https://github.com/urosidoki/htn_planner
@@ -193,7 +193,7 @@ entries:
       - HTN
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.687Z'
   - name: Terrain Studio (ProceduralTerrains)
     url: https://github.com/ZyFou/ProceduralTerrains
@@ -217,7 +217,7 @@ entries:
       - Terrain
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.697Z'
   - name: Game AI Pro
     url: https://www.gameaipro.com/
@@ -237,7 +237,7 @@ entries:
     dual_listed_in:
       - game-development/game-design-theory
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.732Z'
   - name: Recast & Detour
     url: https://github.com/recastnavigation/recastnavigation
@@ -254,7 +254,7 @@ entries:
       - Navmesh
       - Pathfinding
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.738Z'
   - name: DeBroglie
     url: https://github.com/BorisTheBrave/DeBroglie
@@ -273,7 +273,7 @@ entries:
       - WFC
       - C#
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.739Z'
   - name: Gaea (Godot)
     url: https://github.com/gaea-godot/gaea
@@ -295,7 +295,7 @@ entries:
     dual_listed_in:
       - game-development/godot-plugins
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.740Z'
   - name: ProtonGraph
     url: https://github.com/protongraph/protongraph
@@ -312,3 +312,5 @@ entries:
         - node-based
         - procedural
     added_at: '2026-11-10T11:10:44.268Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

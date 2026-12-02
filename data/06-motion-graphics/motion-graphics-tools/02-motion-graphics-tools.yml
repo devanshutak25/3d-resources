@@ -14,6 +14,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.480Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Textue
     url: https://tue.lol/textue
     description: Free After Effects panel with 48 text animation presets, each previewed on its card before applying. Windows only, AE 2023 to 2026.
@@ -28,6 +30,8 @@ entries:
       platform:
         - win
     added_at: '2026-11-10T11:10:44.482Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: MAG (Make Ae Great)
     url: https://broadcastgems.gumroad.com/l/xgmcm
     description: After Effects panel from broadcastGEMs that bundles 24+ scripts for anchor points, align and distribute, layer swapping and keyframe orchestration.
@@ -43,6 +47,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.483Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Renderly 2
     url: https://madebyloop.co.uk/after-effects-scripts/renderly-2-after-effects/
     description: After Effects script that defines render sections inside a comp and batch renders several comps with reusable output settings.
@@ -58,6 +64,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.484Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Stardust
     url: https://superluminal.tv/stardust
     description: Node-based 3D particle system plugin for After Effects from Superluminal.
@@ -75,6 +83,8 @@ entries:
       tech:
         - node-based
     added_at: '2026-11-10T11:10:44.485Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: AutoFill 2
     url: https://www.plugineverything.com/autofill
     description: After Effects plugin that grows animated fills across a layer, with a Style Builder that stacks up to 5 layers of fill, blur and displacement.
@@ -89,6 +99,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.486Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: AfterCodecs
     url: https://www.autokroma.com/AfterCodecs
     description: Autokroma export plugin that adds faster ProRes, H.264, H.265 and HAP output to After Effects, Premiere Pro and Media Encoder.
@@ -105,6 +117,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.487Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: FX Console
     url: https://www.videocopilot.net/tutorials/fx_console_plugin
     description: Free Video Copilot plugin that adds a quick-search launcher for effects and presets in After Effects.
@@ -121,6 +135,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.489Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: TV Distortion Bundle
     url: https://www.rowbyte.com/tv-distortion-bundle
     description: Five Rowbyte plugins for After Effects and Premiere that simulate analog TV distortion, digital glitches, pixel grids and chromatic aberration.
@@ -137,6 +153,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.490Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Fast Bokeh Pro
     url: https://www.rowbyte.com/fast-bokeh
     description: Rowbyte After Effects plugin that produces depth-of-field bokeh blur from a depth map, with custom iris shapes and GPU acceleration.
@@ -155,6 +173,8 @@ entries:
       tech:
         - gpu
     added_at: '2026-11-10T11:10:44.491Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Extrude
     url: https://www.plugineverything.com/extrude
     description: Plugin Everything effect that extrudes live text, shape layers and mask paths in After Effects with directional, vanishing-point and 3D camera modes.
@@ -171,6 +191,8 @@ entries:
       tech:
         - gpu
     added_at: '2026-11-10T11:10:44.493Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Digit Fiddler
     url: https://www.plugineverything.com/digit-fiddler
     description: After Effects plugin that drives counters, currency, percentages and time displays from one slider, with padding and monospacing.
@@ -185,6 +207,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.494Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: DOF PRO
     url: https://richardrosenman.com/shop/dof-pro-ae/
     description: Richard Rosenman depth-of-field plugin for After Effects that builds lens blur from depth maps with aperture shapes and bokeh controls.
@@ -201,6 +225,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.495Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: ORB
     url: https://www.videocopilot.net/orb/
     description: Free Video Copilot plugin for After Effects that renders 3D spheres and planets with a physically based shader, reflection maps and AE lights.
@@ -219,6 +245,8 @@ entries:
       tech:
         - pbr
     added_at: '2026-11-10T11:10:44.497Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Influx
     url: https://www.autokroma.com/Influx
     description: Autokroma importer plugin that lets Premiere Pro, After Effects, Media Encoder and Audition read extra audio and video formats natively.
@@ -235,6 +263,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.498Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Thicc Stroke
     url: https://www.plugineverything.com/thiccstroke
     description: Free variable-width stroke plugin for After Effects with gradients along the path, trim controls and width points.
@@ -250,6 +280,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.499Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Motype
     url: https://www.yanobox.com/Motype/
     description: Yanobox text animation plugin with 250 presets for DaVinci Resolve, Final Cut Pro, After Effects, Motion and Premiere Pro on macOS.
@@ -264,6 +296,8 @@ entries:
       platform:
         - mac
     added_at: '2026-11-10T11:10:44.501Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Entropy
     url: https://wildconstruct.com/products/entropy
     description: GPU particle plugin for After Effects from Wild Construct, sold as a perpetual license with a 7-day trial.
@@ -283,6 +317,8 @@ entries:
         - gpu
         - perpetual
     added_at: '2026-11-10T11:10:44.502Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: iArt
     url: https://www.iart.ai/
     description: Web tool that generates motion graphics and explainer videos from prompts, images and documents, with paid plans from $20/mo.
@@ -300,6 +336,8 @@ entries:
         - ai-generative
         - subscription
     added_at: '2026-11-10T11:10:44.506Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Atom
     url: https://tryatom.ai/
     description: AI assistant panel for After Effects and Premiere Pro that drives Codex, Claude Code or OpenCode to build animations, expressions, edits and captions.
@@ -317,6 +355,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.507Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Rive Analyzer
     url: https://nano-step.github.io/rive-analyzer/
     description: Browser tool that inventories a .riv file and grades it A to F against a best-practice rule set. Runs client-side.
@@ -330,6 +370,8 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.517Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Rive Animation Viewer (RAV)
     url: https://forge.mograph.life/apps/rav/
     description: Free open-source desktop viewer for .riv files that tests ViewModels, debugs events and exports interactive HTML demos.
@@ -344,6 +386,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.519Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Motion Bro
     url: https://motionbro.com/
     description: Panel for After Effects and Premiere Pro that browses, previews and applies preset and transition packs, with free and paid packs.
@@ -359,3 +403,5 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.524Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

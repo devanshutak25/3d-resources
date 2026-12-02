@@ -5,7 +5,7 @@ entries:
     description: Meta's text-to-video research model. Factorized generation, image-then-video. Demos and paper.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -21,7 +21,7 @@ entries:
     description: Colab notebook for Stable Diffusion animation, forked by @DigThatData.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -36,7 +36,7 @@ entries:
     description: Colab notebook by @RiversHaveWings generating animation from scripted prompts via KLMC2 discretization of underdamped Langevin dynamics.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -51,7 +51,7 @@ entries:
     description: Deforum v0.5 notebook for Stable Diffusion animation with math automation, perspective flips, prompt weights, and video masking.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -64,7 +64,7 @@ entries:
     description: YouTube channel covering Deforum Stable Diffusion animation techniques.
     license: Free
     entry_type: channel
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -79,7 +79,7 @@ entries:
     description: Text-to-animation SDK for developers by Stability AI.
     license: Paid
     entry_type: software
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -110,7 +110,7 @@ entries:
       - Video Ads
       - Motion Design
     best_for: Motion-design video ads from a product URL
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     pricing_last_verified: '2026-10-31'
   - name: Imagera
@@ -136,6 +136,8 @@ entries:
       - Video
       - Consistent Characters
     best_for: Keeping one character or product consistent across AI video shots
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Pika H3 Flex
     url: https://huggingface.co/Pika-Labs/Pika-H3-Flex
     description: Post-trained MiniMax H3 video model from Pika that generates video with synced audio in six steps and takes up to 12 reference inputs; native 480p/768p.
@@ -163,7 +165,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.385Z'
   - name: Viggle Remake
     url: https://huggingface.co/Viggle/Viggle-Remake
@@ -191,7 +193,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.386Z'
   - name: Meridian (Viggle)
     url: https://huggingface.co/Viggle/Meridian
@@ -216,7 +218,7 @@ entries:
       - Open Weights
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.387Z'
   - name: Open-H3-Regenerate-2K (NVIDIA)
     url: https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K
@@ -243,7 +245,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.388Z'
   - name: LTX-2.5 Creative Lab (IC-LoRAs)
     url: https://huggingface.co/collections/Lightricks/ltx-25-creative-lab
@@ -272,7 +274,7 @@ entries:
       - ai-ml-for-cg/ai-assisted-cg-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.402Z'
   - name: AInVFX Fluid IC-LoRA
     url: https://huggingface.co/AInVFX/ainvfx-fluid
@@ -299,7 +301,7 @@ entries:
       - IC-LoRA
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.403Z'
   - name: Kandinsky S2V
     url: https://github.com/kandinskylab/kandinsky-s2v
@@ -327,7 +329,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.407Z'
   - name: FramePack
     url: https://github.com/lllyasviel/FramePack
@@ -354,7 +356,7 @@ entries:
       - Local AI
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.430Z'
   - name: Wan-Animate-2
     url: https://github.com/Wan-Video/Wan-Animate-2
@@ -382,7 +384,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.457Z'
   - name: Hy-Nomas (Tencent)
     url: https://github.com/Tencent-Hunyuan/Hy-Nomas
@@ -410,7 +412,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.458Z'
   - name: MiniMax-H3-Fun ControlNet Union
     url: https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union-2.0
@@ -436,5 +438,5 @@ entries:
       - Video
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.460Z'

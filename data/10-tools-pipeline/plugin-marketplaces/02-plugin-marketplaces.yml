@@ -5,7 +5,7 @@ entries:
     description: Provides a list of free and paid Blender addons. Find the addon you need under categories or tags.
     license: Free
     entry_type: marketplace
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -34,7 +34,7 @@ entries:
       - modeling-sculpting-texturing/3ds-max-plugins
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.635Z'
   - name: Max Teapot
     url: https://maxteapot.com/
@@ -56,7 +56,7 @@ entries:
       - modeling-sculpting-texturing/3ds-max-plugins
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.636Z'
   - name: MotionVFX
     url: https://www.motionvfx.com/
@@ -82,5 +82,5 @@ entries:
     dual_listed_in:
       - motion-graphics-video/after-effects-learning
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.897Z'

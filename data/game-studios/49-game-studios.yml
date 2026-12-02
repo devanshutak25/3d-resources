@@ -17,7 +17,7 @@ studios:
       youtube: https://www.youtube.com/@videogamo
     added_at: '2026-11-05T21:33:58.558Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Agonalea Games
     url: https://agonaleagames.com/
     description: Buenos Aires mobile game studio making casual titles such as Punko.io and Rhythm Realms.
@@ -40,7 +40,7 @@ studios:
       linkedin: https://www.linkedin.com/company/agonaleagames
     added_at: '2026-11-05T21:33:58.559Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kokonut Gamxs
     url: http://kokonut.games/
     description: Mexican game studio with over 14 years of commercial and advergame work, including El Chavo Kart and Simi Aventuras.
@@ -61,7 +61,7 @@ studios:
       x: http://twitter.com/kokonutgamxs
     added_at: '2026-11-05T21:33:58.560Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Big Monster
     url: http://big-monster.net/
     description: Mexico City studio making mobile and HTML5 games, advergames and VR brand experiences, now developing Mechawaii LEGENDS.
@@ -80,7 +80,7 @@ studios:
       linkedin: https://www.linkedin.com/company/big-monster/
     added_at: '2026-11-05T21:33:58.561Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Eonia Studio
     url: https://eonia-studio.com/
     description: Family-run indie studio from Guadalajara making co-op games such as SO BELOW and Kayak with Friends.
@@ -98,7 +98,7 @@ studios:
       instagram: https://www.instagram.com/eoniastudio.games/
     added_at: '2026-11-05T21:33:58.562Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Mecha Studios
     url: https://mechastudios.com/
     description: Indie studio founded in 2016, maker of Neon City Riders for PC and consoles and the adventure game Murky.
@@ -118,7 +118,7 @@ studios:
       youtube: https://www.youtube.com/mechastudios
     added_at: '2026-11-05T21:33:58.563Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dragon Vein Studios
     url: https://dragonveinstudios.net/
     description: Mexican game company behind the puppet-style RPG Another Crusade for PC and consoles, also offering outsourcing.
@@ -137,7 +137,7 @@ studios:
       x: https://twitter.com/StudiosVein
     added_at: '2026-11-05T21:33:58.564Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Bliuper Studios
     url: https://bliuperstudios.com/
     description: Indie studio in Cuautitlán Izcalli making the adventure game My Friend Mango for PC.
@@ -155,7 +155,7 @@ studios:
       linkedin: https://www.linkedin.com/company/bliuper-studios/
     added_at: '2026-11-05T21:33:58.565Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: CiberFly Studios
     url: https://ciberflystudios.com/
     description: Mexican studio behind the psychological horror series Noroi E, also running a game development course.
@@ -169,7 +169,7 @@ studios:
       - 'Noroi E: The Origin of Nightmares'
     added_at: '2026-11-05T21:33:58.566Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Atomic Studio
     url: http://www.atomicstudio.com.co/
     description: Colombian game studio making edutainment, Roblox and entertainment games plus VR/AR training simulations.
@@ -188,7 +188,7 @@ studios:
       x: https://twitter.com/studio_atomic
     added_at: '2026-11-05T21:33:58.567Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Playmestudio
     url: https://www.playmestudio.com/
     description: Santiago indie studio making narrative horror games, creator of The Signifier and the upcoming The Simulation.
@@ -206,7 +206,7 @@ studios:
       x: https://twitter.com/play_me_studio
     added_at: '2026-11-05T21:33:58.568Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dreams of Heaven Games
     url: https://dreamsofheaven-games.com/
     description: Chilean studio founded in 2014 making VR and AR games and immersive experiences such as InMars VR and Stay With Me!
@@ -226,8 +226,8 @@ studios:
       instagram: https://www.instagram.com/dreamsofheavengames
       youtube: https://www.youtube.com/channel/UCIb9wBrVyShjGhA2KXXxylg
     added_at: '2026-11-05T21:33:58.569Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Magical Beast Games
     url: https://magicalbeastgames.com/
     description: Uruguayan indie studio behind the co-op cleaning game Cleanup Crew on Steam.
@@ -244,7 +244,7 @@ studios:
       x: https://twitter.com/magicalbeastgg
     added_at: '2026-11-05T21:33:58.570Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Fireborne Games
     url: https://www.firebornegames.com/
     description: Small Uruguayan VR studio behind Airborne Arena, a hoverbike racing shooter on Meta Quest.
@@ -261,7 +261,7 @@ studios:
       youtube: https://www.youtube.com/@firebornegames7050
     added_at: '2026-11-05T21:33:58.571Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: CN Studio
     url: https://cn-studio.com/
     description: Mobile game developer making casual and hyper-casual titles such as Prison Wreck and Talking Cactus.
@@ -284,7 +284,7 @@ studios:
       youtube: https://www.youtube.com/@cnstudiocom
     added_at: '2026-11-05T21:33:58.572Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Funvent
     url: https://funvent.cc/
     description: Mobile game studio making tile-matching, puzzle and solitaire games such as Tiledom and Tile Park.
@@ -304,7 +304,7 @@ studios:
       linkedin: https://linkedin.com/company/funvent
     added_at: '2026-11-05T21:33:58.573Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Fahy Studios
     url: https://www.fahy.gg/
     description: Hybrid-casual mobile game developer working with Kwalee on titles such as Smash & Dash and Heist Party.
@@ -324,7 +324,7 @@ studios:
       x: https://twitter.com/fahystudios
     added_at: '2026-11-05T21:33:58.574Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 2024 Studios
     url: https://2024studios.com/
     description: Indie studio making mobile, web and PC games, from original titles like Skrew to educational and commissioned games.
@@ -349,7 +349,7 @@ studios:
       instagram: https://www.instagram.com/2024studios/
     added_at: '2026-11-05T21:33:58.575Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Rojeh Games
     url: https://rojehgames.com/
     description: Indie studio making hand-drawn puzzle, tycoon and fashion games for mobile and Steam.
@@ -372,8 +372,8 @@ studios:
       instagram: https://instagram.com/rojehgames
       x: https://x.com/rojehgames
     added_at: '2026-11-05T21:33:58.576Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: The Bad Nomads
     url: https://thebadnomads.com/
     description: Game studio offering co-development and 3D art to AA and indie teams, and maker of the action RPG Last Loremaster.
@@ -392,7 +392,7 @@ studios:
       linkedin: https://www.linkedin.com/company/the-bad-nomads
     added_at: '2026-11-05T21:33:58.577Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Knight Owl Games
     url: https://knightowlgamesstudio.com/
     description: Indie studio making small strategy and city-building games for PC such as Mini Settlers.
@@ -412,7 +412,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCoNZ1ATfKveyAViRxAgyWIA
     added_at: '2026-11-05T21:33:58.578Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Space Crescent
     url: https://www.spacecrescent.com/
     description: Indie game studio making original games plus gamified and interactive projects for brands and cultural clients.
@@ -435,7 +435,7 @@ studios:
       youtube: https://www.youtube.com/@SpaceCrescent
     added_at: '2026-11-05T21:33:58.579Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ilyon Games
     url: https://www.ilyon.net/
     description: Free-to-play mobile game developer behind Bubble Shooter and Triple Match 3D.
@@ -455,7 +455,7 @@ studios:
       instagram: https://www.instagram.com/ilyon_games/
     added_at: '2026-11-05T21:33:58.580Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kreationware
     url: https://kreationware.com/
     description: Independent studio making mechanics-first strategy games, including the roguelike deckbuilder Desert Revenant.
@@ -473,8 +473,8 @@ studios:
       instagram: https://www.instagram.com/kreationware/
       youtube: https://www.youtube.com/@Kreationware
     added_at: '2026-11-05T21:33:58.581Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Clover Studio
     url: https://clover-studio.ma/
     description: Game studio making the stylized flight platformer Sky Drift, plus 3D art and scanned assets through its Scansel library.
@@ -493,7 +493,7 @@ studios:
       x: https://x.com/clover_morocco
     added_at: '2026-11-05T21:33:58.582Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ouaz Games
     url: https://www.ouazgames.com/
     description: Hyper-casual studio publishing its own browser and mobile games such as Jurassic Hunter and Drill Rush 3D.
@@ -513,8 +513,8 @@ studios:
       instagram: https://www.instagram.com/ouaz_games/
       x: https://x.com/ouazgames
     added_at: '2026-11-05T21:33:58.583Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Kokoro Games
     url: https://kokorogames.com/
     description: Moroccan studio making educational and serious games, advergames and VR experiences for schools and companies.
@@ -538,7 +538,7 @@ studios:
       instagram: https://www.instagram.com/kokorogamesd/
     added_at: '2026-11-05T21:33:58.584Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Outcast Digital
     url: https://outcastdigital.fun/
     description: Indie studio that designs, develops and publishes original games, including the Steam horror title Lost In Darkness.
@@ -557,7 +557,7 @@ studios:
       x: https://x.com/OutcastDigital1
     added_at: '2026-11-05T21:33:58.585Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: TACSOU
     url: https://tacsou.com/
     description: One-person indie studio making 2D puzzle games released on Steam, Nintendo Switch and Android.
@@ -575,8 +575,8 @@ studios:
     social:
       x: https://twitter.com/TacSou
     added_at: '2026-11-05T21:33:58.586Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Edge of the World Studios
     url: https://eotwstudios.com/
     description: Indie studio of 11 making story-driven, art-led games, starting with the 2.5D narrative puzzle adventure Halima for PC.
@@ -594,8 +594,8 @@ studios:
       instagram: https://www.instagram.com/eotw.studios
       x: https://www.x.com/eotwstudios
     added_at: '2026-11-05T21:33:58.587Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Evolite Studio
     url: https://www.evolite-studio.com/
     description: Indie studio making games with Arabic themes such as Noor, Lost Path and Fateel, and the Arabic Writer tool for Unity.
@@ -616,7 +616,7 @@ studios:
       x: https://x.com/evolitestudio
     added_at: '2026-11-05T21:33:58.588Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Lunacy Studios
     url: https://lunacystudios.com/
     description: Remote indie studio behind The House of Hikmah, a narrative 3D adventure game on Steam.
@@ -634,7 +634,7 @@ studios:
       x: https://x.com/lunacy_studios
     added_at: '2026-11-05T21:33:58.589Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Majestic Mind Games
     url: https://majesticmindgames.com/
     description: Indie studio making the action roguelite Tri Survive for Steam.
@@ -653,7 +653,7 @@ studios:
       x: https://x.com/trisurvive
     added_at: '2026-11-05T21:33:58.590Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Light Studio
     url: https://www.light-studio.net/
     description: Indie studio making story-led games for Steam such as Lefty, Wijdan and Revive.
@@ -674,7 +674,7 @@ studios:
       x: https://x.com/LightStudioAr
     added_at: '2026-11-05T21:33:58.591Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: After Work Games
     url: https://afterworkgames.ae/
     description: Game studio making party and puzzle games such as Balance Party and Genie in a Bottle.
@@ -695,7 +695,7 @@ studios:
       x: https://twitter.com/afterworkgames
     added_at: '2026-11-05T21:33:58.592Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kashkool Games
     url: https://kashkoolgames.com/
     description: 'Game studio behind Sheba: A New Dawn.'
@@ -711,8 +711,8 @@ studios:
       instagram: https://www.instagram.com/kashkoolgames
       x: https://twitter.com/KashkoolGames
     added_at: '2026-11-05T21:33:58.593Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Red Dunes Games
     url: https://reddunesgames.com/
     description: 'Indie developer and publisher of retro-inspired games, including Samurai Pizza Cats: Blast from the Past and Blades of Mirage.'
@@ -734,7 +734,7 @@ studios:
       x: https://x.com/reddunesgames
     added_at: '2026-11-05T21:33:58.594Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Zerofour
     url: https://zerofour.ae/
     description: Mobile developer of racing and drifting games such as Dubai Drift 2 and Turbo League.
@@ -755,7 +755,7 @@ studios:
       x: https://twitter.com/zerofouruae
     added_at: '2026-11-05T21:33:58.595Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Jet Games
     url: https://jetgamesdev.com/
     description: Mobile developer of online car and action games Drive Zone Online and Grand Criminal Online.
@@ -771,7 +771,7 @@ studios:
       - Grand Criminal Online
     added_at: '2026-11-05T21:33:58.596Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: BeeLabs
     url: https://www.beelabs.me/
     description: Studio making educational games, simulations and VR experiences for publishers, schools and brands, including the Karim and Jana series.
@@ -792,7 +792,7 @@ studios:
       - 'Aramco: The Cube'
     added_at: '2026-11-05T21:33:58.597Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Candivore
     url: https://www.candivore.io/
     description: Mobile developer of competitive match-3 games, best known for Match Masters.
@@ -806,7 +806,7 @@ studios:
       - Match Masters
     added_at: '2026-11-05T21:33:58.598Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Cosmic Void
     url: https://www.cosmicvoidonline.com/
     description: Indie studio making pixel-art point-and-click and text parser adventure games.
@@ -825,7 +825,7 @@ studios:
       x: https://x.com/Cosmic_Void_
     added_at: '2026-11-05T21:33:58.599Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Diet Zribi
     url: https://dietzribi.com/
     description: Indie studio behind the puzzle platformer Toodee and Topdee and Trouble Juice.
@@ -843,7 +843,7 @@ studios:
       x: https://twitter.com/dietzribi
     added_at: '2026-11-05T21:33:58.600Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Gentle Giant
     url: https://gentlegiantgames.com/
     description: Indie studio behind Spiritfall, an action roguelike inspired by platform fighters, on PC and consoles.
@@ -861,8 +861,8 @@ studios:
       instagram: https://www.instagram.com/gentlegiantgames/
       x: https://twitter.com/gentlegiantgms
     added_at: '2026-11-05T21:33:58.601Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Nokobot
     url: https://nokobot.com/
     description: Game studio making its own mobile and Switch titles and providing 3D art and Unity development to other companies.
@@ -880,7 +880,7 @@ studios:
       - Hex Defense!
     added_at: '2026-11-05T21:33:58.602Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: We Create Stuff
     url: https://wecreatestuff.com/
     description: Indie studio behind the psychological horror game In Sound Mind and the Nightmare House mods.
@@ -898,7 +898,7 @@ studios:
       - 'Nightmare House: Reimagined'
     added_at: '2026-11-05T21:33:58.603Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Diwaniya Labs
     url: https://www.diwaniyalabs.com/
     description: Developer of online multiplayer card games based on Gulf favorites such as Kout, Trix, Tarneeb and Baloot.
@@ -920,7 +920,7 @@ studios:
       x: https://twitter.com/diwaniyalabs
     added_at: '2026-11-05T21:33:58.604Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Northend Games
     url: https://northendgames.com/
     description: Small indie studio making strategy and tower defense games for Steam.
@@ -938,7 +938,7 @@ studios:
       x: https://x.com/Northend_Games
     added_at: '2026-11-05T21:33:58.605Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: SAMDEVSTUDIO
     url: https://sam-dev.com/
     description: Indie studio making action, puzzle and horror games rooted in Algerian culture for PC and Android.
@@ -961,7 +961,7 @@ studios:
       x: https://x.com/samdevstudio
     added_at: '2026-11-05T21:33:58.606Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Cryptyd
     url: https://www.cryptydgames.com/
     description: Independent mobile game studio making card and casual games such as Baloot Quest and Riskivia, plus art and localization services.
@@ -983,5 +983,5 @@ studios:
       linkedin: https://www.linkedin.com/company/cryptyd-inc/
       x: https://twitter.com/cryptydgames
     added_at: '2026-11-05T21:33:58.607Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'

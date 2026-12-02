@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Professional
       - Creator-Direct
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -31,7 +31,7 @@ entries:
     readme_tags:
       - Unity-Ready
       - Games
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Unreal Marketplace
     url: https://www.unrealengine.com/marketplace
@@ -50,7 +50,7 @@ entries:
     readme_tags:
       - UE-Optimized
       - Games
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     deprecated: true
   - name: Blender Market
@@ -70,7 +70,7 @@ entries:
     readme_tags:
       - Blender-Specific
       - Addons + Assets
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Cubebrush
     url: https://cubebrush.co/
@@ -86,7 +86,7 @@ entries:
     readme_tags:
       - Art Assets
       - Games
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Fab (Epic)
     url: https://www.fab.com/
@@ -97,7 +97,7 @@ entries:
     readme_tags:
       - Unified
       - Epic-backed
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -110,7 +110,7 @@ entries:
     description: Free and paid PBR texture sets and material packs.
     license: Freemium
     entry_type: asset-source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -128,7 +128,7 @@ entries:
     description: Daz Content, 3D models, textures and materials.
     entry_type: marketplace
     license: Freemium
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -147,7 +147,7 @@ entries:
     readme_tags:
       - Gaussian Splatting
       - 3D Scans
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -162,7 +162,7 @@ entries:
     description: Desktop app linking Megascans to Blender and other DCC tools.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     deprecated: true
     notes: Being folded into Fab by Epic.
@@ -195,7 +195,7 @@ entries:
       - Stock
       - Subscription
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.389Z'
   - name: Renderosity
     url: https://www.renderosity.com/
@@ -214,7 +214,7 @@ entries:
       - Poser
       - Freebies
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.474Z'
   - name: BOOTH
     url: https://booth.pm/en
@@ -231,7 +231,7 @@ entries:
       - VRChat Avatars
       - Japan
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.587Z'
   - name: Jinxxy
     url: https://jinxxy.com/
@@ -247,7 +247,7 @@ entries:
       - VR Avatars
       - VTubing
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.588Z'
   - name: MotionElements
     url: https://www.motionelements.com/
@@ -266,3 +266,5 @@ entries:
       tech:
         - subscription
     added_at: '2026-11-10T11:10:44.469Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

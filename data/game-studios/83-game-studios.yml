@@ -17,7 +17,7 @@ studios:
       instagram: https://www.instagram.com/traegagames/
     added_at: '2026-11-09T02:47:52.704Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Volcano Bean
     url: https://www.volcanobean.com/
     description: St. Louis studio behind BattleCakes, Sleepy Kraken and Where's My Goblin? on PC and mobile.
@@ -38,7 +38,7 @@ studios:
       instagram: https://www.instagram.com/volcanobean/
     added_at: '2026-11-09T02:47:52.705Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Wooster Games
     url: https://woostergames.com/
     description: Social game studio behind Animal Company, a top-selling multiplayer VR game on Meta Quest, with a home base in Brooklyn.
@@ -58,7 +58,7 @@ studios:
       linkedin: https://www.linkedin.com/company/woostergames/
     added_at: '2026-11-09T02:47:52.706Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Casey Donnellan Games
     url: https://www.killitwithfiregame.com/
     description: Austin studio behind the spider-hunting comedy series Kill It With Fire on PC, consoles, VR and mobile.
@@ -77,7 +77,7 @@ studios:
       - Kill It With Fire VR
     added_at: '2026-11-09T02:47:52.707Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gossamer Games
     url: https://www.gossamer.games/
     description: Philadelphia indie developer of SOLE and Howloween Hero, also building Fortnite UEFN islands.
@@ -98,7 +98,7 @@ studios:
       x: https://twitter.com/GossamerGames/
     added_at: '2026-11-09T02:47:52.708Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: HOF Studios
     url: https://www.hofstudios.com/
     description: Atlanta indie studio making retro platformers and action games.
@@ -116,7 +116,7 @@ studios:
       instagram: https://www.instagram.com/hofstudios
     added_at: '2026-11-09T02:47:52.709Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Sundae Month
     url: https://www.sundaemonth.com/
     description: Burlington, Vermont studio making playful games and interactive art, including Pupperazzi and Dad Quest.
@@ -132,8 +132,8 @@ studios:
       - Pupperazzi
       - Dad Quest
     added_at: '2026-11-09T02:47:52.710Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Steamburger Studios
     url: https://www.steamburgerstudios.com/
     description: US indie developer founded in 2013, now making the dungeon crawler Ultra Mega Dungeon 64.
@@ -152,7 +152,7 @@ studios:
       x: https://x.com/SteamburgerStud
     added_at: '2026-11-09T02:47:52.711Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: The Sheep's Meow
     url: https://www.thesheepsmeow.com/
     description: New Jersey studio making perception puzzle games such as Tree Trunk Brook and Cartomancy Anthology.
@@ -170,7 +170,7 @@ studios:
       - Hold On
     added_at: '2026-11-09T02:47:52.712Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Brain&Brain
     url: https://brainandbrain.co/
     description: Two-person Ozark studio making illustrated story games such as Burly Men at Sea, Doggins and Wooden Nickel.
@@ -191,7 +191,7 @@ studios:
       instagram: https://instagram.com/brainandbrain
     added_at: '2026-11-09T02:47:52.713Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Electric Funstuff
     url: https://www.electricfunstuff.com/
     description: New York developer of educational games for publishers, universities and museums, such as the medical game GeriAct.
@@ -208,7 +208,7 @@ studios:
       - GeriAct
     added_at: '2026-11-09T02:47:52.714Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Basilisk Games
     url: https://basiliskgames.com/
     description: 'Indiana studio making DRM-free single-player RPGs: the Eschalon series and the upcoming The Sundered Anvil.'
@@ -226,7 +226,7 @@ studios:
       - The Sundered Anvil
     added_at: '2026-11-09T02:47:52.715Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Pixeljam
     url: https://www.pixeljam.com/
     description: American indie studio making retro-styled action games since 2005, including Dino Run, Utopia Must Fall and Grid Ranger.
@@ -245,7 +245,7 @@ studios:
       - 'Glorkian Warrior: The Trials of Glork'
     added_at: '2026-11-09T02:47:52.716Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: BlitWise Games
     url: https://www.blitwise.com/
     description: US studio making retro-style arcade games since 2001, best known for the artillery game Pocket Tanks and Super DX-Ball.
@@ -263,7 +263,7 @@ studios:
       - Neon Wars
     added_at: '2026-11-09T02:47:52.717Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SomaSim
     url: https://somasim.com/
     description: 'Chicago studio making management and strategy sims: Project Highrise, City of Gangsters and Rise of Industry 2.'
@@ -285,7 +285,7 @@ studios:
       x: https://twitter.com/somasim_games
     added_at: '2026-11-09T02:47:52.718Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Reflect Studios
     url: https://www.reflectstudios.com/
     description: US indie developer founded in 2001, maker of the hacker horror series Welcome To The Game, plus Dead Signal and Scrutinized.
@@ -305,7 +305,7 @@ studios:
       youtube: https://www.youtube.com/@ReflectStudios
     added_at: '2026-11-09T02:47:52.719Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Moth Atlas
     url: https://mothatlas.co/
     description: Small Columbus, Ohio studio of solo developer Max Mraz, maker of the action adventure Ocean's Heart.
@@ -323,7 +323,7 @@ studios:
       x: https://twitter.com/MothAtlasGames
     added_at: '2026-11-09T02:47:52.720Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Nitrous Butterfly
     url: https://www.nitrousbutterfly.com/
     description: Lowell, Massachusetts studio making PC games such as the colony sim Mercury Fallen, plus Unity and Unreal asset packs.
@@ -340,7 +340,7 @@ studios:
       - Mercury Fallen
     added_at: '2026-11-09T02:47:52.721Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: William Chyr Studio
     url: https://williamchyr.com/
     description: Chicago studio of artist William Chyr, creator of the impossible-geometry puzzle game Manifold Garden.
@@ -359,7 +359,7 @@ studios:
       x: https://twitter.com/williamchyr
     added_at: '2026-11-09T02:47:52.722Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Meta 3D Studios
     url: https://www.meta3dstudios.com/
     description: Austin developer of custom-branded games and interactive apps for clients, founded in 2005.
@@ -375,8 +375,8 @@ studios:
     founded: 2005
     careers: http://www.meta3dstudios.com/jobs
     added_at: '2026-11-09T02:47:52.723Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Virtual Heroes
     url: https://virtualheroes.com/
     description: Raleigh division of Applied Research Associates building game-engine simulations for military, medical and commercial training.
@@ -395,7 +395,7 @@ studios:
       x: https://twitter.com/VirtualHeroes
     added_at: '2026-11-09T02:47:52.724Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Sparkypants
     url: https://www.sparkypants.com/
     description: Baltimore strategy studio behind the RTS Dropzone and the magic school management game Mind Over Magic.
@@ -412,7 +412,7 @@ studios:
       - Dropzone
     added_at: '2026-11-09T02:47:52.725Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: AstroBeam
     url: https://www.astrobeam.com/
     description: Austin studio making voice-controlled games with AI characters, including Stellar Cafe for VR and PC and Robo Detective.
@@ -432,7 +432,7 @@ studios:
       - Robo Detective
     added_at: '2026-11-09T02:47:52.726Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Squish Studios
     url: https://squishstudios.net/
     description: 'Small Cleveland indie studio making puzzle games such as Dragon Drop and Memory: Match & Catch, now building Super Dungeon Designer.'
@@ -452,7 +452,7 @@ studios:
       - Super Dungeon Designer
     added_at: '2026-11-09T02:47:52.727Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Toadhouse Games
     url: https://toadhousegames.com/
     description: New York visual novel studio founded in 2019, maker of Call Me Cera and Good Lookin Home Cookin.
@@ -469,7 +469,7 @@ studios:
       - Good Lookin Home Cookin
     added_at: '2026-11-09T02:47:52.728Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: WhaleFood Games
     url: https://www.whalefoodgames.com/
     description: One-person Brooklyn studio founded in 2013 that released KungFu Kickball on PC and consoles.
@@ -486,7 +486,7 @@ studios:
       - KungFu Kickball
     added_at: '2026-11-09T02:47:52.729Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: LED Development Studios
     url: https://leddevstudios.com/
     description: Puerto Rico game studio making mobile games such as the Deep Drop Down series and running kids game-dev bootcamps.
@@ -504,7 +504,7 @@ studios:
       - Manny The Super Manatee
     added_at: '2026-11-09T02:47:52.730Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: A Square Games & Simulation
     url: https://www.asgs.studio/
     description: Orlando studio doing rapid prototyping and agile development of games and simulations for clients.
@@ -520,7 +520,7 @@ studios:
     careers: https://www.asgs.studio/careers
     added_at: '2026-11-09T02:47:52.731Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Arcen Games
     url: https://arcengames.com/
     description: North Carolina strategy studio founded in 2009, maker of AI War, The Last Federation and Heart of the Machine.
@@ -537,6 +537,8 @@ studios:
       - The Last Federation
       - Heart of the Machine
     added_at: '2026-11-09T02:47:52.732Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Atlas Creative
     url: https://atlascreative.com/
     description: UGC studio building Roblox and Fortnite experiences for brands.
@@ -552,8 +554,8 @@ studios:
       - console
     careers: https://atlascreative.com/careers
     added_at: '2026-11-09T02:47:52.733Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: broken
+    url_last_verified: '2026-12-02'
   - name: Off by One Games
     url: https://www.offbyonegames.com/
     description: Indie studio making physics-based multiplayer games, including the raccoon co-op game Trash Day.
@@ -572,7 +574,7 @@ studios:
       - Trash Day
     added_at: '2026-11-09T02:47:52.734Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Aya Games
     url: https://ayagames.us/
     description: 'Indie studio working with artists and developers in Armenia; made the narrative adventure Ayasa: Shadows of Silence.'
@@ -587,7 +589,7 @@ studios:
       - 'Ayasa: Shadows of Silence'
     added_at: '2026-11-09T02:47:52.735Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Azra Games
     url: https://azragames.com/
     description: Venture-backed studio building role-playing games with its own AI tooling, with teams in Sacramento and Austin.
@@ -605,7 +607,7 @@ studios:
       instagram: https://www.instagram.com/azra.games/
     added_at: '2026-11-09T02:47:52.736Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Believer Entertainment
     url: https://believer.gg/
     description: Online games company headquartered in Los Angeles with developers working remotely around the world.
@@ -618,7 +620,7 @@ studios:
       linkedin: https://www.linkedin.com/company/the-believer-company/
     added_at: '2026-11-09T02:47:52.737Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Disruptive Games
     url: https://disruptivegames.com/
     description: Remote studio of 13 people making chaotic physics-driven multiplayer games such as Wreck Runners.
@@ -633,7 +635,7 @@ studios:
       - Wreck Runners
     added_at: '2026-11-09T02:47:52.738Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Heavy Iron Studios
     url: https://heavyiron.games/
     description: Independent developer, founded as a THQ studio in 1999, that builds and co-develops console games on licensed IPs.
@@ -654,7 +656,7 @@ studios:
       linkedin: https://www.linkedin.com/company/heavy-iron-studios
     added_at: '2026-11-09T02:47:52.739Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Lil Snack
     url: https://www.lilsnack.co/
     description: Makes short daily puzzle games that run in the browser and on publisher sites.
@@ -669,7 +671,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lil-snack/
     added_at: '2026-11-09T02:47:52.740Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: TapBlaze
     url: https://www.tapblaze.com/
     description: Self-funded mobile game studio founded in 2014 that builds original casual game IPs.
@@ -685,7 +687,7 @@ studios:
       instagram: https://www.instagram.com/tapblaze/
     added_at: '2026-11-09T02:47:52.741Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Timberline Studio
     url: https://www.timberline.studio/
     description: Narrative game studio owned by Kepler Interactive, known for the dog-sledding survival game The Red Lantern.
@@ -704,7 +706,7 @@ studios:
       instagram: https://www.instagram.com/timberlinestudio/
     added_at: '2026-11-09T02:47:52.742Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Unbroken Studios
     url: https://unbrokenstudios.com/
     description: LA South Bay team of about 30 developers making online multiplayer games and co-developing for partners.
@@ -724,7 +726,7 @@ studios:
       instagram: https://www.instagram.com/unbroken_studios/
     added_at: '2026-11-09T02:47:52.743Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Unfold Games
     url: https://unfoldgames.org/
     description: Indie studio behind the horror puzzle game DARQ, now making Bloody Hell Hotel.
@@ -743,7 +745,7 @@ studios:
       linkedin: https://www.linkedin.com/company/unfoldgames
     added_at: '2026-11-09T02:47:52.744Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Wonderful Elephant
     url: https://wonderfulelephant.com/
     description: Small studio making short puzzle and arcade games, many first released on the web and collected in The Elephant Collection.
@@ -759,7 +761,7 @@ studios:
       - The Elephant Collection
     added_at: '2026-11-09T02:47:52.745Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: PlayQ
     url: https://www.playq.com/
     description: Mobile game developer making free-to-play puzzle and casual games.
@@ -772,7 +774,7 @@ studios:
       - mobile
     added_at: '2026-11-09T02:47:52.746Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ares Interactive
     url: https://aresinteractive.com/
     description: Mobile game developer and publisher founded in 2024 that runs live mobile games from studios in San Francisco and Berlin.
@@ -792,7 +794,7 @@ studios:
       instagram: https://www.instagram.com/aresinteractiveinc/
     added_at: '2026-11-09T02:47:52.747Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Evening Star
     url: https://eveningstar.studio/
     description: Studio founded in 2018 that made the 3D platformer Penny's Big Breakaway.
@@ -816,7 +818,7 @@ studios:
       linkedin: https://www.linkedin.com/company/evening-star
     added_at: '2026-11-09T02:47:52.748Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Kluge Interactive
     url: https://klugeinteractive.com/
     description: Immersive game studio making VR, AR and spatial games, best known for the rhythm game Synth Riders.
@@ -835,7 +837,7 @@ studios:
       instagram: https://www.instagram.com/heykluge/
     added_at: '2026-11-09T02:47:52.749Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Coin Crew Games
     url: https://www.coincrew.games/
     description: Indie studio founded in 2018 making local multiplayer and arcade games, including the Escape Academy series.
@@ -855,7 +857,7 @@ studios:
       instagram: https://www.instagram.com/coincrewgames/
     added_at: '2026-11-09T02:47:52.750Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Temple Door Games
     url: https://swordcerygame.com/
     description: Two-person studio founded in 2019 by former Sony Santa Monica developers; made the roguelite Swordcery.
@@ -871,7 +873,7 @@ studios:
       - Swordcery
     added_at: '2026-11-09T02:47:52.751Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Temple Gates Games
     url: https://www.templegatesgames.com/
     description: Studio that makes digital versions of board games such as Dominion and Race for the Galaxy.
@@ -891,7 +893,7 @@ studios:
       - Cannon Brawl
     added_at: '2026-11-09T02:47:52.752Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Unico Studio
     url: https://unicostudio.co/
     description: Mobile game studio whose casual games have been downloaded millions of times.
@@ -906,4 +908,4 @@ studios:
       linkedin: https://www.linkedin.com/company/unico-studio
     added_at: '2026-11-09T02:47:52.753Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

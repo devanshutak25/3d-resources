@@ -5,7 +5,7 @@ entries:
     description: A unified framework for 3D content generation.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -23,7 +23,7 @@ entries:
     description: Single-image to 3D asset generation via pixel-feature back-projection. Outputs geometry and PBR textures.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -42,7 +42,7 @@ entries:
     description: AI CLI to generate and edit low-poly 3D game assets in Blender from text prompts.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -62,7 +62,7 @@ entries:
     description: OpenAI point-cloud diffusion for text and image to 3D synthesis.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -82,7 +82,7 @@ entries:
     description: Guide to using the AdaMPI model to create 3D photos from 2D images.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -99,7 +99,7 @@ entries:
     description: A pytorch implementation of text-to-3D dreamfusion, powered by stable diffusion.
     license: Open Source
     entry_type: software
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -138,7 +138,7 @@ entries:
       - Digital Doubles
       - MetaHuman
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:18:43.748Z'
   - name: LHM (Large Animatable Human Model)
     url: https://github.com/aigc3d/LHM
@@ -160,7 +160,7 @@ entries:
       - Digital Human
       - Image-to-3D
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.288Z'
   - name: Pixel3DMM
     url: https://github.com/SimonGiebenhain/pixel3dmm
@@ -181,7 +181,7 @@ entries:
       - Face
       - FLAME
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.289Z'
   - name: PartCrafter
     url: https://github.com/wgsxm/PartCrafter
@@ -202,7 +202,7 @@ entries:
       - Image-to-3D
       - Parts
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.291Z'
   - name: HoloPart
     url: https://github.com/VAST-AI-Research/HoloPart
@@ -223,7 +223,7 @@ entries:
       - Parts
       - Mesh
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.292Z'
   - name: Cube (Roblox)
     url: https://github.com/Roblox/cube
@@ -242,7 +242,7 @@ entries:
     readme_tags:
       - Text-to-3D
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.297Z'
   - name: TripoSplat
     url: https://github.com/VAST-AI-Research/TripoSplat
@@ -262,7 +262,7 @@ entries:
     readme_tags:
       - Image-to-Splat
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.298Z'
   - name: 3D Valley
     url: https://3dvalley.com/
@@ -284,7 +284,7 @@ entries:
     readme_tags:
       - Image to 3D
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.581Z'
   - name: objekto.io
     url: https://objekto.io/en
@@ -306,7 +306,7 @@ entries:
       - CAD
       - 3D Print
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T08:21:25.000Z'
   - name: Idol (Speridlabs)
     url: https://huggingface.co/speridlabs/idol
@@ -335,7 +335,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.397Z'
   - name: HairDeck
     url: https://github.com/hyz317/HairDeck
@@ -361,7 +361,7 @@ entries:
       - Image-to-3D
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.398Z'
   - name: UniForge3D
     url: https://github.com/xibushu/UniForge3D
@@ -384,7 +384,7 @@ entries:
       - Multi-View to 3D
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.399Z'
   - name: Hi3D v1.0 (open weights)
     url: https://github.com/hi3d-official/Hi3Dv1.0
@@ -412,7 +412,7 @@ entries:
       - software-reference/ai-3d-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.400Z'
   - name: LocalMesh Engine
     url: https://github.com/Quentincls/localmesh-engine
@@ -438,7 +438,7 @@ entries:
       - Open Weights
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.827Z'
   - name: Sat3DGen
     url: https://github.com/qianmingduowan/Sat3DGen
@@ -455,6 +455,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.120Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: 404-GEN Blender Add-on
     url: https://github.com/404-Repo/404-gen-blender-add-on
     description: Blender add-on that calls the 404-GEN 3D generator, which runs on the Bittensor network.
@@ -469,6 +471,8 @@ entries:
         - blender-addon
         - ai-generative
     added_at: '2026-11-10T11:10:44.138Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: AnyScene
     url: https://github.com/apekshik/anyscene
     description: Agent pipeline that builds a dressed, lit Blender scene from reference images or a short brief, generating each prop through image-to-3D models on fal.
@@ -482,6 +486,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.186Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Blender AI Arena
     url: https://blenderai.org/
     description: Blind side-by-side voting site and Glicko-2 leaderboard comparing AI models that write Blender Python scripts for 3D modeling prompts, with a public prompt set.
@@ -494,6 +500,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.193Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: img2threejs
     url: https://github.com/img2threejs/img2threejs
     description: Coding-agent workflow that rebuilds the object in a reference image as a procedural, code-only Three.js model in TypeScript, with no mesh files.
@@ -513,3 +521,5 @@ entries:
         - procedural
         - real-time
     added_at: '2026-11-10T11:10:44.580Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

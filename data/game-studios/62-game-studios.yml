@@ -12,7 +12,7 @@ studios:
       - Garden In!
     added_at: '2026-11-08T20:25:13.887Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Katabasi Studio
     url: https://www.katabasistudio.com/
     description: Startup making narrative games such as Freud's Bones and HR games for companies.
@@ -29,7 +29,7 @@ studios:
       instagram: https://www.instagram.com/katabasi_studio/
     added_at: '2026-11-08T20:25:13.888Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Red Sky Games
     url: https://redskygames.com/en/
     description: Premium indie studio behind the roguelite twin-stick shooter Two Sides of Hell, also offering development services.
@@ -48,8 +48,8 @@ studios:
       instagram: https://www.instagram.com/red_sky_games/
       youtube: https://www.youtube.com/@RedSky_Games_
     added_at: '2026-11-08T20:25:13.889Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Megalith Interactive Studios
     url: https://www.megalithinteractive.com/
     description: 'Sardinian software house behind IDILI: Awakens, a mystery adventure set in an archaeological park.'
@@ -66,7 +66,7 @@ studios:
       linkedin: https://www.linkedin.com/company/megalith-interactive-studios/
     added_at: '2026-11-08T20:25:13.890Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Beehive Studios
     url: https://www.beehivegamestudios.com/
     description: 'Indie studio behind the monster-collecting RPG LumenTale: Memories of Trey.'
@@ -80,7 +80,7 @@ studios:
       - 'LumenTale: Memories of Trey'
     added_at: '2026-11-08T20:25:13.891Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Black Flamingo Games
     url: https://blackflamingogames.com/
     description: Small remote indie team behind Frog Pond Simulator.
@@ -95,7 +95,7 @@ studios:
       - Frog Pond Simulator
     added_at: '2026-11-08T20:25:13.892Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Domynyo
     url: https://www.domynyo.com/
     description: Indie studio making games for PC and consoles, such as the survival adventure OneTry.
@@ -113,7 +113,7 @@ studios:
       youtube: https://www.youtube.com/@domynyo_official
     added_at: '2026-11-08T20:25:13.893Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Curtel Games
     url: https://curtelgames.com/
     description: 'Indie studio behind the narrative card-combat game The Ballad Singer: Knights Templar.'
@@ -129,7 +129,7 @@ studios:
       instagram: https://www.instagram.com/curtelgames
     added_at: '2026-11-08T20:25:13.894Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Carrot Game Studio
     url: https://carrotgamestudio.com/
     description: Indie studio making games and 3D art, including the logistics strategy game Italia 1915-1918.
@@ -143,7 +143,7 @@ studios:
       - 'Italia 1915–1918: Great War Logistics'
     added_at: '2026-11-08T20:25:13.895Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Cima
     url: https://www.studiocimagames.com/
     description: Indie studio founded in 2019, behind the surreal action platformer The Perfect Pencil.
@@ -158,7 +158,7 @@ studios:
       - The Perfect Pencil
     added_at: '2026-11-08T20:25:13.896Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bob's Cult Studio
     url: https://bobscult.com/
     description: Indie team behind the mystery adventure Necrologium.
@@ -174,7 +174,7 @@ studios:
       instagram: https://www.instagram.com/bobscult_team
     added_at: '2026-11-08T20:25:13.897Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: BitBorne Studio
     url: https://bitbornestudio.com/
     description: Indie studio made up of friends, behind the underground mining adventure Goblin Company.
@@ -190,7 +190,7 @@ studios:
       instagram: https://www.instagram.com/bitbornestudio
     added_at: '2026-11-08T20:25:13.898Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Intrugli Games
     url: https://www.intrugligames.com/
     description: Independent studio making surreal, atmospheric games such as Our Metal Bowl.
@@ -206,7 +206,7 @@ studios:
       youtube: https://www.youtube.com/@intrugligames
     added_at: '2026-11-08T20:25:13.899Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Sirio Art Games
     url: https://www.sirioartgames.com/
     description: Indie studio behind the hand-drawn point-and-click adventure Occulto.
@@ -222,7 +222,7 @@ studios:
       instagram: https://www.instagram.com/sirioartgames
     added_at: '2026-11-08T20:25:13.900Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Games On A Chair
     url: https://gamesonachair.dev/
     description: Indie studio behind the PSX-style horror game FEED IT.
@@ -238,7 +238,7 @@ studios:
       linkedin: https://www.linkedin.com/company/games-on-a-chair/
     added_at: '2026-11-08T20:25:13.901Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Paezo Hellas
     url: https://english.paezo.gr/
     description: Independent studio making and publishing original games such as Neoblazer and Captain Dodger.
@@ -258,7 +258,7 @@ studios:
       youtube: https://www.youtube.com/@PaezoHellas
     added_at: '2026-11-08T20:25:13.902Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tamasenco
     url: https://tamasenco.com/
     description: Mobile developer of casual and idle games such as Wild West Saga and Travel Tycoon Greece.
@@ -282,7 +282,7 @@ studios:
       - Unveil Greece
     added_at: '2026-11-08T20:25:13.903Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: RedSoup Studio
     url: https://www.redsoupstudio.com/
     description: Indie studio behind the narrative adventure Westwood Shadows.
@@ -299,7 +299,7 @@ studios:
       instagram: https://www.instagram.com/redsoupstudio/
     added_at: '2026-11-08T20:25:13.904Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Iphigames
     url: https://www.iphigames.com/
     description: Dark and horror indie game developer and publisher that also runs a 3D art service arm.
@@ -319,7 +319,7 @@ studios:
       youtube: https://www.youtube.com/@iphigames
     added_at: '2026-11-08T20:25:13.905Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Artificer
     url: https://www.artificer.com/
     description: Warsaw game studio within Devolver Digital, developer of the tactical RPG Showgunners.
@@ -336,7 +336,7 @@ studios:
       - Showgunners
     added_at: '2026-11-08T20:25:13.906Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Event Horizon
     url: https://evehor.com/
     description: Gdynia developer of tactical party RPGs, including Tower of Time and Dark Envoy.
@@ -353,7 +353,7 @@ studios:
       - Tower of Time
     added_at: '2026-11-08T20:25:13.907Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Code Horizon
     url: https://codehorizon.pl/
     description: Katowice developer and publisher of simulation games such as Gold Mining Simulator and Landscaper Simulator.
@@ -372,7 +372,7 @@ studios:
       - Giant Machines 2017
     added_at: '2026-11-08T20:25:13.908Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Critical Hit Games
     url: https://criticalhit.games/
     description: Wrocław studio making narrative-driven games, developer of the noir detective adventure Nobody Wants to Die.
@@ -389,7 +389,7 @@ studios:
       - Nobody Wants to Die
     added_at: '2026-11-08T20:25:13.909Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Dark Jay Studio
     url: https://darkjay.com/
     description: Gdańsk indie duo developing the roguelite arena auto-shooter Arms of God.
@@ -404,7 +404,7 @@ studios:
       - Arms of God
     added_at: '2026-11-08T20:25:13.910Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Gruby Entertainment
     url: https://grubyentertainment.com/
     description: Warsaw remote-first studio making action games, developer of the FPS roguelite Deadlink.
@@ -421,7 +421,7 @@ studios:
       - Deadlink
     added_at: '2026-11-08T20:25:13.911Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MS Games
     url: https://msgames.pl/
     description: Warsaw studio developing simulation and puzzle games such as AirportSim and Road Builder.
@@ -441,7 +441,7 @@ studios:
       - 'Land of War: The Beginning'
     added_at: '2026-11-08T20:25:13.912Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Pixel Perfect Dude
     url: https://www.pixelperfectdude.com/en
     description: 'Kalisz developer of arcade driving and sports games #DRIVE and Ski Jump for mobile, PC and consoles.'
@@ -460,7 +460,7 @@ studios:
       - Ski Jump
     added_at: '2026-11-08T20:25:13.913Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kool2Play
     url: https://www.kool2play.com/
     description: Warsaw indie developer of PC games including Uragun, Ripperdoc Simulator and Friendship Dungeon.
@@ -477,7 +477,7 @@ studios:
       - Ripperdoc Simulator
     added_at: '2026-11-08T20:25:13.914Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: JUJUBEE
     url: https://jujubee.pl/
     description: Katowice developer and publisher of strategy, simulation and racing games such as Realpolitiks and Dark Moon.
@@ -498,7 +498,7 @@ studios:
       - FLASHOUT 3
     added_at: '2026-11-08T20:25:13.915Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Ovid Works
     url: https://ovidworks.com/
     description: Warsaw developer of PC, console and VR games, best known for the Kafka-inspired adventure Metamorphosis.
@@ -516,7 +516,7 @@ studios:
       - Metamorphosis
     added_at: '2026-11-08T20:25:13.916Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Orchid Games
     url: https://www.orchidgames.com/
     description: Warsaw mobile studio making free-to-play solitaire card games such as Solitaire Dreams and Collector Solitaire.
@@ -533,7 +533,7 @@ studios:
       - Solitaire Royals
     added_at: '2026-11-08T20:25:13.917Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Last Qubit
     url: https://lastqubit.com/
     description: Warsaw Unity studio porting and co-developing casual games for PC, Switch, PlayStation, Xbox and mobile, plus own indie titles.
@@ -549,7 +549,7 @@ studios:
       - console
     added_at: '2026-11-08T20:25:13.918Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Ice Code Games
     url: https://icecodegames.com/
     description: Warsaw studio making tactical and strategy games, developer of Hard West 2 and Rogue Waters.
@@ -567,7 +567,7 @@ studios:
       - Nightmare Frontier
     added_at: '2026-11-08T20:25:13.919Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Iron Wolf Studio
     url: https://ironwolfstudio.com/
     description: 'Polish studio making historical war simulators such as Destroyer: The U-Boat Hunter and Sherman Commander.'
@@ -585,7 +585,7 @@ studios:
       - Sherman Commander
     added_at: '2026-11-08T20:25:13.920Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Polished Games
     url: https://polishedgames.com/
     description: Wrocław indie studio making PC strategy and RPG games such as Be My Horde, Realms of Magic and Here Comes the Horde.
@@ -602,7 +602,7 @@ studios:
       - Be My Horde
     added_at: '2026-11-08T20:25:13.921Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Pyramid Games
     url: https://pyramid.games/
     description: Lublin developer of simulation games including Occupy Mars, Dinosaur Fossil Hunter and Rover Mechanic Simulator.
@@ -621,7 +621,7 @@ studios:
       - Rover Mechanic Simulator
     added_at: '2026-11-08T20:25:13.922Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Quite OK Games
     url: https://quiteokgames.com/
     description: 'Warsaw indie studio behind the mountain city builder Laysara: Summit Kingdom and the puzzle game Reshine.'
@@ -638,7 +638,7 @@ studios:
       - Reshine
     added_at: '2026-11-08T20:25:13.923Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Something Random
     url: https://somethingrandom.com/
     description: Łódź VR studio founded by former SUPERHOT developers, maker of Harpagun and Toy Trains.
@@ -655,7 +655,7 @@ studios:
       - Toy Trains
     added_at: '2026-11-08T20:25:13.924Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: President Studio
     url: https://www.president-studio.com/
     description: Warsaw developer and publisher of simulation and builder games, including Crime Scene Cleaner and Viking City Builder.
@@ -675,7 +675,7 @@ studios:
       - Ship Builder
     added_at: '2026-11-08T20:25:13.925Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: The Astronauts
     url: https://www.theastronauts.com/
     description: Warsaw independent developer of the dark fantasy shooter Witchfire and The Vanishing of Ethan Carter.
@@ -692,7 +692,7 @@ studios:
       - The Vanishing of Ethan Carter
     added_at: '2026-11-08T20:25:13.926Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spectral Games
     url: https://www.spectralgames.com/
     description: Katowice studio active since 2009, developer of the Meta Quest VR game The Lightkeepers.
@@ -709,7 +709,7 @@ studios:
       - The Lightkeepers
     added_at: '2026-11-08T20:25:13.927Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Space Boat Studios
     url: https://spaceboatstudios.com/
     description: Łódź developer of simulation and party games such as Pirate Simulator, Holy Cow! and Dystopians.
@@ -727,7 +727,7 @@ studios:
       - Dystopians
     added_at: '2026-11-08T20:25:13.928Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: VARSAV Game Studios
     url: https://www.varsav.com/
     description: Warsaw developer and publisher of PC and console games including Bee Simulator, Everdream Valley and Barkour.
@@ -747,7 +747,7 @@ studios:
       - Barkour
     added_at: '2026-11-08T20:25:13.929Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Yaza Games
     url: https://www.yazagames.com/
     description: 'Warsaw indie studio behind the cozy medieval manuscript-making sim Scriptorium: Master of Manuscripts.'
@@ -763,7 +763,7 @@ studios:
       - 'Scriptorium: Master of Manuscripts'
     added_at: '2026-11-08T20:25:13.930Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Whitemoon Games
     url: https://www.whitemoon.com/
     description: Wrocław developer and publisher of the browser and client MMORPGs Broken Ranks and The Pride of Taern.
@@ -781,7 +781,7 @@ studios:
       - The Pride of Taern
     added_at: '2026-11-08T20:25:13.931Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Far From Home
     url: https://www.farfromhomegames.com/
     description: Wrocław developer of the airship survival game Forever Skies for PC and PlayStation.
@@ -797,7 +797,7 @@ studios:
       - Forever Skies
     added_at: '2026-11-08T20:25:13.932Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Gaming Factory
     url: https://gamingfactory.pl/
     description: 'Warsaw developer and publisher of simulation and racing games, including JDM: Japanese Drift Master and Electrician Simulator.'
@@ -815,7 +815,7 @@ studios:
       - Electrician Simulator
     added_at: '2026-11-08T20:25:13.933Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Dark Point Games
     url: https://darkpointgames.com/
     description: 'Toruń developer of action RPGs Achilles: Legends Untold and Achilles: Survivor.'
@@ -834,7 +834,7 @@ studios:
       - Brightfall
     added_at: '2026-11-08T20:25:13.934Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Exit Plan Games
     url: https://www.exitplangames.com/
     description: 'Warsaw indie studio behind the 3D collect-a-thon platformer Bang-On Balls: Chronicles.'
@@ -850,7 +850,7 @@ studios:
       - 'Bang-On Balls: Chronicles'
     added_at: '2026-11-08T20:25:13.935Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Lichthund
     url: https://lichthund.com/
     description: Warsaw studio making unconventional management and action games, including Food Truck Empire.
@@ -867,4 +867,4 @@ studios:
       - Das Uber Fantastisch
     added_at: '2026-11-08T20:25:13.936Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

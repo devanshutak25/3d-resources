@@ -18,7 +18,7 @@ studios:
       instagram: https://instagram.com/wilmastudios
     added_at: '2026-11-05T18:39:02.644Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Absolute Post
     url: https://www.absolutepost.com/
     description: Independent post house in London's West End doing VFX, colour, sound and edit for commercials, film and TV.
@@ -36,7 +36,7 @@ studios:
       linkedin: https://www.linkedin.com/company/absolute-post/
     added_at: '2026-11-05T18:39:02.645Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Cold Open
     url: https://coldopen.com/
     description: Los Angeles entertainment agency making trailers, key art and campaigns for film and TV studios and streamers.
@@ -54,7 +54,7 @@ studios:
       linkedin: https://www.linkedin.com/company/cold-open/
     added_at: '2026-11-05T18:39:02.648Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: PETROL Advertising
     url: https://www.petrolad.com/
     description: Burbank creative agency making campaign creative, trailers and social content for game publishers and entertainment brands.
@@ -72,7 +72,7 @@ studios:
       instagram: https://www.instagram.com/petrol_ad/
     added_at: '2026-11-05T18:39:02.649Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 9 Story Media Group
     url: https://9story.com/
     description: Toronto kids content company that creates, produces and distributes animated and live-action series. Parent of Brown Bag Films.
@@ -97,7 +97,7 @@ studios:
       linkedin: https://www.linkedin.com/company/140126
     added_at: '2026-11-05T18:39:02.650Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: WildBrain
     url: https://www.wildbrain.com/
     description: Kids and family entertainment company with in-house animation studios, owner of Teletubbies, Strawberry Shortcake and Yo Gabba Gabba!
@@ -120,7 +120,7 @@ studios:
       linkedin: https://www.linkedin.com/company/28822480
     added_at: '2026-11-05T18:39:02.651Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Hocus Pocus Studio
     url: https://www.hocuspocus.studio/
     description: London animation studio making 2D, 3D and motion graphics for games, finance, tech and healthcare brands, plus original kids IP.
@@ -145,7 +145,7 @@ studios:
       vimeo: https://vimeo.com/hocuspocusstudiolondon
     added_at: '2026-11-05T18:39:02.653Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Millimages
     url: https://millimages.com/
     description: Paris producer of animated family series and features, from development to worldwide distribution.
@@ -161,8 +161,8 @@ studios:
       instagram: https://www.instagram.com/millimages_paris/
       linkedin: https://www.linkedin.com/company/millimages
     added_at: '2026-11-05T18:39:02.654Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: CGBOT
     url: https://www.cgbot.com/
     description: Game co-development and art outsourcing studio working in dedicated pods on UI, environments, characters and VFX.
@@ -182,7 +182,7 @@ studios:
       instagram: https://www.instagram.com/cgbotofficial/
     added_at: '2026-11-05T18:39:02.661Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: SuperGenius
     url: https://supergeniusstudio.com/
     description: Portland game art studio making concepts, characters, environments, animation and VFX for game developers.
@@ -199,7 +199,7 @@ studios:
       linkedin: https://www.linkedin.com/company/supergenius-studio
     added_at: '2026-11-05T18:39:02.662Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Karandash
     url: https://krndsh.com/
     description: Kyiv animation service studio making series, features and commercials for producers and brands.
@@ -213,7 +213,7 @@ studios:
       - advertising
     added_at: '2026-11-05T18:39:02.663Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 44 Toons
     url: https://www.44filmes.com/
     description: Brazilian animation studio producing kids series, features and shorts.
@@ -230,7 +230,7 @@ studios:
       instagram: https://www.instagram.com/44toons/
     added_at: '2026-11-05T18:39:02.664Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Raised by Wolves
     url: https://www.raisedbywolves.tv/
     description: London post house doing Flame VFX, grading, titles and shoot supervision for commercials, drama and film.
@@ -248,7 +248,7 @@ studios:
       instagram: https://www.instagram.com/raisedbywolvestv
     added_at: '2026-11-05T18:39:02.666Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Harbor
     url: https://harborpicturecompany.com/
     description: Production and post studio offering live-action production, dailies, colour, sound, VFX and editorial for film, TV and ads.
@@ -274,7 +274,7 @@ studios:
     careers: https://harborpicturecompany.com/careers/
     added_at: '2026-11-05T18:39:02.667Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Postmodern
     url: https://postmodern.ua/
     description: Kyiv post house doing visual effects, game cinematics, colour, sound and localization for film, series and games.
@@ -296,7 +296,7 @@ studios:
     careers: https://postmodern.ua/en/careers/
     added_at: '2026-11-05T18:39:02.668Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Timbo Estudio
     url: https://timboestudio.com/
     description: Colombian audiovisual studio making animated content, visual effects, motion graphics and fulldome experiences.
@@ -316,7 +316,7 @@ studios:
     careers: https://timboestudio.com/jobs/
     added_at: '2026-11-05T18:39:02.669Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: MUTI
     url: https://studiomuti.co.za/
     description: Cape Town illustration and design studio making illustration, lettering, branding and motion work for brands and publishers.
@@ -334,7 +334,7 @@ studios:
       instagram: http://instagram.com/studiomuti
     added_at: '2026-11-05T18:39:02.670Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Front Pictures
     url: https://frontpictures.com/
     description: Kyiv studio making projection mapping, fulldome shows, AV installations and stage visuals, and maker of the Screenberry media server.
@@ -353,7 +353,7 @@ studios:
       vimeo: https://vimeo.com/frontpictures
     added_at: '2026-11-05T18:39:02.671Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Sycamore Studios
     url: https://sycamorestudios.com/
     description: Animation film studio with hubs in Los Angeles and Austin making family animated features.
@@ -372,7 +372,7 @@ studios:
       linkedin: https://www.linkedin.com/company/sycamorestudio
     added_at: '2026-11-05T18:39:02.674Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dandelooo
     url: https://dandelooo.com/
     description: Paris animation producer, distributor and studio making kids series and features.
@@ -391,7 +391,7 @@ studios:
       linkedin: https://www.linkedin.com/company/dandelooo
     added_at: '2026-11-05T18:39:02.675Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: La Station Animation
     url: https://www.lastationanimation.com/
     description: Paris animation production company making series, films and TV idents, with a second studio in Avignon.
@@ -411,7 +411,7 @@ studios:
       instagram: https://www.instagram.com/lastationanimation/
     added_at: '2026-11-05T18:39:02.676Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Wildseed Studios
     url: https://wildseedstudios.com/
     description: Bristol live-action and animation production company making TV series and films for kids and families.
@@ -430,7 +430,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wildseed-studios/
     added_at: '2026-11-05T18:39:02.677Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Monello Productions
     url: https://www.monello.fr/
     description: Paris production company making animated series for children.
@@ -443,7 +443,7 @@ studios:
       - episodic
     added_at: '2026-11-05T18:39:02.679Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Crater Studio
     url: https://craterstudio.com/
     description: Serbian VFX studio making digital visual effects and CG for film, TV and advertising.
@@ -462,7 +462,7 @@ studios:
       vimeo: https://vimeo.com/user5032479
     added_at: '2026-11-05T18:39:02.681Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Átomo Animación
     url: https://atomoanimacion.com/
     description: Montevideo animation and post studio making VFX, 2D and stop-motion animation, motion graphics, edit and colour for ads and films.
@@ -481,7 +481,7 @@ studios:
       vimeo: http://vimeo.com/atomoanimacion
     added_at: '2026-11-05T18:39:02.683Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Boat Media
     url: https://boat.media/
     description: VFX studio building digital environments, simulations and characters for film, TV and advertising.
@@ -501,7 +501,7 @@ studios:
     careers: https://boat.media/careers/
     added_at: '2026-11-05T18:39:02.684Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Malhablado Films & IA
     url: https://malhablado.uy/
     description: Montevideo production company combining live-action filmmaking, 3D post, motion graphics and generative AI for ads and music videos.
@@ -519,7 +519,7 @@ studios:
       instagram: https://www.instagram.com/malhabladofilms
     added_at: '2026-11-05T18:39:02.685Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Vapai Studio
     url: https://www.vapai.studio/
     description: Montevideo creative studio making AI-assisted films and experiential projects for brands.
@@ -537,7 +537,7 @@ studios:
       linkedin: https://www.linkedin.com/company/vapai-studio
     added_at: '2026-11-05T18:39:02.686Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: DBLG
     url: https://dblg.co.uk/
     description: Independent London studio making motion design and brand identity work for brands and broadcasters.
@@ -559,7 +559,7 @@ studios:
       linkedin: https://www.linkedin.com/company/double-g-studios
     added_at: '2026-11-05T18:39:02.687Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: NOMINT
     url: https://www.nomint.com/
     description: London creative studio making 2D, 3D, stop-motion and mixed-media films for brands and broadcasters.
@@ -576,7 +576,7 @@ studios:
       - brand
     added_at: '2026-11-05T18:39:02.688Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Rumpus Animation
     url: https://rumpusanimation.com/
     description: Bristol 2D hand-drawn animation studio working for broadcasters, games publishers and creative agencies.
@@ -594,7 +594,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rumpus-animation/
     added_at: '2026-11-05T18:39:02.689Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kung Fu Frog Animation
     url: https://www.kungfu-frog.com/
     description: Chengdu studio making toon-shaded animated series and films in Unreal Engine.
@@ -608,7 +608,7 @@ studios:
       - film
     added_at: '2026-11-05T18:39:02.691Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: YHKT Entertainment
     url: https://www.1hkt.com/
     description: Chinese CG animation studio behind the sci-fi series Ling Cage and the Three-Body animation.
@@ -625,7 +625,7 @@ studios:
       - The Three-Body Problem animation
     added_at: '2026-11-05T18:39:02.692Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: MAGIC IMAGE Group
     url: http://micostudio.com/
     description: Seoul content group that creates and produces animated IP and runs OTT and education channels for kids.
@@ -638,7 +638,7 @@ studios:
       - episodic
     added_at: '2026-11-05T18:39:02.694Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: KizCastle
     url: http://junytony.co.kr/kr/
     description: Seoul kids content studio making the 3D animated song and education series JunyTony.
@@ -655,7 +655,7 @@ studios:
       instagram: https://www.instagram.com/junytony_official_kr/
     added_at: '2026-11-05T18:39:02.695Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: R. Animation
     url: https://ranimation.tw/
     description: Taiwanese 2D animation studio making brand films, commercials and ESG videos, rooted in Japanese anime production.
@@ -668,7 +668,7 @@ studios:
       - brand
     added_at: '2026-11-05T18:39:02.697Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Mero Estudio
     url: https://www.meroestudio.tv/
     description: Colombian audiovisual studio specialized in traditional 2D animation for brands and music artists.
@@ -690,7 +690,7 @@ studios:
       vimeo: https://vimeo.com/meroestudio
     added_at: '2026-11-05T18:39:02.700Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dark Burn
     url: https://www.darkburn.com/
     description: Gameplay capture and trailer studio making launch trailers and marketing videos for game publishers. Part of Trailer Park Group.
@@ -710,7 +710,7 @@ studios:
       instagram: https://www.instagram.com/darkburncreative/
     added_at: '2026-11-05T18:39:02.701Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Beffio
     url: https://www.beffio.com/
     description: Polish game art co-development studio making worlds, characters, cinematics and technical art for game teams.
@@ -730,7 +730,7 @@ studios:
       linkedin: https://www.linkedin.com/company/beffio
     added_at: '2026-11-05T18:39:02.703Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Magic Light Pictures
     url: https://www.magiclightpictures.com/
     description: London producer of animated family films and specials, including The Gruffalo and Room on the Broom.
@@ -750,7 +750,7 @@ studios:
       linkedin: https://www.linkedin.com/company/magic-light-pictures/
     added_at: '2026-11-05T18:39:02.706Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Studio Bozzetto & Co
     url: https://bozzetto.com/
     description: Milan animation studio making animated films, series and commercials.
@@ -766,7 +766,7 @@ studios:
       - Allegro Non Troppo
     added_at: '2026-11-05T18:39:02.707Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: XBO Films
     url: https://xbofilms.com/
     description: Toulouse animation production company making animated series and films since 2003.
@@ -784,7 +784,7 @@ studios:
       instagram: https://www.instagram.com/xbofilms/
     added_at: '2026-11-05T18:39:02.708Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Remembers
     url: https://remembers.fr/
     description: Paris production company specialized in 2D animation for features and series.
@@ -797,7 +797,7 @@ studios:
       - film
     added_at: '2026-11-05T18:39:02.709Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Enspire Studio
     url: https://enspirestudio.com/
     description: Jakarta 3D animation studio making cinematics, animated series and commercials.
@@ -817,7 +817,7 @@ studios:
       linkedin: https://www.linkedin.com/company/enspire-studio/
     added_at: '2026-11-05T18:39:02.710Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Freaky Motion
     url: https://www.freakymotion.com/
     description: Hanoi creative design and direction studio making motion design and 3D animation for brands and agencies.
@@ -838,7 +838,7 @@ studios:
       linkedin: https://www.linkedin.com/company/freaky-motion/
     added_at: '2026-11-05T18:39:02.711Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: AID-DCC
     url: https://www.aid-dcc.com/
     description: Japanese digital creative studio making interactive sites, installations and campaign experiences for brands.
@@ -858,7 +858,7 @@ studios:
     careers: https://www.aid-dcc.com/careers/
     added_at: '2026-11-05T18:39:02.713Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: The Pinkfong Company
     url: https://www.thepinkfongcompany.com/
     description: Seoul kids entertainment company that makes Pinkfong and Baby Shark animated songs, series and films.
@@ -880,7 +880,7 @@ studios:
       linkedin: http://www.linkedin.com/company/thepinkfongcompany
     added_at: '2026-11-05T18:39:02.714Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Artists Animation
     url: https://artistsanimation.com/
     description: Kelowna animation studio, formerly Yeti Farm Creative, making series and commercial animation for producers and brands.
@@ -895,7 +895,7 @@ studios:
     careers: https://artistsanimation.com/careers/
     added_at: '2026-11-05T18:39:02.715Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ATIEMPO
     url: https://www.atiempostudio.com/
     description: Santiago kids content producer and animation studio making preschool series for TV.
@@ -913,4 +913,4 @@ studios:
       - La tortuga Taruga
     added_at: '2026-11-05T18:39:02.717Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'

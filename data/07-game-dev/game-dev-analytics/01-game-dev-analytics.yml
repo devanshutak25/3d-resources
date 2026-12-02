@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Playtest
       - Steam
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -37,7 +37,7 @@ entries:
     dual_listed_in:
       - game-development/game-dev-networking
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.722Z'
   - name: PlaytestCloud
     url: https://www.playtestcloud.com/
@@ -55,5 +55,5 @@ entries:
     readme_tags:
       - Playtesting
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.723Z'

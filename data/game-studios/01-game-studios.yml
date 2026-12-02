@@ -24,7 +24,7 @@ studios:
       x: https://x.com/naughty_dog
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: CD PROJEKT RED
     url: https://www.cdprojektred.com/en
     description: Polish game developer making story-driven open-world RPGs.
@@ -59,7 +59,7 @@ studios:
       x: https://x.com/cdprojektred
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Remedy Entertainment
     url: https://www.remedygames.com/
     description: Finnish game developer making narrative action games with its own Northlight engine.
@@ -85,7 +85,7 @@ studios:
       x: https://twitter.com/RemedyGames
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Guerrilla Games
     url: https://www.guerrilla-games.com/
     description: Sony first-party studio in Amsterdam making open-world action games on its in-house Decima engine.
@@ -111,7 +111,7 @@ studios:
       x: https://twitter.com/guerrilla
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: FromSoftware
     url: https://www.fromsoftware.jp/
     description: Tokyo game developer making dark fantasy action RPGs with dense world and creature design.
@@ -137,7 +137,7 @@ studios:
       x: https://twitter.com/fromsoftware_pr
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: redirect
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Supergiant Games
     url: https://www.supergiantgames.com/
     description: Independent game studio in San Francisco making hand-painted action games.
@@ -162,7 +162,7 @@ studios:
       x: https://twitter.com/SupergiantGames
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Santa Monica Studio
     url: https://sms.playstation.com/
     description: Sony first-party game developer in Los Angeles behind the God of War series.
@@ -182,7 +182,7 @@ studios:
       - God of War Ragnarök
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Ninja Theory
     url: https://ninjatheory.com/
     description: Xbox game studio in Cambridge making story-driven action games.
@@ -204,7 +204,7 @@ studios:
       - Heavenly Sword
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Sucker Punch Productions
     url: https://www.suckerpunch.com/
     description: Sony first-party game developer near Seattle making open-world action games.
@@ -229,7 +229,7 @@ studios:
       x: https://x.com/suckerpunchprod
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Housemarque
     url: https://housemarque.com/
     description: Sony first-party studio in Helsinki making arcade-style action games.
@@ -252,7 +252,7 @@ studios:
       instagram: https://www.instagram.com/housemarque
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Bloober Team
     url: https://www.blooberteam.com/
     description: Kraków game developer making psychological horror games.
@@ -276,7 +276,7 @@ studios:
       x: https://twitter.com/blooberteam
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Techland
     url: https://techland.net/
     description: Polish game developer and publisher making open-world first-person action games.
@@ -303,7 +303,7 @@ studios:
       x: https://twitter.com/techlandgames
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: GSC Game World
     url: https://www.gsc-game.com/
     description: Ukrainian game developer behind the S.T.A.L.K.E.R. survival shooter series.
@@ -328,7 +328,7 @@ studios:
       x: https://twitter.com/GSC_GW
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: 4A Games
     url: https://www.4a-games.com.mt/
     description: Game developer founded in Kyiv and now based in Malta, making the Metro first-person shooter series.
@@ -353,7 +353,7 @@ studios:
       x: https://twitter.com/4AGames
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Shift Up
     url: https://shiftup.co.kr/
     description: Seoul game developer making character-focused action and mobile games.
@@ -375,7 +375,7 @@ studios:
       - Destiny Child
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Pearl Abyss
     url: https://www.pearlabyss.com/
     description: South Korean game developer making open-world MMO and action games on its own engine.
@@ -399,7 +399,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCVtC-cy2yO6u0dOB7UeajDw
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Game Science
     url: https://gamesci.cn/
     description: Chinese game developer making action RPGs based on Chinese mythology.
@@ -420,7 +420,7 @@ studios:
       - 'Black Myth: Zhong Kui'
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Kuro Games
     url: https://www.kurogames.com/
     description: Guangzhou game developer making anime-style action games for mobile and PC.
@@ -441,8 +441,8 @@ studios:
       - Wuthering Waves
       - 'Punishing: Gray Raven'
     added_at: '2026-10-30T21:40:17.280Z'
-    url_status: ok
-    url_last_verified: '2026-11-01'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: PlatinumGames
     url: https://www.platinumgames.com/
     description: Osaka game developer specialising in character action games.
@@ -467,7 +467,7 @@ studios:
       x: https://x.com/platinumgames
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Kojima Productions
     url: https://www.kojimaproductions.jp/
     description: Independent Tokyo game studio led by Hideo Kojima, making cinematic action games.
@@ -489,7 +489,7 @@ studios:
       youtube: https://www.youtube.com/c/KOJIMAPRODUCTIONS
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Toge Productions
     url: https://www.togeproductions.com/
     description: Indonesian independent game developer and publisher making narrative pixel-art games.
@@ -508,7 +508,7 @@ studios:
       x: https://twitter.com/togeproductions
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Nodding Heads Games
     url: https://www.noddingheadsgames.com/
     description: Pune game studio making action-adventure games drawn from Indian mythology and art.
@@ -529,7 +529,7 @@ studios:
       x: https://twitter.com/games_heads
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Ogre Head Studio
     url: https://www.ogreheadstudio.com/
     description: Independent game developer in Hyderabad making PC and console games.
@@ -551,8 +551,8 @@ studios:
       youtube: https://www.youtube.com/channel/UCeG6qxIU_CWOiAr7HyadJ6A
       x: https://twitter.com/ogreheadstudio
     added_at: '2026-10-30T21:40:17.280Z'
-    url_status: ok
-    url_last_verified: '2026-11-01'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: SuperGaming
     url: https://www.supergaming.com/
     description: Game developer headquartered in Singapore with studios in Pune, making multiplayer shooters for mobile.
@@ -577,7 +577,7 @@ studios:
       x: https://twitter.com/supergamingnpc
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Mad Mimic
     url: https://madmimic.com/
     description: Independent game developer in São Paulo making stylised action and strategy games.
@@ -598,7 +598,7 @@ studios:
       x: https://x.com/madmimic
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Sloclap
     url: https://www.sloclap.com/
     description: Independent Paris game studio making melee combat and sports games with stylised art.
@@ -622,7 +622,7 @@ studios:
       x: https://x.com/sloclap
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Kokku
     url: https://kokkugames.com/
     description: Brazilian game co-development studio providing art production and full game development.
@@ -642,7 +642,7 @@ studios:
       artstation: https://www.artstation.com/kokku
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Streamline Studios
     url: https://www.streamline-studios.com/
     description: Kuala Lumpur game co-development studio providing art, engineering and full-cycle production.
@@ -662,7 +662,7 @@ studios:
       x: https://twitter.com/streamlinenews
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Juego Studios
     url: https://www.juegostudio.com/
     description: Bengaluru game development and art outsourcing studio working on mobile, PC, console and XR titles.
@@ -693,7 +693,7 @@ studios:
       x: https://www.twitter.com/juegostudio
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: Innerspace VR
     url: https://www.innerspacevr.com/
     description: Paris studio developing VR games and narrative immersive experiences.
@@ -716,7 +716,7 @@ studios:
       x: https://x.com/InnerspaceVR
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: ILCA
     url: https://www.ilca.co.jp/
     description: Game developer in Tokyo that co-develops console titles and produces real-time CG video, art and design for publishers.
@@ -750,7 +750,7 @@ studios:
       x: https://twitter.com/ILCA_jp
     added_at: '2026-10-31T05:09:10.954Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Company page: 397 employees (Apr 2025).'
   - name: miHoYo
     url: https://www.mihoyo.com/
@@ -773,7 +773,7 @@ studios:
       - Zenless Zone Zero
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 5,000 employees (2022). Homepage is a JS shell but live.'
   - name: Cygames
     url: https://www.cygames.co.jp/
@@ -801,7 +801,7 @@ studios:
       - Shadowverse
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Site returned 403 to the fetcher (bot block). Wikipedia: 3,644 employees (2023) and 2026 news, so active.'
   - name: Arc System Works
     url: https://www.arcsystemworks.jp/
@@ -825,7 +825,7 @@ studios:
       x: https://x.com/ARCSY_PR
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 223 employees (Dec 2024).'
   - name: Vanillaware
     url: https://vanillaware.co.jp/
@@ -847,7 +847,7 @@ studios:
       x: https://x.com/vanillaware_boy
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 39 employees (2024).'
   - name: CyberConnect2
     url: https://www.cc2.co.jp/
@@ -879,7 +879,7 @@ studios:
       x: https://twitter.com/PR_CC2
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 272 employees (Feb 2025).'
   - name: Monolith Soft
     url: https://www.monolithsoft.co.jp/
@@ -907,7 +907,7 @@ studios:
       x: https://twitter.com/MONOLITHSOFT
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 344 employees (2025).'
   - name: NCSOFT
     url: https://www.nc.com/
@@ -930,7 +930,7 @@ studios:
       - Throne and Liberty
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: about 3,100 employees.'
   - name: KRAFTON
     url: https://www.krafton.com/
@@ -952,7 +952,7 @@ studios:
       - TERA
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Site returned 403 to the fetcher (bot block). Wikipedia: 3,400+ employees; core studio Bluehole dates to 2007.'
   - name: Smilegate
     url: https://www.smilegate.com/en
@@ -975,7 +975,7 @@ studios:
       - Crossfire
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: about 3,300 employees (2023).'
   - name: Red Candle Games
     url: https://www.redcandlegames.com/
@@ -999,7 +999,7 @@ studios:
       x: https://twitter.com/redcandlegames
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 12 employees.'
   - name: Rayark
     url: https://www.rayark.com/
@@ -1021,7 +1021,7 @@ studios:
       - Sdorica
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: redirect
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 258 employees (2022).'
   - name: NeoBards Entertainment
     url: https://www.neobards.com/
@@ -1049,7 +1049,7 @@ studios:
       x: https://twitter.com/neobards
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: redirect
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: Wikipedia gives HQ Hong Kong; careers page lists only Taipei and Suzhou offices.
   - name: TiMi Studio Group
     url: https://www.timistudios.com/
@@ -1083,7 +1083,7 @@ studios:
       x: https://twitter.com/timistudios
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: NEXON
     url: https://www.nexon.com/
     description: Online game developer and publisher founded in Seoul, now headquartered in Tokyo, with studios in Seoul, Pangyo and Jeju.
@@ -1112,7 +1112,7 @@ studios:
       - The First Descendant
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: redirect
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 7,067 employees (Dec 2021). Homepage is a JS shell but live.'
   - name: Netmarble
     url: https://company.netmarble.com/en
@@ -1135,7 +1135,7 @@ studios:
       youtube: https://www.youtube.com/netmarblegames
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: NEOWIZ
     url: https://www.neowiz.com/
     description: Game developer and publisher in Seongnam making console, PC and mobile titles, including the soulslike Lies of P.
@@ -1161,7 +1161,7 @@ studios:
       x: https://x.com/NEOWIZ_KR
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: redirect
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: gaming arm founded 2007; original company 1997.'
   - name: LIGHTSPEED STUDIOS
     url: https://www.lightspeed-studios.com/
@@ -1187,7 +1187,7 @@ studios:
       - Undawn
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
   - name: MOONTON
     url: https://en.moonton.com/
     description: 'Mobile game developer and publisher in Shanghai behind the MOBA Mobile Legends: Bang Bang and other RPG titles.'
@@ -1210,7 +1210,7 @@ studios:
       linkedin: https://www.linkedin.com/company/moontongames/
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: 2,000+ employees (2025).'
   - name: Devsisters
     url: https://www.devsisters.com/
@@ -1236,5 +1236,5 @@ studios:
       x: https://twitter.com/devsisters
     added_at: '2026-10-31T05:09:10.955Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: 'Wikipedia: about 300 employees (2025).'

@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Interactive
       - Visual Training
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -27,7 +27,7 @@ entries:
     readme_tags:
       - Gestalt
       - Perception
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -46,7 +46,7 @@ entries:
     readme_tags:
       - Deep Color Theory
       - Perception
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -65,7 +65,7 @@ entries:
     readme_tags:
       - Golden Ratio
       - Overlays
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -94,7 +94,7 @@ entries:
         - intermediate
     dual_listed_in:
       - learning-community-industry/inspiration-showcase
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Composition (Arthur Wesley Dow)
     url: https://www.gutenberg.org/ebooks/45410
@@ -114,8 +114,8 @@ entries:
         - intermediate
     readme_tags:
       - Public Domain
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.509Z'
   - name: Pictorial Composition (Henry Rankin Poore)
     url: https://www.gutenberg.org/ebooks/26638
@@ -135,8 +135,8 @@ entries:
         - intermediate
     readme_tags:
       - Public Domain
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.510Z'
   - name: Pixar in a Box
     url: https://www.khanacademy.org/computing/pixar
@@ -159,7 +159,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/animation-principles
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.511Z'
   - name: Nerdwriter1
     url: https://www.youtube.com/@NerdWriter1
@@ -177,5 +177,5 @@ entries:
       skill:
         - beginner
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.512Z'

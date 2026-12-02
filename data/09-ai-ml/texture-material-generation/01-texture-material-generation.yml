@@ -20,7 +20,7 @@ entries:
       - Texturing
       - Projection
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.244Z'
   - name: Material Anything
     url: https://github.com/3DTopia/MaterialAnything
@@ -42,7 +42,7 @@ entries:
       - PBR
       - Texturing
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.277Z'
   - name: twirl
     url: https://twirl.tools/
@@ -67,7 +67,7 @@ entries:
       - PBR
       - Text to material
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T21:43:45.762Z'
   - name: PBRFusion 4
     url: https://huggingface.co/NightRaven109/PBRFusion4
@@ -96,7 +96,7 @@ entries:
       - ai-ml-for-cg/comfyui-ecosystem
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.417Z'
   - name: TEXGen
     url: https://github.com/CVMI-Lab/TEXGen
@@ -119,7 +119,7 @@ entries:
       - UV Texturing
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.448Z'
   - name: DreamMat
     url: https://github.com/zzzyuqing/DreamMat
@@ -145,7 +145,7 @@ entries:
       - Text-to-PBR
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.449Z'
   - name: Material Palette
     url: https://github.com/astra-vision/MaterialPalette
@@ -171,7 +171,7 @@ entries:
       - Photo-to-PBR
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.450Z'
   - name: Material Map Generator
     url: https://github.com/joeyballentine/Material-Map-Generator
@@ -188,3 +188,5 @@ entries:
         - pbr
         - ai-generative
     added_at: '2026-11-10T11:10:44.359Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

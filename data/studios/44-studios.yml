@@ -20,7 +20,7 @@ studios:
       vimeo: https://vimeo.com/fabercourtial
     added_at: '2026-11-05T18:39:02.479Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kollision
     url: https://kollision.dk/
     description: Aarhus design office making interactive exhibitions, light installations and dynamic media for museums and brands.
@@ -37,7 +37,7 @@ studios:
       vimeo: http://vimeo.com/kollision
     added_at: '2026-11-05T18:39:02.480Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ACME Studios
     url: https://www.acmeai.com/
     description: AI-powered visual effects studio combining proprietary machine learning with VFX craft for film and series.
@@ -57,7 +57,7 @@ studios:
       - episodic
     added_at: '2026-11-05T18:39:02.481Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Innovative Dreams
     url: https://www.innovativedreams.com/
     description: AI-native film and TV studio combining virtual production, performance capture and generative AI.
@@ -72,7 +72,7 @@ studios:
       - episodic
     added_at: '2026-11-05T18:39:02.482Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: EDGLRD
     url: https://edglrd.com/
     description: Miami Beach creative collective making films and digital work with game engines and generative tools.
@@ -87,7 +87,7 @@ studios:
       - music-video
     added_at: '2026-11-05T18:39:02.483Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Reblika Labs
     url: https://www.reblika.com/
     description: Rotterdam studio of technical artists building real-time digital humans and characters in Unreal Engine for VR, games and AI kiosks.
@@ -106,7 +106,7 @@ studios:
       linkedin: https://www.linkedin.com/company/reblika/
     added_at: '2026-11-05T18:39:02.484Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Khora
     url: https://khora.com/
     description: Copenhagen immersive production studio making VR, AR, AI avatars and 3D work for marketing, culture, training and healthcare.
@@ -122,8 +122,8 @@ studios:
       instagram: https://www.instagram.com/khoravr/
       linkedin: https://www.linkedin.com/company/khora-reality
     added_at: '2026-11-05T18:39:02.485Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: NSYNK
     url: https://www.nsynk.de/en
     description: Frankfurt studio producing XR and VR experiences, AI avatars, films and trade fair installations for brands and culture.
@@ -141,7 +141,7 @@ studios:
       linkedin: https://www.linkedin.com/company/nsynk/
     added_at: '2026-11-05T18:39:02.486Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: INVR.SPACE
     url: https://invr.space/
     description: Berlin virtual reality studio producing VR films and experiences, plus XR platform development and distribution.
@@ -162,7 +162,7 @@ studios:
       linkedin: https://www.linkedin.com/company/invr-space/
     added_at: '2026-11-05T18:39:02.487Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Emissive
     url: https://www.emissive.fr/en/
     description: Paris studio creating VR and AR experiences, including location-based Immersive Expeditions for cultural venues.
@@ -180,7 +180,7 @@ studios:
       linkedin: https://www.linkedin.com/company/emissive/
     added_at: '2026-11-05T18:39:02.488Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Lucion
     url: https://lucion.ca/
     description: Montreal digital studio designing immersive light, projection and interactive environments for public spaces.
@@ -197,7 +197,7 @@ studios:
       vimeo: https://vimeo.com/user17764121
     added_at: '2026-11-05T18:39:02.489Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: MESO
     url: https://meso.design/en
     description: Frankfurt studio designing interactive media, presentation systems and digital installations for physical spaces.
@@ -216,7 +216,7 @@ studios:
       youtube: https://www.youtube.com/c/mesounimpressed
     added_at: '2026-11-05T18:39:02.490Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Primordial Soup
     url: https://www.primordialsoup.ai/
     description: Artist-led story studio founded by Darren Aronofsky making films and series with generative AI workflows, in partnership with Google DeepMind.
@@ -236,7 +236,7 @@ studios:
       instagram: https://www.instagram.com/primordialsouplabs
     added_at: '2026-11-05T18:39:02.491Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 30 Ninjas
     url: https://www.30ninjas.com/
     description: Immersive content studio co-founded by Doug Liman making VR, AR, mixed reality and AI-driven stories.
@@ -256,7 +256,7 @@ studios:
       linkedin: https://www.linkedin.com/company/30ninjas
     added_at: '2026-11-05T18:39:02.492Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: The Boundary
     url: https://www.the-boundary.com/
     description: Architectural visualisation studio making CGIs, marketing films, virtual tours and digital twins for developers and architects.
@@ -281,7 +281,7 @@ studios:
       behance: https://www.behance.net/theboundary
     added_at: '2026-11-05T18:39:02.493Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Shanghai Crystal CG
     url: https://www.crystalcg.net/
     description: Digital media studio making property and brand films, interactive exhibits and immersive showrooms for developers and brands.
@@ -304,7 +304,7 @@ studios:
       - Shimao Shenzhen-Hong Kong International Center exhibition hall
     added_at: '2026-11-05T18:39:02.494Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Foton Render Studio
     url: https://fotonrenderstudio.com/
     description: Architectural visualization studio making interior and exterior renders for architects and developers.
@@ -319,7 +319,7 @@ studios:
       instagram: https://www.instagram.com/foton.renderstudio
     added_at: '2026-11-05T18:39:02.495Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Gumira Studia
     url: https://gumirastudia.com/
     description: Architectural visualisation studio making marketing CGIs, animated films and 360 panoramas for architects and developers.
@@ -336,7 +336,7 @@ studios:
       behance: https://www.behance.net/gumirastudia
     added_at: '2026-11-05T18:39:02.496Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: EMELEN VISUALS
     url: https://emelenvisuals.com/
     description: Architectural visualization studio making renders, animations and virtual tours for developers and architects in Latin America and the US.
@@ -351,7 +351,7 @@ studios:
       behance: https://www.behance.net/emelen-visuals
     added_at: '2026-11-05T18:39:02.497Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Three Point Six
     url: https://www.threepointsix.co/
     description: Render studio making architectural images, films and VR for architects and competitions.
@@ -372,7 +372,7 @@ studios:
       behance: https://www.behance.net/36renders
     added_at: '2026-11-05T18:39:02.498Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: REDVERTEX
     url: https://redvertex.com/
     description: Archviz studio making architectural CGIs and films for architects and developers, with teams across Europe and the UAE.
@@ -398,7 +398,7 @@ studios:
       linkedin: https://www.linkedin.com/company/redvertex
     added_at: '2026-11-05T18:39:02.499Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: sqr studio
     url: https://sqr.studio/
     description: Architectural visualization studio making renders for real estate marketing and architects.
@@ -415,7 +415,7 @@ studios:
       linkedin: https://www.linkedin.com/company/sqrstudio
     added_at: '2026-11-05T18:39:02.500Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Darkroom
     url: https://www.darkroomstudio.com/
     description: Architectural visualization studio making renders, animation and VR for developers and architecture firms.
@@ -433,7 +433,7 @@ studios:
       behance: https://www.behance.net/dark_room
     added_at: '2026-11-05T18:39:02.501Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: LucydDreams
     url: https://lucyddreams.com/
     description: Visualisation studio making architectural imagery, films and digital experiences.
@@ -447,7 +447,7 @@ studios:
       - real-estate
     added_at: '2026-11-05T18:39:02.502Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ink
     url: https://www.inkvisual.co/
     description: Architectural visualisation studio making CGI stills, animation and VR for architects, interiors and landscape projects.
@@ -464,7 +464,7 @@ studios:
       behance: https://www.behance.net/inkvisual
     added_at: '2026-11-05T18:39:02.503Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Visense Studio
     url: https://www.visensestudio.com/
     description: Real estate visualization studio making renders, animation and interactive sales tools for developers, architects and interior designers.
@@ -483,7 +483,7 @@ studios:
       behance: https://www.behance.net/visense3drendering
     added_at: '2026-11-05T18:39:02.504Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: CYLIND
     url: https://www.cylind.com/
     description: Architectural visualization studio making exterior and interior renders, animation and 360 tours for architects and developers.
@@ -501,7 +501,7 @@ studios:
       behance: https://www.behance.net/cylindstudio
     added_at: '2026-11-05T18:39:02.505Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Pureblink
     url: https://home.pureblink.digital/
     description: Proptech and visualization studio making renders, real-time apps, VR and sales tools for luxury residential and hospitality projects.
@@ -526,7 +526,7 @@ studios:
       vimeo: https://vimeo.com/pureblink
     added_at: '2026-11-05T18:39:02.506Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: BBRenderStudio
     url: https://www.bbrenderstudio.com/
     description: Architectural visualization studio making exterior and interior renders, animation and 360 tours for architects and developers.
@@ -548,7 +548,7 @@ studios:
       behance: https://www.behance.net/bbrenderstudio
     added_at: '2026-11-05T18:39:02.507Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: NoTriangle Studio
     url: https://notrianglestudio.com/
     description: Architectural visualization studio making renderings, animation and VR tours for luxury real estate developers in North America.
@@ -568,7 +568,7 @@ studios:
       youtube: https://www.youtube.com/@notriangle_studio
     added_at: '2026-11-05T18:39:02.508Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Topside Front
     url: https://topsidefront.com/
     description: Architectural visualization studio making images, films and 360 tours for architects and real estate developers.
@@ -586,7 +586,7 @@ studios:
       vimeo: https://vimeo.com/topsidefront
     added_at: '2026-11-05T18:39:02.509Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Render Atelier
     url: https://renderatelier.com/
     description: 3D rendering studio making architectural CGI, animation and virtual tours for developers and architects.
@@ -608,7 +608,7 @@ studios:
       linkedin: https://www.linkedin.com/company/render-atelier
     added_at: '2026-11-05T18:39:02.510Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ZUH Visuals
     url: https://zuhvisuals.com/
     description: Architectural visualization studio making photoreal images and films for architects and developers.
@@ -627,7 +627,7 @@ studios:
       vimeo: https://vimeo.com/zuhvisuals
     added_at: '2026-11-05T18:39:02.511Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: BOCO Studio
     url: https://www.bocostudio.com/
     description: Architectural visualization studio making 3D images, animations and 360 tours for architects, developers and designers.
@@ -644,7 +644,7 @@ studios:
       linkedin: https://www.linkedin.com/company/boco-studio
     added_at: '2026-11-05T18:39:02.512Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: JACO images
     url: https://www.jacoimages.com/
     description: Architectural visualization studio founded by architects, making images and films for architects, developers and scenographers.
@@ -664,7 +664,7 @@ studios:
       linkedin: https://www.linkedin.com/company/jaco-images
     added_at: '2026-11-05T18:39:02.513Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Emme Works
     url: https://www.emmeworks.it/
     description: Rendering studio making architectural and property renders, product CGI, videos and virtual tours for real estate and design brands.
@@ -683,7 +683,7 @@ studios:
       linkedin: https://www.linkedin.com/company/emme-works
     added_at: '2026-11-05T18:39:02.514Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: TECMA
     url: https://www.tecmasolutions.com/
     description: Real estate tech company making renders, virtual tours and digital sales platforms for developers and asset managers.
@@ -713,7 +713,7 @@ studios:
       linkedin: https://www.linkedin.com/company/tecmasolutions
     added_at: '2026-11-05T18:39:02.515Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 4Real Studio
     url: https://www.4realstudio.com/
     description: Studio making renders, architectural animation, virtual tours and VR for real estate developers and product brands.
@@ -732,7 +732,7 @@ studios:
       linkedin: https://www.linkedin.com/company/4realstudio
     added_at: '2026-11-05T18:39:02.516Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Impact 3D
     url: https://impactdesign.co.in/
     description: Architectural visualization studio making renders and walkthrough films for developers and architects in India.
@@ -750,7 +750,7 @@ studios:
       vimeo: https://vimeo.com/impact3d
     added_at: '2026-11-05T18:39:02.517Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Wiak Studio
     url: https://www.wiak.studio/
     description: 3D visualisation and animation studio making architectural images, films and product imagery.
@@ -769,7 +769,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wiak-studio
     added_at: '2026-11-05T18:39:02.518Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Viewzz Studio
     url: https://www.viewzz-studio.com/
     description: Real estate visualization studio making 3D renders, architectural animation and virtual staging for agencies and developers.
@@ -782,8 +782,8 @@ studios:
     markets:
       - real-estate
     added_at: '2026-11-05T18:39:02.519Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: HL Visual
     url: https://www.hlvisual.com/
     description: 3D rendering studio making exterior and interior renders, floor plans and animation for developers and visualization studios abroad.
@@ -803,7 +803,7 @@ studios:
       youtube: https://www.youtube.com/@hlvisual916
     added_at: '2026-11-05T18:39:02.520Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: CG Record Studio
     url: https://cgrecordstudio.com/
     description: Architectural rendering and CGI studio making stills, property films and TV commercials for developers and brands.
@@ -839,7 +839,7 @@ studios:
       behance: https://www.behance.net/cgrecord
     added_at: '2026-11-05T18:39:02.521Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Marygold Studio
     url: https://marygold-studio.com/
     description: Real estate visualization agency making renders, animation and branding for developers, hotels and commercial projects.
@@ -861,7 +861,7 @@ studios:
       youtube: https://www.youtube.com/@MarygoldStudio
     added_at: '2026-11-05T18:39:02.522Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: KreatiViz
     url: https://www.kreativiz.com/
     description: Architectural CGI studio making renders, photomontages and animation for architects, developers and estate agents.
@@ -881,7 +881,7 @@ studios:
       youtube: https://www.youtube.com/@kreativiz
     added_at: '2026-11-05T18:39:02.523Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Stuart
     url: https://stuartcg.studio/
     description: Architectural visualization studio making renders, films and floor plans for real estate developers in Brazil.
@@ -898,8 +898,8 @@ studios:
       linkedin: https://www.linkedin.com/company/stuartcgstudio
       behance: https://www.behance.net/stuartcgstudio
     added_at: '2026-11-05T18:39:02.524Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Imperfct*
     url: https://imperfct.com/
     description: CGI studio making architectural and product visualization for architects, luxury brands and real estate developers.
@@ -919,7 +919,7 @@ studios:
       behance: https://www.behance.net/imperfct
     added_at: '2026-11-05T18:39:02.525Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Virginlemon
     url: https://virginlemon.com/
     description: Visualization studio founded by architects, making stills and films for architecture practices and developers.
@@ -937,7 +937,7 @@ studios:
       - Tirana tower (Shigeru Ban)
     added_at: '2026-11-05T18:39:02.526Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: bucharest.studio
     url: https://www.bucharest.studio/
     description: Visualization practice making high-end images and animation for architects, developers and competitions.
@@ -957,7 +957,7 @@ studios:
       instagram: http://www.instagram.com/bucharest.studio
     added_at: '2026-11-05T18:39:02.527Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dezoor
     url: https://dezoor.com/
     description: Real estate visualization studio making CGI, 3D animation, VR 360 and interactive sales apps for developers in Vietnam.
@@ -981,4 +981,4 @@ studios:
       youtube: https://www.youtube.com/@Dezoor
     added_at: '2026-11-05T18:39:02.528Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'

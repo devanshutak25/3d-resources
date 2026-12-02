@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Expressions
       - Essentials
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -33,7 +33,7 @@ entries:
     readme_tags:
       - Templates
       - Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: After Effects Command IDs
     url: https://hyperbrew.github.io/after-effects-command-ids/
@@ -52,7 +52,7 @@ entries:
       - Scripting
       - Reference
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.414Z'
   - name: After Effects Scripting Guide (docsforadobe)
     url: https://ae-scripting.docsforadobe.dev/
@@ -70,7 +70,7 @@ entries:
       - Scripting
       - Docs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.415Z'
   - name: After Effects Expression Reference (docsforadobe)
     url: https://ae-expressions.docsforadobe.dev/
@@ -88,5 +88,5 @@ entries:
       - Expressions
       - Docs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.416Z'

@@ -22,6 +22,8 @@ entries:
       - MCP
     year: 2026
     added_at: '2026-11-08T19:03:24.786Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
   - name: Meta XR Simulator
     url: https://developers.meta.com/horizon/documentation/unity/xrsim-intro/
     description: Desktop OpenXR runtime that simulates Quest headsets with synthetic rooms, passthrough and scene data, multiplayer clients and session record/replay, so apps run without a headset.
@@ -41,6 +43,8 @@ entries:
       - Quest
       - Simulator
     added_at: '2026-11-08T19:03:24.787Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
   - name: Meta XR All-in-One SDK (Unity)
     url: https://developers.meta.com/horizon/documentation/unity/unity-package-manager/
     description: Bundled Unity packages from Meta for Quest VR and MR development, replacing the deprecated Oculus Integration and including the Mixed Reality Utility Kit.
@@ -66,6 +70,8 @@ entries:
     dual_listed_in:
       - game-development/unity-engine-resources
     added_at: '2026-11-08T19:03:24.788Z'
+    url_last_verified: '2026-12-02'
+    url_status: redirect
   - name: NorthStar (Meta Unity Showcase)
     url: https://github.com/oculus-samples/Unity-NorthStar
     description: MIT-licensed Quest VR showcase project in Unity 6 with an ocean system, rope physics, time-of-day lighting, Application Spacewarp URP fork, and hand and body tracking.
@@ -96,7 +102,7 @@ entries:
       - game-development/unity-engine-resources
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.789Z'
   - name: Spectacles Developers (Snap)
     url: https://developers.snap.com/spectacles/home
@@ -118,7 +124,7 @@ entries:
       - AR Glasses
       - Lens Studio
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.790Z'
   - name: MindAR
     url: https://github.com/hiukim/mind-ar-js
@@ -139,7 +145,7 @@ entries:
       - WebAR
       - Face Tracking
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.794Z'
   - name: Niantic Spatial SDK
     url: https://www.nianticspatial.com/
@@ -161,7 +167,7 @@ entries:
       - VPS
       - Geospatial AR
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.795Z'
   - name: Mattercraft (Zappar)
     url: https://zap.works/mattercraft/
@@ -184,7 +190,7 @@ entries:
       - WebAR
       - No-Code
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.796Z'
   - name: encantar.js
     url: https://encantar.dev/
@@ -204,3 +210,5 @@ entries:
         - real-time
         - gpu
     added_at: '2026-11-10T11:10:44.591Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

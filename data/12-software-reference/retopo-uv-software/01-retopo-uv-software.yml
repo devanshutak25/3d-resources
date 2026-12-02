@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - Free
       - Auto Retopo
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2022-01-03'
@@ -41,7 +41,7 @@ entries:
     readme_tags:
       - Retopo + Bake
       - Classic
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
@@ -55,7 +55,7 @@ entries:
     readme_tags:
       - Free
       - Auto Retopo
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -86,7 +86,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Standalone
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/uv-tools
@@ -109,7 +109,7 @@ entries:
     readme_tags:
       - UDIM
       - Packing
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/uv-tools
@@ -130,7 +130,7 @@ entries:
     readme_tags:
       - Flatten-based
       - Classic
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/uv-tools
@@ -158,7 +158,7 @@ entries:
     readme_tags:
       - Sculpt + Retopo
       - PBR Paint
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
@@ -182,7 +182,7 @@ entries:
     readme_tags:
       - PBR Paint Only
       - Standalone
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: 3D Coat Print
     url: https://pilgway.com/product/3dcoatprint
@@ -203,7 +203,7 @@ entries:
     readme_tags:
       - Voxel Sculpt
       - 3D Print
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     pricing_last_verified: '2026-10-05'
   - name: Cozy Blanket
@@ -229,7 +229,7 @@ entries:
     readme_tags:
       - iPad Sculpt
       - Auto Retopo
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: unreachable
     deprecated: true
     dual_listed_in:
@@ -254,7 +254,7 @@ entries:
     readme_tags:
       - iPad UV
       - iPad Paint
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: unreachable
     deprecated: true
     dual_listed_in:
@@ -280,7 +280,7 @@ entries:
     readme_tags:
       - Cross-DCC
       - Auto Quad
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
@@ -304,7 +304,7 @@ entries:
     readme_tags:
       - Blender Suite
       - Manual Retopo
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
@@ -325,8 +325,8 @@ entries:
     readme_tags:
       - ZBrush Plugin
       - Topology Transfer
-    url_last_verified: '2026-11-01'
-    url_status: unreachable
+    url_last_verified: '2026-12-02'
+    url_status: redirect
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
   - name: Meshmixer
@@ -347,7 +347,7 @@ entries:
     readme_tags:
       - Free
       - Discontinued
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
@@ -369,7 +369,7 @@ entries:
         - win
         - linux
     added_at: '2026-10-05T08:51:07.095Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -400,7 +400,7 @@ entries:
       - tools-pipeline-utilities/uv-tools
       - modeling-sculpting-texturing/3ds-max-plugins
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.605Z'
   - name: CozyBlanket Pro
     url: https://sparseal.com/cozyblanket-pro/
@@ -431,7 +431,7 @@ entries:
       - tools-pipeline-utilities/retopology-mesh-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.623Z'
   - name: Alpaca3D
     url: https://alpaca3d.app/
@@ -458,7 +458,7 @@ entries:
       - tools-pipeline-utilities/uv-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.639Z'
   - name: InstaLOD
     url: https://instalod.com/
@@ -491,5 +491,5 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.652Z'

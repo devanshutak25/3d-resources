@@ -11,7 +11,7 @@ studios:
     founded: 2024
     added_at: '2026-11-09T02:47:52.604Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Sons of a Bit
     url: https://sonsofabit.com/
     description: Studio making games and AR, MR and VR interactive applications.
@@ -27,7 +27,7 @@ studios:
     founded: 2022
     added_at: '2026-11-09T02:47:52.605Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gambrinous
     url: https://store.steampowered.com/developer/gambrinous
     description: Dublin indie studio making digital games inspired by tabletop and board games.
@@ -43,7 +43,7 @@ studios:
       - Eyes of Hellfire
     added_at: '2026-11-09T02:47:52.606Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Stormcloud Games
     url: https://stormcloudgames.com/
     description: Dundee indie developer of action games such as Brut@l and Junkster, plus work-for-hire web games.
@@ -62,7 +62,7 @@ studios:
       - Island Saver
     added_at: '2026-11-09T02:47:52.607Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Surgent Studios
     url: https://www.surgentstudios.com/
     description: Transmedia studio founded by actor Abubakar Salim, making narrative games and short films.
@@ -83,7 +83,7 @@ studios:
       linkedin: https://www.linkedin.com/company/surgent-studios
     added_at: '2026-11-09T02:47:52.608Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Enchanted Arcade
     url: https://www.enchantedarcade.com/
     description: London indie team making narrative games, starting with The Cascadier.
@@ -101,7 +101,7 @@ studios:
       linkedin: https://www.linkedin.com/company/enchanted-arcade/
     added_at: '2026-11-09T02:47:52.609Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Codebyfire
     url: https://www.codebyfire.com/
     description: Small Bristol studio behind The Colonists, a settlement-building strategy game.
@@ -116,7 +116,7 @@ studios:
       - The Colonists
     added_at: '2026-11-09T02:47:52.610Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Fireblade Software
     url: https://firebladesoftware.com/
     description: UK indie developer of Abandon Ship and SENTRY.
@@ -133,7 +133,7 @@ studios:
       instagram: https://www.instagram.com/firebladesoftware/
     added_at: '2026-11-09T02:47:52.611Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Hairy Heart Games
     url: https://hairyheart.games/
     description: Glasgow studio making original games plus co-development and work-for-hire on games, VR and interactive apps.
@@ -151,7 +151,7 @@ studios:
       instagram: https://www.instagram.com/hairyheartgames/
     added_at: '2026-11-09T02:47:52.612Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: 1CC Games
     url: https://www.1ccgames.com/
     description: 'Small London indie studio making arcade games such as Space Moth: Lunar Edition and Silver Bullet.'
@@ -169,7 +169,7 @@ studios:
       - Star Hunter DX
     added_at: '2026-11-09T02:47:52.613Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Exabyte Games
     url: https://exabytegames.com/
     description: Sheffield indie studio making strategy games for PC with mobile versions, including Final Outpost.
@@ -189,7 +189,7 @@ studios:
       linkedin: https://www.linkedin.com/company/exabyte-games/
     added_at: '2026-11-09T02:47:52.614Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ice BEAM
     url: https://www.icebeam.co.uk/
     description: Dundee indie studio behind the racing game Make Way.
@@ -206,7 +206,7 @@ studios:
       instagram: https://www.instagram.com/icebeamgames/
     added_at: '2026-11-09T02:47:52.615Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Damp Gnat
     url: https://www.dampgnat.com/
     description: 'Brighton indie studio behind Wonderputt Forever and Icycle: On Thin Ice, now developing a mixed reality game.'
@@ -222,6 +222,8 @@ studios:
       - 'Icycle: On Thin Ice'
       - Wonderputt
     added_at: '2026-11-09T02:47:52.616Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Cardboard Sword
     url: https://cardboardsword.co.uk/
     description: North East England studio making original games and providing Unreal Engine co-development for clients.
@@ -237,7 +239,7 @@ studios:
       - The Siege and the Sandfox
     added_at: '2026-11-09T02:47:52.617Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Glowfrog Games
     url: https://www.playpiecedtogether.com/
     description: Two-person UK studio working with freelancers, developer of Pieced Together.
@@ -253,7 +255,7 @@ studios:
       instagram: https://instagram.com/glowfroggames
     added_at: '2026-11-09T02:47:52.618Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Meteor Pixel
     url: https://www.meteorpixel.co.uk/
     description: Bristol studio offering Unreal Engine co-development, art and UX for indie and AA teams, and making its own game Little Corners.
@@ -274,7 +276,7 @@ studios:
       instagram: https://www.instagram.com/littlecornersgame/
     added_at: '2026-11-09T02:47:52.619Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Party for Introverts
     url: https://partyforintroverts.com/
     description: Two-person London indie team making story-driven narrative games such as Cabernet and A Lozenge.
@@ -293,7 +295,7 @@ studios:
       linkedin: https://www.linkedin.com/company/72083495/
     added_at: '2026-11-09T02:47:52.620Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Pawsmonaut Games
     url: https://www.pawsmonaut.games/
     description: Scottish indie studio founded in 2023, making premium games without microtransactions, including AETHUS and Tidy Up the Town.
@@ -309,7 +311,7 @@ studios:
       - Tidy Up the Town
     added_at: '2026-11-09T02:47:52.621Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Robust Games
     url: https://robust.games/
     description: UK indie studio founded in 2021, making handcrafted narrative and adventure games such as Loco Motive.
@@ -327,7 +329,7 @@ studios:
       instagram: https://www.instagram.com/robustgames/
     added_at: '2026-11-09T02:47:52.622Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gangbusters
     url: https://battletabs.com/
     description: UK indie studio behind BattleTabs, a free-to-play naval strategy game on web, mobile, Steam and Discord.
@@ -343,7 +345,7 @@ studios:
       - BattleTabs
     added_at: '2026-11-09T02:47:52.623Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Saltstone Studios
     url: https://saltstonestudios.com/
     description: Small Northern Ireland team making systems-based narrative games, including The Pale Beyond.
@@ -359,7 +361,7 @@ studios:
       instagram: https://www.instagram.com/saltstonestudios/
     added_at: '2026-11-09T02:47:52.624Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Silver Script Games
     url: https://www.silverscriptgames.com/
     description: Micro studio based around Guildford, developer of the narrative game The Quiet Things.
@@ -374,7 +376,7 @@ studios:
       - The Quiet Things
     added_at: '2026-11-09T02:47:52.625Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Whitepot Studios
     url: https://whitepotstudios.com/
     description: Belfast studio making its own games and Unity mobile and PC games for clients.
@@ -391,7 +393,7 @@ studios:
       - Ho-Ho-Home Invasion
     added_at: '2026-11-09T02:47:52.626Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Lo-Fi Games
     url: https://lofigames.com/
     description: Bristol studio behind the open-world RPG Kenshi, now developing Kenshi 2.
@@ -410,7 +412,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lo-fi-games-ltd
     added_at: '2026-11-09T02:47:52.627Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Biscuit Factory Games
     url: https://biscuitfactorygames.com/
     description: Tiny Dublin studio making small strategy and cosy games such as the 4X Tree Kingdoms and the town-builder Papaya Plaza.
@@ -426,7 +428,7 @@ studios:
       - Papaya Plaza
     added_at: '2026-11-09T02:47:52.628Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Black Shamrock
     url: https://www.black-shamrock.com/
     description: Dublin co-development studio working on AAA RPG and action-adventure games for PC and consoles, part of Virtuos since 2017.
@@ -444,7 +446,7 @@ studios:
       - 'Paranoia: Happiness is Mandatory'
     added_at: '2026-11-09T02:47:52.629Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Viridian Software
     url: https://viridiansoftware.com/
     description: Dublin porting studio bringing games to consoles across many engines, with QA, remasters and platform certification.
@@ -460,7 +462,7 @@ studios:
       - Cooking Companions (port)
     added_at: '2026-11-09T02:47:52.630Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Autumn Pioneer
     url: https://autumnpioneer.com/
     description: London studio behind Shashingo, a game for learning Japanese through photography.
@@ -476,7 +478,7 @@ studios:
       - 'Shashingo: Learn Japanese with Photography'
     added_at: '2026-11-09T02:47:52.631Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bellyflop Games
     url: https://bellyflopgames.com/
     description: London indie studio behind The Horde Wants You Dead.
@@ -490,8 +492,8 @@ studios:
     notable:
       - The Horde Wants You Dead
     added_at: '2026-11-09T02:47:52.632Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: CATASTROPHIC_OVERLOAD
     url: https://catastrophicoverload.com/
     description: Bristol indie studio founded in 2019, making multiplayer games such as Bish Bash Bots and Drink More Glurp.
@@ -507,8 +509,8 @@ studios:
       - Bish Bash Bots
       - Drink More Glurp
     added_at: '2026-11-09T02:47:52.633Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Canteen
     url: https://canteen.games/
     description: 'Two-person Brighton studio making narrative sci-fi games, including CorpoNation: The Sorting Process.'
@@ -526,7 +528,7 @@ studios:
       instagram: https://www.instagram.com/canteengames/
     added_at: '2026-11-09T02:47:52.634Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: College Fun Games
     url: https://www.collegefun.games/
     description: Edinburgh indie studio making accessible point-and-click adventure games such as The Protagonish.
@@ -542,7 +544,7 @@ studios:
       - Less Miserables
     added_at: '2026-11-09T02:47:52.635Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Flump Studios
     url: http://www.flumpstudios.co.uk/
     description: Leamington Spa indie studio making arcade games such as Horizon Shift and Ruyn HD.
@@ -560,7 +562,7 @@ studios:
       - Horizon Shift
     added_at: '2026-11-09T02:47:52.636Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Foulball Hangover
     url: https://foulballhangover.com/
     description: UK studio best known for Hydroneer, a mining and building sandbox game.
@@ -575,7 +577,7 @@ studios:
       - 'Hydroneer: Journey to Volcalidus'
     added_at: '2026-11-09T02:47:52.637Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Galatico Studios
     url: https://www.galaticostudios.co.uk/
     description: Independent UK studio behind the game Galatico.
@@ -588,8 +590,8 @@ studios:
     notable:
       - Galatico
     added_at: '2026-11-09T02:47:52.638Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Archangel Softworks
     url: https://archangelsoftworks.co.uk/
     description: 'Independent UK studio behind Highway Noir and Vectic: Boosted.'
@@ -604,7 +606,7 @@ studios:
       - 'Vectic: Boosted'
     added_at: '2026-11-09T02:47:52.639Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Arboreta Games
     url: https://www.arboretagames.com/
     description: Scottish micro studio making narrative games set in Scotland, including It Sleeps Below the Haar.
@@ -619,7 +621,7 @@ studios:
       - Unto the Aurora
     added_at: '2026-11-09T02:47:52.640Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Hollow Ponds
     url: http://thehollowponds.com/
     description: London indie studio behind the warehouse puzzle games Wilmot's Warehouse and Wilmot Works It Out.
@@ -634,8 +636,8 @@ studios:
       - Wilmot Works It Out
       - Wilmot's Warehouse
     added_at: '2026-11-09T02:47:52.641Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Hotel Outlaw
     url: https://hoteloutlaw.co.uk/
     description: Small Swansea indie studio, developer of the game Character Limit.
@@ -650,7 +652,7 @@ studios:
       - Character Limit
     added_at: '2026-11-09T02:47:52.642Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Inklingwood Studios
     url: https://foolishmortalsgame.com/
     description: UK indie studio behind Foolish Mortals.
@@ -664,7 +666,7 @@ studios:
       - Foolish Mortals
     added_at: '2026-11-09T02:47:52.643Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Jaw Drop Games
     url: https://www.jawdropgames.com/
     description: Brighton indie studio developing Deathground.
@@ -678,8 +680,8 @@ studios:
     notable:
       - Deathground
     added_at: '2026-11-09T02:47:52.644Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Koffeecup
     url: https://www.koffeecup.net/
     description: London studio making games and VR experiences, including Hoomanz! and the Red Bull Doodle Art VR gallery.
@@ -697,7 +699,7 @@ studios:
       - 'Red Bull Doodle Art: Global VR Gallery'
     added_at: '2026-11-09T02:47:52.645Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: LAVABIRD
     url: https://lavabird.games/
     description: London game studio behind Warside.
@@ -712,7 +714,7 @@ studios:
       - Warside
     added_at: '2026-11-09T02:47:52.646Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Late Night Games
     url: https://latenightgames.net/
     description: Cambridge studio making narrative role-playing games, best known for cyberpunkdreams.
@@ -728,7 +730,7 @@ studios:
       - cyberpunkdreams
     added_at: '2026-11-09T02:47:52.647Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Lowtek Games
     url: https://www.lowtek.games/
     description: Scottish indie studio founded in 2020, making games and tools that support dyslexic players.
@@ -744,7 +746,7 @@ studios:
       - FLEA!2
     added_at: '2026-11-09T02:47:52.648Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Goldhawk Interactive
     url: https://store.steampowered.com/developer/goldhawk
     description: London studio making turn-based strategy games, best known for the Xenonauts series.
@@ -761,7 +763,7 @@ studios:
       - Xenonauts
     added_at: '2026-11-09T02:47:52.649Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Hole in the Sleeve Game Studios
     url: https://www.holeinthesleevegamestudios.com/
     description: Remote UK studio working around London, developer of STORROR Parkour PRO.
@@ -776,7 +778,7 @@ studios:
       - STORROR Parkour PRO
     added_at: '2026-11-09T02:47:52.650Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Psyanotek
     url: http://psyanotek.com/
     description: 'North Wales team developing strategy games for PC, including Wizard Warfare and Wizard Warfare 2: Cephalopod Wars.'
@@ -790,8 +792,8 @@ studios:
       - 'Wizard Warfare 2: Cephalopod Wars'
       - Wizard Warfare
     added_at: '2026-11-09T02:47:52.651Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Studio Wife
     url: https://www.studiowife.com/
     description: London microstudio making narrative-driven games, including I Write Games Not Tragedies.
@@ -806,7 +808,7 @@ studios:
       - I Write Games Not Tragedies
     added_at: '2026-11-09T02:47:52.652Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Terror Dog Studio
     url: https://www.terrordog.com/
     description: 'Belfast indie studio behind Ultimate Zombie Defense 2 and Hellstuck: Rage With Your Friends.'
@@ -823,4 +825,4 @@ studios:
       - 'Hellstuck: Rage With Your Friends'
     added_at: '2026-11-09T02:47:52.653Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

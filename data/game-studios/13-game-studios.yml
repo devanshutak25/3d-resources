@@ -22,7 +22,7 @@ studios:
       linkedin: https://www.linkedin.com/company/red-barrels/
       youtube: https://www.youtube.com/user/redbarrelsgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.585Z'
   - name: Haven Studios
     url: https://havenstudios.com/en/
@@ -42,8 +42,8 @@ studios:
       x: https://x.com/havenstudiosinc
       linkedin: https://www.linkedin.com/company/haven-studios-inc/
       instagram: https://www.instagram.com/havenstudiosinc/
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.598Z'
   - name: Gameloft Montréal
     url: https://www.gameloft.com/gameloft-studios/montreal
@@ -66,7 +66,7 @@ studios:
     social:
       x: https://x.com/GameloftMTL
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.613Z'
   - name: Blackbird Interactive
     url: https://www.blackbirdinteractive.com/
@@ -90,7 +90,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/blackbird-interactive-inc/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.626Z'
   - name: Hinterland Studio
     url: https://www.hinterland.com/
@@ -108,7 +108,7 @@ studios:
     founded: 2012
     careers: https://www.hinterland.com/latest/careers
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.640Z'
   - name: Thunder Lotus Games
     url: https://thunderlotusgames.com/
@@ -132,7 +132,7 @@ studios:
     social:
       instagram: https://www.instagram.com/thunderlotus/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.653Z'
   - name: Kitfox Games
     url: https://www.kitfoxgames.com/
@@ -153,8 +153,8 @@ studios:
     social:
       x: https://x.com/KitfoxGames
       instagram: https://www.instagram.com/realkitfoxgames/
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.668Z'
   - name: Studio MDHR
     url: https://studiomdhr.com/
@@ -177,7 +177,7 @@ studios:
       youtube: https://www.youtube.com/@Studiomdhr
       instagram: https://www.instagram.com/studiomdhr/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.682Z'
   - name: Drinkbox Studios
     url: https://www.drinkboxstudios.com/
@@ -202,7 +202,7 @@ studios:
       linkedin: https://www.linkedin.com/company/drinkbox-studios-inc./
       youtube: https://www.youtube.com/user/drinkboxstudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.697Z'
   - name: Capybara Games
     url: https://www.capybaragames.com/
@@ -224,7 +224,7 @@ studios:
     founded: 2003
     careers: https://www.capybaragames.com/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.711Z'
   - name: Tribute Games
     url: https://tributegames.com/
@@ -246,7 +246,7 @@ studios:
       x: https://x.com/TributeGames
       instagram: https://www.instagram.com/tribute_games/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.725Z'
   - name: Sabotage Studio
     url: https://sabotagestudio.com/
@@ -267,7 +267,7 @@ studios:
       x: https://x.com/SabotageQc
       instagram: https://www.instagram.com/sabotage.studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.740Z'
   - name: Brace Yourself Games
     url: https://braceyourselfgames.com/
@@ -290,7 +290,7 @@ studios:
       youtube: https://www.youtube.com/user/BraceYourselfGames
       instagram: https://www.instagram.com/braceyourselfgames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.755Z'
   - name: Red Hook Studios
     url: http://www.redhookgames.com/
@@ -308,7 +308,7 @@ studios:
       - Darkest Dungeon II
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.769Z'
   - name: Ludeon Studios
     url: https://ludeon.com/blog/
@@ -328,7 +328,7 @@ studios:
     social:
       x: https://x.com/LudeonStudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.784Z'
   - name: Endnight Games
     url: https://endnightgames.com/
@@ -346,7 +346,7 @@ studios:
       - Sons of the Forest
     founded: 2011
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.799Z'
   - name: Cellar Door Games
     url: https://www.cellardoorgames.com/
@@ -367,7 +367,7 @@ studios:
       youtube: https://www.youtube.com/user/CellarDoorGames
       x: https://x.com/CellarDoorGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.813Z'
   - name: Berzerk Studio
     url: https://berzerkstudio.com/
@@ -387,7 +387,7 @@ studios:
     social:
       x: https://x.com/berzerkstudio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.828Z'
   - name: Panache Digital Games
     url: https://panachedigitalgames.com/
@@ -406,7 +406,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/panache-digital-games/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.843Z'
   - name: KO_OP
     url: https://ko-opmode.com/
@@ -425,7 +425,7 @@ studios:
       - GNOG
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.857Z'
   - name: Double Stallion
     url: https://dblstallion.com/
@@ -447,7 +447,7 @@ studios:
       youtube: https://www.youtube.com/user/DoubleStallionGames
       linkedin: https://www.linkedin.com/company/double-stallion-games/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.874Z'
   - name: Spearhead Games
     url: https://www.spearheadgames.ca/
@@ -470,7 +470,7 @@ studios:
       youtube: https://www.youtube.com/c/SpearheadGames
       linkedin: https://www.linkedin.com/company/spearhead-games/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.890Z'
   - name: Scavengers Studio
     url: https://www.scavengers.ca/
@@ -491,7 +491,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/scavengers-studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.906Z'
   - name: Norsfell Games
     url: https://norsfell.com/
@@ -508,7 +508,7 @@ studios:
       - Tribes of Midgard
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.921Z'
   - name: Raccoon Logic
     url: https://www.raccoonlogic.com/
@@ -528,7 +528,7 @@ studios:
     social:
       youtube: https://www.youtube.com/@RaccoonLogicStudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.937Z'
   - name: Cococucumber
     url: https://cococucumber.co/
@@ -552,7 +552,7 @@ studios:
       youtube: https://www.youtube.com/c/Cococucumber
       linkedin: https://www.linkedin.com/company/cococucumber/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.952Z'
   - name: Snowman
     url: https://www.builtbysnowman.com/
@@ -575,7 +575,7 @@ studios:
       x: https://x.com/builtbysnowman
       instagram: https://www.instagram.com/builtbysnowman/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.968Z'
   - name: Mighty Yell
     url: https://www.mightyyell.com/
@@ -596,7 +596,7 @@ studios:
       instagram: https://www.instagram.com/mightyyell/
       x: https://x.com/mightyyell
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.983Z'
   - name: Guard Crush Games
     url: https://36137805.wixsite.com/guardcrushgames/
@@ -616,8 +616,8 @@ studios:
     founded: 2009
     social:
       x: https://x.com/Guard_Crush
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.001Z'
   - name: Torn Banner Studios
     url: https://tornbanner.com/
@@ -640,7 +640,7 @@ studios:
       x: https://x.com/TornBanner
       youtube: https://www.youtube.com/user/TornBannerStudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.017Z'
   - name: Blue Isle Studios
     url: https://www.blueislestudios.ca/
@@ -662,7 +662,7 @@ studios:
       instagram: https://www.instagram.com/blueislestudios/
       x: https://x.com/BlueIsleStudio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.033Z'
   - name: Piranha Games
     url: https://piranhagames.com/
@@ -684,7 +684,7 @@ studios:
     social:
       x: https://x.com/piranhagames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.049Z'
   - name: Offworld Industries
     url: https://www.offworldindustries.com/
@@ -706,7 +706,7 @@ studios:
       linkedin: https://www.linkedin.com/company/offworld-industries/
       x: https://x.com/offworldind
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.064Z'
   - name: Frima Studio
     url: https://frimastudio.com/
@@ -729,7 +729,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/frima-studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.080Z'
   - name: HB Studios
     url: https://www.hb-studios.com/
@@ -757,7 +757,7 @@ studios:
       x: https://x.com/hb_studios
       linkedin: https://www.linkedin.com/company/hb-studios/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.096Z'
   - name: Beamdog
     url: https://www.beamdog.com/
@@ -783,7 +783,7 @@ studios:
       x: https://x.com/BeamdogInc
       linkedin: https://www.linkedin.com/company/beamdog/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.113Z'
   - name: Codename Entertainment
     url: https://www.codenameentertainment.com/
@@ -803,7 +803,7 @@ studios:
     founded: 2008
     careers: https://www.codenameentertainment.com/?page=jobs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.130Z'
   - name: Big Blue Bubble
     url: https://www.bigbluebubble.com/
@@ -828,7 +828,7 @@ studios:
       youtube: https://www.youtube.com/c/BigBlueBubble
       linkedin: https://www.linkedin.com/company/big-blue-bubble/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.145Z'
   - name: Uken Games
     url: https://uken.com/
@@ -850,7 +850,7 @@ studios:
       x: https://x.com/ukengames
       linkedin: https://www.linkedin.com/company/ukengames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.162Z'
   - name: Kixeye
     url: https://www.kixeye.com/
@@ -870,7 +870,7 @@ studios:
       - Battle Pirates
     founded: 2007
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.179Z'
   - name: East Side Games
     url: https://eastsidegamesgroup.com/
@@ -889,7 +889,7 @@ studios:
     founded: 2011
     careers: https://eastsidegamesgroup.com/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.195Z'
   - name: Hothead Games
     url: https://www.hotheadgames.com/
@@ -911,7 +911,7 @@ studios:
       x: https://x.com/hotheadgames
       linkedin: https://www.linkedin.com/company/hothead-games/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.212Z'
   - name: Hyper Hippo
     url: https://hyperhippo.com/
@@ -933,7 +933,7 @@ studios:
       instagram: https://www.instagram.com/hyperhippogames/
       linkedin: https://www.linkedin.com/company/hyper-hippo-entertainment/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.228Z'
   - name: Noodlecake
     url: https://noodlecake.com/
@@ -957,7 +957,7 @@ studios:
       instagram: https://www.instagram.com/noodlecake/
       youtube: https://www.youtube.com/user/NoodlecakeGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.246Z'
   - name: Frosty Pop
     url: https://frostypop.com/
@@ -977,7 +977,7 @@ studios:
       x: https://x.com/frostypopgames
       instagram: https://www.instagram.com/frostypopgames/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.262Z'
   - name: Pixile
     url: https://pixilestudios.com/
@@ -997,7 +997,7 @@ studios:
     social:
       x: https://x.com/PixileStudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.277Z'
   - name: Nine Dots Studio
     url: https://www.ninedotsstudio.com/
@@ -1020,7 +1020,7 @@ studios:
       youtube: https://youtube.com/@ninedotsstudio
       instagram: https://www.instagram.com/ninedots_studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.293Z'
   - name: Finish Line Games
     url: https://finishlinegames.com/
@@ -1042,7 +1042,7 @@ studios:
       youtube: https://www.youtube.com/@FinishLineGames
       x: https://x.com/FinishLineGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.309Z'
   - name: Alientrap
     url: http://www.alientrap.com/
@@ -1062,7 +1062,7 @@ studios:
     founded: 2002
     careers: http://www.alientrap.com/category/jobs/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.327Z'
   - name: Metanet Software
     url: http://www.metanetsoftware.com/
@@ -1082,5 +1082,5 @@ studios:
     social:
       x: https://x.com/metanetsoftware
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:39.344Z'

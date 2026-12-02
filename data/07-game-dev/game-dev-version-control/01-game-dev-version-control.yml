@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Git LFS
       - Binary Files
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -44,7 +44,7 @@ entries:
       - software-reference/pipeline-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.679Z'
   - name: UEGitPlugin (Project Borealis)
     url: https://github.com/ProjectBorealis/UEGitPlugin
@@ -66,5 +66,5 @@ entries:
     readme_tags:
       - Git LFS
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.704Z'

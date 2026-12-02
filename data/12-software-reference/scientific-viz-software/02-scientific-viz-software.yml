@@ -12,7 +12,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.148Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -31,7 +31,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.149Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -65,7 +65,7 @@ entries:
       - 3D Tiles
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.858Z'
   - name: OHIF Viewer
     url: https://ohif.org/
@@ -86,7 +86,7 @@ entries:
     readme_tags:
       - DICOM
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.859Z'
   - name: NiiVue
     url: https://github.com/niivue/niivue
@@ -110,7 +110,7 @@ entries:
       - Neuroimaging
       - WebGL
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.860Z'
   - name: Neuroglancer
     url: https://github.com/google/neuroglancer
@@ -134,7 +134,7 @@ entries:
       - Volumes
       - WebGL
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.861Z'
   - name: vedo
     url: https://vedo.embl.es/
@@ -158,7 +158,7 @@ entries:
       - Python
       - VTK
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.862Z'
   - name: trame (Kitware)
     url: https://kitware.github.io/trame/
@@ -180,7 +180,7 @@ entries:
       - Python
       - VTK
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.863Z'
   - name: brainrender
     url: https://github.com/brainglobe/brainrender
@@ -199,7 +199,7 @@ entries:
     readme_tags:
       - Neuroscience
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.864Z'
   - name: Blender Optics Simulator
     url: https://github.com/emircbngl/blender-optics-simulator
@@ -221,6 +221,8 @@ entries:
         - blender-addon
         - physics
     added_at: '2026-11-10T11:10:44.164Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: luma.gl
     url: https://luma.gl/
     description: Open-source GPU toolkit for WebGPU and WebGL2 data visualization and compute.
@@ -241,3 +243,5 @@ entries:
         - gpu
         - real-time
     added_at: '2026-11-10T11:10:44.600Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

@@ -16,7 +16,7 @@ entries:
     readme_tags:
       - Annual
       - SFX Bundle
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Fab Limited-Time Free
     url: https://www.fab.com/limited-time-free
@@ -40,7 +40,7 @@ entries:
       - Freebies
       - Fab
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.390Z'
   - name: Unity Publisher of the Week
     url: https://assetstore.unity.com/publisher-sale
@@ -61,7 +61,7 @@ entries:
       - Freebies
       - Unity
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.392Z'
   - name: Daz 3D Free 3D Models
     url: https://www.daz3d.com/free-3d-models
@@ -81,7 +81,7 @@ entries:
       - Freebies
       - Daz
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.394Z'
   - name: Envato Free Files
     url: https://elements.envato.com/free
@@ -99,7 +99,7 @@ entries:
       - Free Picks
       - Stock Media
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.592Z'
   - name: GameFromScratch Free Asset Round-Ups
     url: https://gamefromscratch.com/
@@ -121,5 +121,5 @@ entries:
     dual_listed_in:
       - game-development/game-dev-communities
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.593Z'

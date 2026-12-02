@@ -7,7 +7,7 @@ entries:
     readme_tags:
       - UI Reference
       - Database
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -22,7 +22,7 @@ entries:
     readme_tags:
       - Marketing
       - Indie
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -38,7 +38,7 @@ entries:
     readme_tags:
       - Interactive
       - Algorithms
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -58,7 +58,7 @@ entries:
     readme_tags:
       - Free Talks
       - GDC
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -75,7 +75,7 @@ entries:
     readme_tags:
       - F2P Design
       - Business
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -87,7 +87,7 @@ entries:
     added_at: '2026-04-16T19:59:30.000Z'
     description: Lots of great game development patterns useful when making games with or without Unity.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -103,7 +103,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Game Programming Pattern Examples in Unity3D.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -124,7 +124,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: American, game designer with tons of material, game specific knowledge and mini-tutorials.
     entry_type: channel
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -141,7 +141,7 @@ entries:
     description: Small pixel-art character generator, with basic animation.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -155,7 +155,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: HTML5 game engine for building, publishing, and monetising games with 3D effects and real-time physics.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -168,7 +168,7 @@ entries:
     description: A pixel art editor for the Commodore 64 computer running on Windows.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -182,7 +182,7 @@ entries:
     added_at: '2026-04-16T21:13:44.000Z'
     description: SpriteKit code to make your game work on iOS, macOS, and tvOS without a hitch.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -197,7 +197,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Book on game level design fundamentals.
     entry_type: book
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -211,7 +211,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Lightweight SWF. LWF is an animation engine which can play animation data converted from FLASH contents in HTML5, Unity, Cocos2d-x, iOS UIKit.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -225,7 +225,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Lightweight photorealistic map renderer that allows quick rendering of 3D maps for creative cartography.
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -239,7 +239,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Hands-on Unity game development book (Manning).
     entry_type: book
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -255,7 +255,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: AI voice cloning and speech generation for game dialogue.
     entry_type: service
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -272,7 +272,7 @@ entries:
     description: Online Editor for Commodore 64 Sprites.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -287,7 +287,7 @@ entries:
     description: Node-based VFX editor for pixel art.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -305,7 +305,7 @@ entries:
     description: Successor to Amazon Lumberyard, an open-source, real-time, multi-platform 3D engine to build AAA games.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -322,7 +322,7 @@ entries:
     description: High-performance C# ECS with simple API. Supports.NET, WASM/WebAssembly, Native AOT, Unity, Godot, MonoGame,..
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -341,7 +341,7 @@ entries:
     description: Plugin to play, change, stop, and mute 2D/3D sounds in Unity.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -362,7 +362,7 @@ entries:
     added_at: '2026-04-16T21:13:44.000Z'
     description: Epic Games on GitHub. Official Unreal Engine and related repos.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -377,7 +377,7 @@ entries:
     added_at: '2026-04-16T21:13:44.000Z'
     description: Unity Technologies on GitHub. Official Unity repos and samples.
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -398,6 +398,8 @@ entries:
       skill:
         - advanced
     added_at: '2026-11-10T11:10:44.374Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Are we game yet?
     url: https://arewegameyet.rs/
     description: 'Guide to the Rust game development ecosystem: engines, crates by category, games made in Rust and learning resources.'
@@ -408,6 +410,8 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.376Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Platformer Toolkit
     url: https://gmtk.itch.io/platformer-toolkit
     description: Interactive video essay from Game Maker's Toolkit where you tune over 30 character movement variables and test them in a sample level.
@@ -425,6 +429,8 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.403Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Levelling The Playing Field
     url: https://ltpf.ramiismail.com/
     description: Rami Ismail's recurring advice column on the development, design and business of making games.
@@ -433,6 +439,8 @@ entries:
       output:
         - games
     added_at: '2026-11-10T11:10:44.410Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Derek Lieu Creative Blog
     url: https://www.derek-lieu.com/blog/
     description: Blog from a game trailer editor with trailer-making guides, case studies, trailer reviews and delivery specs.
@@ -443,6 +451,8 @@ entries:
       output:
         - games
     added_at: '2026-11-10T11:10:44.412Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: GameDiscoverCo Newsletter
     url: https://newsletter.gamediscover.co/
     description: Newsletter with analysis and data on how players find and buy video games.
@@ -451,6 +461,8 @@ entries:
       output:
         - games
     added_at: '2026-11-10T11:10:44.414Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: The Door Problem
     url: https://lizengland.com/blog/the-door-problem/
     description: Liz England's essay that explains game design and each studio discipline through the questions raised by adding a door to a game.
@@ -461,6 +473,8 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.419Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Making Crash Bandicoot
     url: https://all-things-andy-gavin.com/video-games/making-crash/
     description: Andy Gavin's blog series on building Crash Bandicoot, including its engine, tool pipeline and art design.
@@ -471,6 +485,8 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.431Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: 'The Art of Game Design: A Book of Lenses'
     url: https://schellgames.com/art-of-game-design/
     description: Jesse Schell's game design textbook built around lenses, sets of questions a designer asks about a game. Also sold as a card deck and mobile app.
@@ -480,6 +496,8 @@ entries:
       output:
         - games
     added_at: '2026-11-10T11:10:44.448Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Pattern Language for Game Design
     url: https://patternlanguageforgamedesign.com/
     description: Companion site to Chris Barney's CRC Press book, with an interactive library of game design patterns.
@@ -490,6 +508,8 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.450Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: GDKeys
     url: https://gdkeys.com/
     description: Game design articles, frameworks and small tools by designer Nicolas Kraj, with a Discord community.
@@ -500,3 +520,5 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.454Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

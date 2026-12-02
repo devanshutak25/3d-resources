@@ -17,7 +17,7 @@ entries:
     readme_tags:
       - Omniverse
       - USD-based
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: CasparCG
     url: https://github.com/CasparCG
@@ -36,7 +36,7 @@ entries:
       platform:
         - win
         - linux
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Antilatency
     url: https://antilatency.com/
@@ -61,7 +61,7 @@ entries:
     dual_listed_in:
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.766Z'
   - name: ASC StEM3 (LED Volume Test Material)
     url: https://theasc.com/stem3/
@@ -80,5 +80,5 @@ entries:
       - Test Material
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.881Z'

@@ -13,7 +13,7 @@ studios:
       - Love Is All Around
     added_at: '2026-11-08T22:14:00.463Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Quxuan Network
     url: http://www.q-dazzle.com/
     description: Guangzhou developer and operator of mobile online games, founded in 2013.
@@ -26,8 +26,8 @@ studios:
       - mobile
     founded: 2013
     added_at: '2026-11-08T22:14:00.464Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: FIREBEAST
     url: https://www.firebeaststudio.com/
     description: Indie studio making action games for PC and console, including the Zombo Buster series.
@@ -48,7 +48,7 @@ studios:
       x: https://x.com/firebeaststudio
     added_at: '2026-11-08T22:14:00.465Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cliffbite Game
     url: https://www.cliffbite.com/
     description: Indie studio making cozy strategy and casual PC games such as Once Upon A Kingdom and Cookard.
@@ -67,7 +67,7 @@ studios:
       x: https://twitter.com/cliffbitegame
     added_at: '2026-11-08T22:14:00.466Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Pantoy Games
     url: https://pantoygames.com/
     description: Independent studio making mobile and PC games with Filipino stories, including the horror game Trance.
@@ -83,7 +83,7 @@ studios:
       - Trance
     added_at: '2026-11-08T22:14:00.467Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: stellarNull
     url: https://stellarnull.dev/
     description: Remote indie team making retro-style action RPGs for PC and console, including Anuchard.
@@ -104,7 +104,7 @@ studios:
       youtube: https://youtube.com/stellarNull
     added_at: '2026-11-08T22:14:00.468Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: GingerSun Games
     url: https://gingersungames.com/
     description: Game studio making PC and mobile games such as Legends of Crystal and Unrivaled Heroes, plus gamification and AR work for businesses.
@@ -126,8 +126,8 @@ studios:
       x: https://x.com/gingersungames
       youtube: https://www.youtube.com/channel/UCSiG9s5TA5fIJ_mPwxobYhQ
     added_at: '2026-11-08T22:14:00.469Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Solite Kids
     url: https://solitekids.com/
     description: Edutech studio making Indonesian-language learning game apps for kindergarten and primary school children, with 80+ apps since 2016.
@@ -142,7 +142,7 @@ studios:
     founded: 2016
     added_at: '2026-11-08T22:14:00.470Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Storytale
     url: https://www.storytale.co.id/
     description: Independent studio making first-person horror games based on Indonesian folklore, including the Pamali series.
@@ -159,7 +159,7 @@ studios:
       youtube: https://www.youtube.com/storytalestudios
     added_at: '2026-11-08T22:14:00.471Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Niji Games
     url: https://nijigames.com/
     description: Small studio making and co-developing PC games such as The Sun Shines Over Us and Memory Rewind.
@@ -180,7 +180,7 @@ studios:
       x: https://twitter.com/nijigamesstudio
     added_at: '2026-11-08T22:14:00.472Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mankibo
     url: https://mankibo.com/
     description: Indie studio making accessible games and hiring people with special needs, known for the desktop companion game Montabi.
@@ -199,7 +199,7 @@ studios:
       x: https://x.com/MankiboGames
     added_at: '2026-11-08T22:14:00.473Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Pandora Entertainment
     url: https://pandoraentertainment.id/
     description: 'Game studio making PC and mobile games on Indonesian folklore, such as Niskala: Sacred Knowledge of Leyak, plus AR apps and 3D asset outsourcing.'
@@ -221,7 +221,7 @@ studios:
       youtube: https://www.youtube.com/@pandoraentertainment23
     added_at: '2026-11-08T22:14:00.474Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Antimeta Studio
     url: https://antimeta.id/
     description: Indie studio making PC games including the cozy city builder Verde and the tycoon comedy KhodamPreneur.
@@ -241,7 +241,7 @@ studios:
       x: https://x.com/AntimetaStudio
     added_at: '2026-11-08T22:14:00.475Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hwaye Studio
     url: https://hwaye.studio/
     description: Indie studio making first-person psychological horror games, the Haze of Lucidity (Halu) series.
@@ -256,7 +256,7 @@ studios:
       - 'Haze of Lucidity (Halu): The Fish'
     added_at: '2026-11-08T22:14:00.476Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Noobzilla
     url: https://noobzilla.games/
     description: Two-person team making small cat-themed hidden-object games for PC, including the Cats and Seek series.
@@ -276,7 +276,7 @@ studios:
       x: https://twitter.com/noobzilla_team
     added_at: '2026-11-08T22:14:00.477Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Akhir Pekan Studio
     url: https://akhirpekan.studio/
     description: Studio making life and business simulation games for PC and mobile, such as Bakso Simulator and Laundry Store Simulator.
@@ -302,7 +302,7 @@ studios:
       youtube: https://www.youtube.com/@akhirpekanstudio
     added_at: '2026-11-08T22:14:00.478Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Lion Core
     url: https://www.lioncore.id/
     description: Indie studio making stylized anime-style PC games such as Masquaradious, rebranded from Magesoft (Burst Fighter) in 2022.
@@ -322,7 +322,7 @@ studios:
       x: https://x.com/lioncoreid
     added_at: '2026-11-08T22:14:00.479Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Inner Sight Games
     url: https://innersightgames.com/
     description: Indie studio making PC games with mystical and spiritual themes, including Luxman Moonlit Market.
@@ -340,7 +340,7 @@ studios:
       x: https://x.com/InnerSightGames
     added_at: '2026-11-08T22:14:00.480Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: WizDream Games
     url: https://wizdreamgames.com/
     description: Indie studio making mobile puzzle games such as SparkLine and the strategy game The Gambit Lost to Time.
@@ -361,7 +361,7 @@ studios:
       x: https://twitter.com/wizdreamgames
     added_at: '2026-11-08T22:14:00.481Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Namaapa
     url: https://studionamaapa.com/
     description: Indie studio making cozy simulation and RPG games, including the child-raising sim Ciel Fledge.
@@ -377,7 +377,7 @@ studios:
       - 'Ciel Fledge: A Daughter Raising Simulator'
     added_at: '2026-11-08T22:14:00.482Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MCKY Studio Labs
     url: https://mckystudiolabs.com/
     description: Indie studio making horror and adventure games rooted in Indonesian village folklore, such as Parman.
@@ -392,7 +392,7 @@ studios:
       - Echoes of Paur
     added_at: '2026-11-08T22:14:00.483Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bakunawa Studios
     url: https://www.bakunawastudios.com/
     description: 'Indie studio making mechanics-driven PC games such as Loophole: The Prison Break.'
@@ -406,7 +406,7 @@ studios:
       - 'Loophole: The Prison Break'
     added_at: '2026-11-08T22:14:00.484Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Maccima Games
     url: https://www.maccima.com/
     description: 'Indie studio making strategy and simulation games for PC, including the villain sim Ruinarch and Eat the Rich: Greed Games.'
@@ -422,7 +422,7 @@ studios:
       - 'Eat the Rich: Greed Games'
     added_at: '2026-11-08T22:14:00.485Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: GINVO Studio
     url: https://ginvostudio.com/
     description: Indie studio making casual mobile games such as Kids Jaman Now and Knight of Dice, plus game development outsourcing.
@@ -446,7 +446,7 @@ studios:
       x: https://twitter.com/ginvostudio
     added_at: '2026-11-08T22:14:00.486Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Akhir Hayat Studio
     url: https://akhirhayat.studio/
     description: Indie studio making psychological and PSX-style horror games for PC, such as the Overtime series and Project CCTV.
@@ -466,7 +466,7 @@ studios:
       x: https://x.com/AkhirHayatTeam
     added_at: '2026-11-08T22:14:00.487Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rezero Studio
     url: https://rezerostudio.com/
     description: Small indie team making Super Shout Showdown, an action game where players shout their moves into the microphone.
@@ -483,7 +483,7 @@ studios:
       youtube: https://www.youtube.com/@rezerostudio
     added_at: '2026-11-08T22:14:00.488Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Highbrow Interactive
     url: https://www.highbrowinteractive.com/
     description: Simulation game studio making Indian Train Simulator and Bus Masters India for mobile.
@@ -505,7 +505,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCxBOJ0jlilRRpYl0REDnXdw
     added_at: '2026-11-08T22:14:00.489Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rendered Ideas
     url: https://www.renderedideas.com/
     description: Mobile game developer and publisher of action, platformer and cooking games such as Jungle Adventures and Alpha Guns.
@@ -531,7 +531,7 @@ studios:
       x: https://twitter.com/RenderedIdeas
     added_at: '2026-11-08T22:14:00.490Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Reliance Games
     url: https://www.reliancegames.com/
     description: Mobile game developer known for licensed titles like Real Steel and WWE Mayhem, with publishing, QA and live-ops services.
@@ -557,7 +557,7 @@ studios:
       x: https://twitter.com/RelianceGames
     added_at: '2026-11-08T22:14:00.491Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bablabo Games
     url: https://bablabogames.com/
     description: Three-person indie team making Hush Hush High, a school-themed PC game of secrets and mini-games.
@@ -572,7 +572,7 @@ studios:
       - Hush Hush High
     added_at: '2026-11-08T22:14:00.492Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: BornMonkie
     url: https://bornmonkie.com/
     description: Independent studio making PC games, including Dodo Duckie and the India-set action horror game Occult Chambers.
@@ -591,7 +591,7 @@ studios:
       x: https://twitter.com/bornmonkie
     added_at: '2026-11-08T22:14:00.493Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Solozard Games
     url: https://solozard.com/
     description: Small indie team making solo survival horror games, including Terror Call.
@@ -612,7 +612,7 @@ studios:
       youtube: https://www.youtube.com/@Solozard_Games
     added_at: '2026-11-08T22:14:00.494Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Wala Interactive
     url: https://www.walainteractive.com/
     description: Game studio with 40+ casual mobile games, own and for hypercasual publishers, and the couch co-op PC game Spook-A-Boo.
@@ -635,7 +635,7 @@ studios:
       x: https://twitter.com/WalaInteractive
     added_at: '2026-11-08T22:14:00.495Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tentworks Interactive
     url: https://tentworks.io/
     description: PC game studio behind the city builder City Block Builder and the upcoming Becoming Pablo.
@@ -654,7 +654,7 @@ studios:
       youtube: https://www.youtube.com/@tentworksinteractive
     added_at: '2026-11-08T22:14:00.496Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: imissmyfriends.studio
     url: https://imissmyfriends.studio/
     description: Two-person indie studio that made Fishbowl, a slice-of-life coming-of-age narrative game for PC and PS5.
@@ -674,7 +674,7 @@ studios:
       x: https://twitter.com/imissmy_friends
     added_at: '2026-11-08T22:14:00.497Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: AM Playhouse
     url: https://www.amplayhouse.in/
     description: Independent team making PC simulation and management games such as Game Builder Tycoon and Ice Cream Simulator.
@@ -692,7 +692,7 @@ studios:
       - Flee the Fallen
     added_at: '2026-11-08T22:14:00.498Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Gallic Entertainment
     url: https://www.gallicentertainment.com/
     description: 'Indie studio making cozy PC games, including Silktrails 2: Cats in the Grove and Solnest.'
@@ -714,7 +714,7 @@ studios:
       x: https://x.com/gallic_ent
     added_at: '2026-11-08T22:14:00.499Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: AbhiTechGames
     url: https://abhitechgames.com/
     description: Indie studio behind Laser Tanks and Paperly, now making the RTS Warbound under a Nazara publishing deal.
@@ -736,7 +736,7 @@ studios:
       x: https://www.twitter.com/AbhiTechGames
     added_at: '2026-11-08T22:14:00.500Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Street Lamp Games
     url: http://www.streetlampgames.com/
     description: Indie studio that made the puzzle game CUBOTS The Origins and is building Souls of Bombarika with 1312 Interactive.
@@ -757,7 +757,7 @@ studios:
       x: http://twitter.com/streetlampgames
     added_at: '2026-11-08T22:14:00.501Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: XSQUADS Tech
     url: https://xsquads.com/
     description: Mobile game developer and publisher of Scarfall 2.0, a battle royale with India-inspired maps.
@@ -775,7 +775,7 @@ studios:
       x: https://twitter.com/xsquadstech
     added_at: '2026-11-08T22:14:00.502Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tara Gaming
     url: https://theageofbhaarat.com/
     description: Studio co-founded by author Amish Tripathi, building The Age of Bhaarat, a Ramayana-era action-adventure for PC and console.
@@ -791,7 +791,7 @@ studios:
       - The Age of Bhaarat
     added_at: '2026-11-08T22:14:00.503Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: LightFury Games
     url: https://www.lightfurygames.com/
     description: Game-tech company building eCricket, an Unreal Engine 5 cricket game for mobile with licensed player avatars.
@@ -811,7 +811,7 @@ studios:
       x: https://twitter.com/LightFuryGames
     added_at: '2026-11-08T22:14:00.504Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Masala Games
     url: https://www.masalagames.com/
     description: Indie studio behind Detective Dotson, a Bollywood-flavoured detective adventure released with a companion animated film.
@@ -826,7 +826,7 @@ studios:
       - Detective Dotson
     added_at: '2026-11-08T22:14:00.505Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tathvamasi Studios
     url: https://tathvamasi.com/
     description: 'Small indie studio making single-player games with Indian aesthetics, starting with the rhythm platformer SURI: The Seventh Note.'
@@ -842,7 +842,7 @@ studios:
       - 'SURI: The Seventh Note'
     added_at: '2026-11-08T22:14:00.506Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Gape Labs
     url: https://www.gapelabs.com/
     description: Mobile game studio making the Arcado series of tower defense and MOBA games.
@@ -860,7 +860,7 @@ studios:
       linkedin: https://www.linkedin.com/company/gape-labs/
     added_at: '2026-11-08T22:14:00.507Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Holy Cow Productions
     url: https://holycowprod.com/
     description: Game studio making its own titles such as Mystic Pillars and offering 2D/3D art, programming and design outsourcing.
@@ -883,7 +883,7 @@ studios:
       x: https://x.com/HolyCowProd
     added_at: '2026-11-08T22:14:00.508Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tuttifrutti Interactive
     url: http://www.tuttifrutti.in/
     description: 'Narrative game studio behind Darkarta: A Broken Heart''s Quest, now making the Unreal 5 action-adventure Broken, But Not Dead.'
@@ -902,7 +902,7 @@ studios:
       x: https://twitter.com/tuttifrutti_gam
     added_at: '2026-11-08T22:14:00.509Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Silvine Game Studios
     url: https://www.silvinegamestudios.com/
     description: 'Small indie studio that made the tactics game Artifice: War Tactics and is building Chakravyuh.'
@@ -918,7 +918,7 @@ studios:
       - Chakravyuh
     added_at: '2026-11-08T22:14:00.510Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kyrel
     url: https://kyrelgames.in/
     description: 'Indie studio making short PC puzzle and rage games such as PinDrop: Escape The Room and Screw IT.'
@@ -938,7 +938,7 @@ studios:
       x: https://x.com/Kyrel_Play
     added_at: '2026-11-08T22:14:00.511Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mayawi Software
     url: https://www.mayawisoftware.com/
     description: Indie developer of PC games including the strategy title The Last King and the hunting game Huntin' Buddies.
@@ -955,4 +955,4 @@ studios:
       x: https://twitter.com/MayawiSoftware
     added_at: '2026-11-08T22:14:00.512Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

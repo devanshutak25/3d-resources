@@ -18,7 +18,7 @@ studios:
     founded: 2010
     added_at: '2026-11-08T20:25:13.780Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Essential Studio
     url: https://www.essentialstudio.com/
     description: CG art and game-art studio producing cinematics, CG animation and 3D assets for game developers and brands.
@@ -35,7 +35,7 @@ studios:
       - advertising
     added_at: '2026-11-08T20:25:13.781Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: XANF
     url: https://xanf.pl/
     description: Łódź VFX and animation studio handling VFX supervision, compositing, matte painting and titles for features and TV series.
@@ -61,7 +61,7 @@ studios:
       instagram: https://www.instagram.com/xanf_visual_artists/
     added_at: '2026-11-08T20:25:13.782Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Pickled Frames
     url: https://pickledframes.com/
     description: Kraków 2D character animation studio making commercials, brand videos and cartoons for clients such as EA and Pfizer.
@@ -76,7 +76,7 @@ studios:
       - episodic
     added_at: '2026-11-08T20:25:13.783Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Dabarti
     url: https://dabarti.com/
     description: Białystok product CGI studio making 3D product visuals, animation and technical visualization for agencies and brands.
@@ -92,7 +92,7 @@ studios:
       - brand
     added_at: '2026-11-08T20:25:13.784Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Veles Productions
     url: https://www.velesproductions.com/
     description: Warsaw creative studio with an LED virtual production stage, making films, ride films and broadcast graphics.
@@ -116,7 +116,7 @@ studios:
       linkedin: https://www.linkedin.com/company/veles-productions/
     added_at: '2026-11-08T20:25:13.785Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Picture Wizards
     url: https://picture-wizards.com/
     description: Kraków CG creature studio that models, grooms, rigs and animates CG animals for advertising and film studios.
@@ -133,7 +133,7 @@ studios:
       - film
     added_at: '2026-11-08T20:25:13.786Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zpost
     url: https://zpost.pl/
     description: Post-production studio doing commercial VFX, compositing and finishing for TV spots and series.
@@ -151,7 +151,7 @@ studios:
       - Skazana 4 teaser
     added_at: '2026-11-08T20:25:13.787Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Seven Bison
     url: https://www.sevenbison.com/
     description: Gdańsk video and animation studio making 3D, 2D and generative AI films for energy, tech, finance and health brands.
@@ -169,7 +169,7 @@ studios:
       vimeo: https://vimeo.com/user194589697
     added_at: '2026-11-08T20:25:13.788Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MOLOT
     url: https://molot.studio/
     description: Archviz studio producing exterior and interior renderings and 3D architectural animation for architects and developers.
@@ -188,7 +188,7 @@ studios:
       instagram: https://www.instagram.com/molotstudio/
     added_at: '2026-11-08T20:25:13.789Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Vivid Vision
     url: https://www.vivid-vision.net/
     description: Wrocław archviz studio producing exterior and interior renderings and animations for architects and real estate developers.
@@ -202,7 +202,7 @@ studios:
     founded: 2017
     added_at: '2026-11-08T20:25:13.790Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Odyssey Crew
     url: https://odysseycrew.com/
     description: Wrocław studio building interactive 3D site models, 3D apartments and web configurators for residential developers.
@@ -217,6 +217,8 @@ studios:
     notable:
       - Marvipol Hotel Chmielna 78
     added_at: '2026-11-08T20:25:13.791Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
   - name: 3D Estate
     url: https://3destate.pl/
     description: Studio producing interactive 3D site models and virtual apartment walkthroughs for residential developers.
@@ -237,7 +239,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T20:25:13.792Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rendart
     url: https://rendart.pl/
     description: Zabrze studio making 3D renderings, animations, virtual tours and sales websites for residential developers.
@@ -251,7 +253,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T20:25:13.793Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Render Art Studio
     url: https://renderartstudio.com/
     description: Warsaw archviz studio making exterior and interior renderings and animations for architects, developers and urban planners.
@@ -265,7 +267,7 @@ studios:
     founded: 2017
     added_at: '2026-11-08T20:25:13.794Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hi Poly Studio
     url: https://hipolystudio.com/
     description: Kraków 3D studio making photorealistic exterior, interior, furniture and product visualizations.
@@ -280,7 +282,7 @@ studios:
       - brand
     added_at: '2026-11-08T20:25:13.795Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Visequence
     url: https://visequence.com/
     description: Gdańsk archviz studio creating photorealistic exterior and interior renderings for architects, designers and developers.
@@ -294,7 +296,7 @@ studios:
     founded: 2019
     added_at: '2026-11-08T20:25:13.796Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DAAKO
     url: https://daako.pl/
     description: Warsaw archviz studio making renderings, aerial views, animations and interactive apartment selectors for developers and architects.
@@ -313,7 +315,7 @@ studios:
       - Edinburgh Green
     added_at: '2026-11-08T20:25:13.797Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Prographers
     url: https://prographers.com/
     description: Studio building real-time 3D configurators, AR/VR apps and digital twins in Unity, Unreal and Three.js.
@@ -326,6 +328,8 @@ studios:
     markets:
       - brand
     added_at: '2026-11-08T20:25:13.798Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Resimo
     url: https://resimo.com/
     description: Warsaw studio producing interactive 3D sales applications and walkthroughs for residential developers.
@@ -339,7 +343,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T20:25:13.799Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Giant Lazer
     url: https://giantlazer.com/
     description: Wrocław developer of VR and AR applications, training simulators and VR games for business, education and industry.
@@ -357,7 +361,7 @@ studios:
       - Trash Rage VR
     added_at: '2026-11-08T20:25:13.800Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 4Experience
     url: https://4experience.co/
     description: Bielsko-Biała studio developing VR, AR, WebXR and 3D training apps for industry, healthcare, defense and education.
@@ -374,7 +378,7 @@ studios:
       linkedin: https://www.linkedin.com/company/4experience/
     added_at: '2026-11-08T20:25:13.801Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rabid Rat
     url: https://rabidrat.pl/
     description: Poznań 3D animation studio producing character-driven commercials and brand films since 2018.
@@ -393,7 +397,7 @@ studios:
       behance: https://www.behance.net/rabidrat
     added_at: '2026-11-08T20:25:13.802Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: ORKA
     url: https://orkafilm.pl/
     description: Warsaw post-production studio offering 3D animation, VFX, colour grading and production services for brands, agencies and film.
@@ -408,7 +412,7 @@ studios:
       - film
     added_at: '2026-11-08T20:25:13.803Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Fixafilm
     url: https://www.fixafilm.pl/
     description: Warsaw image post-production studio doing VFX, film scanning, restoration and remastering for features and series since 2012.
@@ -423,7 +427,7 @@ studios:
     founded: 2012
     added_at: '2026-11-08T20:25:13.804Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Black Photon
     url: https://www.blackphoton.pl/
     description: Warsaw post-production studio providing editorial, VFX, colour grading and mastering for feature films and TV.
@@ -439,7 +443,7 @@ studios:
       instagram: https://www.instagram.com/black.photon.studio/
     added_at: '2026-11-08T20:25:13.805Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Luminator
     url: https://www.luminator.pl/
     description: Wrocław multimedia studio producing 3D animation, VR/AR apps, holograms, projection mapping and 360 films for brands and museums.
@@ -455,7 +459,7 @@ studios:
       - advertising
     added_at: '2026-11-08T20:25:13.806Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Panopticon Films
     url: https://www.panopticon-films.com/en
     description: Kraków film and 3D animation studio producing commercials, product films, CGI integration and documentaries.
@@ -474,7 +478,7 @@ studios:
     founded: 2012
     added_at: '2026-11-08T20:25:13.807Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Outrun Studio
     url: https://outrun-studio.com/
     description: Sopot visualization studio making exterior, interior and 360 renderings, architectural animations and product visuals.
@@ -491,7 +495,7 @@ studios:
       instagram: https://instagram.com/outrun_studio/
     added_at: '2026-11-08T20:25:13.808Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: KOLA Studio
     url: https://en.kolastudio.com/
     description: Kraków archviz studio producing photorealistic architectural and interior visualizations and 3D floor plans for developers.
@@ -507,7 +511,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kola-studio/
     added_at: '2026-11-08T20:25:13.809Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Filmów Rysunkowych
     url: https://sfr.pl/
     description: Bielsko-Biała 2D animation studio, home of Reksio and Bolek and Lolek, producing children's series and shorts.
@@ -526,8 +530,8 @@ studios:
       - Baczne Oczka
       - Kocia Szajka
     added_at: '2026-11-08T20:25:13.810Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: TV Studio Filmów Animowanych
     url: http://tvsfa.com/
     description: Poznań animation studio producing short and medium-length animated films and series, mainly for children.
@@ -545,8 +549,8 @@ studios:
       - Wielkie zmartwienie
       - Brak
     added_at: '2026-11-08T20:25:13.811Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Lionsharp Studios
     url: https://lionsharpstudios.com/
     description: Warsaw art studio providing vehicle 3D modelling and vehicle concept art to game developers.
@@ -561,7 +565,7 @@ studios:
     founded: 2017
     added_at: '2026-11-08T20:25:13.812Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: The Hungry Beast
     url: https://thehungrybeast.com/
     description: Warsaw creative studio making game trailers, cinematic reveals, 3D animation and key art for game publishers.
@@ -588,7 +592,7 @@ studios:
       linkedin: https://www.linkedin.com/company/the-hungry-beast/
     added_at: '2026-11-08T20:25:13.813Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Marmolada Films
     url: https://marmoladafilms.com/
     description: Polish producer of auteur puppet and 2D animated shorts and features, plus live-action films.
@@ -607,7 +611,7 @@ studios:
       - NINA
     added_at: '2026-11-08T20:25:13.814Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Swiss International
     url: https://swiss.se/
     description: VFX and animation studio doing 3D, compositing and colour for advertising, film, TV and music videos.
@@ -630,7 +634,7 @@ studios:
       linkedin: https://www.linkedin.com/company/swiss-international
     added_at: '2026-11-08T20:25:13.815Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Acecat VFX
     url: https://acecat.se/
     description: VFX and 3D animation studio making product films, commercials and TV work.
@@ -648,7 +652,7 @@ studios:
       instagram: https://instagram.com/acecatvfx/
     added_at: '2026-11-08T20:25:13.816Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Filmgate VFX
     url: https://www.filmgatevfx.com/
     description: VFX company founded in 2006 delivering visual effects for feature films, TV series and commercials.
@@ -669,7 +673,7 @@ studios:
       linkedin: https://se.linkedin.com/company/filmgate-ab
     added_at: '2026-11-08T20:25:13.817Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Dupp Film
     url: https://dupp.se/
     description: VFX boutique doing supervision, previs and visual effects for Scandinavian and international feature films.
@@ -690,7 +694,7 @@ studios:
       linkedin: https://www.linkedin.com/company/dupp-film/
     added_at: '2026-11-08T20:25:13.818Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Apparat Filmproduktion
     url: https://www.apparatfilm.se/
     description: Animation studio making 2D, stop-motion, CGI and mixed-media films for documentaries and commissioned work.
@@ -710,7 +714,7 @@ studios:
       - IKEA
     added_at: '2026-11-08T20:25:13.819Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: BCD Film
     url: https://www.bcdfilm.se/
     description: Production company making 2D animation, live action and documentary for young and international audiences.
@@ -728,7 +732,7 @@ studios:
       instagram: https://www.instagram.com/bcdfilm/
     added_at: '2026-11-08T20:25:13.820Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Thundercode
     url: https://thundercode.se/
     description: Motion design studio creating concert visuals, show content and moving images for artists and brands.
@@ -745,7 +749,7 @@ studios:
       instagram: https://www.instagram.com/thundercode_se
     added_at: '2026-11-08T20:25:13.821Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Stardust Effects
     url: https://stardusteffects.com/
     description: VFX studio creating visual effects for film, television and commercials.
@@ -769,7 +773,7 @@ studios:
       linkedin: https://www.linkedin.com/company/stardust-effects
     added_at: '2026-11-08T20:25:13.822Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rebel Unit
     url: https://www.rebelunit.no/
     description: Creative post studio doing VFX supervision, visual effects and colour grading for film and TV.
@@ -788,7 +792,7 @@ studios:
       linkedin: https://no.linkedin.com/company/rebel-unit-as
     added_at: '2026-11-08T20:25:13.823Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: ADP Animasjonsdepartementet
     url: https://www.dept.no/
     description: Animation production company making animated commercials, campaigns and films in 2D, 3D and stop motion.
@@ -809,7 +813,7 @@ studios:
       instagram: https://www.instagram.com/animasjonsdepartementet/
     added_at: '2026-11-08T20:25:13.824Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Animer
     url: https://animer.no/
     description: Animation studio making explainer and training films for public sector, health, industry and education clients.
@@ -824,7 +828,7 @@ studios:
     founded: 2016
     added_at: '2026-11-08T20:25:13.825Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bivrost Film
     url: https://www.bivrostfilm.com/
     description: Production company making animated series, animated documentaries and films for children and young people.
@@ -843,7 +847,7 @@ studios:
       - Classmates
     added_at: '2026-11-08T20:25:13.826Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Compass Films
     url: https://www.compassfilms.is/
     description: Film and TV production company producing features, shorts and animated series, co-owner of Animation Studio Iceland.
@@ -861,7 +865,7 @@ studios:
       - Chasing Birds
     added_at: '2026-11-08T20:25:13.827Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio3D
     url: https://studio3d.se/
     description: 3D visualization studio making architectural and product renders, sun studies and digital sales tools for property developers.
@@ -883,7 +887,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studio3d
     added_at: '2026-11-08T20:25:13.828Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Visuals By Nor
     url: https://visualsbynor.com/
     description: 3D visualization and animation agency making product images and campaign visuals for brands.
@@ -898,4 +902,4 @@ studios:
       - advertising
     added_at: '2026-11-08T20:25:13.829Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

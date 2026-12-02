@@ -17,7 +17,7 @@ entries:
       - Orbital Video
       - Stability
     notes: entry_type 'reference' used for HF model card; could be 'tool' if treated as runnable model.
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Hunyuan Video I2V
     url: https://huggingface.co/tencent/HunyuanVideo-I2V
@@ -35,7 +35,7 @@ entries:
       - I2V
       - Multilingual
     notes: entry_type 'reference' used for HF model card; could be 'tool' if treated as runnable model.
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Hugging Face Transformers
     url: https://huggingface.co/docs/transformers/index
@@ -53,7 +53,7 @@ entries:
     readme_tags:
       - NLP
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: sd-concepts-library (Stable Diffusion Concepts Library)
     url: https://huggingface.co/sd-concepts-library
@@ -61,7 +61,7 @@ entries:
     description: Community library of Stable Diffusion textual-inversion concepts to browse and use in prompts.
     license: Open Source
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -87,7 +87,7 @@ entries:
       - Upscaling
       - Models
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.245Z'
   - name: BiRefNet
     url: https://github.com/ZhengPeng7/BiRefNet
@@ -107,7 +107,7 @@ entries:
       - Background Removal
       - Matting
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.255Z'
   - name: Depth Anything 3
     url: https://github.com/ByteDance-Seed/Depth-Anything-3
@@ -129,7 +129,7 @@ entries:
       - Depth
       - Pose
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.259Z'
   - name: Marigold
     url: https://github.com/prs-eth/Marigold
@@ -149,7 +149,7 @@ entries:
       - Depth
       - Normals
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.260Z'
   - name: MoGe
     url: https://github.com/microsoft/MoGe
@@ -169,7 +169,7 @@ entries:
       - Depth
       - Geometry
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.262Z'
   - name: VGGT (Visual Geometry Grounded Transformer)
     url: https://github.com/facebookresearch/vggt
@@ -191,7 +191,7 @@ entries:
       - Reconstruction
       - Cameras
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.263Z'
   - name: MapAnything
     url: https://github.com/facebookresearch/map-anything
@@ -211,7 +211,7 @@ entries:
     readme_tags:
       - Reconstruction
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.264Z'
   - name: FlashVSR
     url: https://github.com/OpenImagingLab/FlashVSR
@@ -232,7 +232,7 @@ entries:
       - Upscaling
       - Video
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.335Z'
   - name: HyperFlow H3 Flash
     url: https://github.com/Video-Rebirth/hyperflow-h3-flash
@@ -258,7 +258,7 @@ entries:
       - Quantized
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.389Z'
   - name: P-JiT 21K (Linum)
     url: https://github.com/Linum-AI/pjit-21k
@@ -282,7 +282,7 @@ entries:
       - Apache 2.0
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.395Z'
   - name: TerrainSR
     url: https://huggingface.co/joe-gibbs/terrainsr
@@ -311,7 +311,7 @@ entries:
       - game-development/game-dev-ai-procedural
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.408Z'
   - name: mere.run
     url: https://mere.run/
@@ -336,7 +336,7 @@ entries:
       - CLI
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.413Z'
   - name: Sapiens2 (Meta)
     url: https://github.com/facebookresearch/sapiens2
@@ -360,7 +360,7 @@ entries:
       - Normals
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.418Z'
   - name: FastVideo
     url: https://github.com/hao-ai-lab/FastVideo
@@ -383,7 +383,7 @@ entries:
     readme_tags:
       - Video Inference
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.420Z'
   - name: Diffusers (Hugging Face)
     url: https://github.com/huggingface/diffusers
@@ -407,7 +407,7 @@ entries:
     readme_tags:
       - Python Library
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.427Z'
   - name: kohya_ss
     url: https://github.com/bmaltais/kohya_ss
@@ -432,7 +432,7 @@ entries:
     readme_tags:
       - LoRA Training
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.428Z'
   - name: AI Toolkit (Ostris)
     url: https://github.com/ostris/ai-toolkit
@@ -456,7 +456,7 @@ entries:
     readme_tags:
       - LoRA Training
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.429Z'
   - name: DepthCrafter (Tencent)
     url: https://github.com/Tencent/DepthCrafter
@@ -478,7 +478,7 @@ entries:
       - Video Depth
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.442Z'
   - name: StableNormal
     url: https://github.com/Stable-X/StableNormal
@@ -501,7 +501,7 @@ entries:
       - Normal Estimation
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.443Z'
   - name: Boogu-Image
     url: https://github.com/Boogu-Project/Boogu-Image
@@ -518,3 +518,5 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.150Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

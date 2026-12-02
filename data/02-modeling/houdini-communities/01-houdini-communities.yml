@@ -8,8 +8,8 @@ entries:
     readme_tags:
       - Forum
       - Very Active
-    url_last_verified: '2026-11-01'
-    url_status: redirect
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
     tags:
       output:
         - film-vfx
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Discord
       - Community
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -44,7 +44,7 @@ entries:
     readme_tags:
       - Discord
       - Procedural
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -63,7 +63,7 @@ entries:
     readme_tags:
       - Reddit
       - Community
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -81,7 +81,7 @@ entries:
     readme_tags:
       - Chinese Content
       - Bilibili
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       output:
@@ -99,7 +99,7 @@ entries:
     readme_tags:
       - Tips
       - Archive
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -119,7 +119,7 @@ entries:
     readme_tags:
       - Tips Archive
       - Quick Reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -139,7 +139,7 @@ entries:
     readme_tags:
       - Blog
       - Tools
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -164,7 +164,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Awesome Houdini (wyhinton)
     url: https://github.com/wyhinton/AwesomeHoudini
@@ -180,7 +180,7 @@ entries:
         - web
       tech:
         - houdini
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Rendorama Houdini Tips
     url: https://www.rendorama.com/en/houdini-tips-tricks/
@@ -192,6 +192,8 @@ entries:
         - simulation
         - rendering
     added_at: '2026-11-10T11:10:44.239Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: SideFX Forum
     url: https://www.sidefx.com/forum/
     description: Official SideFX forums for Houdini.
@@ -200,3 +202,5 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.247Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

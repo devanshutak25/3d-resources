@@ -5,7 +5,7 @@ entries:
     description: Plugin for integrating Wwise assets for realtime playback in-engine.
     license: Freemium
     entry_type: plugin
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -40,7 +40,7 @@ entries:
     readme_tags:
       - Google
       - Apache 2.0
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: FMOD GDExtension
     url: https://github.com/utopia-rise/fmod-gdextension
@@ -62,7 +62,7 @@ entries:
     dual_listed_in:
       - game-development/godot-plugins
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.718Z'
   - name: Wwise Godot Integration
     url: https://github.com/alessandrofama/wwise-godot-integration
@@ -90,7 +90,7 @@ entries:
     dual_listed_in:
       - game-development/godot-plugins
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.719Z'
   - name: SoLoud
     url: https://github.com/jarikomppa/soloud
@@ -106,7 +106,7 @@ entries:
       skill:
         - advanced
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.720Z'
   - name: miniaudio
     url: https://miniaud.io/
@@ -129,5 +129,5 @@ entries:
       skill:
         - advanced
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.721Z'

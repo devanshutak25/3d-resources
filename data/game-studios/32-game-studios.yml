@@ -20,7 +20,7 @@ studios:
     social:
       instagram: https://www.instagram.com/paradox_interactive
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Eipix Entertainment
     url: https://www.eipix.com/
@@ -40,7 +40,7 @@ studios:
     founded: 2005
     careers: https://eipix.com/join-us/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Starbreeze Studios
     url: https://www.starbreeze.com/
@@ -63,7 +63,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCfxVLjub6crdD6g0bU5hQCA
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Atelier 801
     url: https://atelier801.com/index
@@ -84,7 +84,7 @@ studios:
     social:
       x: https://x.com/Atelier801
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rocksteady Studios
     url: https://www.rocksteadyltd.com/
@@ -108,7 +108,7 @@ studios:
     social:
       instagram: https://www.instagram.com/rocksteadygames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: bildundtonfabrik
     url: https://btf.de/
@@ -128,7 +128,7 @@ studios:
     social:
       instagram: https://www.instagram.com/btfcologne
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Celsius Online
     url: http://www.celsius-online.com/
@@ -145,7 +145,7 @@ studios:
       - Renaissance Kingdoms
     founded: 2004
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Dreamloop Games
     url: https://www.dreamloop.net/
@@ -162,7 +162,7 @@ studios:
     social:
       instagram: https://www.instagram.com/dreamloopgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Altfuture
     url: https://www.altfuture.gg/
@@ -180,7 +180,7 @@ studios:
     social:
       instagram: https://www.instagram.com/altfuture_dev
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Happy Tuesday
     url: http://happy-tuesday.com/
@@ -196,7 +196,7 @@ studios:
       - Hero Defense - Haunted Island
     careers: http://jobs.happy-tuesday.com/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: TaleWorlds
     url: https://www.taleworlds.com/
@@ -217,7 +217,7 @@ studios:
     social:
       instagram: https://www.instagram.com/taleworldsofficial
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: FIVE-BN
     url: https://fivebngames.com/
@@ -236,7 +236,7 @@ studios:
     social:
       x: https://x.com/fivebngames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Moon Studios
     url: https://moongamestudios.com/
@@ -256,7 +256,7 @@ studios:
     social:
       x: https://x.com/moongamestudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Clickteam
     url: https://www.clickteam.com/
@@ -274,8 +274,8 @@ studios:
     founded: 1993
     social:
       x: https://x.com/Clickteam
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Wolf & Wood
     url: https://www.wolfandwood.co/
@@ -297,7 +297,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/wolf-&-wood-interactive-ltd
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Out of the Park Developments
     url: https://www.ootpdevelopments.com/
@@ -314,7 +314,7 @@ studios:
       - Franchise Hockey Manager 9
       - Out of the Park Baseball 22
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Codemasters
     url: https://www.ea.com/ea-studios/codemasters
@@ -339,7 +339,7 @@ studios:
     social:
       x: https://x.com/codemasters
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Magic Pockets
     url: https://www.magicpockets.org/
@@ -359,7 +359,7 @@ studios:
       - 'Cartoon Network: Battle Crashers'
     founded: 2000
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: 4J Studios
     url: https://4jstudios.com/
@@ -382,7 +382,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCZk2p4DCcM-IeGGwO0P1vOA
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Cyanide
     url: https://cyanide-studio.com/fr/
@@ -406,7 +406,7 @@ studios:
     social:
       instagram: https://www.instagram.com/cyanidestudio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Best Way
     url: https://bestway.com.ua/
@@ -426,7 +426,7 @@ studios:
     founded: 1991
     careers: https://bestway.com.ua/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: U-Play Online
     url: https://uplayonline.com/
@@ -447,7 +447,7 @@ studios:
       - Striker Manager 3
     founded: 2009
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Killmonday Games
     url: https://killmondaygames.com/
@@ -465,7 +465,7 @@ studios:
     social:
       instagram: https://www.instagram.com/killmondaygames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Specialbit
     url: https://specialbit.com/
@@ -485,7 +485,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCEK3h0p4XALA-kw5LxULrCQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Transhuman Design
     url: https://thd.vg/
@@ -503,7 +503,7 @@ studios:
       - King Arthur's Gold
       - Soldat 2
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: OZWE Games
     url: https://www.ozwe.com/
@@ -519,7 +519,7 @@ studios:
     social:
       instagram: https://www.instagram.com/ozwegames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Urban Games
     url: https://www.urbangames.com/
@@ -541,7 +541,7 @@ studios:
     size: small
     careers: https://www.urbangames.com/career/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rain Games
     url: https://rain-games.com/
@@ -563,7 +563,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCnPgWGk3t8-cHIgYZcnisgg
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Gram Games
     url: https://gram.gs/
@@ -585,7 +585,7 @@ studios:
     social:
       x: https://x.com/GramGS
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Modoka
     url: https://www.modoka.nl/
@@ -605,7 +605,7 @@ studios:
     social:
       x: https://x.com/Modoka
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Eugen Systems
     url: https://eugensystems.com/
@@ -626,7 +626,7 @@ studios:
     social:
       x: https://x.com/eugensystems
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Molleindustria
     url: http://www.molleindustria.org/
@@ -648,7 +648,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UC4ueajLyFCMjSqH7zr3yAfw
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: InLogic Software
     url: https://www.inlogic.sk/
@@ -669,7 +669,7 @@ studios:
     founded: 2005
     careers: https://www.inlogic.sk/jobs/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: CI Games
     url: https://cigames.com/
@@ -691,7 +691,7 @@ studios:
     social:
       instagram: https://www.instagram.com/cigamesofficial
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: TT Games
     url: https://www.ttgames.com/
@@ -713,7 +713,7 @@ studios:
     founded: 1989
     careers: https://www.ttgames.com/careers
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sports Interactive
     url: https://www.sports-interactive.com/
@@ -738,7 +738,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/sports-interactive
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Frogwares
     url: https://frogwares.com/
@@ -760,7 +760,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCciY3FqSxrfKQ2nMDUrlf4w
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Axolot Games
     url: https://www.axolotgames.com/
@@ -779,7 +779,7 @@ studios:
     social:
       x: https://x.com/axolotgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: King
     url: https://www.king.com/
@@ -803,7 +803,7 @@ studios:
     social:
       instagram: https://www.instagram.com/lifeatking
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Wube Software
     url: https://www.factorio.com/game/about
@@ -821,7 +821,7 @@ studios:
     size: small
     careers: https://www.factorio.com/jobs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: PassTech Games
     url: https://www.passtechgames.com/
@@ -844,7 +844,7 @@ studios:
     social:
       instagram: https://www.instagram.com/passtechgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Variable State
     url: https://www.variablestate.com/
@@ -862,7 +862,7 @@ studios:
     founded: 2014
     careers: https://www.variablestate.com/jobs/open-positions
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: D-Pad Studio
     url: https://www.dpadstudio.com/
@@ -881,7 +881,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UC4T0-ecbwHMM32-CnPuB-yQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Zaibatsu Interactive
     url: https://zaibatsu.fi/
@@ -900,7 +900,7 @@ studios:
     social:
       instagram: https://www.instagram.com/zaibatsuinc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Landfall Games
     url: https://landfall.se/
@@ -921,7 +921,7 @@ studios:
     social:
       instagram: https://www.instagram.com/landfall_official
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Iceflake Studios
     url: http://iceflake.com/
@@ -944,7 +944,7 @@ studios:
     social:
       instagram: https://www.instagram.com/icefalkesutdios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: CipSoft
     url: https://www.cipsoft.com/de/
@@ -961,7 +961,7 @@ studios:
       - Tibia
     founded: 2003
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Wales Interactive
     url: https://www.walesinteractive.com/
@@ -984,7 +984,7 @@ studios:
     social:
       x: https://x.com/WalesInter
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: BetaDwarf
     url: https://betadwarf.com/
@@ -1002,7 +1002,7 @@ studios:
     founded: 2010
     careers: https://betadwarf.com/career
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ubisoft Milan
     url: https://www.ubisoft.com/en-us/company/careers/locations/milan
@@ -1024,5 +1024,5 @@ studios:
     founded: 1998
     careers: https://www.ubisoft.com/en-gb/company/careers/locations
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'

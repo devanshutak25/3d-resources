@@ -17,7 +17,7 @@ studios:
       - Senko no Ronde
     founded: 2000
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Cattle Call
     url: http://www.cattle-call.co.jp/
@@ -34,7 +34,7 @@ studios:
       - Metal Max 3
     founded: 1998
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Grounding
     url: http://www.g-rounding.com/
@@ -54,7 +54,7 @@ studios:
       - World's End Club
     founded: 2007
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Monkeycraft
     url: https://www.monkeycraft.co.jp/
@@ -69,7 +69,7 @@ studios:
     notable:
       - Klonoa Phantasy Reverie Series
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Hakama
     url: http://www.hkm.co.jp/
@@ -86,7 +86,7 @@ studios:
       - Rune Factory 5
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Live Wire
     url: https://www.live-wire.co.jp/
@@ -103,7 +103,7 @@ studios:
       - Harvestella
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Hyde
     url: https://www.hyde.co.jp/
@@ -121,7 +121,7 @@ studios:
       - Tamagotchi Plaza
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Three Rings
     url: https://www.three-rings.net/
@@ -137,7 +137,7 @@ studios:
       - Trinity Trigger
     founded: 2010
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Brownies
     url: https://brownie-games.co.jp/
@@ -157,7 +157,7 @@ studios:
       - 'Egglia: Legend of the Redcap'
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: historia
     url: https://historia.co.jp/
@@ -175,7 +175,7 @@ studios:
       - Faaast Penguin
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Alvion
     url: https://www.alvion.co.jp/
@@ -192,7 +192,7 @@ studios:
       - ChainDive
     founded: 1996
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Cyclone Zero
     url: https://www.cyclone-zero.jp/
@@ -210,7 +210,7 @@ studios:
     founded: 2007
     size: small
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Groove Box Japan
     url: https://www.gbj.co.jp/
@@ -227,7 +227,7 @@ studios:
       - 'Spy x Anya: Operation Memories'
     founded: 1988
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Apollosoft
     url: https://www.apollosoft.co.jp/
@@ -243,7 +243,7 @@ studios:
     notable:
       - 'Goblin Slayer Another Adventurer: Nightmare Feast'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Aquria
     url: http://www.aquria.co.jp/
@@ -260,8 +260,8 @@ studios:
       - The Caligula Effect
     founded: 2002
     notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Arzest
     url: https://www.arzest.jp/english/index.html
@@ -278,7 +278,7 @@ studios:
       - Yoshi's New Island
     founded: 2010
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: ArtePiazza
     url: https://www.artepiazza.com/
@@ -295,7 +295,7 @@ studios:
       - Opoona
     founded: 1989
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: h.a.n.d.
     url: http://www.hand.co.jp/
@@ -311,8 +311,8 @@ studios:
       - Kingdom Hearts 358/2 Days
       - Fantasy Life
     founded: 1993
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Land Ho!
     url: http://www.landho.co.jp/
@@ -329,7 +329,7 @@ studios:
       - The Smurfs Dance Party
     founded: 1999
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Toylogic
     url: https://www.toylogic.com/
@@ -347,7 +347,7 @@ studios:
       - 'Contra: Rogue Corps'
     founded: 2006
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Silicon Studio
     url: https://www.siliconstudio.co.jp/
@@ -366,7 +366,7 @@ studios:
     founded: 1999
     notes: Site sits behind a Cloudflare browser check (403 to scripts); alive as of 2026-11-03.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Monstars
     url: https://monstars.co.jp/en/
@@ -385,7 +385,7 @@ studios:
       - Rez Infinite
     founded: 2011
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Racjin
     url: http://www.racjin.co.jp/
@@ -401,7 +401,7 @@ studios:
       - Bomberman Kart
     founded: 1995
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: G2 Studios
     url: https://g2-studios.net/
@@ -419,7 +419,7 @@ studios:
       - Idolish7
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: tri-Crescendo
     url: https://www.tri-crescendo.co.jp/
@@ -436,7 +436,7 @@ studios:
       - 'Baten Kaitos: Eternal Wings and the Lost Ocean'
     founded: 1999
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: DreamFactory
     url: https://drf.co.jp/
@@ -456,7 +456,7 @@ studios:
     founded: 1995
     size: small
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Lightweight
     url: https://lightweight.tokyo/
@@ -473,7 +473,7 @@ studios:
       - 'Kengo: Master of Bushido'
     founded: 1995
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Agenda
     url: https://www.agenda.co.jp/
@@ -489,7 +489,7 @@ studios:
       - Clubhouse Games
     founded: 1990
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Think & Feel
     url: https://www.thinkandfeel.co.jp/
@@ -504,7 +504,7 @@ studios:
       - mobile
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: ORCA
     url: https://www.orca-inc.co.jp/wp/
@@ -518,7 +518,7 @@ studios:
       - console
       - pc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Vitei
     url: https://vitei.com/
@@ -535,7 +535,7 @@ studios:
       - Tank Troopers
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Neuron-Age
     url: https://neuron-age.co.jp/
@@ -549,7 +549,7 @@ studios:
       - console
       - mobile
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Rainy Frog
     url: https://rainyfrog.com/en
@@ -562,7 +562,7 @@ studios:
       - console
       - pc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Lancarse
     url: https://www.lancarse.co.jp/
@@ -579,7 +579,7 @@ studios:
       - Lost Dimension
       - Monark
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: COLOPL
     url: https://colopl.co.jp/
@@ -597,7 +597,7 @@ studios:
       - Dragon Quest Walk
     founded: 2008
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Kairosoft
     url: https://kairosoft.net/
@@ -619,7 +619,7 @@ studios:
       - Dungeon Village
     founded: 2007
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: QualiArts
     url: https://qualiarts.jp/
@@ -637,7 +637,7 @@ studios:
       - Idoly Pride
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Colorful Palette
     url: https://colorfulpalette.co.jp/
@@ -654,7 +654,7 @@ studios:
       - 'Hatsune Miku: Colorful Stage!'
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Applibot
     url: https://www.applibot.co.jp/
@@ -672,7 +672,7 @@ studios:
       - Final Fantasy VII Ever Crisis
     founded: 2010
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Sumzap
     url: https://sumzap.co.jp:443/
@@ -688,7 +688,7 @@ studios:
     notable:
       - 'Jujutsu Kaisen: Phantom Parade'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Lasengle
     url: https://lasengle.co.jp/
@@ -705,8 +705,8 @@ studios:
       - Fate/Grand Order
     founded: 2021
     notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: NHN PlayArt
     url: https://www.nhn-playart.com/
@@ -723,7 +723,7 @@ studios:
       - Disney Tsum Tsum
       - The Idolmaster Poplinks
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Drecom
     url: https://drecom.co.jp/
@@ -740,7 +740,7 @@ studios:
       - Wizardry Variants Daphne
     founded: 2001
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Akatsuki Games
     url: https://games.aktsk.jp/
@@ -758,7 +758,7 @@ studios:
       - Atelier Resleriana
     founded: 2021
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Pokelabo
     url: https://pokelabo.co.jp/
@@ -776,7 +776,7 @@ studios:
       - Madoka Magica Magia Exedra
     founded: 2007
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: f4samurai
     url: https://f4samurai.jp/
@@ -794,7 +794,7 @@ studios:
       - Madoka Magica Magia Exedra
     founded: 2010
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: KLab
     url: https://www.klab.com/jp/
@@ -812,7 +812,7 @@ studios:
       - 'Captain Tsubasa: Dream Team'
     founded: 2000
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: DeNA
     url: https://dena.com/
@@ -830,7 +830,7 @@ studios:
       - Mario Kart Tour
     founded: 1999
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: MIXI
     url: https://mixi.co.jp/
@@ -846,7 +846,7 @@ studios:
       - Monster Strike
     founded: 2000
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: WFS
     url: https://wfs.games/
@@ -864,6 +864,6 @@ studios:
       - Echoes of Mana
     founded: 2014
     notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'

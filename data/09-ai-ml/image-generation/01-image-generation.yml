@@ -5,7 +5,7 @@ entries:
     description: AI tool for generating images and videos with control over character design, composition, and style.
     entry_type: tool
     license: Freemium
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -20,7 +20,7 @@ entries:
     description: Semantically transforming fonts into illustrations.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -35,7 +35,7 @@ entries:
     description: Canva's free built-in text-to-image generator.
     license: Freemium
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -50,7 +50,7 @@ entries:
     description: Community response to the Stable Diffusion litigation.
     license: Free
     entry_type: community
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       platform:
@@ -72,7 +72,7 @@ entries:
         - ai-generative
     readme_tags:
       - AI Image
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: unreachable
     deprecated: true
   - name: P-H3-Image (Pruna)
@@ -100,8 +100,8 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.390Z'
   - name: FLUX 3 Image Klein
     url: https://huggingface.co/black-forest-labs/flux-3-image-klein
@@ -129,7 +129,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.391Z'
   - name: Qwen-Image 2.1
     url: https://huggingface.co/Qwen/Qwen-Image-2.1
@@ -157,7 +157,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.392Z'
   - name: MOSS-Image
     url: https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base
@@ -184,7 +184,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.393Z'
   - name: Krea 2
     url: https://huggingface.co/krea/Krea-2-Raw
@@ -211,7 +211,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.394Z'
   - name: FIBO 2.0 (Bria)
     url: https://huggingface.co/briaai/Fibo-2.0-dev
@@ -238,7 +238,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.421Z'
   - name: Fooocus
     url: https://github.com/lllyasviel/Fooocus
@@ -264,7 +264,7 @@ entries:
       - SDXL
       - Local AI
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.423Z'
   - name: Stable Diffusion WebUI Forge
     url: https://github.com/lllyasviel/stable-diffusion-webui-forge
@@ -289,7 +289,7 @@ entries:
       - Web UI
       - Local AI
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.424Z'
   - name: SwarmUI
     url: https://github.com/mcmonkeyprojects/SwarmUI
@@ -318,7 +318,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/comfyui-ecosystem
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.425Z'
   - name: Stable Diffusion WebUI (AUTOMATIC1111)
     url: https://github.com/AUTOMATIC1111/stable-diffusion-webui
@@ -344,7 +344,7 @@ entries:
       - Web UI
       - Stable Diffusion
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.426Z'
   - name: DiT360 (Insta360)
     url: https://github.com/Insta360-Research-Team/DiT360
@@ -372,7 +372,7 @@ entries:
       - ai-ml-for-cg/texture-material-generation
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.451Z'
   - name: fal
     url: https://fal.ai/
@@ -387,3 +387,5 @@ entries:
         - ai-generative
         - gpu
     added_at: '2026-11-10T11:10:44.155Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

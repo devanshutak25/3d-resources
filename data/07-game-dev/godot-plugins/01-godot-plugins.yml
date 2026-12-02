@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Dialogue System
       - Timeline
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -29,7 +29,7 @@ entries:
     readme_tags:
       - Steamworks
       - SDK
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -51,7 +51,7 @@ entries:
     readme_tags:
       - Camera System
       - Cinemachine-like
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -72,7 +72,7 @@ entries:
     readme_tags:
       - AI
       - Behavior Trees
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -93,7 +93,7 @@ entries:
     readme_tags:
       - 2D Terrain
       - Shape Tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -116,7 +116,7 @@ entries:
     readme_tags:
       - Testing
       - GDScript
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -136,7 +136,7 @@ entries:
     description: Unofficial fSpy importer for Godot.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -158,7 +158,7 @@ entries:
     description: GitHub issue in the Godot docs repo about documenting runtime glTF import in Godot 4.
     license: Open Source
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -174,7 +174,7 @@ entries:
     description: Package manager for Godot using npm.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -207,7 +207,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.810Z'
   - name: Terrain3D
     url: https://github.com/TokisanGames/Terrain3D
@@ -230,7 +230,7 @@ entries:
     readme_tags:
       - Terrain
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.886Z'
   - name: ProtonScatter
     url: https://github.com/HungryProton/scatter
@@ -253,7 +253,7 @@ entries:
     readme_tags:
       - Scatter
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.887Z'
   - name: Spatial Gardener
     url: https://github.com/dreadpon/godot_spatial_gardener
@@ -275,7 +275,7 @@ entries:
     readme_tags:
       - Foliage
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.888Z'
   - name: Sky3D
     url: https://github.com/TokisanGames/Sky3D
@@ -298,7 +298,7 @@ entries:
     readme_tags:
       - Sky
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.890Z'
   - name: Cyclops Level Builder
     url: https://github.com/blackears/cyclopsLevelBuilder
@@ -321,7 +321,7 @@ entries:
     readme_tags:
       - Blockout
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.891Z'
   - name: FuncGodot
     url: https://github.com/func-godot/func_godot_plugin
@@ -343,7 +343,7 @@ entries:
     readme_tags:
       - Quake Maps
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.893Z'
   - name: Orchestrator
     url: https://github.com/CraterCrash/godot-orchestrator
@@ -364,7 +364,7 @@ entries:
     readme_tags:
       - Visual Scripting
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.894Z'
   - name: Beehave
     url: https://github.com/bitbrain/beehave
@@ -385,7 +385,7 @@ entries:
       - AI
       - Behavior Trees
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.896Z'
   - name: Godot State Charts
     url: https://github.com/derkork/godot-statecharts
@@ -405,7 +405,7 @@ entries:
     readme_tags:
       - State Machines
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.898Z'
   - name: Dialogue Manager
     url: https://github.com/nathanhoad/godot_dialogue_manager
@@ -425,7 +425,7 @@ entries:
     readme_tags:
       - Dialogue
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.899Z'
   - name: Aseprite Wizard
     url: https://github.com/viniciusgerevini/godot-aseprite-wizard
@@ -448,7 +448,7 @@ entries:
       - Pixel Art
       - Aseprite
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.901Z'
   - name: Debug Draw 3D
     url: https://github.com/DmitriySalnikov/godot_debug_draw_3d
@@ -468,7 +468,7 @@ entries:
     readme_tags:
       - Debug
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.903Z'
   - name: GdUnit4
     url: https://github.com/godot-gdunit-labs/gdUnit4
@@ -488,7 +488,7 @@ entries:
     readme_tags:
       - Testing
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.905Z'
   - name: HEGo
     url: https://github.com/peterprickarz/hego
@@ -510,7 +510,7 @@ entries:
     readme_tags:
       - Houdini Engine
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.907Z'
   - name: AssetPlacer
     url: https://cookiebadger.itch.io/assetplacer
@@ -533,7 +533,7 @@ entries:
       - Level Design
       - Godot
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.635Z'
   - name: GodotHub
     url: https://github.com/RykoTheDev/GodotHub
@@ -555,8 +555,8 @@ entries:
     readme_tags:
       - Launcher
     year: 2026
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.686Z'
   - name: GATE
     url: https://github.com/Blade67/GATE
@@ -575,7 +575,7 @@ entries:
       - GDScript
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.689Z'
   - name: GDStudio
     url: https://gdstudio.dev/
@@ -598,7 +598,7 @@ entries:
       - Editor
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.698Z'
   - name: Godot XR Tools
     url: https://github.com/GodotVR/godot-xr-tools
@@ -622,7 +622,7 @@ entries:
     dual_listed_in:
       - game-development/xr-ar-vr
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.717Z'
   - name: 'GDGS: Godot Gaussian Splatting'
     url: https://github.com/ReconWorldLab/godot-gaussian-splatting
@@ -647,7 +647,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.799Z'
   - name: Ziva
     url: https://ziva.sh/
@@ -664,6 +664,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.343Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: SpriteStudio Player for Godot
     url: https://github.com/cri-middleware/SSPlayerForGodot
     description: Godot 4.7+ extension that plays animations made in SpriteStudio, a 2D animation tool that adds bones, mesh deformation and effects to illustrations, as scene nodes driven from GDScript.
@@ -682,3 +684,5 @@ entries:
         - ios
         - android
     added_at: '2026-11-30T15:35:49.272Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

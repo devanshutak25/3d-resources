@@ -21,7 +21,7 @@ studios:
       x: https://twitter.com/GControlGames
     added_at: '2026-11-05T21:33:58.712Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: PlayEveryWare
     url: https://www.playeveryware.com/
     description: Engineering-focused co-development studio handling ports, remasters, licensed IP and full game development.
@@ -41,7 +41,7 @@ studios:
       linkedin: https://www.linkedin.com/company/playeveryware
     added_at: '2026-11-06T14:26:05.914Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Paragon Interactive
     url: https://paragoninteractive.io/
     description: Porting, co-development and full-cycle game developer for PC and console with five studios.
@@ -65,7 +65,7 @@ studios:
     careers: https://paragoninteractive.io/careers.html
     added_at: '2026-11-06T14:26:05.915Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Tanglewood Games
     url: https://tanglewoodgames.com/
     description: Unreal Engine specialist studio providing engineering support, platform porting and technology integration.
@@ -81,7 +81,7 @@ studios:
       linkedin: https://www.linkedin.com/company/tanglewood-games
     added_at: '2026-11-06T14:26:05.916Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: GS Studio
     url: https://gs-studio.eu/
     description: Co-development studio providing engineering, art, live-ops and porting for multiplayer and single-player UE5 games.
@@ -95,8 +95,8 @@ studios:
     notable:
       - ATONE
     added_at: '2026-11-06T14:26:05.917Z'
-    url_status: ok
-    url_last_verified: '2026-11-06'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: The Multiplayer Group
     url: https://themultiplayergroup.com/
     description: Co-development and full-development studio providing engineering, art, design, backend and QA for multiplayer games.
@@ -119,8 +119,8 @@ studios:
       instagram: https://www.instagram.com/multiplayergroup/
       linkedin: https://www.linkedin.com/company/the-multiplayer-group/
     added_at: '2026-11-06T14:26:05.918Z'
-    url_status: ok
-    url_last_verified: '2026-11-06'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Huey Games
     url: https://www.hueygames.com/
     description: Porting and co-development studio bringing PC games to consoles for developers and publishers.
@@ -136,7 +136,7 @@ studios:
       - Sociable Soccer 24/25 console ports
     added_at: '2026-11-06T14:26:05.919Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Rhino Rock Studios
     url: https://www.rhinorockstudios.com/
     description: Senior-led studio making original VR and flatscreen games and providing co-development staff to other studios.
@@ -156,7 +156,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rhino-rock-studios/
     added_at: '2026-11-06T14:26:05.920Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Nequinox Studios
     url: https://nequinox-studios.com/
     description: Co-development studio handling ports, prototyping and end-to-end game development for indie, AA and AAA partners.
@@ -173,7 +173,7 @@ studios:
       linkedin: https://www.linkedin.com/company/nequinox-studios
     added_at: '2026-11-06T14:26:05.921Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Pontoco
     url: https://pontoco.com/
     description: Game studio split between Seattle and Brooklyn making approachable VR and PC games such as The Last Clockwinder.
@@ -199,7 +199,7 @@ studios:
       x: https://twitter.com/hellopontoco
     added_at: '2026-11-06T14:26:05.922Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Northway Games
     url: https://northwaygames.com/
     description: Two-person indie studio making narrative and strategy games, including I Was a Teenage Exocolonist and the Rebuild series.
@@ -220,7 +220,7 @@ studios:
       - Incredipede
     added_at: '2026-11-06T14:26:05.923Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Tuxedo Labs
     url: https://tuxedolabs.com/
     description: Small tech-driven studio building its own voxel engines, known for the destruction sandbox Teardown.
@@ -236,7 +236,7 @@ studios:
       - Teardown
     added_at: '2026-11-06T14:26:05.924Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Complex Games
     url: https://www.complexgames.com/
     description: 'Tactical RPG developer owned by Frontier Developments, maker of Warhammer 40,000: Chaos Gate - Daemonhunters.'
@@ -254,7 +254,7 @@ studios:
       - 'Warhammer 40,000: Chaos Gate - Daemonhunters'
     added_at: '2026-11-06T14:26:05.925Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Chasing Carrots
     url: https://www.chasing-carrots.com/
     description: Self-funded indie studio making action and management games such as Halls of Torment and Good Company.
@@ -278,7 +278,7 @@ studios:
       x: https://twitter.com/chasing_carrots
     added_at: '2026-11-06T14:26:05.926Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Wrong Organ
     url: https://www.wrongorgan.com/
     description: Independent horror game studio, developer of Mouthwashing and the co-op tank game Carcass Clad.
@@ -297,7 +297,7 @@ studios:
       x: https://twitter.com/Wrong_Organ
     added_at: '2026-11-06T14:26:05.927Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Coal Supper
     url: https://coalsupper.com/
     description: Yorkshire comedy game studio behind Thank Goodness You're Here! and The Good Time Garden.
@@ -313,7 +313,7 @@ studios:
       - The Good Time Garden
     added_at: '2026-11-06T14:26:05.928Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: MoonHood
     url: https://www.moonhood.se/
     description: Studio founded by Lost in Random and Ghost Giant veterans, building games from real clay and cardboard, such as The Midnight Walk.
@@ -333,7 +333,7 @@ studios:
       x: https://twitter.com/MoonHoodStudios
     added_at: '2026-11-06T14:26:05.929Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Studio Chyr
     url: https://studiochyr.com/
     description: Independent studio making puzzle games built on impossible geometry, including Manifold Garden and the VR game Hotel Infinity.
@@ -355,7 +355,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCPNVUqNoZTB2FpLO7F0dtew
     added_at: '2026-11-06T14:26:05.930Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Soft Rains
     url: https://softrains.games/
     description: Remote game studio of indie and AAA veterans, developer of the sci-fi immersive sim Ambrosia Sky.
@@ -375,7 +375,7 @@ studios:
       x: https://twitter.com/softrainsgames
     added_at: '2026-11-06T14:26:05.931Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Dlala Studios
     url: https://www.dlalastudios.com/
     description: Independent studio in Essex, England, making family and licensed games such as Disney Illusion Island and Battletoads (2020).
@@ -393,7 +393,7 @@ studios:
       - Battletoads (2020)
     added_at: '2026-11-06T14:26:05.932Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Short Sleeve Studio
     url: https://shortsleevestudio.com/
     description: Self-publishing indie studio, developer of the point-and-click adventure Voodoo Detective.
@@ -408,7 +408,7 @@ studios:
       - Voodoo Detective
     added_at: '2026-11-06T14:26:05.933Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Bippinbits
     url: https://bippinbits.com/
     description: Independent game developer with roots in game jams, maker of the roguelike mining game Dome Keeper.
@@ -423,7 +423,7 @@ studios:
       - Dome Keeper
     added_at: '2026-11-06T14:26:05.934Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Poti Poti Studio
     url: https://www.potipoti.studio/
     description: Indie studio making cozy puzzle games, developer of Is This Seat Taken?
@@ -443,7 +443,7 @@ studios:
       x: https://x.com/potipotistudio
     added_at: '2026-11-06T14:26:05.935Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Moral Anxiety Studio
     url: https://moralanxietystudio.com/
     description: Small indie studio behind Roadwarden, a text-heavy fantasy RPG.
@@ -461,7 +461,7 @@ studios:
       x: https://twitter.com/MoralAnxiety
     added_at: '2026-11-06T14:26:05.936Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Flat Head Studio
     url: https://flathead-studio.com/
     description: Small Austrian VR game studio, developer of the co-op puzzle shooter We Are One.
@@ -478,7 +478,7 @@ studios:
       youtube: https://www.youtube.com/channel/UC_OCeoY0kqrnxyapyB_NRZg
     added_at: '2026-11-06T14:26:05.937Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Phoenix Labs
     url: https://phxlabs.ca/
     description: Game developer with studios in Vancouver and Montreal, maker of the farming sim Fae Farm and the co-op action game Dauntless.
@@ -503,7 +503,7 @@ studios:
       x: https://twitter.com/phoenixlabs
     added_at: '2026-11-06T14:26:05.938Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Three Bees
     url: https://perfect-tides.com/
     description: Solo studio of cartoonist Meredith Gran, maker of the point-and-click coming-of-age adventure Perfect Tides.
@@ -519,6 +519,8 @@ studios:
       - Perfect Tides
       - 'Perfect Tides: Station to Station'
     added_at: '2026-11-06T14:26:05.939Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Chimera Entertainment
     url: https://chimera-entertainment.com/
     description: Strategy and licensed-game developer of about 80 staff, part of remote control productions, maker of Songs of Silence.
@@ -541,7 +543,7 @@ studios:
       youtube: https://www.youtube.com/c/ChimeraEntertainmentYT
     added_at: '2026-11-06T14:26:05.940Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Hyper Luminal Games
     url: https://www.hyperluminalgames.com/
     description: Studio of about 67 developers offering co-development, porting and live ops, and making its own games such as Pine Hearts.
@@ -563,7 +565,7 @@ studios:
       x: https://twitter.com/hyperluminaluk
     added_at: '2026-11-06T14:26:05.941Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Yaldi Games
     url: https://www.yaldigames.com/
     description: Studio making games built on real-world knowledge, starting with the cozy foraging adventure Out and About.
@@ -582,7 +584,7 @@ studios:
       x: https://twitter.com/yaldigames
     added_at: '2026-11-06T14:26:05.942Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Games by Stitch
     url: https://www.gamesbystitch.com/
     description: Games label of Stitch Media making VR and narrative games such as Elsewhere Electric, Broken Spectre and Flow Weaver.
@@ -606,7 +608,7 @@ studios:
       youtube: https://www.youtube.com/@gamesbystitch
     added_at: '2026-11-06T14:26:05.943Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: imaginarylab
     url: https://imaginarylab.it/
     description: Small Italian studio making 3D point-and-click adventures, including Willy Morgan and Whirlight - No Time To Trip.
@@ -621,8 +623,8 @@ studios:
       - Whirlight - No Time To Trip
       - Willy Morgan and the Curse of Bone Town
     added_at: '2026-11-06T14:26:05.944Z'
-    url_status: ok
-    url_last_verified: '2026-11-06'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: GrosChevaux
     url: https://groschevaux.com/
     description: Indie studio split between Paris and London, maker of the party game Unspottable and the deckbuilder Cardburners.
@@ -645,7 +647,7 @@ studios:
       x: https://twitter.com/GrosChevaux
     added_at: '2026-11-06T14:26:05.945Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Blue Backpack
     url: https://bluebackpack.com/
     description: Independent developer and publisher of gentle adventure games, spun off from btf in 2025, maker of The Berlin Apartment.
@@ -663,7 +665,7 @@ studios:
       x: https://x.com/_blue_backpack
     added_at: '2026-11-06T14:26:05.946Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Indoor Astronaut
     url: https://indoorastronaut.ch/
     description: 'ETH Zurich spin-off studio making the co-op train-building games Unrailed! and Unrailed 2: Back on Track.'
@@ -683,7 +685,7 @@ studios:
       x: https://twitter.com/IndoorAstronaut
     added_at: '2026-11-06T14:26:05.947Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Playables
     url: https://playables.net/
     description: Production company of Mario von Rickenbach and Michael Frei making playful games such as KIDS, Plug & Play and Time Flies.
@@ -705,7 +707,7 @@ studios:
       youtube: https://youtube.com/@playables
     added_at: '2026-11-06T14:26:05.948Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Picomy
     url: https://www.picomy.com/
     description: Studio founded by four friends making family games in-house and with partners, including Bandit Trap, Monomals and Heroki.
@@ -729,7 +731,7 @@ studios:
       x: https://www.twitter.com/picomy
     added_at: '2026-11-06T14:26:05.949Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Starbrew Games
     url: https://starbrewgames.com/
     description: Small indie studio making cozy games, developer of the space exploration game Duck Side of the Moon.
@@ -749,7 +751,7 @@ studios:
       linkedin: https://www.linkedin.com/company/starbrew-games/
     added_at: '2026-11-06T14:26:05.950Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Sunset Visitor
     url: https://sunsetvisitor.studio/
     description: Small narrative game studio, creator of 1000xRESIST and the sci-fi adventure Prove You're Human.
@@ -769,8 +771,8 @@ studios:
       youtube: https://youtube.com/@sunsetvisitor
       x: https://x.com/sunset_visitor
     added_at: '2026-11-06T14:26:05.951Z'
-    url_status: ok
-    url_last_verified: '2026-11-06'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Sunblink
     url: https://www.sunblink.com/
     description: Game studio behind the cozy life sim Hello Kitty Island Adventure and the strategy game HEROish.
@@ -789,7 +791,7 @@ studios:
       - HEROish
     added_at: '2026-11-06T14:26:05.952Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Outerloop Games
     url: https://outerloopgames.com/
     description: Minority-led, fully distributed indie studio making games about underrepresented cultures, such as Thirsty Suitors and Falcon Age.
@@ -809,7 +811,7 @@ studios:
       - Dosa Divas
     added_at: '2026-11-06T14:26:05.953Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Studio Plane Toast
     url: https://planetoast.com/
     description: Independent French studio founded by Emi and Adrien, developer of the exploration game Caravan SandWitch.
@@ -824,7 +826,7 @@ studios:
       - Caravan SandWitch
     added_at: '2026-11-06T14:26:05.954Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Jump Over the Age
     url: https://jumpovertheage.com/
     description: One-person studio of Gareth Damian Martin making narrative sci-fi games, including In Other Waters and Citizen Sleeper.
@@ -842,7 +844,7 @@ studios:
       - In Other Waters
     added_at: '2026-11-06T14:26:05.955Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Crinkle Cut Games
     url: https://crinklecutgames.com/
     description: Danish studio founded by three game graduates in 2021, maker of the supermarket management game Discounty.
@@ -862,7 +864,7 @@ studios:
       x: https://x.com/DiscountyGame
     added_at: '2026-11-06T14:26:05.956Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Odd Dreams Digital
     url: https://odddreamsdigital.com/
     description: Small independent studio of international veterans, developer of the evolution roguelite Everything is Crab.
@@ -877,7 +879,7 @@ studios:
       - 'Everything is Crab: The Animal Evolution Roguelite'
     added_at: '2026-11-06T14:26:05.957Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Studio Tolima
     url: https://studiotolima.com/
     description: Independent studio making short, accessible emotional games, developer of the dog adventure Koira.
@@ -897,7 +899,7 @@ studios:
       x: https://twitter.com/StudioTolima
     added_at: '2026-11-06T14:26:05.958Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Oisoi Studio
     url: https://www.oisoi.studio/
     description: XR studio making creative VR apps and games, including Painting VR and the multiplayer VR game Wait What's That.
@@ -918,7 +920,7 @@ studios:
       youtube: https://www.youtube.com/channel/UC0ltXQyDw7it1nEZ8C0vQKg
     added_at: '2026-11-06T14:26:05.959Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Flawberry Studio
     url: https://www.flawberrystudio.com/
     description: Five-person indie studio formed by university friends, maker of the puzzle game Projected Dreams.
@@ -933,7 +935,7 @@ studios:
       - Projected Dreams
     added_at: '2026-11-06T14:26:05.960Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Old Cake Factory
     url: https://oldcakefactory.games/
     description: New Swiss studio making small loop-focused games, starting with the cooking roguelite Goblin Sushi.
@@ -948,7 +950,7 @@ studios:
       - Goblin Sushi
     added_at: '2026-11-06T14:26:05.961Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Diditopia Games
     url: https://www.plankbuilders.com/
     description: Indie game design studio, developer of the physics building game Plank Builders.
@@ -964,4 +966,4 @@ studios:
       - Plank Builders
     added_at: '2026-11-06T14:26:05.962Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'

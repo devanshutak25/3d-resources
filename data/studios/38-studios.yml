@@ -11,7 +11,7 @@ studios:
       - episodic
     notes: Homepage loads without address; Igusa, Suginami, Tokyo HQ from Wikipedia infobox. Pierrot subsidiary (Studio Pierrot is already listed).
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Wolf Smoke Animation Studio
     url: http://wolfsmoke.studio/
@@ -32,7 +32,7 @@ studios:
       youtube: https://www.youtube.com/user/WolfSomke
     notes: 'About page states founded 2006 in Shanghai (Wikidata says Guangzhou; site used). Site lists a hidden-story animation for Black Myth: Wukong.'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Sparkly Key Animation Studio
     url: https://xjent.com/
@@ -52,7 +52,7 @@ studios:
       - Tales of Herding Gods
     notes: Site is Chinese only (Hangzhou Xuanji Technology, Zhejiang ICP); English name from Wikidata.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: 2:10 AM Animation
     url: https://www.2-10.cn/
@@ -79,7 +79,7 @@ studios:
       linkedin: https://www.linkedin.com/company/twoten-animation/
     notes: Wuhan Optics Valley address on homepage; founding year from Wikidata. Notable entries are games it made CG animation for.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Zoland Animation
     url: https://www.zolandanimation.com/
@@ -95,7 +95,7 @@ studios:
     founded: 2003
     notes: Site meta states Hangzhou (Binjiang) base and 2003 founding; Chinese name Zhejiang Zhongnan Cartoon.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: 7DOC
     url: http://7doc.com.cn/
@@ -114,7 +114,7 @@ studios:
       - Aotu World
     notes: Site footer gives operating company and Jing'an, Shanghai address; site served over http. Also publishes a mobile game on its IP.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: RedHot
     url: https://www.redhotgameart.com/
@@ -133,7 +133,7 @@ studios:
       linkedin: https://www.linkedin.com/company/1406466/
     notes: Site footer names RedHot Software (Shanghai) Limited; site says founded 2010 with several studios in China and one in Southeast Asia. redhotcg.com redirects here.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Red Dog Culture House
     url: https://reddogch.com/
@@ -159,8 +159,8 @@ studios:
       x: https://x.com/reddogch
       youtube: https://www.youtube.com/channel/UCmu6Zi6wyJuHPKOqdzY0VxQ
     notes: Bucheon, Gyeonggi address on homepage; founding year from Wikidata. Also runs webtoon and web novel lines.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: CAMPFIRE ANIWORKS
     url: https://www.campfireani.com/
@@ -181,7 +181,7 @@ studios:
       - Rainbow Bubblegem
     notes: HQ Gwangju and Seoul office on homepage; founding year from Wikidata; 2D or 3D technique not stated on site.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: FUNNYFLUX
     url: https://www.funnyflux.kr/
@@ -199,7 +199,7 @@ studios:
       - Dinoster
     notes: Mapo, Seoul address on homepage; founding year from Wikidata.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Studio W.Baba
     url: http://studiowbaba.com/
@@ -218,7 +218,7 @@ studios:
       - B Family
     notes: Guro, Seoul address on homepage; founding year from Wikidata.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Sunwoo & Company
     url: http://sunwoo.com/
@@ -234,7 +234,7 @@ studios:
     founded: 1974
     notes: Guro, Seoul address on homepage; founding year from Wikidata. Site also covers licensing and IP management.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: DongWoo A&E
     url: http://www.anidong.com/
@@ -250,7 +250,7 @@ studios:
     founded: 1991
     notes: Homepage loads with little text; Seoul HQ, 1991 founding and parent Studio Gallop from Wikipedia.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Kentadip
     url: http://kentadip.com.tw/
@@ -264,7 +264,7 @@ studios:
     founded: 2000
     notes: Da'an, Taipei address and September 2000 founding on homepage.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Active Animation
     url: https://www.activeanimation.studio/
@@ -287,7 +287,7 @@ studios:
       vimeo: https://vimeo.com/activeanimationstudio
     notes: Neihu, Taipei address on contact page.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Triken Studios
     url: https://www.trikenstudios.com/
@@ -309,7 +309,7 @@ studios:
       behance: https://www.behance.net/trikenstudios
     notes: Site footer names Triken Studios, Singapore; founding year not confirmed.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Grumpy Studios
     url: https://grumpystudios.com/
@@ -324,7 +324,7 @@ studios:
       - brand
     notes: Camperdown NSW (Sydney) address on about page; grumpysailor.com redirects here.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Balance Film
     url: https://www.balancefilm.de/
@@ -346,8 +346,8 @@ studios:
       instagram: https://www.instagram.com/balance_film_gmbh
       vimeo: https://vimeo.com/user26512027
     notes: Founded year inferred from site news item '33 Jahre Balance Film' dated June 2026.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Celluloid VFX
     url: https://celluloid-vfx.com/
@@ -367,7 +367,7 @@ studios:
       - Gold
     notes: Site also lists a 'Studio Bavaria' location (city not confirmed). Latest site news items date from around 2020.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Talking Animals
     url: https://talking-animals.de/
@@ -386,7 +386,7 @@ studios:
       - Tracing Addai
       - Mishou
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: M.A.R.K.13
     url: https://www.mark13.com/
@@ -407,7 +407,7 @@ studios:
       instagram: https://www.instagram.com/m.a.r.k.13tm
       linkedin: https://www.linkedin.com/company/m.a.r.k.13
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Studio FILM BILDER
     url: https://filmbilder.de/
@@ -428,7 +428,7 @@ studios:
     social:
       youtube: https://www.youtube.com/user/filmbilder
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: House of Creatures
     url: https://house-of-creatures.de/
@@ -449,7 +449,7 @@ studios:
     social:
       instagram: https://www.instagram.com/house_of_creatures_animation/
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: Akkord Film
     url: https://akkord.film/
@@ -470,7 +470,7 @@ studios:
       - Rabbit Academy
       - Apple Cadabra - I Shrunk Myself
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: DAYWALKER Studios
     url: https://www.daywalker-studios.de/
@@ -491,7 +491,7 @@ studios:
       - Moonbound
       - Guardian Rabbits
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.143Z'
   - name: OVERTOON Studios
     url: https://www.overtoon-studios.net/
@@ -507,7 +507,7 @@ studios:
     social:
       instagram: https://www.instagram.com/overtoon_studios
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.144Z'
   - name: Protoplanet Studio
     url: https://www.protoplanet-studio.de/
@@ -528,7 +528,7 @@ studios:
       linkedin: https://www.linkedin.com/company/protoplanet-studio
       vimeo: https://vimeo.com/user33358253
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.144Z'
   - name: Telescope Animation
     url: https://www.telescopeanimation.com/
@@ -553,7 +553,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCUxr-Y-Z1ykgn2YwLL0Tzgw
     notes: Group also runs a game studio founded 2022.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.144Z'
   - name: monströös
     url: https://monstroos.com/
@@ -570,7 +570,7 @@ studios:
       instagram: https://www.instagram.com/studio_monstroos
       vimeo: https://vimeo.com/monstroos
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.144Z'
   - name: Gao Shan Pictures
     url: https://www.gaoshanpictures.com/
@@ -598,7 +598,7 @@ studios:
       vimeo: https://vimeo.com/user85701266
     notes: HQ on La Reunion (French overseas department); also an antenna in Mauritius.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.144Z'
   - name: Lucid Realities
     url: https://lucidrealities.studio/
@@ -615,7 +615,7 @@ studios:
       linkedin: https://www.linkedin.com/company/11868769
       vimeo: https://vimeo.com/lucidrealities
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.144Z'
   - name: Hari Studios
     url: https://hari-studios.com/
@@ -636,7 +636,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCn9l4gU5mkmmlC2eiVu0LHw
       x: https://twitter.com/studio_hari
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: 3.0 Studio
     url: https://www.3point0studio.com/
@@ -652,7 +652,7 @@ studios:
     notable:
       - Les Lapins 3 Oreilles
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Autour de Minuit
     url: https://www.autourdeminuit.com/
@@ -673,8 +673,8 @@ studios:
       vimeo: https://vimeo.com/autourdeminuit
       x: https://x.com/autourdeminuit
     notes: Main domain redirects to blog.autourdeminuit.com; disciplines from catalogue knowledge.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Superprod
     url: https://superprod.net/
@@ -695,8 +695,8 @@ studios:
     notable:
       - Petit Vampire
     notes: Locations from site meta description; site is JS-rendered so notable/discipline from catalogue knowledge.
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Sacrebleu Productions
     url: https://sacrebleuprod.fr/
@@ -718,7 +718,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCUZXZtgAnlXn67GN4IisnYw
     notes: Notable title from catalogue knowledge.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Animatò
     url: https://www.anima.to.it/
@@ -735,7 +735,7 @@ studios:
       instagram: https://www.instagram.com/animato.animation
       linkedin: https://www.linkedin.com/company/animato-it
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Cartobaleno
     url: https://www.cartobaleno.it/
@@ -756,7 +756,7 @@ studios:
       vimeo: https://vimeo.com/cartobaleno
       youtube: https://www.youtube.com/user/cartobaleno
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Gertie
     url: https://www.gertieproduction.com/
@@ -774,7 +774,7 @@ studios:
       vimeo: https://vimeo.com/gertie
     notes: Discipline from catalogue knowledge.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Graphilm
     url: https://graphilm.com/
@@ -798,7 +798,7 @@ studios:
       linkedin: https://www.linkedin.com/company/5036452
     notes: Discipline from catalogue knowledge.
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Ibrido Studio
     url: https://www.ibridostudio.com/
@@ -822,7 +822,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ibrido-studio
       vimeo: https://vimeo.com/ibrido
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Mash&Co
     url: https://mashandco.tv/
@@ -844,7 +844,7 @@ studios:
     social:
       instagram: https://www.instagram.com/mashandco_kids
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Nasse Animation
     url: https://www.nasseanimation.com/
@@ -863,7 +863,7 @@ studios:
       instagram: https://www.instagram.com/nasseanimation
       linkedin: https://www.linkedin.com/company/nasse-animation-studio
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Panebarco
     url: https://www.panebarco.it/
@@ -882,7 +882,7 @@ studios:
       instagram: https://www.instagram.com/panebarcos
       vimeo: https://vimeo.com/panebarco
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Primal Shape
     url: https://www.primalshapestudio.com/
@@ -907,7 +907,7 @@ studios:
       linkedin: https://www.linkedin.com/company/primal-shape
       vimeo: https://vimeo.com/primalshape
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Red Monk Studio
     url: https://redmonkstudio.com/
@@ -925,7 +925,7 @@ studios:
       instagram: https://www.instagram.com/redmonkstudio
       linkedin: https://www.linkedin.com/company/red-monk-studio
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Robin Studio
     url: https://robin.studio/
@@ -944,7 +944,7 @@ studios:
       instagram: https://www.instagram.com/_robinstudio
       behance: https://www.behance.net/robin_studio
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Studio Campedelli
     url: https://www.studiocampedelli.net/
@@ -963,7 +963,7 @@ studios:
     social:
       instagram: https://www.instagram.com/studiocampedelli
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Studio Pandora
     url: https://www.studiopandora.it/
@@ -985,7 +985,7 @@ studios:
       behance: https://www.behance.net/StudioPandoraIt
       youtube: https://www.youtube.com/user/PandoraCreative
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
   - name: Algorithm
     url: https://www.algorithm.ie/
@@ -1009,5 +1009,5 @@ studios:
       youtube: https://www.youtube.com/channel/UCCkZBoFzP5Vsc1mEDXapswg
       x: https://twitter.com/algorithm_ie
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'

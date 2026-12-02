@@ -15,7 +15,7 @@ studios:
     founded: 1998
     careers: https://spiralhouse.co.uk/jobs/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: ColePowered Games
     url: https://colepowered.com/
@@ -36,7 +36,7 @@ studios:
     social:
       x: https://x.com/colejefferies
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Digital Sun
     url: https://digitalsungames.com/
@@ -56,7 +56,7 @@ studios:
     social:
       x: https://x.com/digitalsungames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ubisoft Bucharest
     url: https://www.ubisoft.com/en-us/company/careers/locations/bucharest
@@ -78,7 +78,7 @@ studios:
       - Tom Clancy's Ghost Recon Wildlands
     founded: 1992
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Super Mega Team
     url: http://supermegateam.com/
@@ -98,7 +98,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/super-awesome-hyper-dimensional-mega-team
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Exient
     url: https://exient.com/
@@ -117,7 +117,7 @@ studios:
       - Lemmings
     founded: 2001
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rockstar Leeds
     url: https://www.rockstargames.com/careers/offices/rockstar-leeds
@@ -135,7 +135,7 @@ studios:
       - 'Grand Theft Auto: Liberty City Stories'
       - 'Grand Theft Auto: Vice City Stories'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rockstar London
     url: https://www.rockstargames.com/careers/offices/rockstar-london
@@ -150,7 +150,7 @@ studios:
       - pc
     parent: Rockstar Games
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rockstar Dundee
     url: https://www.rockstargames.com/careers/offices/rockstar-dundee
@@ -167,7 +167,7 @@ studios:
     notable:
       - Crackdown 2
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ubisoft Bordeaux
     url: https://www.ubisoft.com/en-us/company/careers/locations/bordeaux
@@ -185,7 +185,7 @@ studios:
       - Assassin's Creed Mirage
     founded: 2017
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Kolibri Games
     url: https://www.kolibrigames.com/
@@ -203,7 +203,7 @@ studios:
       - Idle Factory Tycoon
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sega Hardlight
     url: https://www.hardlightstudio.com/
@@ -220,7 +220,7 @@ studios:
       - Sonic Dash
       - 'Sonic Forces: Speed Battle'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: ustwo games
     url: https://ustwogames.co.uk/
@@ -240,7 +240,7 @@ studios:
       - Monument Valley 2
       - 'Alba: A Wildlife Adventure'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Outplay Entertainment
     url: https://outplay.com/
@@ -255,7 +255,7 @@ studios:
     notable:
       - Mystery Match
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Liquid Swords
     url: https://www.liquidswords.com/
@@ -269,8 +269,8 @@ studios:
       - pc
       - console
     founded: 2017
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: broken
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Paladin Studios
     url: https://paladinstudios.com/
@@ -281,7 +281,7 @@ studios:
     segments:
       - indie
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Jyamma Games
     url: https://jyammagames.com/
@@ -297,7 +297,7 @@ studios:
     notable:
       - 'Enotria: The Last Song'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Tequila Works
     url: https://tequilaworks.com/
@@ -316,7 +316,7 @@ studios:
       - The Sexy Brutale
       - 'Song of Nunu: A League of Legends Story'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Reikon Games
     url: https://reikongames.com/
@@ -332,7 +332,7 @@ studios:
     notable:
       - Ruiner
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Incuvo
     url: https://incuvo.com/
@@ -347,7 +347,7 @@ studios:
     notable:
       - Green Hell VR
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ironward
     url: https://www.ironward.com/
@@ -362,7 +362,7 @@ studios:
     notable:
       - 'The Red Solstice 2: Survivors'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Robot Gentleman
     url: https://robotgentleman.com/
@@ -380,7 +380,7 @@ studios:
       - 60 Seconds!
       - 60 Parsecs!
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Pingle Studio
     url: https://pinglestudio.com/
@@ -394,7 +394,7 @@ studios:
       - pc
       - console
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rollic
     url: https://www.rollicgames.com/
@@ -412,7 +412,7 @@ studios:
       - Tangle Master 3D
     size: mid
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Agave Games
     url: https://agavegames.com/
@@ -425,7 +425,7 @@ studios:
     platforms:
       - mobile
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Bigger Games
     url: https://www.biggergames.com/
@@ -438,7 +438,7 @@ studios:
     platforms:
       - mobile
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Good Job Games
     url: https://www.goodjobgames.com/
@@ -457,7 +457,7 @@ studios:
     founded: 2017
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Zuuks Games
     url: https://www.zuuks.com/
@@ -475,7 +475,7 @@ studios:
     founded: 2014
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Spyke Games
     url: https://spykegames.com/
@@ -492,7 +492,7 @@ studios:
       - Blitz Busters
     size: mid
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: MY.GAMES
     url: https://my.games/
@@ -510,7 +510,7 @@ studios:
       - War Robots
       - Hustle Castle
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Kefir
     url: https://kefirgames.com/
@@ -525,7 +525,7 @@ studios:
     notable:
       - 'Last Day on Earth: Survival'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Mundfish
     url: https://mundfish.com/en
@@ -541,7 +541,7 @@ studios:
       - Atomic Heart
     founded: 2017
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Owlcat Games
     url: https://owlcat.games/
@@ -560,7 +560,7 @@ studios:
     founded: 2016
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Luden.io
     url: https://luden.io/
@@ -578,7 +578,7 @@ studios:
       - 'while True: learn()'
       - InMind VR
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Untold Games
     url: https://untoldgames.com/
@@ -589,7 +589,7 @@ studios:
     segments:
       - indie
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Carbon Studio
     url: https://carbonstudio.pl/
@@ -605,7 +605,7 @@ studios:
       - Hunt Together
       - 'Warhammer Age of Sigmar: Tempestfall'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Starward Industries
     url: https://www.starwardindustries.com/
@@ -621,7 +621,7 @@ studios:
     notable:
       - The Invincible
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Dodreams
     url: https://www.dodreams.com/
@@ -636,7 +636,7 @@ studios:
     notable:
       - Drive Ahead!
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Snowprint Studios
     url: https://snowprintstudios.com/
@@ -654,7 +654,7 @@ studios:
       - Legends of Solgard
       - Rivengard
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sock Monkey Studios
     url: https://www.sockmonkeystudios.com/
@@ -668,7 +668,7 @@ studios:
       - console
       - pc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Unfrozen
     url: https://unfrozen.studio/
@@ -684,7 +684,7 @@ studios:
       - 'Iratus: Lord of the Dead'
       - 'Heroes of Might and Magic: Olden Era'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: SuperPlay
     url: https://www.superplay.co/
@@ -701,7 +701,7 @@ studios:
       - Dice Dreams
       - Domino Go
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Boolat Games
     url: https://boolatgames.com/
@@ -711,7 +711,7 @@ studios:
     segments:
       - co-dev
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Panteon
     url: https://panteon.games/
@@ -725,7 +725,7 @@ studios:
       - mobile
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Trailmix
     url: https://www.trailmixgames.com/
@@ -740,8 +740,8 @@ studios:
     parent: Supercell
     notable:
       - Love & Pies
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Netspeak Games
     url: https://netspeakgames.com/
@@ -757,7 +757,7 @@ studios:
     notable:
       - Pipkin
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: BeamNG
     url: https://beamng.com/
@@ -772,8 +772,8 @@ studios:
       - pc
     notable:
       - BeamNG.drive
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Toukana Interactive
     url: https://www.toukana.com/
@@ -789,7 +789,7 @@ studios:
     notable:
       - Dorfromantik
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ripstone
     url: https://ripstone.com/
@@ -808,7 +808,7 @@ studios:
       - Chess Ultra
       - Pure Chess
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Chilly Room
     url: https://www.chillyroom.com/en
@@ -825,5 +825,5 @@ studios:
       - Soul Knight
       - Otherworld Legends
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.138Z'

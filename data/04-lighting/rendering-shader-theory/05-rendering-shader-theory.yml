@@ -5,7 +5,7 @@ entries:
     description: Article on why shader permutations explode in real-time engines.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -20,7 +20,7 @@ entries:
     description: Article on strategies for managing shader permutation explosion.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -35,7 +35,7 @@ entries:
     description: Videos about Shadershop, Toby Schachman's visual tool for building shader functions.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -48,7 +48,7 @@ entries:
     description: Visual editor for building shaders by composing shaping functions.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -61,7 +61,7 @@ entries:
     description: Minimal WebGL 2-only rendering library.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -74,7 +74,7 @@ entries:
     description: Tutorial on faking a 3D depth effect in WebGL with displacement maps.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -89,7 +89,7 @@ entries:
     description: Platform for creating and sharing vertex shaders, with a focus on artistic and experimental uses.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       workflow:
@@ -102,7 +102,7 @@ entries:
     description: Tools for constructing real-world terrain in interactive 3D form.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -115,7 +115,7 @@ entries:
     description: Slide deck on OpenGL/GLSL shader programming.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     notes: Course page removed; redirects to OSU directory.
     deprecated: true
@@ -132,7 +132,7 @@ entries:
     description: In-depth WebGL resource covering 3D rendering, lighting, and 2D transforms from first principles.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -147,7 +147,7 @@ entries:
     description: Framework for developing 3D web apps with physics.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -160,7 +160,7 @@ entries:
     description: Covers alpha-blending with triangulated instanced lines.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -175,7 +175,7 @@ entries:
     description: Blog on real-time rendering, shader programming, and game engine development.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -190,7 +190,7 @@ entries:
     description: Web graphics SDK for AEC/BIM applications with 3D tiles, real-world coordinates, and double precision.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -205,7 +205,7 @@ entries:
     description: Video tutorial on the basics of creating art with shaders.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -220,7 +220,7 @@ entries:
     description: CppCon 2018 talk on rapid prototyping of graphics shaders in modern C++.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -235,7 +235,7 @@ entries:
     description: YouTube channel about shaders.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -250,7 +250,7 @@ entries:
     description: YouTube channel with shader case studies.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -265,7 +265,7 @@ entries:
     description: YouTube playlist about vertex shaders.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -280,7 +280,7 @@ entries:
     description: Deep dive on writing an efficient Vulkan renderer.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -295,7 +295,7 @@ entries:
     description: Beginner tutorial series on creating 3D games with OpenGL.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -312,7 +312,7 @@ entries:
     description: GPU Gems chapter on estimating filter widths with texture maps for antialiased procedural shaders.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -328,7 +328,7 @@ entries:
     description: Texture mapping system developed by Walt Disney Animation Studios for production-quality rendering.
     license: Open Source
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -342,7 +342,7 @@ entries:
     description: By Peter Shirley, builds on the first book by adding effects like textures and motion blur.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -358,7 +358,7 @@ entries:
     description: How to use a blendmap to multitexture a terrain.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -374,7 +374,7 @@ entries:
     description: Introduction to custom shaders, uniforms, textures, and lighting in three.js.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -391,7 +391,7 @@ entries:
     license: Free
     entry_type: reference
     year: 2021
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -423,7 +423,7 @@ entries:
       - Three.js
       - TSL
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.503Z'
   - name: MetalGraph
     url: https://metal.graphics/app
@@ -446,7 +446,7 @@ entries:
       - Metal
       - Shaders
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.504Z'
   - name: Babylon.js Node Material Editor
     url: https://nme.babylonjs.com/
@@ -470,7 +470,7 @@ entries:
       - Babylon.js
       - Node Editor
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.645Z'
   - name: OpenPBR BSDF (Adobe)
     url: https://github.com/adobe/openpbr-bsdf
@@ -496,7 +496,7 @@ entries:
       - tools-pipeline-utilities/pipeline-standards
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.645Z'
   - name: Dr.Jit
     url: https://github.com/mitsuba-renderer/drjit
@@ -526,7 +526,7 @@ entries:
       - ai-ml-for-cg/ml-for-cg
     year: 2022
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.856Z'
   - name: Slang Shading Language
     url: https://github.com/shader-slang/slang
@@ -556,7 +556,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/ml-for-cg
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.857Z'
   - name: GPU Gems
     url: https://developer.nvidia.com/gpugems/gpugems/contributors
@@ -574,6 +574,8 @@ entries:
         - gpu
         - real-time
     added_at: '2026-11-10T11:10:44.381Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: TU Wien Rendering Course
     url: https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/
     description: Recorded MSc-level lecture series from TU Wien on ray tracing, photorealistic rendering and global illumination.
@@ -589,6 +591,8 @@ entries:
         - path-tracing
         - offline
     added_at: '2026-11-10T11:10:44.385Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Behind the Pretty Frames
     url: https://mamoniem.com/category/behind-the-pretty-frames/
     description: 'Article series dissecting the frame rendering pipelines of shipped games such as Death Stranding, Elden Ring, God of War and Detroit: Become Human.'
@@ -603,6 +607,8 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.387Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: How Do I Become a Graphics Programmer?
     url: https://gpuopen.com/learn/how_do_you_become_a_graphics_programmer/
     description: Guide from the AMD Game Engineering team on first steps in graphics programming, with a list of learning websites.
@@ -618,6 +624,8 @@ entries:
         - real-time
         - gpu
     added_at: '2026-11-10T11:10:44.421Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: A Comparison of Modern Graphics APIs
     url: https://alain.xyz/blog/comparison-of-modern-graphics-apis
     description: Article comparing the design and data structures of DirectX 12, Vulkan, Metal, WebGPU and OpenGL.
@@ -633,6 +641,8 @@ entries:
         - real-time
         - gpu
     added_at: '2026-11-10T11:10:44.423Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: An Infinite Canvas Tutorial
     url: https://infinitecanvas.cc/
     description: Open-source lesson series on building a Figma-like infinite canvas with WebGL and WebGPU, covering SDF rendering, ECS and CRDT collaboration.
@@ -650,6 +660,8 @@ entries:
         - gpu
         - real-time
     added_at: '2026-11-10T11:10:44.588Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Synthèse d'images avec OpenGL (ES)
     url: https://www.d-booker.fr/3d/78-synthese-d-images.html
     description: French-language reference book on real-time image synthesis with OpenGL, OpenGL ES and WebGL on PC, Android and HTML5.
@@ -665,6 +677,8 @@ entries:
         - raster
         - gpu
     added_at: '2026-11-10T11:10:44.595Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: 'Inigo Quilez: Smooth Minimum'
     url: https://iquilezles.org/articles/smin/
     description: Article on the smooth-minimum operator used to blend signed distance field primitives.
@@ -679,6 +693,8 @@ entries:
         - procedural
         - gpu
     added_at: '2026-11-10T11:10:44.607Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: 'Inigo Quilez: 3D Distance Functions'
     url: https://iquilezles.org/articles/distfunctions/
     description: List of signed distance functions for basic 3D shapes plus the formulas used to combine them smoothly into complex shapes.
@@ -693,6 +709,8 @@ entries:
         - procedural
         - gpu
     added_at: '2026-11-10T11:10:44.610Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Exploring Bump Mapping with WebGL
     url: https://apoorvaj.io/exploring-bump-mapping-with-webgl
     description: Interactive article comparing normal mapping, parallax mapping, steep parallax and parallax occlusion mapping with a live WebGL demo.
@@ -709,6 +727,8 @@ entries:
         - real-time
         - raster
     added_at: '2026-11-10T11:10:44.612Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Math as Code
     url: https://github.com/Experience-Monks/math-as-code
     description: Cheat sheet that translates mathematical notation into equivalent code.
@@ -722,6 +742,8 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.616Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Sketching with Math and Quasi Physics
     url: https://www.kynd.info/p5sketches/index.html
     description: 'Illustrated notes on math and simple physics for code sketching: randomness, easing, waves, collision, light paths and ragdolls.'
@@ -738,3 +760,5 @@ entries:
         - procedural
         - physics
     added_at: '2026-11-10T11:10:44.619Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

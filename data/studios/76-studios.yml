@@ -19,7 +19,7 @@ studios:
       youtube: https://www.youtube.com/@perropixelcl
     added_at: '2026-11-09T00:44:05.461Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gecko Animación
     url: https://www.geckoanimacion.com/
     description: Santiago animation producer making 2D and 3D kids content and animation services, plus corporate, educational and astronomy visualization videos.
@@ -38,8 +38,8 @@ studios:
     social:
       instagram: https://www.instagram.com/geckoanimacion/
     added_at: '2026-11-09T00:44:05.462Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Tres Tercios
     url: https://www.trestercios.cl/
     description: Chilean production company making original animated and TV series for children and families.
@@ -59,7 +59,7 @@ studios:
       vimeo: https://vimeo.com/trestercios
     added_at: '2026-11-09T00:44:05.463Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Typpo Creative Lab
     url: https://typpo.cl/
     description: Chilean studio that writes, develops and co-produces animated series and kids content for its own IPs and studios abroad.
@@ -76,7 +76,7 @@ studios:
       - Silly Sundays
     added_at: '2026-11-09T00:44:05.464Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Kiltropo Animation
     url: https://kiltropo.com/
     description: Chilean animation producer developing original 2D and 3D IPs with complex stories for older audiences, plus service work.
@@ -94,7 +94,7 @@ studios:
       - Lucille
     added_at: '2026-11-09T00:44:05.465Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Despiertoc Films
     url: https://despiertocfilms.cl/
     description: Santiago 2D animation studio producing original short films, features and animated series.
@@ -112,7 +112,7 @@ studios:
       - Los imaginarios
     added_at: '2026-11-09T00:44:05.466Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Marmota Studio
     url: https://www.marmotastudio.com/
     description: Chilean independent 2D animation studio making web and TV cartoons, including Hit Hard, Hara! for Cartoon Network Latin America.
@@ -132,7 +132,7 @@ studios:
       youtube: https://www.youtube.com/c/MarmotaStudio
     added_at: '2026-11-09T00:44:05.467Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Trébol 3
     url: https://www.trebol3.com/
     description: Viña del Mar production company making documentaries and animated shorts and series, including the stop-motion short Bestia.
@@ -156,7 +156,7 @@ studios:
       vimeo: https://vimeo.com/user3151777
     added_at: '2026-11-09T00:44:05.468Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Estudio Humedal
     url: https://estudiohumedal.wordpress.com/
     description: Small Chilean production studio in Algarrobo making stop-motion and 2D animated shorts plus video and art direction.
@@ -175,7 +175,7 @@ studios:
       - Salomé
     added_at: '2026-11-09T00:44:05.469Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: GVG Producciones
     url: https://www.gvgproducciones.com/
     description: Chilean producer of science and education content for kids, including 2D animated series, documentaries and interactive pieces.
@@ -196,7 +196,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCSxA8vGztHjOSGDCEVl0X8A
     added_at: '2026-11-09T00:44:05.470Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Allbreaker
     url: https://www.allbreaker.co/
     description: XR studio building VR training simulators, real-time 3D content and Fortnite custom maps in Unreal Engine for defense, mining, health and education.
@@ -211,7 +211,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.471Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Forja Studios
     url: https://www.forjastudios.com/en
     description: Art studio doing 2D and 3D animation, VFX, concept art and illustration for video games, films and animated series.
@@ -234,7 +234,7 @@ studios:
       youtube: https://youtube.com/@ForjaCollective
     added_at: '2026-11-09T00:44:05.472Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Anita Feliz Studio
     url: https://anitafelizstudio.com/
     description: Animation studio making preschool series and shorts in 2D cut-out and stop-motion, such as Chiquifantástica and Chanchito Bacano.
@@ -252,7 +252,7 @@ studios:
       - El Viaje
     added_at: '2026-11-09T00:44:05.473Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Unstudio.tv
     url: https://unstudio.tv/
     description: Animation studio doing motion graphics, 2D and 3D animation and post-production for ads, music artists and brands.
@@ -275,7 +275,7 @@ studios:
       behance: https://www.behance.net/unstudio_tv
     added_at: '2026-11-09T00:44:05.474Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: PixelArt
     url: https://pixelart.com.co/
     description: 3D rendering studio making architectural renders, virtual staging and AI product photography for developers and brands.
@@ -294,7 +294,7 @@ studios:
       instagram: https://www.instagram.com/pixelart_agency_ia_3d/
     added_at: '2026-11-09T00:44:05.475Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: D-voxel Render Studio
     url: https://www.dvoxel.com/
     description: Archviz studio making architectural renders, 360 virtual tours and 3D animations for real-estate projects in Colombia and the US.
@@ -310,7 +310,7 @@ studios:
       instagram: https://www.instagram.com/rendersdvoxel/
     added_at: '2026-11-09T00:44:05.476Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: 3D Services Colombia
     url: https://www.3dservices.com.co/
     description: 3D laser and LiDAR scanning, reverse engineering and BIM modeling studio for architecture, construction, mining and industry.
@@ -328,7 +328,7 @@ studios:
       youtube: https://www.youtube.com/@3DServicesLatam
     added_at: '2026-11-09T00:44:05.477Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: ArmyOne Studio
     url: https://armyone.co/
     description: Visualization studio turning architecture and product designs into renders and animations for pitches, marketing and sales.
@@ -345,7 +345,7 @@ studios:
     founded: 2016
     added_at: '2026-11-09T00:44:05.478Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Samsa Studio
     url: https://www.samsa.studio/
     description: Animation studio working in 2D, 3D and hybrid techniques with post-production for film, series and streaming, plus original IP.
@@ -360,7 +360,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.479Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Impacta Games
     url: https://impactagames.com/
     description: Studio making training simulators, VR experiences, advergames and interactive apps in Unreal Engine and Unity for companies and institutions.
@@ -377,7 +377,7 @@ studios:
       youtube: https://www.youtube.com/@ImpactaGames
     added_at: '2026-11-09T00:44:05.480Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Aldana Motion VFX
     url: https://aldanamotion.com/
     description: VFX and post-production studio doing compositing, CG liquids and 3D characters for TV spots and series, with teams in Ecuador, Colombia and Romania.
@@ -401,7 +401,7 @@ studios:
       youtube: https://www.youtube.com/@AldanaMotion
     added_at: '2026-11-09T00:44:05.481Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: VITA Estudios de Animación
     url: https://vita-estudios.com/
     description: Animation and VFX studio doing 3D animation, matte painting, on-set VFX supervision and color grading for feature films.
@@ -417,7 +417,7 @@ studios:
       instagram: https://www.instagram.com/vita_estudios/
     added_at: '2026-11-09T00:44:05.482Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Kaleido Lab
     url: https://www.kaleidolab.co/
     description: Immersive media studio making VR and AR experiences, fulldome films, interactive projection mapping and 3D animation for festivals, museums and brands.
@@ -438,7 +438,7 @@ studios:
       - Crowd EXPO interactive mapping, Cali 489 years
     added_at: '2026-11-09T00:44:05.483Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Signos Studio
     url: http://signos.com.co/
     description: Animation studio doing 3D animation, motion capture and VR content for tourism sites, television and the web.
@@ -462,7 +462,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCtJql6IWX0q56PxOzDwefQQ
     added_at: '2026-11-09T00:44:05.484Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Guez Show
     url: https://www.guezshow.com/
     description: Kigali animation and production company making 3D animation, VFX, commercials and game assets, and developing an animated feature.
@@ -488,7 +488,7 @@ studios:
       youtube: https://www.youtube.com/GuezShow
     added_at: '2026-11-09T00:44:05.485Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Malaika Media
     url: https://malaikamedia.com/
     description: Kampala video production company with an in-house 2D animation and motion graphics team making explainers for NGOs and brands.
@@ -508,7 +508,7 @@ studios:
       youtube: https://www.youtube.com/c/Malaikamediaug/videos
     added_at: '2026-11-09T00:44:05.486Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Tai
     url: https://www.tai.or.tz/
     description: Dar es Salaam social enterprise producing 3D animated films, comics and audio dramas for youth education and behaviour change.
@@ -528,7 +528,7 @@ studios:
       youtube: https://www.youtube.com/@tai_animate
     added_at: '2026-11-09T00:44:05.487Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: G Media
     url: https://gebeyamedia.com/
     description: Addis Ababa production company making 2D and 3D animation, motion graphics and TV commercials for Ethiopian banks, telecoms and brands.
@@ -554,7 +554,7 @@ studios:
       youtube: https://www.youtube.com/@gmediastudios1/videos
     added_at: '2026-11-09T00:44:05.488Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Morph Visuals
     url: https://www.morph.co.ke/
     description: Nairobi studio making 2D and 3D animated explainer videos and infographics for NGOs, tech companies and government agencies.
@@ -569,7 +569,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.489Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: NARA Studios
     url: https://www.nara-studios.com/
     description: CGI studio making architectural renders, cinematic sequences and 360 environments for real estate developers, architects and interior designers.
@@ -586,7 +586,7 @@ studios:
       linkedin: https://www.linkedin.com/company/nara-studios
     added_at: '2026-11-09T00:44:05.490Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: OsLoop Media Production
     url: https://agency.osloop.com/
     description: Animation studio making explainer videos, motion graphics, whiteboard and 3D animation for brands.
@@ -606,7 +606,7 @@ studios:
       youtube: https://www.youtube.com/@OsLoopMediaProduction
     added_at: '2026-11-09T00:44:05.491Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Studio KÄ
     url: https://www.lestudioka.com/
     description: Animation studio in Abidjan and Annecy making 2D animated features and series drawn from West African tales.
@@ -629,7 +629,7 @@ studios:
       linkedin: https://www.linkedin.com/company/le-studio-k%C3%A4
     added_at: '2026-11-09T00:44:05.492Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Studio SOLF
     url: https://studio-solf.com/
     description: Douala animation studio producing 2D and 3D series, films and ads with African themes; runs the CANIMAF animation festival.
@@ -651,7 +651,7 @@ studios:
       vimeo: https://vimeo.com/user142792830
     added_at: '2026-11-09T00:44:05.493Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Studio Escargo
     url: https://www.studioescargo.com/
     description: Yaoundé visual storytelling studio making 2D animation, motion design and comics for NGOs, publishers and campaigns.
@@ -669,6 +669,8 @@ studios:
       - Cosmos Holidays
       - Kalatuta City (Dupuis webtoon)
     added_at: '2026-11-09T00:44:05.494Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Obelus Film & Animation Studio
     url: https://obelus.sn/
     description: Dakar studio producing 3D animated and live-action films, including Ganja, a 3D animated short in Wolof.
@@ -689,7 +691,7 @@ studios:
       youtube: https://www.youtube.com/c/ObelusTv
     added_at: '2026-11-09T00:44:05.495Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mess Pictures
     url: https://messpictures.com/
     description: Lomé animation studio producing animated shorts and series, with production services for co-productions.
@@ -704,7 +706,7 @@ studios:
       - film
     added_at: '2026-11-09T00:44:05.496Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Booya Studios
     url: https://booyastudios.fr/
     description: Abidjan 2D animation studio making African-themed shorts, series, ads and music videos.
@@ -730,7 +732,7 @@ studios:
       youtube: https://www.youtube.com/channel/UC_7DbLqVZGTsvazOz-2CdYA
     added_at: '2026-11-09T00:44:05.497Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: NEVERSEEN
     url: https://neverseen.ma/
     description: Casablanca production house making 3D animation, VFX, TV programmes and ad films for brands and broadcasters.
@@ -750,6 +752,8 @@ studios:
       instagram: https://www.instagram.com/neverseenproduction/
       youtube: https://www.youtube.com/@neverseenprod
     added_at: '2026-11-09T00:44:05.498Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: FX House
     url: https://www.fx-house.net/
     description: Casablanca VFX and 3D animation studio doing compositing, simulation and CG for ads, TV series and film.
@@ -769,8 +773,8 @@ studios:
       youtube: https://www.youtube.com/@FXhouse.studio
       linkedin: https://www.linkedin.com/company/fx-house-visual-effects-studio
     added_at: '2026-11-09T00:44:05.499Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: OCTAV
     url: https://octav.studio/
     description: VR and AR studio building training simulations, heritage tours and immersive apps for business clients.
@@ -795,7 +799,7 @@ studios:
       youtube: https://www.youtube.com/@OctavStudio
     added_at: '2026-11-09T00:44:05.500Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: LevelFX Studio
     url: https://levelfxstudio.com/
     description: Casablanca studio making 3D product films, VFX and AI-generated ads, with an in-house green-screen virtual set.
@@ -816,7 +820,7 @@ studios:
       youtube: https://www.youtube.com/@LFXStudio
     added_at: '2026-11-09T00:44:05.501Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: BLACKPEN
     url: https://blackpen.ma/
     description: Casablanca creative studio producing 3D renders, CGI product visuals and real-estate imagery alongside branding work.
@@ -837,7 +841,7 @@ studios:
       behance: https://www.behance.net/blackpen_maroc
     added_at: '2026-11-09T00:44:05.502Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: MK Studios Maroc
     url: https://mkstudios.ma/
     description: Casablanca archviz studio making 3D renders, animations and virtual tours for architects and property developers.
@@ -851,7 +855,7 @@ studios:
       - real-estate
     added_at: '2026-11-09T00:44:05.503Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: PULSART
     url: https://www.pulsart.agency/
     description: Algiers creative studio making 2D and 3D motion design, projection mapping shows, immersive installations and VR/AR for brands.
@@ -870,8 +874,8 @@ studios:
       instagram: https://www.instagram.com/pulsart_agency
       linkedin: https://www.linkedin.com/company/pulsartcreative/
     added_at: '2026-11-09T00:44:05.504Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Vision Age VFX
     url: https://www.visionage-vfx.com/
     description: Matchmove and 3D tracking vendor for feature film and series VFX, with credits on Nosferatu and Fast X.
@@ -894,7 +898,7 @@ studios:
       linkedin: https://www.linkedin.com/company/visionagevfx/
     added_at: '2026-11-09T00:44:05.505Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Lanterns Studios
     url: https://lanterns-studios.com/
     description: Tunis game studio offering motion capture, game animation support and AR/VR apps while developing its own narrative games.
@@ -913,7 +917,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lanterns-studios
     added_at: '2026-11-09T00:44:05.506Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: YUGEN Studio
     url: https://yugen-studio.com/en
     description: Tunis design studio making motion graphics, 3D visuals and brand identities for businesses.
@@ -930,7 +934,7 @@ studios:
       instagram: https://www.instagram.com/yugen.studio.tn/
     added_at: '2026-11-09T00:44:05.507Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SIGMA Technologies
     url: https://www.sigmatv.net/
     description: Casablanca production company making ad films, corporate films and fiction, with in-house VFX and motion design.
@@ -947,7 +951,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.508Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Grid Paper Studio
     url: https://www.gridpaperstudio.com/
     description: Casablanca 3D art outsourcing studio making game environments, props and hard-surface assets, now also developing its own horror game.
@@ -965,7 +969,7 @@ studios:
       linkedin: https://www.linkedin.com/company/grid-paper-studio/
     added_at: '2026-11-09T00:44:05.509Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Morbiket
     url: https://morbiket.com/
     description: Tunis studio making 2D and 3D animated films, series and explainers, children's content and AR experiences.
@@ -985,4 +989,4 @@ studios:
       youtube: https://www.youtube.com/@morbiket
     added_at: '2026-11-09T00:44:05.510Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

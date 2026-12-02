@@ -21,7 +21,7 @@ entries:
       - Free Animations
     dual_listed_in:
       - animation-rigging/mocap-libraries
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Anatomy 360
     url: https://anatomy360.info/
@@ -41,7 +41,7 @@ entries:
     readme_tags:
       - Anatomy
       - Reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Anatomy For Sculptors
     url: https://www.artstation.com/anatomy4sculptors
@@ -61,7 +61,7 @@ entries:
     readme_tags:
       - Anatomy
       - Sculpt Ref
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Insect 3D Models
     url: https://zerokobo.web.fc2.com/
@@ -72,7 +72,7 @@ entries:
     readme_tags:
       - Insects
       - Niche
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -101,7 +101,7 @@ entries:
     readme_tags:
       - Animated
       - Game-Ready
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Models Resource
     url: https://www.models-resource.com/
@@ -120,7 +120,7 @@ entries:
     readme_tags:
       - Game Rips
       - Study/Reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: NASA 3D Resources
     url: https://science.nasa.gov/3d-resources/
@@ -141,7 +141,7 @@ entries:
     readme_tags:
       - Mixed CC0/CC-BY
       - Space/Science
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - assets-libraries/textures-specialized
@@ -164,7 +164,7 @@ entries:
     readme_tags:
       - Museum Scans
       - Historical
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -187,7 +187,7 @@ entries:
     readme_tags:
       - CC0
       - Museum
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: British Museum (Sketchfab)
     url: https://sketchfab.com/britishmuseum
@@ -208,7 +208,7 @@ entries:
     readme_tags:
       - Museum
       - Artifacts
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Cleveland Museum of Art (Sketchfab)
     url: https://sketchfab.com/clevelandart
@@ -219,7 +219,7 @@ entries:
     readme_tags:
       - Museum
       - Scans
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -249,7 +249,7 @@ entries:
     readme_tags:
       - CC0 Low-Poly
       - Game-Ready
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Wire Wheels Club
     url: https://wirewheelsclub.com/models/
@@ -260,7 +260,7 @@ entries:
     readme_tags:
       - Vehicles
       - Cars
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -275,7 +275,7 @@ entries:
     description: 77+ animated 3D emoji illustrations with Blender source files.
     entry_type: asset-source
     license: Paid
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -301,7 +301,7 @@ entries:
     readme_tags:
       - 3D Game Rips
       - Reference
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Artec 3D
     url: https://www.artec3d.com/3d-models
@@ -309,7 +309,7 @@ entries:
     description: Free high-resolution 3D scans. (CC-BY)
     license: Free
     entry_type: asset-source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -327,7 +327,7 @@ entries:
     description: Free high-resolution scanned female head model (Louise).
     license: Free
     entry_type: asset-source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -347,7 +347,7 @@ entries:
     readme_tags:
       - Database
       - Search
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -360,7 +360,7 @@ entries:
     description: 9,000+ customizable diverse 3D character illustrations with Blender source files.
     entry_type: asset-source
     license: Freemium
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -375,7 +375,7 @@ entries:
     description: Free library of 320+ diverse 3D hand illustrations with Blender source files.
     entry_type: asset-source
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       output:
@@ -390,7 +390,7 @@ entries:
     description: Free modular 3D cartoon robot with customizable heads, bodies, and hands.
     entry_type: asset-source
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -415,7 +415,7 @@ entries:
         - web
       tech:
         - photogrammetry
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Ameede
     url: https://www.ameede.net/
@@ -434,7 +434,7 @@ entries:
       platform:
         - web
     notes: Blocks non-browser user agents (403); link checks need a browser UA. High-volume aggregator, file provenance unverified.
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Renderpeople
     url: https://renderpeople.com/
@@ -456,7 +456,7 @@ entries:
     readme_tags:
       - Scanned People
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.333Z'
   - name: AXYZ design
     url: https://axyz-design.com/
@@ -475,8 +475,8 @@ entries:
     readme_tags:
       - 4D People
       - Crowds
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.336Z'
   - name: 3D Scan Store
     url: https://www.3dscanstore.com/
@@ -499,7 +499,7 @@ entries:
       - Head Scans
       - MetaHuman
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.339Z'
   - name: NIH 3D
     url: https://3d.nih.gov/
@@ -521,7 +521,7 @@ entries:
       - Medical
       - STL
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.342Z'
   - name: NVIDIA ORCA
     url: https://developer.nvidia.com/orca
@@ -542,7 +542,7 @@ entries:
     readme_tags:
       - Test Scenes
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.345Z'
   - name: Digital Production Example Library
     url: https://dpel.aswf.io/
@@ -564,7 +564,7 @@ entries:
       - USD
       - Test Scenes
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.348Z'
   - name: Disney Animation Data Sets
     url: https://disneyanimation.com/data-sets/
@@ -586,7 +586,7 @@ entries:
       - Test Scenes
     notes: Each data set page carries its own terms; the hub page frames them for research use.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.351Z'
   - name: glTF Sample Assets
     url: https://github.com/KhronosGroup/glTF-Sample-Assets
@@ -610,7 +610,7 @@ entries:
       - glTF
       - Test Models
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.353Z'
   - name: OpenVDB Sample Models
     url: https://www.openvdb.org/download/
@@ -631,7 +631,7 @@ entries:
     readme_tags:
       - VDB
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.356Z'
   - name: EmberGen Free VDB Volumes
     url: https://jangafx.com/software/embergen/download/free-vdb-animations/
@@ -653,8 +653,8 @@ entries:
     readme_tags:
       - VDB
       - CC0
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.358Z'
   - name: Big Medium Small
     url: https://www.bigmediumsmall.com/
@@ -676,7 +676,7 @@ entries:
     readme_tags:
       - Kitbash
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.376Z'
   - name: Squir
     url: https://squir.com/
@@ -695,7 +695,7 @@ entries:
     readme_tags:
       - Car Models
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.472Z'
   - name: Greeble Town
     url: https://greebletown.com/
@@ -711,3 +711,5 @@ entries:
       tech:
         - pbr
     added_at: '2026-11-10T11:10:44.204Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

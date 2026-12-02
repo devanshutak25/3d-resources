@@ -27,7 +27,7 @@ entries:
       - ai-ml-for-cg/video-generation
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.396Z'
   - name: LTX-2.5 Alpha Gen IC-LoRA
     url: https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Alpha-Gen
@@ -53,7 +53,7 @@ entries:
       - IC-LoRA
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.401Z'
   - name: MultiMatte (Feyn)
     url: https://huggingface.co/feyninc/multimatte
@@ -83,7 +83,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.404Z'
   - name: Slapshot
     url: https://slapshot.ai/
@@ -112,7 +112,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/comfyui-ecosystem
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.414Z'
   - name: SUPIR
     url: https://github.com/Fanghua-Yu/SUPIR
@@ -138,7 +138,7 @@ entries:
       - Restoration
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.441Z'
   - name: UniRelight (NVIDIA)
     url: https://github.com/nv-tlabs/UniRelight
@@ -163,7 +163,7 @@ entries:
       - Delighting
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.445Z'
   - name: Relit-LiVE
     url: https://github.com/zhuxing0/Relit-LiVE
@@ -188,7 +188,7 @@ entries:
       - SIGGRAPH 2026
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.446Z'
   - name: GR3EN
     url: https://github.com/xyxingx/gr3en
@@ -214,7 +214,7 @@ entries:
       - SIGGRAPH 2026
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.447Z'
   - name: DESIGN:OS 3D Blender
     url: https://github.com/jangtrinh/design-os-3d-blender
@@ -239,6 +239,8 @@ entries:
       - MCP Server
       - Agent Skill
     added_at: '2026-11-09T15:21:04.000Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: blender-kiln
     url: https://github.com/elithril/blender-kiln
     description: Claude Code skill that drives Blender through an MCP server to model, clean up, texture, optimize, validate and export game, web or print assets from a description or photo.
@@ -254,6 +256,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.184Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Blender Agent Skills
     url: https://github.com/EL4CTEO/blender-skills
     description: Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor covering Blender modeling, UVs, PBR, baking, rigging, animation, export and QA.
@@ -270,6 +274,8 @@ entries:
         - ai-generative
         - pbr
     added_at: '2026-11-10T11:10:44.185Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Scenario for Blender
     url: https://github.com/scenario-labs/blender-plugin
     description: Blender 5.0+ extension from Scenario that generates AI images, video, 3D models and PBR materials in the viewport and includes a local MCP server for agents.
@@ -289,6 +295,8 @@ entries:
         - ai-generative
         - pbr
     added_at: '2026-11-10T11:10:44.188Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: StudioTwin
     url: https://www.studiotwin.ai/
     description: AI generation toolkits inside Unreal Engine 5 for animation, 3D models, environments, materials and audio, also available as an MCP server and for Blender.
@@ -308,6 +316,8 @@ entries:
         - ai-generative
         - unreal-plugin
     added_at: '2026-11-10T11:10:44.342Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Higgsfield for After Effects
     url: https://higgsfield.ai/plugins/after-effects
     description: Higgsfield plugin panel that runs AI reframe, background removal, upscaling and video editing inside After Effects and Premiere Pro.
@@ -324,6 +334,8 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.504Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: genart-skill
     url: https://github.com/camilleroux/genart-skill
     description: 'Claude Code skill for generative art: deterministic, hash-seeded sketches prepared for on-chain release.'
@@ -341,3 +353,5 @@ entries:
         - ai-generative
         - procedural
     added_at: '2026-11-10T11:10:44.587Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

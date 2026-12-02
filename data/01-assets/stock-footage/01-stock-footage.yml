@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Archival
       - Public Domain
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -33,7 +33,7 @@ entries:
     readme_tags:
       - VFX Practice
       - Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Open Visual FX
     url: https://openvisualfx.com/
@@ -51,7 +51,7 @@ entries:
     readme_tags:
       - VFX Footage
       - Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: videvo
     url: https://www.videvo.net/
@@ -59,7 +59,7 @@ entries:
     description: Free stock video, motion graphics, and music tracks.
     entry_type: asset-source
     license: Freemium
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       output:
@@ -74,7 +74,7 @@ entries:
     added_at: '2026-04-16T19:59:30.000Z'
     description: VFX stock elements (explosions, fire, debris).
     entry_type: asset-source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -101,7 +101,7 @@ entries:
     readme_tags:
       - VFX Elements
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.398Z'
   - name: FX Elements
     url: https://fxelements.com/
@@ -121,8 +121,8 @@ entries:
     readme_tags:
       - VFX Elements
       - 4K
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.399Z'
   - name: Videezy
     url: https://www.videezy.com/
@@ -140,7 +140,7 @@ entries:
     readme_tags:
       - Stock Video
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.400Z'
   - name: Coverr
     url: https://coverr.co/
@@ -158,7 +158,7 @@ entries:
     readme_tags:
       - Stock Video
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.401Z'
   - name: Storyblocks
     url: https://www.storyblocks.com/
@@ -180,7 +180,7 @@ entries:
       - Stock Video
       - Subscription
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.403Z'
   - name: NASA Image and Video Library
     url: https://images.nasa.gov/
@@ -201,7 +201,7 @@ entries:
       - Space
       - Archive
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.404Z'
   - name: Netflix Open Content
     url: https://opencontent.netflix.com/
@@ -221,7 +221,7 @@ entries:
       - HDR Test Footage
       - CC BY
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.549Z'
   - name: Hollywood Camera Work Tracking Plates
     url: https://www.hollywoodcamerawork.com/tracking-plates.html
@@ -247,7 +247,7 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.550Z'
   - name: ARRI Camera Sample Footage
     url: https://www.arri.com/en/learn-help/learn-help-camera-system/camera-sample-footage-reference-image
@@ -266,6 +266,6 @@ entries:
     readme_tags:
       - Camera RAW
       - Test Footage
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.586Z'

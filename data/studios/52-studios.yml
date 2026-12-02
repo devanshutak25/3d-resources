@@ -16,7 +16,7 @@ studios:
       linkedin: https://www.linkedin.com/company/oneandahalf/
     added_at: '2026-11-05T21:33:58.636Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Media Apparat
     url: https://mediaapparat.com/
     description: Vienna studio creating immersive exhibitions, live event shows and interactive installations, with in-house 2D/3D animation and VFX.
@@ -37,7 +37,7 @@ studios:
       behance: https://www.behance.net/Mediaapparat
     added_at: '2026-11-05T21:33:58.637Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Junge Römer
     url: https://www.jungeroemer.net/en/
     description: Vienna production studio shooting 360-degree background and driving plates for virtual production and immersive video for XR headsets.
@@ -56,6 +56,8 @@ studios:
       instagram: https://www.instagram.com/jungeroemerwien/
       linkedin: https://www.linkedin.com/company/junge-r-mer-gmbh/
     added_at: '2026-11-05T21:33:58.638Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
   - name: Animal Tank
     url: https://www.animaltank.com/
     description: Ghent production company and animation studio making animated and fiction shorts, features and series.
@@ -75,7 +77,7 @@ studios:
       instagram: https://www.instagram.com/animaltank/
     added_at: '2026-11-06T14:26:05.914Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Ikki Films
     url: https://ikkifilms.com/
     description: Tours animation producer of shorts and features, including Yuck! and Little Amélie or the Character of Rain.
@@ -96,7 +98,7 @@ studios:
       vimeo: https://vimeo.com/user72791802
     added_at: '2026-11-06T14:26:05.915Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Je Suis Bien Content
     url: https://jsbc.fr/
     description: Montreuil animation production company behind features and series such as Mars Express.
@@ -115,7 +117,7 @@ studios:
       linkedin: https://www.linkedin.com/company/je-suis-bien-content
     added_at: '2026-11-06T14:26:05.916Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Kaap Holland Studios
     url: https://kaaphollandstudios.nl/
     description: Amsterdam production studio for animated and live-action films and series, co-producer of Wander to Wonder.
@@ -135,7 +137,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kaap-holland-film/
     added_at: '2026-11-06T14:26:05.917Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Megadrago
     url: https://www.megadrago.it/
     description: Palermo animation studio for mixed-media comedy series, maker of the Prime Video series Il Baracchino.
@@ -153,7 +155,7 @@ studios:
       instagram: https://www.instagram.com/megadragooo/
     added_at: '2026-11-06T14:26:05.918Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Bumpybox
     url: https://www.bumpybox.com/
     description: Cardiff animation studio for 3D character animation, VFX and compositing on features, TV and games.
@@ -173,7 +175,7 @@ studios:
       linkedin: https://www.linkedin.com/company/bumpybox
     added_at: '2026-11-06T14:26:05.919Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Miyu Productions
     url: https://www.miyu.fr/
     description: French animation production company founded in 2009, producing shorts, features and series such as Chicken for Linda!
@@ -191,7 +193,7 @@ studios:
       - Steakhouse
     added_at: '2026-11-06T14:26:05.920Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Studio Zmei
     url: https://studiozmei.com/
     description: Sofia 2D animation studio making series, commercials and films, including work for HBO Max and Disney co-productions.
@@ -209,7 +211,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studio-zmei/
     added_at: '2026-11-06T14:26:05.921Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Watch Next Media
     url: https://www.watchnextmedia.com/
     description: Paris animation production company with in-house studios in Paris, Lille and Turin, making series for international broadcasters.
@@ -232,7 +234,7 @@ studios:
       linkedin: https://www.linkedin.com/company/watch-next-media/
     added_at: '2026-11-06T14:26:05.922Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Coala Filmes
     url: https://www.coalafilmes.com.br/
     description: São Paulo stop-motion studio making animated films, TV and commercials since 2000, including the feature Bob Spit.
@@ -254,7 +256,7 @@ studios:
       vimeo: https://vimeo.com/coalafilmes
     added_at: '2026-11-06T14:26:05.923Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Antaruxa
     url: https://antaruxa.com/
     description: Spanish animation studio working on feature films, TV series and commercials, including Disney TV series and the feature Valentina.
@@ -275,7 +277,7 @@ studios:
       vimeo: https://vimeo.com/antaruxa
     added_at: '2026-11-06T14:26:05.924Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: ElectroLeague
     url: https://www.electroleague.com/
     description: Los Angeles real-time animation studio making animated shorts and content in game engines.
@@ -294,7 +296,7 @@ studios:
       instagram: http://instagram.com/ElectroLeague.IG
     added_at: '2026-11-06T14:26:05.925Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Toon2Tango
     url: https://www.toon2tango.com/
     description: Munich producer of animated kids series and films plus licensing, including the CGI series NIKO and Agent 203.
@@ -315,7 +317,7 @@ studios:
       instagram: https://www.instagram.com/toon2tango.official/
     added_at: '2026-11-06T14:26:05.926Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Laïdak Films
     url: https://laidakfilms.com/
     description: Franco-German producer of animated and live-action shorts, features and series built on international co-production.
@@ -338,7 +340,7 @@ studios:
       vimeo: https://vimeo.com/laidakfilms
     added_at: '2026-11-06T14:26:05.927Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Mago Production
     url: https://magoproduction.com/
     description: Barcelona animation production studio making kids and family series, with teams in Perpignan, Düsseldorf, Mexico City and Tokyo.
@@ -366,7 +368,7 @@ studios:
       instagram: https://www.instagram.com/mago_production/
     added_at: '2026-11-06T14:26:05.928Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: 2DLab
     url: https://www.2dlab.com/
     description: Brazilian animation studio producing 2D series, shorts and commercials, with over 2,000 minutes of animation produced.
@@ -385,7 +387,7 @@ studios:
       linkedin: https://www.linkedin.com/company/2dlab
     added_at: '2026-11-06T14:26:05.929Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Rokyn Animation
     url: https://rokynanimation.com/
     description: Granada animation studio making 2D and 3D series and films for producers such as HBO, Buendía Estudios and Sony.
@@ -404,7 +406,7 @@ studios:
       instagram: https://instagram.com/rokynanimation
     added_at: '2026-11-06T14:26:05.930Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: El Guiri Studios
     url: https://elguiristudios.com/
     description: 'Madrid independent CG animation studio for films, series and commissioned work, using Unreal Engine since 2023, including Star Wars: Visions.'
@@ -424,7 +426,7 @@ studios:
       linkedin: https://www.linkedin.com/company/el-guiri-studios
     added_at: '2026-11-06T14:26:05.931Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: 4 Cats Pictures
     url: https://4catspictures.com/
     description: Barcelona animation feature producer founded in 2013, behind Capture the Flag, Tadeo Jones 2, Mummies and Buffalo Kids.
@@ -448,7 +450,7 @@ studios:
       instagram: https://www.instagram.com/4catspictures/
     added_at: '2026-11-06T14:26:05.932Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Alopra Studio
     url: https://alopra.com/
     description: Porto Alegre 2D animation studio creating and producing original and service animation for series and shorts.
@@ -461,7 +463,7 @@ studios:
       - episodic
     added_at: '2026-11-06T14:26:05.933Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Derengő Animation
     url: https://derengo.com/
     description: Budapest studio making 2D and 3D animation, projection mapping and event visuals.
@@ -480,7 +482,7 @@ studios:
       vimeo: https://vimeo.com/derengo
     added_at: '2026-11-06T14:26:05.934Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Dream Logic Studios
     url: https://www.dreamlogic.ie/
     description: Dublin animation and live-action production company and studio making series and films.
@@ -497,7 +499,7 @@ studios:
       instagram: https://www.instagram.com/dreamlogicstudios/
     added_at: '2026-11-06T14:26:05.935Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Fabrique Fantastique
     url: https://fabriquefantastique.be/
     description: Lier IP and animation group that develops and produces kids brands, with its own animation studio, Studio Fantastique.
@@ -514,7 +516,7 @@ studios:
       vimeo: https://vimeo.com/fabriquefantastique
     added_at: '2026-11-06T14:26:05.936Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Fly Moustache
     url: https://www.flymoustache.com/
     description: Faro animation studio developing and producing animated series, staffed by artists from BBC and Cartoon Network shows.
@@ -533,7 +535,7 @@ studios:
       linkedin: https://www.linkedin.com/company/fly-moustache/
     added_at: '2026-11-06T14:26:05.937Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Funny Tales
     url: https://www.funnytales.eu/
     description: Greek 2D animation and pre-production studio founded in 2018, developing original kids series.
@@ -549,7 +551,7 @@ studios:
       - The Planet Agents
     added_at: '2026-11-06T14:26:05.938Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Amopix
     url: https://amopix.com/
     description: Strasbourg and Annecy animation studio and production company founded in 2002, making animated films, corporate films and motion design.
@@ -575,7 +577,7 @@ studios:
       linkedin: https://www.linkedin.com/company/amopix
     added_at: '2026-11-06T14:26:05.939Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Special Touch Studios
     url: https://specialtouchstudios.com/
     description: Marseille production company for animated features and series, including Heart of Darkness and Ananda.
@@ -596,7 +598,7 @@ studios:
       linkedin: https://www.linkedin.com/company/specialtouchstudios
     added_at: '2026-11-06T14:26:05.940Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Lakeside Animation
     url: https://www.lakesideanimation.com/
     description: North Bay, Ontario animation studio developing content and providing pre-production and post-production services.
@@ -612,7 +614,7 @@ studios:
       - Luz Diabla
     added_at: '2026-11-06T14:26:05.941Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Studio Kimchi
     url: https://studiokimchi.com/
     description: Barcelona boutique animation studio making character-driven films for NGOs, ethical brands and purpose-driven organisations.
@@ -633,7 +635,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studio-kimchi
     added_at: '2026-11-06T14:26:05.942Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Planta Filmes
     url: https://plantafilmes.com/
     description: Brazilian animation studio developing and producing independent mixed-technique and experimental animation.
@@ -649,7 +651,7 @@ studios:
       instagram: https://www.instagram.com/planta_filmes
     added_at: '2026-11-06T14:26:05.943Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Studio Durian
     url: https://durian.co.jp/
     description: Tokyo anime studio founded in 2018, producer of the feature Look Back.
@@ -666,7 +668,7 @@ studios:
       - Look Back
     added_at: '2026-11-06T14:26:05.944Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Sideways Studios
     url: https://www.sideways-studios.com/
     description: Swedish animation studio developing and co-producing 2D shorts and 3D features such as Valentino and Snot Shine.
@@ -682,7 +684,7 @@ studios:
       - Snot Shine
     added_at: '2026-11-06T14:26:05.945Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: To Blink Animation
     url: https://toblinkanimation.com/
     description: Serbian animation production studio focused on original feature and series projects.
@@ -698,7 +700,7 @@ studios:
       - '2142'
     added_at: '2026-11-06T14:26:05.946Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Wolkenlenker
     url: https://www.wolkenlenker.com/
     description: Berlin developer and producer of family and kids animated properties, founded in 2011.
@@ -719,7 +721,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wolkenlenker
     added_at: '2026-11-06T14:26:05.947Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Zooper Film
     url: https://www.zooperfilm.com/
     description: Ludwigsburg animation production company for feature films and TV series, with sister companies in Germany and Denmark.
@@ -736,7 +738,7 @@ studios:
       - Wolperting
     added_at: '2026-11-06T14:26:05.948Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: bigchild Entertainment
     url: https://www.bigchild.de/
     description: German 3D animation studio developing and producing kids films and series.
@@ -754,7 +756,7 @@ studios:
       linkedin: https://linkedin.com/company/bigchild
     added_at: '2026-11-06T14:26:05.949Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Blaue Pampelmuse
     url: https://www.blauepampelmuse.com/
     description: Leipzig animation development collective making 2D and 3D content for children.
@@ -772,7 +774,7 @@ studios:
       instagram: https://www.instagram.com/blauepampelmuse/
     added_at: '2026-11-06T14:26:05.950Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Wailing Wolves
     url: https://www.wailingwolves.com/
     description: Ghent production studio co-producing 2D and 3D animated films and series, part of Menagerie Media Group.
@@ -791,7 +793,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wailing-wolves/
     added_at: '2026-11-06T14:26:05.951Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: 20STM
     url: https://20stm.com/
     description: Brussels creative studio for live-action production, CGI, VFX and motion design for film and TV.
@@ -820,7 +822,7 @@ studios:
       linkedin: https://www.linkedin.com/company/20stm
     added_at: '2026-11-06T14:26:05.952Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Urrebuk
     url: https://urrebuk.nl/
     description: Rotterdam animation studio making custom explainer and corporate animations for companies and governments.
@@ -839,7 +841,7 @@ studios:
       instagram: https://www.instagram.com/urrebuk/
     added_at: '2026-11-06T14:26:05.953Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Imagic TV
     url: https://imagic-tv.com/
     description: Barcelona audiovisual producer of animated series and features, including Moss and Anton Piñon.
@@ -859,8 +861,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/imagic-tv/
     added_at: '2026-11-06T14:26:05.954Z'
-    url_status: ok
-    url_last_verified: '2026-11-06'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Prickly Pear Animation
     url: https://www.pricklypearanimation.com/
     description: Cyprus animation studio generating original IP and providing storyboards, design and concept art for pre-production.
@@ -878,7 +880,7 @@ studios:
       instagram: https://www.instagram.com/prickly.pear.animation/
     added_at: '2026-11-06T14:26:05.955Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Komadoli Studio
     url: https://www.komadoli.fr/
     description: Nantes and Lyon stop-motion production company and puppet fabrication studio founded in 2015.
@@ -901,7 +903,7 @@ studios:
       vimeo: https://vimeo.com/user56409042
     added_at: '2026-11-06T14:26:05.956Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Pangur Animation
     url: https://www.panguranimation.com/
     description: Spanish stop-motion animation studio founded in 2015, making shorts and series projects such as Sissi & Caesar.
@@ -920,7 +922,7 @@ studios:
       vimeo: https://vimeo.com/panguranimation
     added_at: '2026-11-06T14:26:05.957Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Incroyable Studio
     url: https://incroyablestudio.com/
     description: Paris and Nantes AI studio producing generated images, videos and brand campaigns, also developing animated series.
@@ -943,7 +945,7 @@ studios:
       instagram: https://www.instagram.com/incroyable_studio/
     added_at: '2026-11-06T14:26:05.958Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: Brain Comet
     url: https://www.brain-comet.com/
     description: Paris production company founded in 2021 that develops original animated series and films for international markets.
@@ -961,7 +963,7 @@ studios:
       - Adonis
     added_at: '2026-11-06T14:26:05.959Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'
   - name: La Cabane Productions
     url: https://lacabaneproductions.com/
     description: Paris animation production company founded in 2015, making TV series and short films with in-house look development.
@@ -983,4 +985,4 @@ studios:
       vimeo: https://vimeo.com/user58270629
     added_at: '2026-11-06T14:26:05.960Z'
     url_status: ok
-    url_last_verified: '2026-11-06'
+    url_last_verified: '2026-12-02'

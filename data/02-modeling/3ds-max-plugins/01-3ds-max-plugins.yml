@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - Particles/Dynamics
       - 3ds Max
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Forest Pack
     url: https://www.itoosoft.com/forestpack
@@ -33,7 +33,7 @@ entries:
       platform:
         - win
     added_at: '2026-10-05T08:51:07.088Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Freemium
@@ -56,7 +56,7 @@ entries:
       tech:
         - procedural
     added_at: '2026-10-05T08:51:07.089Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Freemium
@@ -82,7 +82,7 @@ entries:
         - physics
         - gpu
     added_at: '2026-10-05T08:51:07.090Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -107,7 +107,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.829Z'
   - name: GrowFX
     url: https://exlevel.com/
@@ -130,7 +130,7 @@ entries:
     readme_tags:
       - Vegetation
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.955Z'
   - name: FloorGenerator
     url: https://cg-source.com/FloorGenerator
@@ -151,7 +151,7 @@ entries:
     readme_tags:
       - Archviz
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.956Z'
   - name: Pulldownit
     url: https://www.pulldownit.com/
@@ -177,7 +177,7 @@ entries:
     readme_tags:
       - Destruction
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.613Z'
   - name: glTF 3ds Max Plugin (Khronos)
     url: https://github.com/KhronosGroup/glTF-3ds-Max-Plugin
@@ -202,7 +202,7 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/conversion-tools
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.619Z'
   - name: TenPix Cloth
     url: https://10pixstudio.com/tools/tenpix-cloth/
@@ -229,7 +229,7 @@ entries:
       - Cloth Sim
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.626Z'
   - name: UV Unfoldr
     url: https://sargisstg.gumroad.com/l/uv-unfoldr
@@ -253,7 +253,7 @@ entries:
       - tools-pipeline-utilities/uv-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.627Z'
   - name: MarkingForge
     url: https://forgeplugins.tech/markingforge/
@@ -277,7 +277,7 @@ entries:
       - Marking Menus
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.628Z'
   - name: Sculpt Mesh (3ds Max)
     url: https://docs.ml-tools.ro/sculptmesh/
@@ -300,7 +300,7 @@ entries:
       - Sculpting
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.629Z'
   - name: ValTerra
     url: https://getvalterra.com/
@@ -325,7 +325,7 @@ entries:
       - Site Context
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.630Z'
   - name: FoldFlow
     url: https://fold-flow.com/
@@ -350,7 +350,7 @@ entries:
       - Cloth Folds
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.631Z'
   - name: Thinkbox MX Community Builds
     url: https://www.frogsinspace.at/?p=3926
@@ -374,7 +374,7 @@ entries:
       - Krakatoa
       - Particles
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.632Z'
   - name: Ghost Pencil Pro
     url: https://mostafa3609.github.io/Ghost_Pencil-Pro/
@@ -397,7 +397,7 @@ entries:
       - 2D in 3D
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.633Z'
   - name: Project Manager (Kstudio)
     url: https://3d-kstudio.com/product/project-manager/
@@ -416,7 +416,7 @@ entries:
     readme_tags:
       - Asset Browser
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.634Z'
   - name: PBR Generator (3ds Max)
     url: https://kileonid.gumroad.com/l/wpdeeo
@@ -441,7 +441,7 @@ entries:
       - Material Baking
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.657Z'
   - name: ColorEdge (iToo)
     url: https://www.itoosoft.com/freeplugins/coloredge
@@ -464,7 +464,7 @@ entries:
     readme_tags:
       - Edge Blend
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.669Z'
   - name: Ripple Pro
     url: https://ldotchopz.gumroad.com/l/RipplePro
@@ -488,6 +488,6 @@ entries:
     readme_tags:
       - Water Ripples
     year: 2026
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: broken
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.673Z'

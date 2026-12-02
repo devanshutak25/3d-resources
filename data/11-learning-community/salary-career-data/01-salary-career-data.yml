@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Salary Data
       - Animation
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -22,7 +22,7 @@ entries:
     readme_tags:
       - Studio Reviews
       - Animation
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -36,7 +36,7 @@ entries:
     readme_tags:
       - Jobs
       - Animation/VFX
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -55,8 +55,8 @@ entries:
     readme_tags:
       - Layoffs
       - Career Data
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.541Z'
   - name: Hitmarker
     url: https://hitmarker.net/
@@ -73,7 +73,7 @@ entries:
       - Job Board
       - Games
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.542Z'
   - name: Big Games Industry Employment Survey (InGame Job)
     url: https://ingamejob.com/en/games-industry-employment-survey/2025
@@ -91,7 +91,7 @@ entries:
       - Survey
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.543Z'
   - name: Motion Design Salaries in 2026 (School of Motion)
     url: https://www.schoolofmotion.com/blog/motion-design-salaries-in-2026-your-complete-guide-to-what-you-can-earn-and-how-to-earn-more
@@ -108,6 +108,6 @@ entries:
       - Salary Data
       - Freelance Rates
     year: 2026
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.544Z'

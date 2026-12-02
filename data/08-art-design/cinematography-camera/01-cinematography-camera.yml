@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Film Guides
       - Encyclopedia
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -30,7 +30,7 @@ entries:
     readme_tags:
       - Technique Articles
       - Ongoing
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -50,7 +50,7 @@ entries:
     readme_tags:
       - Gold Standard
       - Video Essays
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -72,7 +72,7 @@ entries:
     readme_tags:
       - Deep Analysis
       - Film
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -92,7 +92,7 @@ entries:
     readme_tags:
       - Fundamentals
       - Color Science
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -112,7 +112,7 @@ entries:
     readme_tags:
       - Practical
       - Narrative
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -133,7 +133,7 @@ entries:
     readme_tags:
       - DP Blog
       - ASC
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     deprecated: true
     tags:
@@ -154,7 +154,7 @@ entries:
     readme_tags:
       - Roger Deakins
       - Lighting
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -174,7 +174,7 @@ entries:
     readme_tags:
       - Roger Deakins
       - Lighting
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -194,7 +194,7 @@ entries:
     readme_tags:
       - Roger Deakins
       - Lighting
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -214,7 +214,7 @@ entries:
     readme_tags:
       - Cinematic Lighting
       - Technique
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -243,7 +243,7 @@ entries:
         - beginner
         - intermediate
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.494Z'
   - name: Filmmaker IQ
     url: https://www.youtube.com/@FilmmakerIQ
@@ -262,7 +262,7 @@ entries:
         - beginner
         - intermediate
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.495Z'
   - name: ShotOnWhat?
     url: https://shotonwhat.com/
@@ -278,7 +278,7 @@ entries:
     readme_tags:
       - Camera Database
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.496Z'
   - name: Cadrage
     url: https://www.cadrage.app/
@@ -299,7 +299,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/pre-production-tools
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.498Z'
   - name: Cinematography Mailing List (CML)
     url: https://cinematography.net/
@@ -318,7 +318,7 @@ entries:
     readme_tags:
       - Since 1996
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.516Z'
   - name: CineD
     url: https://www.cined.com/
@@ -336,5 +336,5 @@ entries:
     readme_tags:
       - Camera Lab Tests
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.517Z'

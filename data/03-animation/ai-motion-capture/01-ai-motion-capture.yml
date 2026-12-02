@@ -19,7 +19,7 @@ entries:
     readme_tags:
       - Open Source
       - Pose-controlled
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2024-07-31'
@@ -41,7 +41,7 @@ entries:
       - Video Mocap
       - Mixamo
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.234Z'
   - name: SAM 3D Body (Meta)
     url: https://github.com/facebookresearch/sam-3d-body
@@ -61,7 +61,7 @@ entries:
       - Human Mesh
       - Pose
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.280Z'
   - name: TRAM
     url: https://github.com/yufu-wang/tram
@@ -81,7 +81,7 @@ entries:
     readme_tags:
       - Video Mocap
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.281Z'
   - name: WHAM
     url: https://github.com/yohanshin/WHAM
@@ -100,7 +100,7 @@ entries:
     readme_tags:
       - Video Mocap
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.283Z'
   - name: SlimeVR
     url: https://slimevr.dev/
@@ -129,7 +129,7 @@ entries:
       - game-development/xr-ar-vr
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.755Z'
   - name: Noitom Perception Neuron
     url: https://www.noitom.com/
@@ -151,7 +151,7 @@ entries:
     dual_listed_in:
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.761Z'
   - name: Qualisys
     url: https://www.qualisys.com/
@@ -174,7 +174,7 @@ entries:
     dual_listed_in:
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.762Z'
   - name: CapturyLive
     url: https://captury.com/
@@ -200,7 +200,7 @@ entries:
     dual_listed_in:
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.763Z'
   - name: Rokoko Smartgloves
     url: https://www.rokoko.com/products/smartgloves
@@ -225,8 +225,8 @@ entries:
       - Rokoko
     dual_listed_in:
       - software-reference/virtual-production-software
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.764Z'
   - name: Rokoko Headrig
     url: https://www.rokoko.com/products/headrig
@@ -251,7 +251,7 @@ entries:
     dual_listed_in:
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.765Z'
   - name: VSeeFace
     url: https://www.vseeface.icu/
@@ -278,7 +278,7 @@ entries:
     dual_listed_in:
       - software-reference/ai-motion-capture-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.784Z'
   - name: MOVIN TRACIN
     url: https://www.movin3d.com/
@@ -304,7 +304,7 @@ entries:
     dual_listed_in:
       - software-reference/virtual-production-software
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.791Z'
   - name: GEM (NVIDIA, formerly GENMO)
     url: https://github.com/NVlabs/GENMO
@@ -333,7 +333,7 @@ entries:
       - software-reference/ai-motion-capture-software
     year: 2025
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.906Z'
   - name: GEM-X (NVIDIA)
     url: https://github.com/NVlabs/gem-x
@@ -360,7 +360,7 @@ entries:
       - software-reference/ai-motion-capture-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.907Z'
   - name: Riggy
     url: https://riggyapp.com/
@@ -378,3 +378,5 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.319Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

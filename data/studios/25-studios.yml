@@ -15,7 +15,7 @@ studios:
       - brand
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/lucidarcade/
       behance: https://www.behance.net/lucidarcadestudios
@@ -39,7 +39,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://redmint.in/career/
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       youtube: https://www.youtube.com/channel/UCiRS3BILpxQTuf9lnajhZEw
   - name: Reliance Animation
@@ -61,8 +61,8 @@ studios:
       - Krishna Aur Kans
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://www.relianceanimation.com/careers.php
-    url_status: ok
-    url_last_verified: '2026-11-01'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/relianceanimation
       youtube: https://www.youtube.com/user/Biganimation
@@ -87,7 +87,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://www.famousstudios.com/career
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/famous_1945/
       linkedin: https://www.linkedin.com/company/famous-studios
@@ -109,7 +109,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://www.yfxstudios.com/join-us
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       linkedin: https://www.linkedin.com/company/yfx-studios-private-limited
       youtube: https://www.youtube.com/@yFXStudios8
@@ -132,7 +132,7 @@ studios:
     founded: 2012
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/pixadoo.in/
       linkedin: https://in.linkedin.com/company/pixadoo-visuals
@@ -155,7 +155,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://iiclab.com/career
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/inkincaps/
       linkedin: https://in.linkedin.com/company/ink-in-caps
@@ -179,7 +179,7 @@ studios:
     founded: 2009
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/tripcreativeservices/
       linkedin: https://www.linkedin.com/company/trip-creative-services
@@ -201,7 +201,7 @@ studios:
     founded: 2011
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/coffeebeansstudio/
       youtube: https://www.youtube.com/channel/UCq8jMGfZooegpdaxnwEvxbQ
@@ -221,7 +221,7 @@ studios:
     founded: 2004
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/axis3dstudios
       linkedin: https://www.linkedin.com/company/axis-three-dee-studios-pvt-ltd
@@ -248,7 +248,7 @@ studios:
       - Hero VIDA Experience Center
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: Facts from site JS bundle (Noida HQ, Dehradun, Dubai; 2026 projects). A separate digitaljalebi.com site claims a Bangalore base; relation unclear.
   - name: Girgit Studios
     url: https://www.girgitstudios.com/
@@ -267,7 +267,7 @@ studios:
     founded: 2011
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/girgit_animation/
       linkedin: https://www.linkedin.com/company/girgit-studios/
@@ -290,8 +290,8 @@ studios:
     size: small
     founded: 2012
     added_at: '2026-10-31T05:09:10.970Z'
-    url_status: ok
-    url_last_verified: '2026-11-01'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/oceanbluee_studios/
       linkedin: https://in.linkedin.com/company/obstudios
@@ -315,7 +315,7 @@ studios:
     founded: 2000
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: redirect
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/digikore_studios/
       linkedin: https://in.linkedin.com/company/digikore-studios-limited
@@ -342,7 +342,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://philmcgi.com/jobs/
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/philmcgi/
       linkedin: https://www.linkedin.com/company/motion-philm-cgi-pvt-ltd-/
@@ -374,7 +374,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://www.toolbox-studio.com/careers.php
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       linkedin: https://www.linkedin.com/company/toolbox-animation-studio
       youtube: https://www.youtube.com/user/toolboxstudio
@@ -393,7 +393,7 @@ studios:
       - brand
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/dreampoint_studios/
       youtube: https://www.youtube.com/@DreampointStudios-d6r
@@ -414,7 +414,7 @@ studios:
     added_at: '2026-10-31T05:09:10.970Z'
     careers: https://www.prayananimation.com/careers.php
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/prayananimation/
       linkedin: https://www.linkedin.com/company/prayan-animation-studio-pvt-ltd/
@@ -433,7 +433,7 @@ studios:
     size: boutique
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/studiolky/
       linkedin: https://www.linkedin.com/company/studiolky
@@ -453,7 +453,7 @@ studios:
     founded: 2023
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/rain_narrative.in/
       youtube: https://www.youtube.com/@rainnarrative
@@ -471,7 +471,7 @@ studios:
       - advertising
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/studio.ojas/
       x: https://x.com/studiosojas
@@ -487,7 +487,7 @@ studios:
       - real-estate
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     notes: Wix site; projects in Rajkot and Gujarat phone numbers, but no city stated, so city omitted.
   - name: Dots In Space
     url: https://dotsinspace.in/
@@ -502,7 +502,7 @@ studios:
       - real-estate
     added_at: '2026-10-31T05:09:10.970Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/dotsinspaceco
     notes: Works with clients in Mumbai and Delhi; no base city stated.
@@ -519,7 +519,7 @@ studios:
       - brand
     added_at: '2026-10-31T05:09:10.971Z'
     url_status: ok
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     social:
       instagram: https://www.instagram.com/artgripper.studio/
       behance: https://www.behance.net/artgripperstudio
@@ -543,8 +543,8 @@ studios:
       instagram: https://www.instagram.com/ZagrebFilmHR/
       x: https://twitter.com/ZagrebFilmHR
       youtube: https://www.youtube.com/@zagrebfilmanimation
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.141Z'
   - name: IXOR VFX
     url: https://www.ixorvfx.com/
@@ -573,7 +573,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ixor-visual-fx/
       instagram: https://www.instagram.com/ixorvfx/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.415Z'
   - name: Bezier Animation Studio
     url: https://bezier.gr/
@@ -590,7 +590,7 @@ studios:
       - brand
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.453Z'
   - name: Freezil
     url: https://freezil.com/
@@ -614,7 +614,7 @@ studios:
       instagram: https://www.instagram.com/freezilstudio
       linkedin: https://linkedin.com/company/freezil
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.490Z'
   - name: Submarine
     url: https://submarine.nl/
@@ -635,7 +635,7 @@ studios:
       linkedin: https://www.linkedin.com/company/submarine/
       x: https://twitter.com/Submarinebv
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.637Z'
   - name: il Luster
     url: https://www.illuster.nl/
@@ -656,8 +656,8 @@ studios:
       - Oh Willy
     social:
       instagram: https://www.instagram.com/il_luster/
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.676Z'
   - name: Tumblehead
     url: https://www.tumblehead.com/
@@ -680,5 +680,5 @@ studios:
       instagram: https://www.instagram.com/tumblehead/
       linkedin: https://www.linkedin.com/company/tumblehead/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:40:47.753Z'

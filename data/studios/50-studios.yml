@@ -17,6 +17,8 @@ studios:
       linkedin: https://www.linkedin.com/company/holoproduction/
       behance: https://www.behance.net/Holo_Media/projects
     added_at: '2026-11-05T21:33:58.521Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: ANKA Studio
     url: https://www.ankanimation.com/
     description: Animation studio making product, explainer, campaign and exhibition videos that mix animation and live action for tech and health brands.
@@ -40,7 +42,7 @@ studios:
       linkedin: https://www.linkedin.com/company/10688377/
     added_at: '2026-11-05T21:33:58.522Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Bilderish
     url: https://bilderish.com/
     description: Animation and post-production studio making explainer, product and training videos for tech companies.
@@ -63,7 +65,7 @@ studios:
       vimeo: https://vimeo.com/bilderish
     added_at: '2026-11-05T21:33:58.523Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: We Are Alive
     url: https://www.wearealive.com/
     description: Animation studio making explainers, motion graphics, 3D animation and learning content for government and corporate clients.
@@ -86,7 +88,7 @@ studios:
       - Alinma Bank
     added_at: '2026-11-05T21:33:58.524Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Giraffics
     url: https://www.giraffics.com/
     description: 2D animation studio making shorts, explainers, music videos and film work, with two Annecy selections.
@@ -106,7 +108,7 @@ studios:
       - 'Rocco: Saudi Foundation Day'
     added_at: '2026-11-05T21:33:58.525Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Lucid Dreams
     url: https://www.luciddreams.io/
     description: Content studio making 3D anamorphic billboards, social VFX, AI video and AR experiences for brands.
@@ -131,7 +133,7 @@ studios:
       youtube: https://youtube.com/@luciddreamsworld
     added_at: '2026-11-05T21:33:58.526Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Blackbird
     url: http://blackbird.ae/
     description: Digital studio offering virtual production, 2D/3D animation, motion capture and XR for brands and agencies.
@@ -158,8 +160,8 @@ studios:
       - Tide (Leo Burnett Lebanon)
       - My Winston Metaverse (JTI)
     added_at: '2026-11-05T21:33:58.527Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Nua Motion
     url: https://nuamotion.com/
     description: Motion design studio making brand and product videos for tech companies such as Melio, HP and Fiverr.
@@ -178,8 +180,8 @@ studios:
       vimeo: https://vimeo.com/nuamotion
       behance: https://www.behance.net/nuamotion
     added_at: '2026-11-05T21:33:58.528Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Captain Studio
     url: https://captain-studio.com/
     description: Animation studio making 2D, 3D and stop-motion ads, infographics and explainer videos.
@@ -199,7 +201,7 @@ studios:
       behance: https://www.behance.net/captain_studio
     added_at: '2026-11-05T21:33:58.529Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Elite Design Studio
     url: http://elitedstudio.com/
     description: Studio producing architectural renderings, 3D interiors, animation, virtual tours and time-lapse for developers and brands.
@@ -229,8 +231,8 @@ studios:
       instagram: https://www.instagram.com/elitedezignstudio/
       linkedin: https://sa.linkedin.com/company/elite-reach
     added_at: '2026-11-05T21:33:58.530Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: LZRD
     url: https://www.lzrd.tv/
     description: Post-production house offering editing, color, VFX, CGI and AI work for commercials, films and music videos.
@@ -256,7 +258,7 @@ studios:
       vimeo: https://vimeo.com/lzrdtv
     added_at: '2026-11-05T21:33:58.531Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Hoorakhsh Studios
     url: https://hoorakhshstudios.com/
     description: Animation studio behind the features The Last Fiction and Juliet & the King, released in Iran in 2026.
@@ -278,7 +280,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCuyzHO0olw83XNho5crJHFg
     added_at: '2026-11-05T21:33:58.532Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Rabbit and Carrot
     url: https://www.rabbitandcarrot.com/
     description: 2D animation and video production studio making explainers and event content for brands and government clients since 2008.
@@ -304,8 +306,8 @@ studios:
       instagram: https://www.instagram.com/rabbit.and.carrot/
       linkedin: https://www.linkedin.com/company/rabbitandcarrot/
     added_at: '2026-11-05T21:33:58.533Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Argentum Studio
     url: https://argentum.studio/
     description: Full-cycle animation studio making game trailers, cinematics, commercials and VFX in Unreal Engine 5, with in-house motion capture.
@@ -325,7 +327,7 @@ studios:
       linkedin: https://www.linkedin.com/company/argentumstudio/
     added_at: '2026-11-05T21:33:58.534Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ringtail Studios
     url: https://ringtail-studios.com/
     description: Game art and co-development studio producing 3D characters, environments and animation for AAA and mobile games.
@@ -340,7 +342,7 @@ studios:
     founded: 2006
     added_at: '2026-11-05T21:33:58.535Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Artmer Studio
     url: https://artmerstudio.com/
     description: Game art outsourcing studio making 3D assets for AAA, AA, mobile and VR titles.
@@ -356,7 +358,7 @@ studios:
       linkedin: https://www.linkedin.com/company/artmer-studio/
     added_at: '2026-11-05T21:33:58.536Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Frozen Lake Studios
     url: https://frozenlake.studio/
     description: Art production studio making 2D, 3D and VFX art and co-development for games, e-commerce and simulation.
@@ -373,7 +375,7 @@ studios:
       - games
     added_at: '2026-11-05T21:33:58.537Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Fox3D Entertainment
     url: https://fox3d.com/
     description: Art outsourcing studio producing CG and game art for video game developers.
@@ -389,7 +391,7 @@ studios:
       linkedin: https://www.linkedin.com/company/fox3d-entertainment
     added_at: '2026-11-05T21:33:58.538Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Lazy Sunday
     url: https://www.lazysunday.ie/
     description: Animation and live-action studio developing original film and series projects.
@@ -406,7 +408,7 @@ studios:
       linkedin: https://linkedin.com/company/lazysunday
     added_at: '2026-11-05T21:33:58.542Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: elk.Studios
     url: https://www.elkstudios.tv/
     description: Boutique animation studio producing series and content for broadcasters and platforms.
@@ -426,7 +428,7 @@ studios:
       instagram: https://www.instagram.com/elk.studiostv/
     added_at: '2026-11-05T21:33:58.543Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Nieko
     url: https://niekoplay.com/
     description: Game art and development studio making 2D and 3D characters, environments, VR and AR projects.
@@ -441,7 +443,7 @@ studios:
     founded: 2015
     added_at: '2026-11-05T21:33:58.546Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Gluk Media
     url: https://glukmedia.com/
     description: Immersive media studio making interactive installations, VR, AR and projection mapping for museums and brands.
@@ -457,8 +459,8 @@ studios:
     social:
       vimeo: https://vimeo.com/680484090
     added_at: '2026-11-05T21:33:58.547Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: GunHil
     url: https://www.gunhil.com/
     description: Animation studio making film, TV and commercial animation.
@@ -477,7 +479,7 @@ studios:
       linkedin: https://www.linkedin.com/company/gunhil-ltd-
     added_at: '2026-11-05T21:33:58.548Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Trickshot
     url: https://www.trickshot.is/
     description: Post-production boutique doing colour grading, VFX and motion design for features, TV, commercials and music videos.
@@ -501,7 +503,7 @@ studios:
       instagram: http://instagram.com/trickshot_rvk
     added_at: '2026-11-05T21:33:58.549Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Huldufugl
     url: https://huldufugl.is/
     description: Creative studio producing immersive VR theatre, interactive installations and live experiences.
@@ -520,7 +522,7 @@ studios:
       instagram: https://www.instagram.com/huldufugl/
     added_at: '2026-11-05T21:33:58.550Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Pyjama Films
     url: https://pyjama.fi/
     description: Story-driven animation studio focused on high-end 2D animation for films, series and commissions.
@@ -539,7 +541,7 @@ studios:
       linkedin: https://www.linkedin.com/company/pyjamafilms
     added_at: '2026-11-05T21:33:58.551Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Animagency
     url: https://www.animagency.fi/
     description: Remote-first animation IP studio producing animated TV series.
@@ -558,7 +560,7 @@ studios:
       linkedin: https://www.linkedin.com/company/animagency
     added_at: '2026-11-05T21:33:58.552Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Fiilin Good Films
     url: https://www.fiilingoodfilms.com/
     description: Production company creating animation, graphic novel and game IPs, including the animated series Divine Consultants and Joy Eternal.
@@ -574,7 +576,7 @@ studios:
       - Joy Eternal
     added_at: '2026-11-05T21:33:58.553Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: AittoFlow
     url: https://www.aittoflow.com/
     description: Production company making animated TV series and films, including Pikkuli and Starlight Reindeer.
@@ -591,7 +593,7 @@ studios:
       - Pikkuli and Starlight Reindeer
     added_at: '2026-11-05T21:33:58.554Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ZOAN
     url: https://zoan.com/
     description: 3D and XR studio building virtual worlds, VR experiences and Unreal Engine content, known for Virtual Helsinki.
@@ -613,7 +615,7 @@ studios:
       linkedin: https://www.linkedin.com/company/zoan/
     added_at: '2026-11-05T21:33:58.555Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Apparat Studio
     url: https://www.apparat.studio/
     description: 3D animation studio providing animation production services for features, series and music content.
@@ -629,7 +631,7 @@ studios:
       - Richard the Stork and the Mystery of the Great Jewel
     added_at: '2026-11-05T21:33:58.556Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Den Siste Skilling
     url: http://densisteskilling.no/
     description: Production company developing and producing animated feature films and TV series for the international market.
@@ -649,7 +651,7 @@ studios:
       vimeo: https://vimeo.com/densisteskilling
     added_at: '2026-11-05T21:33:58.557Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Expanse
     url: https://www.expanse.no/
     description: VFX house making visual effects and character animation for film, television and commercials.
@@ -672,7 +674,7 @@ studios:
       linkedin: http://www.linkedin.com/company/expanseoslo
     added_at: '2026-11-05T21:33:58.558Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Imagma
     url: https://www.imagma.no/
     description: Animation and VFX studio working on feature films, episodics and commercials.
@@ -690,7 +692,7 @@ studios:
       instagram: https://www.instagram.com/imagmaanimation/
     added_at: '2026-11-05T21:33:58.559Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Saurus Animation
     url: https://www.saurus.no/
     description: Studio producing high-end 3D and CG commercials.
@@ -707,7 +709,7 @@ studios:
       linkedin: https://www.linkedin.com/company/saurus-animation/
     added_at: '2026-11-05T21:33:58.560Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Klipp og Lim
     url: http://klippoglim.no/
     description: Creative agency making animation, illustration and film for public sector, environment and education clients.
@@ -724,7 +726,7 @@ studios:
       linkedin: https://www.linkedin.com/company/klipp-og-lim
     added_at: '2026-11-05T21:33:58.561Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Trollfilm
     url: https://www.trollfilm.no/
     description: Animation farm making multiplane, stop-motion and cut-out animated films.
@@ -738,7 +740,7 @@ studios:
       - film
     added_at: '2026-11-05T21:33:58.562Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Filmic Animation
     url: https://filmic.se/en/
     description: Animation studio making 3D commercials, game trailers and brand films.
@@ -762,7 +764,7 @@ studios:
       linkedin: https://www.linkedin.com/company/filmic-animation
     added_at: '2026-11-05T21:33:58.563Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Soja
     url: https://soja.se/en/
     description: Animation studio producing original, co-produced and commissioned work, including Singing with the Superfriends.
@@ -783,7 +785,7 @@ studios:
       linkedin: https://www.linkedin.com/company/soja-animation
     added_at: '2026-11-05T21:33:58.564Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Snowcloud Films
     url: https://www.snowcloud.se/
     description: Production company making animated features and series.
@@ -799,7 +801,7 @@ studios:
       linkedin: https://www.linkedin.com/company/snowcloud-films-ab
     added_at: '2026-11-05T21:33:58.565Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Skjaldborn
     url: https://www.skjaldborn.com/
     description: Full-pipeline animation studio making original stories and characters plus client work.
@@ -818,7 +820,7 @@ studios:
       vimeo: https://vimeo.com/1053377167
     added_at: '2026-11-05T21:33:58.566Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ouros Animation
     url: https://www.ouros.net/
     description: Boutique animation studio making motion graphics, music videos, event visuals, short films and TV series.
@@ -837,7 +839,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ouros-animation/
     added_at: '2026-11-05T21:33:58.567Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Gimmick Visual Effects
     url: https://www.gimmick.dk/
     description: VFX studio offering visual effects and live-action production services for film, TV and commercials.
@@ -855,7 +857,7 @@ studios:
       vimeo: https://vimeo.com/gimmickVFX
     added_at: '2026-11-05T21:33:58.568Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Tulipop Studios
     url: https://www.tulipopstudios.com/
     description: Animation studio making animated stories and series for children based on the Tulipop characters.
@@ -872,7 +874,7 @@ studios:
       linkedin: https://www.linkedin.com/company/tulipop
     added_at: '2026-11-05T21:33:58.569Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dream Well Studio
     url: https://www.dreamwell.lv/
     description: Independent animation studio behind the Oscar-winning animated feature Flow.
@@ -888,7 +890,7 @@ studios:
       - Away
     added_at: '2026-11-05T21:33:58.570Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Studija Kokles
     url: https://studijakokles.com/
     description: 2D animation studio making family films, including the animated feature The Northern Star.
@@ -906,7 +908,7 @@ studios:
       instagram: https://www.instagram.com/animationstudio_studijakokles/
     added_at: '2026-11-05T21:33:58.572Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Rebel Frame
     url: https://rebelframe.ee/
     description: Boutique production house making documentary and animated films.
@@ -923,7 +925,7 @@ studios:
       - Adult Bedtime Stories
     added_at: '2026-11-05T21:33:58.575Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: AAA Creative
     url: https://aaacreative.ee/
     description: Animation studio making dark comedy films and commercial work for clients such as Titmouse, Hulu and Reebok.
@@ -939,7 +941,7 @@ studios:
       - Sierra
     added_at: '2026-11-05T21:33:58.576Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Tech Animation Studio
     url: https://www.techanimation.studio/
     description: 3D studio making technical animations and product visualisations for industrial, tech and science brands.
@@ -953,7 +955,7 @@ studios:
       - brand
     added_at: '2026-11-05T21:33:58.577Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Triplenode
     url: https://www.triplenode.com/
     description: VFX and post-production studio delivering visual effects and on-set supervision for international films and series.
@@ -967,4 +969,4 @@ studios:
       - episodic
     added_at: '2026-11-05T21:33:58.578Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'

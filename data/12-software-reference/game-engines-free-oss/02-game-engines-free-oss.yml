@@ -5,7 +5,7 @@ entries:
     description: HTML5 Collaborative 2D/3D Game Maker.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -25,7 +25,7 @@ entries:
     description: A micro framework for JavaScript games. Handles collision detection, the game update loop, canvas rendering, and keyboard and mouse input.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -40,7 +40,7 @@ entries:
     description: Lightweight and fast 2D HTML5 rendering and layout engine for cross-platform game development.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -55,7 +55,7 @@ entries:
     description: A 2D rendering API for.NET, written in C#.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       workflow:
@@ -68,8 +68,8 @@ entries:
     description: A free, open-source, cross-platform, 2D + 3D game framework written in C++. It is aimed towards indie game developers who are creating desktop and mobile games.
     license: Open Source
     entry_type: software
-    url_last_verified: '2026-11-01'
-    url_status: ok
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
     tags:
       tech:
         - opensource-alt
@@ -83,7 +83,7 @@ entries:
     description: Newcomer HTML5 game renderer - first released in early 2013. A main appeal of the engine is its use of WebGL for faster performance. If WebGL isn't supported, the engine falls back to standard.
     license: Open Source
     entry_type: software
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       tech:
@@ -97,7 +97,7 @@ entries:
     description: A fork of Cocos2d-x-4.0, it has Full Support OpenAL for all platforms, single texture multi GPU texture handler and C++ 17.
     license: Open Source
     entry_type: software
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -115,7 +115,7 @@ entries:
     description: Open-source 3D game engine forked from old Blender Game Engine, deployed with Blender itself. [![][repo]](https://github.com/UPBGE/upbge)
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -134,7 +134,7 @@ entries:
     readme_tags:
       - Game Engine
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -153,7 +153,7 @@ entries:
     readme_tags:
       - Python
       - Game Library
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -180,14 +180,14 @@ entries:
     readme_tags:
       - WebXR
       - Editor
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: CopperLicht
     url: https://www.ambiera.com/copperlicht/index.html
     added_at: '2026-04-19T17:29:43.000Z'
     description: JavaScript library and WebGL 3D engine for games and 3D applications.
     entry_type: software
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -213,7 +213,7 @@ entries:
         - real-time
         - path-tracing
     added_at: '2026-10-05T08:51:07.108Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -233,7 +233,7 @@ entries:
       tech:
         - real-time
     added_at: '2026-10-05T08:51:07.110Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Source 2
@@ -250,7 +250,7 @@ entries:
       platform:
         - web
     added_at: '2026-10-05T08:51:07.111Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -276,7 +276,7 @@ entries:
       - Three.js
       - React
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.550Z'
   - name: Carbon (Fenris Creations)
     url: https://fenris.com/carbon
@@ -295,7 +295,7 @@ entries:
       - EVE Online
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.676Z'
   - name: Esoterica Engine
     url: https://github.com/BobbyAnguelov/Esoterica
@@ -319,7 +319,7 @@ entries:
       - C++
       - DX12
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.677Z'
   - name: BRUTAL
     url: https://github.com/ahwootech/BRUTAL
@@ -342,7 +342,7 @@ entries:
       - Vulkan
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.678Z'
   - name: Flutter Scene
     url: https://fscene.dev/
@@ -371,7 +371,7 @@ entries:
       - Flutter
       - Dart
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.680Z'
   - name: Prowl
     url: https://github.com/ProwlEngine/Prowl
@@ -396,7 +396,7 @@ entries:
       - C#
       - Unity-like Editor
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.681Z'
   - name: VOID
     url: https://github.com/Shmellyorc/Void
@@ -418,7 +418,7 @@ entries:
       - 2D
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.682Z'
   - name: CNA
     url: https://github.com/openeggbert/cna
@@ -444,7 +444,7 @@ entries:
       - C++
       - XNA
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.683Z'
   - name: Sedulous Engine
     url: https://github.com/SedulousWorks/SedulousEngine
@@ -469,7 +469,7 @@ entries:
     readme_tags:
       - Beef
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.684Z'
   - name: Doriax Engine
     url: https://www.doriax.org/
@@ -496,7 +496,7 @@ entries:
       - Lua
       - ECS
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.685Z'
   - name: Pyxel
     url: https://github.com/kitao/pyxel
@@ -515,7 +515,7 @@ entries:
       - Python
       - Pixel Art
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.691Z'
   - name: Parin
     url: https://github.com/Kapendev/parin
@@ -537,7 +537,7 @@ entries:
       - D Language
       - 2D
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.692Z'
   - name: 'Poseidon Engine (Arma: Cold War Assault source)'
     url: https://github.com/BohemiaInteractive/CWR
@@ -558,7 +558,7 @@ entries:
       - C++
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.695Z'
   - name: VCS Game Maker
     url: https://haroldo-ok.itch.io/vcs-game-maker
@@ -577,7 +577,7 @@ entries:
       - Atari 2600
       - No-Code
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.696Z'
   - name: Excalibur.js
     url: https://excaliburjs.com/
@@ -593,6 +593,8 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.331Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: KorGE
     url: https://korge.org/
     description: Multiplatform game engine for Kotlin.
@@ -603,6 +605,8 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.335Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Nu Game Engine
     url: https://github.com/bryanedds/Nu
     description: Functional game engine written in F#. Free for noncommercial use, commercial license $99 per year.
@@ -617,6 +621,8 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.337Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: camera-controls
     url: https://github.com/yomotsu/camera-controls
     description: Camera controller for three.js, similar to OrbitControls but with smooth transitions between viewpoints.
@@ -633,6 +639,8 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.582Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Threlte
     url: https://threlte.xyz/
     description: 3D framework for Svelte that exposes Three.js as declarative, reactive components.
@@ -651,6 +659,8 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.584Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Zephyr3D
     url: https://zephyr3d.org/
     description: TypeScript rendering engine for the browser with one API over WebGL, WebGL2 and WebGPU, a scene graph and a web-based editor.
@@ -672,3 +682,5 @@ entries:
         - gpu
         - raster
     added_at: '2026-11-10T11:10:44.593Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

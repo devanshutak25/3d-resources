@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Harvard CS50
       - Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Mega-list
       - Curated
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -54,7 +54,7 @@ entries:
       - Unity
       - Course
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.733Z'
   - name: 'MIT OCW: Game Design (CMS.608)'
     url: https://ocw.mit.edu/courses/cms-608-game-design-spring-2014/
@@ -73,7 +73,7 @@ entries:
       - Game Design
       - University
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.734Z'
   - name: Handmade Hero
     url: https://guide.handmadehero.org/
@@ -91,7 +91,7 @@ entries:
       - C
       - No Engine
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.735Z'
   - name: Larold's Retro Gameyard
     url: https://laroldsretrogameyard.com/
@@ -104,3 +104,5 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.378Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

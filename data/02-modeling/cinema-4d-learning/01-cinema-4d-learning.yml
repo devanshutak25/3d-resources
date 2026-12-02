@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Official
       - Maxon
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       output:
@@ -38,7 +38,7 @@ entries:
     readme_tags:
       - Mograph Focus
       - Structured Courses
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
   - name: Noseman (Athanasios Pozantzis)
     url: https://www.youtube.com/@noseman
@@ -63,7 +63,7 @@ entries:
       - Scene Nodes
       - MoGraph
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.571Z'
   - name: Rocket Lasso (YouTube)
     url: https://www.youtube.com/@RocketLasso
@@ -88,5 +88,5 @@ entries:
     dual_listed_in:
       - learning-community-industry/youtube-motion-c4d
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.572Z'

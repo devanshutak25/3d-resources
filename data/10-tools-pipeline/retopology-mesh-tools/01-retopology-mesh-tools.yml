@@ -7,7 +7,7 @@ entries:
     entry_type: reference
     readme_tags:
       - Topology
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -25,7 +25,7 @@ entries:
     readme_tags:
       - Blender
       - Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       output:
@@ -47,7 +47,7 @@ entries:
     readme_tags:
       - Blender
       - Retopo
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     tags:
       output:
@@ -69,7 +69,7 @@ entries:
     readme_tags:
       - Blender
       - Auto Retopo
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -92,7 +92,7 @@ entries:
     readme_tags:
       - YouTube
       - Tutorial
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -120,7 +120,7 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-10-05T08:51:07.066Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Free
@@ -147,7 +147,7 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-10-05T08:51:07.067Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -172,7 +172,7 @@ entries:
       - Mesh Repair
     best_for: Inspecting STL meshes and reviewing supported repairs
     notes: Supports limited cleanup and selected local repairs, not general mesh reconstruction; passing mesh checks does not guarantee printability.
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     pricing_last_verified: '2026-10-31'
   - name: Poly Budget
@@ -195,7 +195,7 @@ entries:
       - Decimation
       - Remesh
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.515Z'
   - name: MeshDecimationTools
     url: https://github.com/Georgy-Khachatryan/MeshDecimationTools
@@ -219,7 +219,7 @@ entries:
       - LOD
       - Decimation
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.536Z'
   - name: trueform
     url: https://polydera.com/trueform
@@ -242,7 +242,7 @@ entries:
       - CSG
     pricing: Free non-commercial / paid commercial license
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.580Z'
   - name: NKZ Retopia
     url: https://superhivemarket.com/products/retopia
@@ -270,7 +270,7 @@ entries:
       - modeling-sculpting-texturing/blender-plugins-addons
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.663Z'
   - name: Nitro Retopo
     url: https://superhivemarket.com/products/nitro-retopo
@@ -300,5 +300,5 @@ entries:
       - modeling-sculpting-texturing/blender-plugins-addons
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.664Z'

@@ -19,7 +19,7 @@ studios:
       linkedin: https://www.linkedin.com/company/fenriscreations
     added_at: '2026-11-02T18:40:47.223Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Snapshot Games
     url: https://www.snapshotgames.com/
     description: Sofia game developer of the tactics game Phoenix Point, founded by Julian Gollop.
@@ -33,7 +33,7 @@ studios:
       - Phoenix Point
     added_at: '2026-11-02T18:40:47.263Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Outfit7
     url: https://www.outfit7.com/
     description: Mobile game and animated content company behind Talking Tom & Friends, started in Ljubljana.
@@ -60,7 +60,7 @@ studios:
       - Talking Tom & Friends
     added_at: '2026-11-02T18:40:47.301Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Rovio
     url: https://www.rovio.com/
     description: Game company behind Angry Birds, with game studios in Finland, Sweden, Canada and Spain.
@@ -84,7 +84,7 @@ studios:
       x: https://twitter.com/rovio
     added_at: '2026-11-02T18:40:47.339Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Supercell
     url: https://supercell.com/en/
     description: Mobile game developer of Clash of Clans, Clash Royale and Brawl Stars.
@@ -105,7 +105,7 @@ studios:
       - Hay Day
     added_at: '2026-11-02T18:40:47.378Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: 34BigThings
     url: https://www.34bigthings.com/
     description: 'Turin game developer of the Redout racing series and Carmageddon: Rogue Shift.'
@@ -123,8 +123,8 @@ studios:
     social:
       x: https://twitter.com/34bigthings
     added_at: '2026-11-02T18:40:47.526Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Stormind Games
     url: https://www.stormindgames.com/
     description: 'Sicilian game developer of the Remothered horror series and A Quiet Place: The Road Ahead.'
@@ -147,8 +147,8 @@ studios:
       x: https://twitter.com/stormindgames
       instagram: https://www.instagram.com/stormindgames/
     added_at: '2026-11-02T18:40:47.563Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: The Game Kitchen
     url: https://thegamekitchen.com/
     description: 'Seville game developer of Blasphemous, Blasphemous II and Ninja Gaiden: Ragebound.'
@@ -172,7 +172,7 @@ studios:
       linkedin: https://es.linkedin.com/company/the-game-kitchen
     added_at: '2026-11-02T18:40:47.600Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Larian Studios
     url: https://larian.com/
     description: Game developer of Baldur's Gate 3 and the Divinity series, founded in Ghent.
@@ -207,7 +207,7 @@ studios:
       instagram: https://www.instagram.com/larianstudios/
     added_at: '2026-11-02T18:40:47.717Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: SYBO
     url: https://www.sybogames.com/
     description: Copenhagen mobile game developer of Subway Surfers and Blades of Brim.
@@ -229,8 +229,8 @@ studios:
       instagram: https://www.instagram.com/sybo_games/
       x: https://twitter.com/sybogames
     added_at: '2026-11-02T18:40:47.790Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Tarsier Studios
     url: https://www.tarsier.se/
     description: Malmö game developer of Little Nightmares I and II and REANIMAL, part of THQ Nordic.
@@ -254,8 +254,8 @@ studios:
       youtube: http://www.youtube.com/user/TarsierStudios
       linkedin: https://www.linkedin.com/company/tarsier-studios
     added_at: '2026-11-02T18:40:47.861Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Sharkmob
     url: https://www.sharkmob.com/
     description: Malmö game developer owned by Tencent, making the extraction shooter Exoborne.
@@ -279,7 +279,7 @@ studios:
       youtube: https://www.youtube.com/c/Sharkmob
     added_at: '2026-11-02T18:40:47.897Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Red Thread Games
     url: https://www.redthreadgames.com/
     description: Oslo game developer of Dreamfall Chapters, Draugen and Dustborn.
@@ -301,7 +301,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCLeNhEXt9Eq119trDba78Sg
     added_at: '2026-11-02T18:40:47.969Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Amanita Design
     url: https://amanita-design.net/
     description: Brno game studio making hand-crafted adventure games such as Machinarium, Samorost and Creaks.
@@ -326,7 +326,7 @@ studios:
       youtube: https://www.youtube.com/c/amanitadesign
     added_at: '2026-11-02T18:40:48.004Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: MADFINGER Games
     url: https://www.madfingergames.com/
     description: Brno game developer of the tactical shooter Gray Zone Warfare and the Shadowgun series.
@@ -351,7 +351,7 @@ studios:
       youtube: https://www.youtube.com/@madfingergames
     added_at: '2026-11-02T18:40:48.040Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Keen Software House
     url: https://www.keenswh.com/
     description: Prague game developer of Space Engineers and Space Engineers 2.
@@ -373,7 +373,7 @@ studios:
       linkedin: https://www.linkedin.com/company/keen-software-house/
     added_at: '2026-11-02T18:40:48.076Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Pixel Federation
     url: https://pixelfederation.com/
     description: Bratislava mobile game developer of the TrainStation series and Diggy's Adventure.
@@ -396,8 +396,8 @@ studios:
       youtube: https://www.youtube.com/user/pixelfederationcom
       linkedin: https://www.linkedin.com/company/pixel-federation
     added_at: '2026-11-02T18:40:48.112Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Zen Studios
     url: https://www.zenstudios.com/
     description: Budapest game developer known for Pinball FX and licensed digital pinball tables.
@@ -418,7 +418,7 @@ studios:
       - CastleStorm
     added_at: '2026-11-02T18:40:48.147Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Dream Games
     url: https://dreamgames.com/
     description: Istanbul mobile game developer of Royal Match and Royal Kingdom.
@@ -442,8 +442,8 @@ studios:
       instagram: https://www.instagram.com/dreamgames
       x: https://x.com/dreamgames
     added_at: '2026-11-02T18:40:48.256Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Nordcurrent
     url: https://www.nordcurrent.com/
     description: 'Vilnius game developer and publisher of Cooking Fever and Eriksholm: The Stolen Dream.'
@@ -476,8 +476,8 @@ studios:
       youtube: https://www.youtube.com/user/Nordcurrent
       x: https://twitter.com/nordcurrent
     added_at: '2026-11-02T18:40:48.294Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Colossal Order
     url: https://www.colossalorder.fi/
     description: 'Tampere game developer of the Cities: Skylines city-builder series.'
@@ -500,8 +500,8 @@ studios:
       x: https://twitter.com/ColossalOrder
       linkedin: https://www.linkedin.com/company/colossalorder/
     added_at: '2026-11-02T18:40:48.330Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Massive Entertainment
     url: https://www.massive.se/
     description: Ubisoft game studio in Malmö and Stockholm behind The Division series and Star Wars Outlaws.
@@ -528,7 +528,7 @@ studios:
       linkedin: http://linkedin.com/company/massiveentertainment
     added_at: '2026-11-02T18:40:48.552Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Fatshark
     url: https://www.fatshark.se/
     description: 'Stockholm game developer of the Warhammer Vermintide series and Warhammer 40,000: Darktide.'
@@ -551,7 +551,7 @@ studios:
       linkedin: http://linkedin.com/company/fatshark-ab
     added_at: '2026-11-02T18:40:48.591Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Fingersoft
     url: https://www.fingersoft.com/
     description: Oulu mobile game developer of the Hill Climb Racing series.
@@ -573,8 +573,8 @@ studios:
       youtube: http://www.youtube.com/c/FingersoftLtd
       instagram: https://www.instagram.com/fingersoft_official/
     added_at: '2026-11-02T18:40:48.630Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: 1939 Games
     url: https://www.1939games.com/
     description: Reykjavík game developer of the WWII digital card game KARDS, founded by CCP veterans.
@@ -592,7 +592,7 @@ studios:
       linkedin: https://www.linkedin.com/company/1939-games/
     added_at: '2026-11-02T18:40:48.667Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Nanobit
     url: https://nanobit.com/
     description: Zagreb mobile game developer of story games such as Hollywood Story and Too Hot to Handle, owned by Stillfront.
@@ -616,7 +616,7 @@ studios:
       - 'Too Hot to Handle: Love is a Game'
     added_at: '2026-11-02T18:40:48.851Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Solid Clouds
     url: https://www.solidclouds.com/
     description: 'Reykjavík game developer of the space strategy game Starborne: Frontiers.'
@@ -634,7 +634,7 @@ studios:
       youtube: https://www.youtube.com/@solidclouds_starborne
     added_at: '2026-11-02T18:40:48.927Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Gamepires
     url: https://gamepires.com/
     description: Zagreb game developer of the open-world survival game SCUM and the Gas Guzzlers series.
@@ -651,7 +651,7 @@ studios:
       youtube: https://www.youtube.com/user/TheGamepires
     added_at: '2026-11-02T18:40:48.964Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Moon Active
     url: https://www.moonactive.com/
     description: Tel Aviv mobile game developer of Coin Master, Travel Town and Family Island.
@@ -672,7 +672,7 @@ studios:
       linkedin: https://www.linkedin.com/company/moon-active/
     added_at: '2026-11-02T18:40:49.038Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Small Giant Games
     url: https://www.smallgiantgames.com/
     description: Helsinki mobile game developer of the puzzle RPG Empires & Puzzles.
@@ -690,7 +690,7 @@ studios:
       - Empires & Puzzles
     added_at: '2026-11-02T18:40:49.076Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: The Farm 51
     url: https://www.thefarm51.com/
     description: Gliwice game developer of Chernobylite, Chernobylite 2 and Get Even.
@@ -715,7 +715,7 @@ studios:
       linkedin: https://pl.linkedin.com/company/the-farm-51-group-sa
     added_at: '2026-11-02T18:40:49.191Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Anshar Studios
     url: https://ansharstudios.com/
     description: Katowice game developer offering co-development, porting and art for other studios, plus its own Gamedec.
@@ -740,7 +740,7 @@ studios:
       youtube: https://www.youtube.com/ansharstudios
     added_at: '2026-11-02T18:40:49.229Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Charles Games
     url: https://charlesgames.net/
     description: Prague indie game studio making narrative and historical games such as Attentat 1942 and Svoboda 1945.
@@ -763,8 +763,8 @@ studios:
       x: https://twitter.com/CharlesGames_CZ
       instagram: https://www.instagram.com/charlesgames_cz/
     added_at: '2026-11-02T18:40:49.267Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: KillHouse Games
     url: https://www.inthekillhouse.com/
     description: Bucharest indie game developer of the tactical SWAT series Door Kickers.
@@ -784,8 +784,8 @@ studios:
       x: https://twitter.com/inthekillhouse
       youtube: https://www.youtube.com/user/KillHouseGames
     added_at: '2026-11-02T18:40:49.496Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: NewGen Studio
     url: https://www.newgen-studio.com/
     description: Tunisian indie game developer making PC games for Steam, including West Hunt and Kitchen Wars.
@@ -808,7 +808,7 @@ studios:
       linkedin: https://www.linkedin.com/company/newgen-sa/about/
     added_at: '2026-11-02T18:40:49.535Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Papergames
     url: https://www.papegames.com/
     description: Game developer making 3D dress-up and adventure games for PC, console and mobile.
@@ -828,8 +828,8 @@ studios:
       - Infinity Nikki
       - Love and Deepspace
     added_at: '2026-11-02T18:48:14.484Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Lilith Games
     url: https://www.lilith.com/
     description: Game developer and publisher of mobile and PC strategy, RPG and shooter games.
@@ -850,7 +850,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lilith-games/
     added_at: '2026-11-02T18:48:14.525Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: HYPERGRYPH
     url: https://www.hypergryph.com/
     description: Game developer making anime-styled strategy and action RPG games.
@@ -873,7 +873,7 @@ studios:
       linkedin: https://www.linkedin.com/company/hypergryph/
     added_at: '2026-11-02T18:48:14.565Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Lionheart Studio
     url: https://lionhearts.co.kr/
     description: Game developer making MMORPG, collection RPG and shooter games for PC, console and mobile.
@@ -895,7 +895,7 @@ studios:
       youtube: https://www.youtube.com/@LionheartStudio
     added_at: '2026-11-02T18:48:14.683Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: WEMADE
     url: https://www.wemade.com/
     description: Game developer and publisher of MMORPGs and blockchain games.
@@ -913,7 +913,7 @@ studios:
       - Night Crows
     added_at: '2026-11-02T18:48:14.723Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Com2uS
     url: https://www.com2us.com/
     description: Mobile game developer and publisher.
@@ -932,8 +932,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/com2us/
     added_at: '2026-11-02T18:48:14.762Z'
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Sea Pony Studios
     url: https://www.seaponystudios.com/
     description: Game development studio.
@@ -946,7 +946,7 @@ studios:
     founded: 2022
     added_at: '2026-11-02T18:48:15.538Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: A44 Games
     url: https://www.a44games.com/
     description: Game developer making action RPGs, staffed by game developers and VFX artists.
@@ -967,7 +967,7 @@ studios:
       x: https://twitter.com/a44games
     added_at: '2026-11-02T18:48:15.662Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Black Salt Games
     url: https://www.blacksaltgames.com/
     description: Indie game developer behind the fishing horror game Dredge.
@@ -988,7 +988,7 @@ studios:
       x: https://twitter.com/BlackSaltGames
     added_at: '2026-11-02T18:48:15.702Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: NEXON Games
     url: https://www.nexongames.co.kr/
     description: Game development studio of the Nexon group making PC, console and mobile online games.
@@ -1014,7 +1014,7 @@ studios:
       youtube: https://www.youtube.com/@nexongames.official
     added_at: '2026-11-02T18:48:15.782Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Ranida Games
     url: https://www.ranidagames.com/
     description: Indie game developer making web, mobile, PC and console games plus gamified training tools.
@@ -1035,7 +1035,7 @@ studios:
       instagram: https://instagram.com/ranidagames
     added_at: '2026-11-02T18:48:15.825Z'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
   - name: Games Station
     url: https://gstationstudio.com/
     description: Mobile strategy studio behind the Grow Empire series.
@@ -1054,7 +1054,7 @@ studios:
       instagram: https://www.instagram.com/gamesstationstudio
       linkedin: https://www.linkedin.com/company/games-station-studio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:49.296Z'
   - name: Whiteboard Games
     url: https://whiteboard.games/en/
@@ -1074,7 +1074,7 @@ studios:
       linkedin: https://www.linkedin.com/company/whiteboardgames
       x: https://x.com/whiteboardgms
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:49.309Z'
   - name: Nimble Giant Entertainment
     url: https://nimblegiant.com/
@@ -1100,7 +1100,7 @@ studios:
       linkedin: https://www.linkedin.com/company/nimblegiant
       x: https://x.com/NimbleGiantEnt
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:49.318Z'
   - name: Etermax
     url: https://www.etermax.com/
@@ -1122,5 +1122,5 @@ studios:
       linkedin: https://www.linkedin.com/company/etermax
       x: https://x.com/etermax
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:49.326Z'

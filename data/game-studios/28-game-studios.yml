@@ -15,7 +15,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UC6rTArmG4lWCAR5Ltliv0YA
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: OutOfTheBit
     url: https://www.outofthebit.com/
@@ -34,7 +34,7 @@ studios:
     social:
       x: https://x.com/outofthebit
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Kids With Sticks
     url: https://kidswithsticks.com/
@@ -52,7 +52,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCsFNAL4-cODtuQ1vs4ZLjaw
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Brinemedia
     url: https://brinemedia.com/
@@ -68,7 +68,7 @@ studios:
       - 'Zombie Derby: Pixel Survival'
     founded: 2011
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Enjoy Studio
     url: https://www.enjoystudio.com/
@@ -88,8 +88,8 @@ studios:
     founded: 2020
     social:
       linkedin: https://www.linkedin.com/company/enjoystudiogames
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Geometric Interactive
     url: https://geometricinteractive.com/
@@ -108,7 +108,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCiQfvdFJZt3gXAGjztYDVHQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rapid Snail
     url: https://rapid-snail.com/
@@ -124,7 +124,7 @@ studios:
       - 'Shapik: The Quest'
     founded: 2015
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Galaxy Grove
     url: https://www.galaxy-grove.com/
@@ -141,7 +141,7 @@ studios:
     social:
       instagram: https://www.instagram.com/galaxygrovegames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ichigoichie
     url: https://ichigoichie.games/en/
@@ -160,7 +160,7 @@ studios:
     social:
       instagram: https://www.instagram.com/ichigoichiegames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: RapidEyeMovers
     url: https://rapideyemovers.com/
@@ -179,7 +179,7 @@ studios:
     social:
       instagram: https://www.instagram.com/rapideyemovers
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: CGA Studio Games
     url: https://www.cgastudio.games/
@@ -198,7 +198,7 @@ studios:
     social:
       instagram: https://www.instagram.com/cgastudiogames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Point Blank Games
     url: http://www.point-blank-games.com/
@@ -215,7 +215,7 @@ studios:
       - Stray Blade
     careers: http://www.point-blank-games.com/index.php?page=jobs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Tanuki Game Studio
     url: https://tanukigamestudio.com/
@@ -234,7 +234,7 @@ studios:
     social:
       instagram: https://www.instagram.com/tanuki_gs
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: NeoBird
     url: https://www.neobird.digital/
@@ -250,7 +250,7 @@ studios:
     social:
       instagram: https://www.instagram.com/neobird_official
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Bonus Level Entertainment
     url: https://www.bonuslevel.com/
@@ -271,7 +271,7 @@ studios:
     social:
       instagram: https://www.instagram.com/bonus_level_entertainment
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Second Impact Games
     url: https://www.secondimpactgames.com/
@@ -289,7 +289,7 @@ studios:
     founded: 2011
     careers: https://www.secondimpactgames.com/jobs.html
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Produktivkeller Studios
     url: https://produktivkeller.com/
@@ -306,7 +306,7 @@ studios:
     notable:
       - Garden Simulator
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Embers
     url: https://embers.games/
@@ -325,7 +325,7 @@ studios:
     social:
       instagram: https://www.instagram.com/embersgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ludosity Interactive
     url: https://www.ludosity.com/
@@ -341,7 +341,7 @@ studios:
       - Ittle Dew
       - Ittle Dew 2
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Digital Melody
     url: https://www.digitalmelody.eu/
@@ -357,7 +357,7 @@ studios:
       - Surfingers
     careers: https://www.digitalmelody.eu/inwestorzy/careers
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Toxic Games
     url: https://www.toxicgames.co.uk/
@@ -377,7 +377,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCgnPomHNINaYFR4EaKRClsw
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Grimbart Tales
     url: https://www.grimbart-tales.com/
@@ -397,7 +397,7 @@ studios:
     social:
       instagram: https://www.instagram.com/grimbart_tales
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Triternion
     url: https://triternion.com/
@@ -414,7 +414,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/triternion
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Invincibles Studio
     url: https://invinciblesstudio.com/
@@ -430,7 +430,7 @@ studios:
     founded: 2004
     careers: https://invinciblesstudio.com/careers/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: The Dust
     url: https://www.thedust.pl/
@@ -445,7 +445,7 @@ studios:
     notable:
       - 'Frankenstein: Beyond the Time'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Eremite Games
     url: https://eremitegames.com/
@@ -463,7 +463,7 @@ studios:
       - Against the Storm
       - Shattered Plane
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: StickyLock
     url: https://stickylockgroup.com/
@@ -480,7 +480,7 @@ studios:
     social:
       instagram: https://www.instagram.com/stickylockstudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: One O One Games
     url: https://www.oneoonegames.com/
@@ -502,8 +502,8 @@ studios:
     careers: https://www.oneoonegames.com/careers
     social:
       instagram: https://www.instagram.com/oneoone_games
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Frogsong Studios
     url: https://frogsong-studios.com/
@@ -519,7 +519,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCzIvDyGvG8HJEsWY8ZfxATw
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Noname Studios
     url: https://noname-studios.es/
@@ -537,7 +537,7 @@ studios:
     founded: 2021
     careers: https://noname-studios.es/jobs/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sunscorched Studios
     url: https://sunscorchedstudios.co.uk/
@@ -556,7 +556,7 @@ studios:
     social:
       instagram: https://www.instagram.com/sunscorchedstudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Rake in Grass
     url: https://www.rakeingrass.com/
@@ -577,7 +577,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCmHkNlS7r-4K1GN8_58awUQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Envision Entertainment
     url: https://www.envision-entertainment.de/
@@ -596,7 +596,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCQZwU3nXE6nABIrSWQbHEVQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Gro Play
     url: https://groplay.com/
@@ -613,7 +613,7 @@ studios:
       - Gorbis Robotlabb
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Smallthing Studios
     url: https://smallthingstudios.com/
@@ -630,7 +630,7 @@ studios:
       - Simon the Sorcerer Origins
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Learny Land
     url: https://learnyland.com/
@@ -647,7 +647,7 @@ studios:
       - 'Number Land: Maths for Kids'
       - Code the Robot. Save the Cat
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Lucky Kat Studios
     url: https://lucky-kat.com/
@@ -664,7 +664,7 @@ studios:
     social:
       instagram: https://www.instagram.com/luckykatstudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Gammera Nest
     url: https://gammeranest.com/
@@ -681,7 +681,7 @@ studios:
       - Aces of the Multiverse
     founded: 2014
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Cubus Games
     url: https://cubusgames.com/
@@ -700,7 +700,7 @@ studios:
       - 'Dracula: trail of blood'
     founded: 2014
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Brightrock Games
     url: https://brightrockgames.com/
@@ -721,7 +721,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCL1MpLqy5edbZHCJYM9F-fg
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sporty Peppers
     url: https://www.sportypeppers.com/
@@ -741,7 +741,7 @@ studios:
     social:
       instagram: https://www.instagram.com/sportypeppers
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Serious Sim
     url: https://www.serioussim.net/
@@ -760,7 +760,7 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCxT7i-4ehJiRHbjf0ddIuhQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Goca Games
     url: https://www.gocagames.com/
@@ -781,7 +781,7 @@ studios:
     social:
       x: https://x.com/gocagames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Studio 397
     url: https://www.studio-397.com/
@@ -801,7 +801,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/studio-397
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sketchbook Games
     url: https://sketchbook.games/
@@ -819,7 +819,7 @@ studios:
       - 'Lost Words: Beyond the Page'
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Bonte Avond
     url: https://www.bonte-avond.com/
@@ -840,7 +840,7 @@ studios:
     social:
       instagram: https://www.instagram.com/bonte_avond
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Sand Door Studio
     url: https://fr.linkedin.com/company/sand-door-studio?trk=public_profile_topcard-current-company
@@ -856,7 +856,7 @@ studios:
       - 'Lysfanga: The Time Shift Warrior'
     founded: 2021
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Two Tiny Dice
     url: https://twotinydice.com/
@@ -871,7 +871,7 @@ studios:
       - Pyrene
       - 'Forward: Escape the Fold - Ultimate Edition'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Nacon Studio Milan
     url: https://www.naconstudiomilan.com/
@@ -892,7 +892,7 @@ studios:
     social:
       instagram: https://www.instagram.com/naconstudiomilan
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Simrail
     url: https://simrail.eu/
@@ -907,5 +907,5 @@ studios:
     notable:
       - SimRail - The Railway Simulator
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'

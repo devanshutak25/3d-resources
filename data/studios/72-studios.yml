@@ -20,7 +20,7 @@ studios:
       linkedin: https://www.linkedin.com/company/68576226
     added_at: '2026-11-08T22:14:00.681Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rare Reversee
     url: https://www.rarereversee.com/
     description: CGI studio making cinematics, commercials and series animation, and developer of the horror games The Scourge and Bad Parenting.
@@ -42,7 +42,7 @@ studios:
       - 'Bad Parenting 1: Mr. Red Face'
     added_at: '2026-11-08T22:14:00.682Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Glowing Animation Studio
     url: https://glowingstudio.vn/
     description: 2D animation and motion video studio making brand films and animated shorts.
@@ -61,7 +61,7 @@ studios:
       instagram: https://www.instagram.com/glowinganimationstudio
     added_at: '2026-11-08T22:14:00.683Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Dark Army Studio
     url: https://www.darkarmystudio.com/
     description: VFX studio specialising in camera and object tracking, rotomation and matchmove for Thai films, series and commercials.
@@ -80,7 +80,7 @@ studios:
       - Future Sex
     added_at: '2026-11-08T22:14:00.684Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Red Cat Motion
     url: https://www.redcatmotion.com/
     description: Animation studio making 2D, 3D and hand-drawn animated content, cartoon series and music animation for brands.
@@ -97,7 +97,7 @@ studios:
       vimeo: https://vimeo.com/667287248
     added_at: '2026-11-08T22:14:00.685Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Moon Catalyst
     url: https://www.mooncatalyst.com/
     description: Game development and art outsourcing studio offering 3D animation, rigging, concept art and game assets, also building its own horror game.
@@ -114,7 +114,7 @@ studios:
       instagram: https://www.instagram.com/mooncatalyst.official
     added_at: '2026-11-08T22:14:00.686Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 808 Ltd
     url: https://www.808ltd.co.nz/
     description: VFX studio making CG environments, set extensions, matte paintings and light creature work for film and episodic TV.
@@ -135,7 +135,7 @@ studios:
       linkedin: https://www.linkedin.com/company/808-ltd
     added_at: '2026-11-08T22:14:00.687Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Albedo VFX
     url: http://albedovfx.com/
     description: VFX house making digital matte paintings, 3D environments and virtual sets for film, TV series and commercials.
@@ -150,7 +150,7 @@ studios:
       - advertising
     added_at: '2026-11-08T22:14:00.688Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Fathom VFX
     url: https://www.fathomvfx.com/
     description: Artist-led VFX studio working on feature films, episodic TV and commercials.
@@ -172,7 +172,7 @@ studios:
       instagram: https://www.instagram.com/fathom_vfx/
     added_at: '2026-11-08T22:14:00.689Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Final Boss
     url: https://www.finalbossvfx.com/
     description: Filmmaker-focused VFX studio for film, television, commercials and game cinematics.
@@ -189,7 +189,7 @@ studios:
       - games
     added_at: '2026-11-08T22:14:00.690Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Flux Animation Studio
     url: https://fluxmedia.co.nz/
     description: Character animation studio making animation and VFX for advertising, film and television since 1997.
@@ -209,7 +209,7 @@ studios:
       vimeo: https://vimeo.com/fluxmedia
     added_at: '2026-11-08T22:14:00.691Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Masters of Reality
     url: https://morvfx.com/
     description: Independent hybrid VFX studio for feature films, episodic TV and advertising.
@@ -232,7 +232,7 @@ studios:
       linkedin: https://www.linkedin.com/company/morvfx/
     added_at: '2026-11-08T22:14:00.692Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Method
     url: https://www.method.digital/
     description: Creative technology studio designing and building immersive experiences, installations and attractions since 2003.
@@ -251,7 +251,7 @@ studios:
       - Journey to the Deep (Sea Life Melbourne)
     added_at: '2026-11-08T22:14:00.693Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: OHUfx
     url: https://www.ohufx.com/
     description: VFX studio delivering compositing shots for feature films, also publisher of free Nuke extensions.
@@ -267,6 +267,8 @@ studios:
       - Pearl
       - X
     added_at: '2026-11-08T22:14:00.694Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: PRPVFX
     url: https://www.prpvfx.com/
     description: VFX studio working on New Zealand feature films and television.
@@ -283,7 +285,7 @@ studios:
       - Sgt. Haane
     added_at: '2026-11-08T22:14:00.695Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Undercover Media
     url: https://www.undercover-media.co.nz/
     description: Boutique VFX company doing compositing, set extensions, matte paintings and 3D environments for film and TV.
@@ -296,6 +298,8 @@ studios:
       - film
       - episodic
     added_at: '2026-11-08T22:14:00.696Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Studio Pixelpush
     url: https://www.pixelpush.co.nz/
     description: Motion and animation studio making 2D, 3D and stop-motion content for brands and agencies.
@@ -314,7 +318,7 @@ studios:
       instagram: https://www.instagram.com/pixelpush_studio/
     added_at: '2026-11-08T22:14:00.697Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Many Worlds
     url: https://manyworlds.co.nz/
     description: Design and development agency building AR, MR and VR apps, games and web experiences.
@@ -328,7 +332,7 @@ studios:
       - brand
     added_at: '2026-11-08T22:14:00.698Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Motion Arcade
     url: https://themotionarcade.com/
     description: Motion capture studio running a 110 m² OptiTrack volume for film, TV and game productions.
@@ -343,7 +347,7 @@ studios:
       - games
     added_at: '2026-11-08T22:14:00.699Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: StaplesVR
     url: https://www.staplesvr.com/
     description: Builds VR and AR training simulations for aviation, defence and national security workforces.
@@ -359,7 +363,7 @@ studios:
       linkedin: https://www.linkedin.com/company/staplesvr/
     added_at: '2026-11-08T22:14:00.700Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: CONICAL
     url: https://www.conical.nz/
     description: Creative technology studio making AI video, animation, VR and AR experiences for brands.
@@ -378,7 +382,7 @@ studios:
       - KFC New Zealand app cricket game
     added_at: '2026-11-08T22:14:00.701Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Evans Taylor Digital
     url: https://evanstaylor.digital/
     description: Interactive content studio building AR, VR, 360 video and 3D applications.
@@ -392,7 +396,7 @@ studios:
       - brand
     added_at: '2026-11-08T22:14:00.702Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 137Studio
     url: https://137studio.com/
     description: 3D visualisation studio making architectural stills, animations, 360° panoramas and VR, plus a small indie game line.
@@ -406,7 +410,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T22:14:00.703Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Voxely Studio
     url: https://www.voxelystudio.com/
     description: Architectural visualisation and 3D product rendering studio for architects and property developers.
@@ -424,7 +428,7 @@ studios:
       behance: https://www.behance.net/arch3d
     added_at: '2026-11-08T22:14:00.704Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Assembly
     url: https://assemblyltd.com/
     description: Production company of directors, 3D artists, animators and VFX specialists making commercials and short films since 2010.
@@ -451,7 +455,7 @@ studios:
       linkedin: https://nz.linkedin.com/company/assemblyltd
     added_at: '2026-11-08T22:14:00.705Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mechanic Animation
     url: https://mechanicanimation.com/
     description: Animation studio with 500+ episodes of service work behind it, developing original kids IP such as Bjillion Bots and Astropods.
@@ -469,7 +473,7 @@ studios:
       linkedin: https://www.linkedin.com/company/mechanic-animation-limited
     added_at: '2026-11-08T22:14:00.706Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Synty Studios
     url: https://www.syntystudios.com/
     description: 3D art studio founded in 2014 that makes low-poly asset packs for Unity, Unreal, film and game developers.
@@ -486,7 +490,7 @@ studios:
       x: https://twitter.com/SyntyStudios
     added_at: '2026-11-08T22:14:00.707Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Images & Sound
     url: https://www.imagesandsound.co.nz/
     description: Long-running post-production facility offering picture, sound, VFX and motion graphics for NZ film and TV.
@@ -504,7 +508,7 @@ studios:
       instagram: https://www.instagram.com/imagesandsound/
     added_at: '2026-11-08T22:14:00.708Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Waxeye
     url: https://waxeye.co.nz/
     description: Creative technology studio making animation, 3D content, and VR/AR training and brand experiences since 2008.
@@ -526,7 +530,7 @@ studios:
       linkedin: https://www.linkedin.com/company/waxeye/
     added_at: '2026-11-08T22:14:00.709Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Satellite
     url: https://www.satellite.co.nz/
     description: Digital innovation and event studio building interactive installations, gamified event tech and brand activations.
@@ -545,7 +549,7 @@ studios:
       - All Blacks Experience interactives
     added_at: '2026-11-08T22:14:00.710Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Yukfoo
     url: https://www.yukfoo.net/
     description: Independent animation studio developing original animated films and series and producing character animation for studios and brands.
@@ -568,7 +572,7 @@ studios:
       youtube: https://www.youtube.com/@Yukfoo
     added_at: '2026-11-08T22:14:00.711Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zeevium
     url: https://zeevium.com/
     description: Singapore studio building games, AR and VR experiences, digital twins and interactive apps for clients.
@@ -589,7 +593,7 @@ studios:
       youtube: https://www.youtube.com/@zeevium
     added_at: '2026-11-08T22:14:00.712Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Warnakala Studios
     url: https://www.warnakala.com/
     description: Cyberjaya animation studio behind Didi & Friends and Makania, producing kids series, films and creative training.
@@ -612,7 +616,7 @@ studios:
       youtube: https://www.youtube.com/@WarnakalaStudios
     added_at: '2026-11-08T22:14:00.713Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Blindspot Studios
     url: https://blindspot.my/
     description: Shah Alam 3D animation studio making explainers, mascots, animated series, archviz and AR/VR content for brands and government.
@@ -635,7 +639,7 @@ studios:
       youtube: https://www.youtube.com/@blindspotstudios
     added_at: '2026-11-08T22:14:00.714Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rawr Pictures
     url: https://rawr-pictures.com/
     description: Petaling Jaya studio making 2D and 3D animation, VFX and motion graphics for TV, film and brand campaigns.
@@ -660,7 +664,7 @@ studios:
       vimeo: https://www.vimeo.com/rawrpictures
     added_at: '2026-11-08T22:14:00.715Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Quasa
     url: https://www.studioquasa.com/
     description: Shah Alam animation and VFX house offering motion design, 2D and 3D animation and post-production, and developing its own IP Semesta.
@@ -682,6 +686,8 @@ studios:
       behance: https://www.behance.net/StudioQuasa
       youtube: https://www.youtube.com/@studioquasa
     added_at: '2026-11-08T22:14:00.716Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: NVRT Design
     url: https://nvrtdesign.com/
     description: Malaysian 3D rendering studio making architectural stills and CGI for property developers' marketing.
@@ -694,7 +700,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T22:14:00.717Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MMP Singapore
     url: https://mmpeople.com.sg/
     description: Singapore experiential design studio producing interpretive galleries, interactive walls, projection mapping and immersive museum media.
@@ -713,7 +719,7 @@ studios:
       vimeo: https://www.vimeo.com/mmpeople
     added_at: '2026-11-08T22:14:00.718Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Digimagic
     url: https://digimagic.com.sg/
     description: Singapore experiential media agency making immersive installations, projection mapping, VR and virtual tours for events, museums and brands.
@@ -733,7 +739,7 @@ studios:
       linkedin: https://www.linkedin.com/company/digitalmagic-communications-pte-ltd
     added_at: '2026-11-08T22:14:00.719Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Artzee Animation
     url: https://www.artzee.sg/
     description: Singapore studio making 2D and 3D explainer, training and medical animation, game art and trailers, plus its own kids IP Stickypinch.
@@ -759,7 +765,7 @@ studios:
       x: https://x.com/artzeemedia
     added_at: '2026-11-08T22:14:00.720Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Superpixel
     url: https://superpixel.sg/
     description: Singapore animation studio making 2D and 3D animated videos, AR/VR and projection work for brands, agencies and government.
@@ -783,7 +789,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCyuC4v1RiI2NImwJpQxm_ww
     added_at: '2026-11-08T22:14:00.721Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Dark Sandwich
     url: https://darksandwich.com/
     description: Remote Malaysian animation studio specialising in creature and gameplay animation for games and cinematics.
@@ -803,7 +809,7 @@ studios:
       youtube: https://www.youtube.com/@darksandwich
     added_at: '2026-11-08T22:14:00.722Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: ENZTV
     url: https://enztv.com/
     description: Motion graphics and animation studio making 3D animation, VFX, AR/VR and virtual human content for brands.
@@ -827,7 +833,7 @@ studios:
       vimeo: https://vimeo.com/enztv
     added_at: '2026-11-08T22:14:00.723Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Sage Animation
     url: https://sageanimation.com/
     description: Singapore studio making 2D explainer videos and motion graphics for brands.
@@ -843,7 +849,7 @@ studios:
       linkedin: https://www.linkedin.com/company/sage-animation/
     added_at: '2026-11-08T22:14:00.724Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio Voxel
     url: https://studiovoxel.com/
     description: Petaling Jaya post house doing VFX, compositing, Xsens motion capture and motion graphics for film, TV, documentaries and brands.
@@ -868,7 +874,7 @@ studios:
       x: https://twitter.com/studiovoxel
     added_at: '2026-11-08T22:14:00.725Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Red Blu Monstar Studios
     url: https://redblu4.wixsite.com/redblumonstarstudio
     description: Kulai, Johor production house making 2D and 3D animation for TV series, ads, education and corporate clients.
@@ -885,7 +891,7 @@ studios:
       - Kunci Galaxsi
     added_at: '2026-11-08T22:14:00.726Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: EDT (Experiential Design Team)
     url: https://www.weareedt.com/
     description: Kuala Lumpur studio building AR, VR and MR experiences, AI avatars, projection mapping and immersive installations for brands.
@@ -904,7 +910,7 @@ studios:
       youtube: https://www.youtube.com/@weareEDT
     added_at: '2026-11-08T22:14:00.727Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bear Down Studios
     url: https://www.beardownstudios.com/
     description: Bandar Sunway concept art studio, part of TransPerfect, doing world-building, IP development and visual design for games and films.
@@ -921,6 +927,8 @@ studios:
       linkedin: https://www.linkedin.com/company/bear-down-studios
       artstation: https://www.artstation.com/beardownstudios
     added_at: '2026-11-08T22:14:00.728Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Pixljaya
     url: https://pixljaya.com/
     description: Cyberjaya virtual production studio with an LED volume stage, motion capture and an AI-assisted 3D content pipeline for film and ads.
@@ -939,7 +947,7 @@ studios:
       youtube: https://www.youtube.com/@PixlJaya
     added_at: '2026-11-08T22:14:00.729Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Virtual X
     url: https://virtualx.my/
     description: Malaysian AR and VR company building virtual showrooms, 360 tours, training simulations and custom games for businesses.
@@ -953,4 +961,4 @@ studios:
       - real-estate
     added_at: '2026-11-08T22:14:00.730Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

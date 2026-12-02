@@ -19,7 +19,7 @@ entries:
     readme_tags:
       - Batch Convert
       - 500+ Formats
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: DJV
     url: https://github.com/grizzlypeak3d/DJV
@@ -43,7 +43,7 @@ entries:
     readme_tags:
       - Image Sequences
       - Film Pipeline
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: f3d
     url: https://f3d.app/
@@ -67,7 +67,7 @@ entries:
     readme_tags:
       - 3D Preview
       - USD Support
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: mrViewer
     url: https://mrviewer.sourceforge.io/
@@ -91,7 +91,7 @@ entries:
     readme_tags:
       - EXR Viewer
       - VFX Pipeline
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
   - name: glb.gallery
     url: https://glb.gallery
@@ -111,7 +111,7 @@ entries:
     readme_tags:
       - Embeddable
       - GLB
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: OpenEXR Viewer
     url: https://github.com/AcademySoftwareFoundation/openexr
@@ -135,7 +135,7 @@ entries:
     readme_tags:
       - Official EXR
       - ASWF
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: OpenRV
     url: https://github.com/AcademySoftwareFoundation/openrv
@@ -159,7 +159,7 @@ entries:
     readme_tags:
       - Review Player
       - ASWF
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: xStudio
     url: https://github.com/AcademySoftwareFoundation/xstudio
@@ -182,7 +182,7 @@ entries:
     readme_tags:
       - Review Player
       - ASWF
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Connecter
     url: https://connecterapp.com/
@@ -190,7 +190,7 @@ entries:
     description: Free and visual creative assets management for 3d, AEC and design professionals.
     license: Free
     entry_type: software
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -208,7 +208,7 @@ entries:
     readme_tags:
       - Batch
       - 80+ Actions
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -227,7 +227,7 @@ entries:
     readme_tags:
       - H.265/AV1
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -248,7 +248,7 @@ entries:
     readme_tags:
       - FFmpeg GUI
       - Pro Presets
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       platform:
@@ -267,7 +267,7 @@ entries:
     readme_tags:
       - Audio Batch
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -297,7 +297,7 @@ entries:
     readme_tags:
       - HDR Workflow
       - EXR
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
     dual_listed_in:
       - tools-pipeline-utilities/conversion-tools
@@ -319,7 +319,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.407Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -336,7 +336,7 @@ entries:
       platform:
         - web
     added_at: '2026-10-05T08:51:07.408Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Free
@@ -361,7 +361,7 @@ entries:
       tech:
         - usd
     added_at: '2026-10-05T08:51:07.410Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -380,7 +380,7 @@ entries:
       platform:
         - web
     added_at: '2026-10-06T12:05:00.201Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Browser
@@ -406,7 +406,7 @@ entries:
       - GLB
       - Viewer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.509Z'
   - name: 3D Lab Viewer
     url: https://viewer.3dlab.id/
@@ -425,7 +425,7 @@ entries:
       - STEP
       - Viewer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.511Z'
   - name: Volum
     url: https://volum.didac.dev/
@@ -444,7 +444,7 @@ entries:
     readme_tags:
       - Asset Manager
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.513Z'
   - name: KTX Viewer
     url: https://ktxviewer.com/
@@ -463,7 +463,7 @@ entries:
       - KTX2
       - Textures
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.518Z'
   - name: Trophy
     url: https://github.com/taigrr/trophy
@@ -484,7 +484,7 @@ entries:
       - Terminal
       - Viewer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.548Z'
   - name: <model-viewer>
     url: https://modelviewer.dev/
@@ -506,7 +506,7 @@ entries:
       - GLB
       - AR
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.554Z'
   - name: Babylon.js Sandbox
     url: https://sandbox.babylonjs.com/
@@ -527,7 +527,7 @@ entries:
       - GLB
       - Viewer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.566Z'
   - name: glTF Sample Viewer
     url: https://github.khronos.org/glTF-Sample-Viewer-Release/
@@ -550,7 +550,7 @@ entries:
       - glTF
       - Reference Viewer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.647Z'
   - name: PlayCanvas Model Viewer
     url: https://playcanvas.com/viewer
@@ -573,7 +573,7 @@ entries:
       - glTF
       - 3DGS
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.649Z'
   - name: CHCNAV CoViewer
     url: https://geospatial.chcnav.com/products/chcnav-coviewer
@@ -599,7 +599,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.816Z'
   - name: Kino Transcode
     url: https://kino.ai/tools/transcode
@@ -622,7 +622,7 @@ entries:
       - software-reference/video-editing-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.923Z'
   - name: HDRView
     url: https://github.com/wkjarosz/hdrview
@@ -635,6 +635,8 @@ entries:
         - rendering
         - compositing
     added_at: '2026-11-10T11:10:44.274Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: ImageViewer (kopaka1822)
     url: https://github.com/kopaka1822/ImageViewer
     description: Image viewer and manipulator for HDR, PFM, DDS, KTX, EXR, PNG, JPG and BMP files.
@@ -647,6 +649,8 @@ entries:
       output:
         - games
     added_at: '2026-11-10T11:10:44.276Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: SageThumbs
     url: https://www.cherubicsoft.com/en/projects/sagethumbs/
     description: Windows Explorer shell extension that adds image thumbnails and conversion, with AI, PS, EPS and PDF support. GPLv2.
@@ -657,6 +661,8 @@ entries:
       platform:
         - win
     added_at: '2026-11-10T11:10:44.439Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: EXR Converter
     url: https://vfx.systems/exr-converter
     added_at: '2026-11-13T18:05:00.000Z'
@@ -664,7 +670,7 @@ entries:
     license: Open Source
     entry_type: software
     best_for: VFX dailies and plate round-trips
-    url_last_verified: '2026-11-14'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -690,7 +696,7 @@ entries:
     description: Browser viewer for GLB, glTF, FBX, OBJ and USDZ that shows polycount, texture RAM and extracted PBR maps.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-16'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -722,13 +728,15 @@ entries:
     readme_tags:
       - Web
       - 3MF
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Mint Polycount Checker
     url: https://mint.gg/polycount-checker
     added_at: '2026-11-24T00:00:00.000Z'
     description: Browser tool that reports triangles, vertices, draw calls and texture memory for GLB and glTF files and checks them against web, AR and game budgets, with files kept on your device.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-25'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:

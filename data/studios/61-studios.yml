@@ -23,7 +23,7 @@ studios:
       behance: https://www.behance.net/moodivestudio
     added_at: '2026-11-08T20:25:13.630Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Plutoon
     url: https://plutoon.sk/
     description: Bratislava animation studio producing animated TV spots, explainer videos, illustration and event projections.
@@ -41,7 +41,7 @@ studios:
       linkedin: https://www.linkedin.com/company/plutoon
     added_at: '2026-11-08T20:25:13.631Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Edgite
     url: https://edgite.com/
     description: Budapest real estate marketing studio producing 3D maps, renderings, stacking plans and interactive visuals for agencies and brokers.
@@ -55,7 +55,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T20:25:13.632Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Archevio
     url: https://archevio.com/
     description: Brno visual studio making archviz, product renders, animations, 3D configurators and VR showrooms for developers and manufacturers.
@@ -75,8 +75,8 @@ studios:
       instagram: https://www.instagram.com/archevio/
       linkedin: https://www.linkedin.com/company/archevio
     added_at: '2026-11-08T20:25:13.633Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Fanatic Games
     url: https://fanaticgames.com/
     description: Opava game art outsourcing studio making environments, vehicles, characters and props for indie and AAA games.
@@ -94,7 +94,7 @@ studios:
       artstation: https://www.artstation.com/fanatic-games/
     added_at: '2026-11-08T20:25:13.634Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio 301
     url: https://studio301.cz/
     description: Prague technology studio building real-time 3D product configurators, AR/VR apps, archviz and games.
@@ -115,7 +115,7 @@ studios:
       - Movies Tycoon
     added_at: '2026-11-08T20:25:13.635Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Eallin TV
     url: https://www.eallinproduction.com/
     description: Prague production company making TV formats, commercials and films, with live-action shooting, 2D/3D animation and post under one roof.
@@ -133,7 +133,7 @@ studios:
     founded: 2004
     added_at: '2026-11-08T20:25:13.636Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spectral VFX
     url: https://spectralvfx.com/
     description: Budapest VFX studio doing cinematic environments, set extensions, concept art and 3D scanning for film and series.
@@ -152,7 +152,7 @@ studios:
       - 'Civilisations: Rise and Fall'
     added_at: '2026-11-08T20:25:13.637Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: PFX
     url: https://pfx.tv/
     description: Prague post-production, VFX and animation studio working on film, TV and commercials, with teams across Central Europe.
@@ -173,7 +173,7 @@ studios:
       linkedin: https://www.linkedin.com/company/pfx-company/
     added_at: '2026-11-08T20:25:13.638Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Blind Cat VFX
     url: https://blindcatvfx.com/
     description: Prague VFX studio for feature films, episodic and advertising, offering on-set supervision and compositing-led post.
@@ -192,7 +192,7 @@ studios:
       vimeo: https://vimeo.com/blindcatvfx
     added_at: '2026-11-08T20:25:13.639Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Imagine Studio
     url: https://imaginestudio.cz/
     description: Prague VFX boutique creating visual effects and digital post for commercials, feature films, TV and online.
@@ -211,7 +211,7 @@ studios:
       vimeo: https://vimeo.com/user12838335
     added_at: '2026-11-08T20:25:13.640Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: i/o post
     url: https://iopost.cz/
     description: Prague visual post-production and VFX company that has handled picture post on 80+ feature films, often as co-producer.
@@ -226,7 +226,7 @@ studios:
       vimeo: https://vimeo.com/iopost
     added_at: '2026-11-08T20:25:13.641Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Art And Animation studio
     url: https://www.aaa-studio.cz/
     description: Prague family studio making 2D/3D animated films, documentaries and VFX, known for the 3D feature Goat Story.
@@ -245,7 +245,7 @@ studios:
       - 'Goat Story: The Old Prague Legends'
     added_at: '2026-11-08T20:25:13.642Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: OFICINA
     url: https://oficina.design/
     description: Prague design studio doing motion design, broadcast and visual identities, film titles and interactive installations.
@@ -266,7 +266,7 @@ studios:
       vimeo: http://vimeo.com/user3955270
     added_at: '2026-11-08T20:25:13.643Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: QQ studio Ostrava
     url: https://www.qq.cz/
     description: Ostrava film house doing production and post with in-house 2D/3D animation, VFX, sound and grading for films, series and ads.
@@ -285,7 +285,7 @@ studios:
     founded: 1992
     added_at: '2026-11-08T20:25:13.644Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Patmat
     url: http://patmat.cz/
     description: Rights holder and studio behind the stop-motion series Pat & Mat, producing new episodes, licensing and stage shows.
@@ -305,7 +305,7 @@ studios:
       instagram: https://www.instagram.com/patmat.cz/
     added_at: '2026-11-08T20:25:13.645Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Umatik Entertainment
     url: https://www.umatik.eu/
     description: Budapest 2D/3D animation studio developing its own kids series and features and offering full animation production services.
@@ -323,7 +323,7 @@ studios:
       instagram: https://www.instagram.com/umakidz/
     added_at: '2026-11-08T20:25:13.646Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hologram Monster
     url: https://hologram-monster.com/
     description: Game art outsourcing and co-development studio making characters, environments, animation and concept art, plus its own games.
@@ -345,7 +345,7 @@ studios:
       artstation: https://www.artstation.com/hologrammonster
     added_at: '2026-11-08T20:25:13.647Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Neatly Production
     url: https://www.neatlyproduction.com/
     description: Game development and 3D production studio making 3D assets, technical art and visual content for game studios.
@@ -359,7 +359,7 @@ studios:
       - games
     added_at: '2026-11-08T20:25:13.648Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: NVIS
     url: https://nvis.fi/
     description: Architectural visualization studio making exterior and interior renders, 3D floor plans and animations for architects and developers.
@@ -373,7 +373,7 @@ studios:
       - real-estate
     added_at: '2026-11-08T20:25:13.649Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kyka
     url: https://www.kyka.fo/en/home
     description: Faroese animation studio doing 2D and 3D animation, motion design, VFX and AR/VR for local and international clients.
@@ -393,7 +393,7 @@ studios:
       - ABC Moments
     added_at: '2026-11-08T20:25:13.650Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: WiredFly
     url: https://www.wiredfly.dk/
     description: Stop-motion animation studio making artistic films, video games and commissioned work, with set building services.
@@ -415,7 +415,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wiredfly/
     added_at: '2026-11-08T20:25:13.651Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Sparre Production
     url: https://sparreproduction.dk/
     description: CG animation production company that has made over 3000 minutes of LEGO Ninjago and LEGO Star Wars content with Wil Film.
@@ -432,7 +432,7 @@ studios:
       - LEGO Star Wars
     added_at: '2026-11-08T20:25:13.652Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Made by Us
     url: https://www.madebyus.dk/
     description: Production and 2D animation studio making series, films and campaigns.
@@ -451,7 +451,7 @@ studios:
       - Åse Andersen
     added_at: '2026-11-08T20:25:13.653Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Animeretkampagne.dk
     url: https://www.animeretkampagne.dk/
     description: Animation studio making animated campaigns and explainer films for organizations.
@@ -466,7 +466,7 @@ studios:
       - brand
     added_at: '2026-11-08T20:25:13.654Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Drawesome Pictures
     url: http://www.drawesomefilms.com/
     description: Animation studio making explainer films for municipalities, regions, museums and healthcare.
@@ -480,7 +480,7 @@ studios:
       - medical-science
     added_at: '2026-11-08T20:25:13.655Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Benny Box
     url: https://bennybox.dk/
     description: Design and motion studio making brand films, illustration systems and animation.
@@ -502,7 +502,7 @@ studios:
       linkedin: https://www.linkedin.com/company/benny-box/
     added_at: '2026-11-08T20:25:13.656Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: A3D
     url: https://a3d.dk/
     description: Small 3D agency making CGI stills, animation, motion design, retouch and 360 VR content.
@@ -523,7 +523,7 @@ studios:
       vimeo: https://vimeo.com/a3ddk
     added_at: '2026-11-08T20:25:13.657Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: A for OX
     url: https://aforox.com/
     description: Creative studio telling brand stories through design and animation.
@@ -546,7 +546,7 @@ studios:
       vimeo: https://vimeo.com/aforox
     added_at: '2026-11-08T20:25:13.658Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Circus
     url: https://circus.fr/
     description: VFX and animation studio making visual effects and CG for feature films, animated series, commercials, theme parks and documentaries.
@@ -573,7 +573,7 @@ studios:
       vimeo: https://vimeo.com/circus75
     added_at: '2026-11-08T20:25:13.659Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Caribara Animation
     url: https://www.caribara.com/
     description: Independent animation studio and producer of animated series and films, with sites in Paris, Annecy and Angoulême.
@@ -596,7 +596,7 @@ studios:
       - film
     added_at: '2026-11-08T20:25:13.660Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MIAM! animation
     url: https://www.miam-animation.com/
     description: Animation group producing and distributing animated and hybrid kids series, with a real-time CGI studio and a games label.
@@ -614,7 +614,7 @@ studios:
       linkedin: https://www.linkedin.com/company/miam-animation
     added_at: '2026-11-08T20:25:13.661Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Samka
     url: https://samka.com/
     description: Independent producer of animated kids and family series, including original shows and adaptations of book series.
@@ -633,7 +633,7 @@ studios:
       - Loup
     added_at: '2026-11-08T20:25:13.662Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Malil'Art Productions
     url: http://www.malil-art.com/
     description: Angoulême studio for 2D, 3D, motion design and VFX that also develops and produces animated series and shorts.
@@ -650,7 +650,7 @@ studios:
       - film
     added_at: '2026-11-08T20:25:13.663Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Easy Peasy Entertainment
     url: http://www.easypeasyent.com/
     description: Animation production company of the Auzou publishing group, adapting Auzou's children's book characters into animated series.
@@ -666,7 +666,7 @@ studios:
       linkedin: https://www.linkedin.com/company/easy-peasy-entertainment/
     added_at: '2026-11-08T20:25:13.664Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 3 Pommes
     url: https://www.3pomme.com/
     description: Paris animation studio making short animated series and clips for young children.
@@ -682,7 +682,7 @@ studios:
       - Le livre des émotions (2023)
     added_at: '2026-11-08T20:25:13.665Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: GO-N Productions
     url: https://www.go-n.fr/
     description: Animation producer and distributor of kids series built on its own properties.
@@ -703,7 +703,7 @@ studios:
       instagram: https://www.instagram.com/go_n_productions/
     added_at: '2026-11-08T20:25:13.666Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Les Films du Nord
     url: https://www.lesfilmsdunord.com/
     description: Lille producer of auteur animated short films for young audiences, made in techniques from watercolour to 2D and 3D CGI.
@@ -719,7 +719,7 @@ studios:
       vimeo: https://vimeo.com/lesfilmsdunord
     added_at: '2026-11-08T20:25:13.667Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Armada Studios
     url: https://armada-studios.com/
     description: Scanning studio capturing sets, props and locations with LiDAR and photogrammetry for film, series and post-production houses.
@@ -736,7 +736,7 @@ studios:
       linkedin: https://www.linkedin.com/company/armadastudios/
     added_at: '2026-11-08T20:25:13.668Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hocus Pocus Studio
     url: https://hocuspocus-studio.fr/
     description: Lyon VFX and post-production studio making 3D animation and visual effects for ads, documentaries, features and music videos.
@@ -754,7 +754,7 @@ studios:
       instagram: https://www.instagram.com/hocuspocus_studio/
     added_at: '2026-11-08T20:25:13.669Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spline
     url: https://spline.fr/
     description: Visual engineering studio designing complex shots for ads and cinema with motion control, camera tracking and studio rental.
@@ -779,7 +779,7 @@ studios:
       linkedin: https://fr.linkedin.com/company/spline-ing-nierie-visuelle
     added_at: '2026-11-08T20:25:13.670Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Faubourg
     url: https://faubourg.tv/
     description: Paris boutique VFX studio covering digital image creation for film, series and advertising.
@@ -797,7 +797,7 @@ studios:
       linkedin: https://www.linkedin.com/company/faubourg-vfx/
     added_at: '2026-11-08T20:25:13.671Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Autrechose
     url: https://www.autrechose.fr/
     description: Paris post-production company making digital visual effects, from study and supervision to 2D and 3D shot work.
@@ -814,7 +814,7 @@ studios:
       vimeo: https://vimeo.com/autrechose
     added_at: '2026-11-08T20:25:13.672Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DRGNFLY
     url: https://www.drgnfly-vfx.com/
     description: Paris VFX production company handling visual effects for international features using the French tax rebate.
@@ -832,7 +832,7 @@ studios:
       linkedin: https://www.linkedin.com/company/drgnfly/
     added_at: '2026-11-08T20:25:13.673Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hecat Studio
     url: https://www.hecatstudio.com/
     description: VFX and animation production house delivering effects for feature films and documentaries.
@@ -851,7 +851,7 @@ studios:
       linkedin: https://www.linkedin.com/company/hecat
     added_at: '2026-11-08T20:25:13.674Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cousin Bizarre
     url: https://cousinbizarre.com/
     description: VFX studio doing set supervision, compositing, 3D environments, matte painting and look development for French features.
@@ -872,7 +872,7 @@ studios:
       linkedin: https://fr.linkedin.com/company/cousinbizarre
     added_at: '2026-11-08T20:25:13.675Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Light VFX
     url: https://lightvfx.com/
     description: VFX and animation studio doing CG supervision, creature builds, character animation, compositing and matte painting.
@@ -892,7 +892,7 @@ studios:
       vimeo: https://vimeo.com/lightvisualeffects
     added_at: '2026-11-08T20:25:13.676Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Black Cog Visual Effects
     url: https://black-cog.com/
     description: VFX and post-production studio in Nouvelle-Aquitaine making digital effects for cinema, TV and games since 2017.
@@ -910,7 +910,7 @@ studios:
       linkedin: https://fr.linkedin.com/company/black-cog-visual-effects
     added_at: '2026-11-08T20:25:13.677Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Capsule Studio
     url: https://capsule.studio/
     description: 3D animation studio making game trailers, cinematics, commercials and VR films.
@@ -929,7 +929,7 @@ studios:
       vimeo: https://vimeo.com/capsulestudio
     added_at: '2026-11-08T20:25:13.678Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Menhir FX
     url: https://menhirfx.com/
     description: Montpellier 2D, 3D and motion design studio making trailers and marketing animation for video games and board games.
@@ -953,4 +953,4 @@ studios:
       linkedin: https://www.linkedin.com/company/menhir-fx
     added_at: '2026-11-08T20:25:13.679Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

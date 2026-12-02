@@ -16,7 +16,7 @@ entries:
     readme_tags:
       - Normal Maps
       - Browser
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Materia
     url: https://github.com/Metric/Materia
@@ -43,7 +43,7 @@ entries:
     readme_tags:
       - Open Source
       - Archived
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: TexGraph
     url: https://galloscript.itch.io/texgraph
@@ -51,7 +51,7 @@ entries:
     description: Procedural texture creation by connecting nodes in a graph.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -70,7 +70,7 @@ entries:
     description: GPU Texture generator using dear imgui for UI.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -95,7 +95,7 @@ entries:
     license: Open Source
     entry_type: tool
     deprecated: true
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -116,7 +116,7 @@ entries:
     description: Standalone tool to remove baked shadows from model textures.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -133,7 +133,7 @@ entries:
     description: Web app for creating textures, bump maps, and CAD hatches.
     license: Freemium
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -149,7 +149,7 @@ entries:
     description: Creates compressed texture files from image sources via CUDA-accelerated compression.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -169,7 +169,7 @@ entries:
     description: Browser shader editor with inline error logs, autocompletion, and model/texture loading.
     entry_type: tool
     license: Free
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -197,7 +197,7 @@ entries:
     readme_tags:
       - Normal Maps
       - Browser
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: NormalMap.io
     url: https://normalmap.io/
@@ -221,7 +221,7 @@ entries:
       - Normal Map
       - PBR
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.516Z'
   - name: NormalMap-Online
     url: https://cpetry.github.io/NormalMap-Online/
@@ -242,7 +242,7 @@ entries:
     readme_tags:
       - Normal Map
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.556Z'
   - name: Puck's Seamlessifier + Ripper
     url: https://puszke.itch.io/pucks-texture-ripper
@@ -263,7 +263,7 @@ entries:
       - Texture Ripping
       - Tileable
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.615Z'
   - name: Yoink!
     url: https://realduende.itch.io/yoink
@@ -283,7 +283,7 @@ entries:
     readme_tags:
       - Texture Ripping
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.632Z'
   - name: RGBA Texture Packer (ShareTextures)
     url: https://www.sharetextures.com/tools/texture-packer.html
@@ -304,7 +304,7 @@ entries:
       - Channel Packing
       - ORM
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.643Z'
   - name: Physics Scatter
     url: https://giladbaruch3d.gitbook.io/physicsscatter
@@ -330,7 +330,7 @@ entries:
       - Substance Designer
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.661Z'
   - name: Mixture
     url: https://github.com/alelievr/Mixture
@@ -350,3 +350,5 @@ entries:
         - procedural
         - real-time
     added_at: '2026-11-10T11:10:44.261Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

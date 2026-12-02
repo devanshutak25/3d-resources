@@ -19,8 +19,8 @@ studios:
       linkedin: https://www.linkedin.com/company/genesismotiondesign
       vimeo: https://vimeo.com/genesismotiondesign/
     added_at: '2026-11-08T22:14:00.731Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Latitude-23
     url: https://latitude-23.net/
     description: Architectural visualization studio making renders, animations and interactive walkthroughs for architects and developers.
@@ -40,7 +40,7 @@ studios:
       youtube: https://www.youtube.com/user/latitude23dotnet/
     added_at: '2026-11-08T22:14:00.732Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Technomagic
     url: https://www.technomagicbd.com/
     description: 3D animation, VFX, AR and VR studio making commercials and interactive brand experiences.
@@ -61,7 +61,7 @@ studios:
       youtube: https://www.youtube.com/user/technomagicbd
     added_at: '2026-11-08T22:14:00.733Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Renegades Art
     url: https://renegades-art.com/
     description: Game art outsourcing studio making 3D props, characters and hard-surface assets.
@@ -75,7 +75,7 @@ studios:
       - games
     added_at: '2026-11-08T22:14:00.734Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio PADMA
     url: https://www.studiopadma.com/
     description: Animation production company making animated content to Japanese production standards for clients in Japan, China and Bangladesh.
@@ -90,7 +90,7 @@ studios:
     founded: 2014
     added_at: '2026-11-08T22:14:00.735Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rapid Renders
     url: https://rapidrenders.com/
     description: 3D rendering studio making architectural stills, animations, 360 walkthroughs and product renders for architects, developers and brands.
@@ -113,7 +113,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rapidrenders/
     added_at: '2026-11-08T22:14:00.736Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio3
     url: https://studio3.pk/
     description: Architectural visualization studio making exterior, interior and aerial renders and walkthrough animations for architects and developers.
@@ -130,7 +130,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCRj8X9Iqx0xsmwwB1uu1axw
     added_at: '2026-11-08T22:14:00.737Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: ARA Studios
     url: https://arastudios.kz/
     description: Animation and game art studio making kids series and short films, and game art for external developers.
@@ -153,7 +153,7 @@ studios:
       youtube: https://www.youtube.com/@ARAstudioskz
     added_at: '2026-11-08T22:14:00.738Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: CGFHQ
     url: https://cgfhq.com/
     description: Full-cycle VFX and post-production studio doing 3D, compositing, matte painting, roto and matchmove for commercials, music videos and narrative projects.
@@ -169,7 +169,7 @@ studios:
       - film
     added_at: '2026-11-08T22:14:00.739Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tasqyn Studio
     url: https://tasqyn.kz/
     description: Full-cycle animation studio of about 100 artists making Kazakh-language animated series and comics.
@@ -189,7 +189,7 @@ studios:
       youtube: https://www.youtube.com/@studiotasqyn
     added_at: '2026-11-08T22:14:00.740Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: United Soft
     url: https://unitedsoft.uz/
     description: Production company doing VFX, CGI and virtual production for film, TV and advertising, and maker of the animated series Bek and Lola.
@@ -209,7 +209,7 @@ studios:
       - Bek and Lola
     added_at: '2026-11-08T22:14:00.741Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Futurist Media Group
     url: https://futurist.uz/
     description: Animation studio making cartoons, films and commercials, with in-house dubbing, post-production and a render farm for hire.
@@ -228,7 +228,7 @@ studios:
       instagram: https://instagram.com/FuturistMG
     added_at: '2026-11-08T22:14:00.742Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MovingStone Digital
     url: https://www.movingstonedigital.com/
     description: Animation and VFX studio making CGI, 3D animation, motion graphics, archviz and AR/VR work for brands.
@@ -256,7 +256,7 @@ studios:
       youtube: https://www.youtube.com/@movingstonedigital
     added_at: '2026-11-08T22:14:00.743Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 3D iLLUMINATION
     url: https://3dillumination.com/
     description: 3D projection mapping and immersive media studio also doing VFX, CGI and motion graphics for brands and public events.
@@ -276,7 +276,7 @@ studios:
       - Holo-Verse at Lahore Zoo
     added_at: '2026-11-08T22:14:00.744Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Big Picture Studio
     url: https://www.bigpicturevfx.com/
     description: VFX studio making CGI for Hong Kong feature films and TV commercials, with on-set supervision and its own LiDAR scanning.
@@ -296,6 +296,8 @@ studios:
       - One More Chance
       - Warriors of Future
     added_at: '2026-11-08T22:14:00.745Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Milpicture
     url: https://www.milpicture.com/
     description: Production and VFX house making CG, visual effects and commercials for Hong Kong films and brands.
@@ -322,6 +324,8 @@ studios:
     social:
       vimeo: https://vimeo.com/milpicture
     added_at: '2026-11-08T22:14:00.746Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Herbgarden
     url: http://www.herbgarden.com.hk/
     description: Hong Kong film VFX and post house with 50+ local features, including Hong Kong Film Award Best Visual Effects wins.
@@ -341,7 +345,7 @@ studios:
       - Sons of the Neon Night
     added_at: '2026-11-08T22:14:00.747Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Symbolic Production
     url: https://symbolicproduction.wixsite.com/symbolic/film
     description: Hong Kong VFX company making visual effects for local films, web films, TV dramas and commercials.
@@ -364,7 +368,7 @@ studios:
       instagram: http://www.instagram.com/symbolic.production
     added_at: '2026-11-08T22:14:00.748Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Votion Studios
     url: https://votion.studio/
     description: Hong Kong virtual production, XR and AI content studio making music videos and brand films.
@@ -389,7 +393,7 @@ studios:
       linkedin: https://www.linkedin.com/company/votion-studios
     added_at: '2026-11-08T22:14:00.749Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Taiwan Bar Studio
     url: https://taiwanbar.cc/
     description: Taipei content studio making animated explainer series, character IP and animation for public-sector and brand clients.
@@ -410,7 +414,7 @@ studios:
       instagram: https://www.instagram.com/taiwan_bar/
     added_at: '2026-11-08T22:14:00.750Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: NextFrame AI Studio
     url: https://next-frame.ai/
     description: Taipei studio making AI-generated ads, films, series and short dramas for brands and government clients.
@@ -430,7 +434,7 @@ studios:
       - VALKYRIE
     added_at: '2026-11-08T22:14:00.751Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: AQUR Visual
     url: https://www.aqurvisual.com/
     description: Taiwanese studio making product animation, VFX, motion graphics and CG stills for TV commercials.
@@ -447,7 +451,7 @@ studios:
       vimeo: https://vimeo.com/user40310142
     added_at: '2026-11-08T22:14:00.752Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: eMotionLAB
     url: https://www.emotionlab.tv/en/
     description: Hong Kong animation and motion studio making brand films and explainer animation for local organisations.
@@ -470,7 +474,7 @@ studios:
       youtube: https://www.youtube.com/user/TheEmotionlab
     added_at: '2026-11-08T22:14:00.753Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Taproot Studio
     url: https://www.taproot-studio.com/
     description: Hong Kong animation and post studio making TVCs, broadcast animation and original animated shorts.
@@ -491,8 +495,8 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCaDoDT9zHeKXE2H69Uz-HnQ
     added_at: '2026-11-08T22:14:00.754Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Vision Desire
     url: https://www.visiondesire.com/
     description: Hong Kong studio making 2D, 3D, stop-motion and AI-assisted animation plus TVCs for brands, agencies and government.
@@ -510,6 +514,8 @@ studios:
       - brand
     founded: 2013
     added_at: '2026-11-08T22:14:00.755Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: ManyMany Creations
     url: https://www.manymany.asia/
     description: Hong Kong CG and AI animation studio making naked-eye 3D billboards, DOOH campaigns and art-tech installations for brands.
@@ -533,7 +539,7 @@ studios:
       instagram: https://www.instagram.com/manymanycreations/
     added_at: '2026-11-08T22:14:00.756Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: FATFace Production
     url: http://www.fatface.hk/
     description: Hong Kong VFX company that led visual effects on the sci-fi feature Warriors of Future.
@@ -548,6 +554,8 @@ studios:
     notable:
       - Warriors of Future
     added_at: '2026-11-08T22:14:00.757Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
   - name: Newgen Creativity
     url: https://www.newgen-creativity.com/
     description: Hong Kong studio making AI films, short dramas, AI commercials and animation from original scripts.
@@ -564,6 +572,8 @@ studios:
     notable:
       - Tuen Mun vs Tin Shui Wai (Future Animation scheme short)
     added_at: '2026-11-08T22:14:00.758Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Grass Jelly Studio
     url: https://www.grassjelly.tv/
     description: Taipei production studio directing CG, VFX and live-action for commercials, music videos and concert visuals.
@@ -586,7 +596,7 @@ studios:
       - 'Magical Super Asia: The Old Monk and the Cat Monster'
     added_at: '2026-11-08T22:14:00.759Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Aniapex
     url: https://www.aniapex.com/zh_TW
     description: Taipei game art outsourcing studio making 2D concept art, Spine and Live2D animation, 3D models and 3D motion for game developers.
@@ -601,7 +611,7 @@ studios:
       - games
     added_at: '2026-11-08T22:14:00.760Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Studio2 Animation Lab
     url: https://www.studio2.com.tw/
     description: Tainan animation studio founded in 2005 making original animated series and features, plus commercials.
@@ -622,6 +632,8 @@ studios:
       - Observatory Boy
       - Pigsy
     added_at: '2026-11-08T22:14:00.761Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Woolito Studio
     url: https://www.woolito.com/
     description: Taipei animation studio making brand animation, motion graphics, social content and original IP for companies and NGOs.
@@ -640,7 +652,7 @@ studios:
       behance: https://www.behance.net/woolitostudio
     added_at: '2026-11-08T22:14:00.762Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zealot Digital Art Center
     url: http://artcenter.zealotdigital.com.tw/
     description: Kaohsiung game art outsourcing arm of Zealot Digital making concept art, environments, character animation, VFX and music for game developers.
@@ -655,7 +667,7 @@ studios:
       - games
     added_at: '2026-11-08T22:14:00.763Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 32AD
     url: https://www.32ad.com.ng/
     description: Lagos VFX and 3D animation studio making CG, character models and game cinematics for film, TV, ads and games, with its own training academy.
@@ -677,7 +689,7 @@ studios:
       - Lady Buckit and the Motley Mopsters (animation services)
     added_at: '2026-11-09T00:44:05.344Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Spoof Animation
     url: https://www.spoofanimations.com/
     description: Lagos 2D and 3D animation studio making series, short films and commercials, behind Hero Corps and Ajaka Lost in Rome.
@@ -703,7 +715,7 @@ studios:
       youtube: https://www.youtube.com/@spoofanimation942
     added_at: '2026-11-09T00:44:05.345Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Creele Animation Studios
     url: https://creelestudios.com/
     description: Lagos family entertainment studio making 2D and 3D animated shorts and series from African stories, with in-house sound design.
@@ -724,7 +736,7 @@ studios:
       linkedin: https://www.linkedin.com/company/creele-animation-studios
     added_at: '2026-11-09T00:44:05.346Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Acute Formula
     url: https://acuteformula.net/
     description: Ghanaian animation studio making series, commercials, a feature and web comics, including Adventures of Paaputu and Kristonii.
@@ -747,7 +759,7 @@ studios:
       linkedin: https://www.linkedin.com/company/acute-formula/
     added_at: '2026-11-09T00:44:05.347Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: EVCL
     url: https://www.evcl.tv/
     description: Abuja animation producer of Bino and Fino, a preschool series about African history, geography and culture dubbed into several languages.
@@ -765,7 +777,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCp6V_0qxB8GJ7ks8fnCAEbQ
     added_at: '2026-11-09T00:44:05.348Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Cleec Design Studios
     url: https://cleecdesigns.com/
     description: Lagos architectural visualization studio making photoreal renders, walkthrough animation and interactive VR tours for developers and architects.
@@ -788,7 +800,7 @@ studios:
       instagram: https://www.instagram.com/cleecdesigns/
     added_at: '2026-11-09T00:44:05.349Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bankrah Studios
     url: https://bankrahstudios.com/
     description: Accra studio making 3D animation, motion design and VFX for brands such as Nestle Ghana, alongside web design work.
@@ -805,7 +817,7 @@ studios:
       - brand
     added_at: '2026-11-09T00:44:05.350Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Limitless Studios
     url: https://www.limitless-studios.co/
     description: Lagos 3D animation studio making OmoBerry, a curriculum-based kids series and songs channel for young audiences.
@@ -825,7 +837,7 @@ studios:
       youtube: https://www.youtube.com/c/OmoBerry
     added_at: '2026-11-09T00:44:05.351Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Poka Studios
     url: https://www.pokastudios.com/
     description: Accra 2D animation studio making animated music visualizers, music videos and short films for African artists.
@@ -843,7 +855,7 @@ studios:
       - Last Night
     added_at: '2026-11-09T00:44:05.352Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Mills Media
     url: https://millsmedia.co/
     description: Accra studio making 2D and 3D animated series on Ghanaian history and myth, the Afrotales+ streaming app and the game Anokye.
@@ -867,7 +879,7 @@ studios:
       x: https://x.com/millsmediagh
     added_at: '2026-11-09T00:44:05.353Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Schucks Media
     url: https://www.schucksmedia.com/
     description: Lagos studio making 2D animated short films, TV spots and show openers, plus live-action shorts on African stories.
@@ -892,7 +904,7 @@ studios:
       linkedin: https://www.linkedin.com/company/schucks-media
     added_at: '2026-11-09T00:44:05.354Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Folktail Studios
     url: https://www.folktailstudios.com/
     description: Lagos 2D animation studio making original African stories and animation and motion graphics services for clients.
@@ -907,7 +919,7 @@ studios:
       - advertising
     added_at: '2026-11-09T00:44:05.355Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Kennysoft Studios
     url: https://www.kennysoftstudio.com/
     description: Port Harcourt video and animation studio making 3D animated spots, TV commercials, explainers and motion graphics, with a training academy.
@@ -932,7 +944,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kennysoftstudios
     added_at: '2026-11-09T00:44:05.356Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: 3D Motion Pictures
     url: https://3dmpl.com/
     description: Lagos production and post studio making 3D and 2D animation, VFX for film, music videos and TV commercials, and archviz.
@@ -952,7 +964,7 @@ studios:
       - real-estate
     added_at: '2026-11-09T00:44:05.357Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bleed VFX
     url: https://www.bleedvfx.com/
     description: Creative studio directing and producing VFX, dynamic simulations and CG for global advertising and music videos.
@@ -978,7 +990,7 @@ studios:
       behance: https://www.behance.net/vfxBleed
     added_at: '2026-11-09T00:44:05.358Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Zeta Positivo
     url: https://www.zetapositivo.com.ar/
     description: 3D and AI-assisted animation studio making characters, corporate mascots, VFX and motion graphics for ads, series and social media.
@@ -999,7 +1011,7 @@ studios:
       vimeo: https://vimeo.com/zetapositivo
     added_at: '2026-11-09T00:44:05.359Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Malabar
     url: https://malabar.tv/
     description: 3D animation studio producing original kids series, feature films and postproduction, plus an AI production service for ads and content.
@@ -1024,4 +1036,4 @@ studios:
       youtube: https://youtube.com/@malabar_TV
     added_at: '2026-11-09T00:44:05.360Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

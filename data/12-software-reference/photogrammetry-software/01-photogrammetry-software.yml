@@ -5,7 +5,7 @@ entries:
     description: Free open-source photogrammetric suite that can be used in a variety of 3D reconstruction scenarios.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -36,7 +36,7 @@ entries:
     readme_tags:
       - Open Source
       - Node-based
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -55,7 +55,7 @@ entries:
     readme_tags:
       - Epic Games
       - High-Quality
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -76,7 +76,7 @@ entries:
     readme_tags:
       - GIS Features
       - Pro
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -97,7 +97,7 @@ entries:
     readme_tags:
       - Mobile
       - LiDAR
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -117,7 +117,7 @@ entries:
     readme_tags:
       - Cross-platform
       - Mobile
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -136,7 +136,7 @@ entries:
     readme_tags:
       - Free Lite
       - 50 Photos
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -157,7 +157,7 @@ entries:
     readme_tags:
       - Free Mobile
       - Gaussian Splat
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -177,7 +177,7 @@ entries:
     readme_tags:
       - Desktop
       - Splat Editor
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -188,7 +188,7 @@ entries:
     license: Open Source
     entry_type: software
     best_for: Point cloud and mesh processing
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -210,7 +210,7 @@ entries:
     license: Open Source
     entry_type: software
     best_for: Open-source scan toolkit
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -239,7 +239,7 @@ entries:
     readme_tags:
       - Point Clouds
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -250,7 +250,7 @@ entries:
     license: Free
     entry_type: software
     best_for: Photogrammetry asset library
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -270,7 +270,7 @@ entries:
     license: Free
     entry_type: software
     best_for: Free photogrammetry
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       tech:
@@ -299,7 +299,7 @@ entries:
     readme_tags:
       - Photogrammetry
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
@@ -319,7 +319,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.435Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -340,8 +340,8 @@ entries:
         - photogrammetry
         - gaussian-splatting
     added_at: '2026-10-05T08:51:07.436Z'
-    url_last_verified: '2026-11-01'
-    url_status: ok
+    url_last_verified: '2026-12-02'
+    url_status: redirect
     readme_tags:
       - Freemium
       - Bentley
@@ -362,7 +362,7 @@ entries:
       platform:
         - win
     added_at: '2026-10-05T08:51:07.438Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -397,7 +397,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2024
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.798Z'
   - name: CorbeauSplat
     url: https://github.com/freddewitt/CorbeauSplat
@@ -423,7 +423,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.803Z'
   - name: 360 Gaussian Pro
     url: https://www.360gaussianpro.com/
@@ -450,7 +450,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.813Z'
   - name: LuluSplat
     url: https://liquiduslabs.com/lulusplat/
@@ -478,7 +478,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.819Z'
   - name: Artec Twins
     url: https://www.artec3d.com/3d-software/artec-twins
@@ -508,7 +508,7 @@ entries:
       - tools-pipeline-utilities/photogrammetry-scanning
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.866Z'
   - name: SpAItial (Echo-3)
     url: https://spaitial.ai/
@@ -534,5 +534,5 @@ entries:
       - iPhone Capture
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.867Z'

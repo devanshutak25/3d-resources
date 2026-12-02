@@ -16,7 +16,7 @@ studios:
       - Lanterns
     added_at: '2026-11-05T18:39:02.581Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: MocapBCN
     url: https://www.mocapbcn.com/
     description: Spanish 3D animation and motion capture studio. Vicon stage with real-time previs for up to three actors.
@@ -33,7 +33,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCfvxxmMN-KX04ecvm1HMjtA
     added_at: '2026-11-05T18:39:02.583Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Dark Slope
     url: https://www.darkslope.com/
     description: Virtual production studio with an LED volume, soundstages and mocap. Also makes VR and MR games for Meta Quest and Steam.
@@ -58,7 +58,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCPEz2ZNMEYBeyU4REJekcEQ
     added_at: '2026-11-05T18:39:02.584Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: United Illusions
     url: https://unitedillusions.com/
     description: ARRI-accredited virtual production studio complex in Hungary with an LED volume stage and mobile LED walls for film, series and ads.
@@ -75,7 +75,7 @@ studios:
       - Virtuosos 2025
     added_at: '2026-11-05T18:39:02.585Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Visualskies
     url: https://visualskies.com/
     description: 3D scanning studio for film, TV and VFX. Lidar, photogrammetry, cyber scanning and volumetric capture of sets, props and actors.
@@ -99,7 +99,7 @@ studios:
       x: https://twitter.com/visualskies
     added_at: '2026-11-05T18:39:02.586Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: The Vault
     url: https://www.thevault.video/
     description: Full-service video production company with an LED volume for in-camera VFX. Makes commercials, brand films and music videos.
@@ -119,7 +119,7 @@ studios:
       linkedin: https://www.linkedin.com/company/thevaultvideo
     added_at: '2026-11-05T18:39:02.587Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: CUBE Studio
     url: https://www.cube.studio/
     description: Virtual production studio with LED stages in North West London and a mobile LED volume, for production houses, agencies and film and TV.
@@ -137,8 +137,8 @@ studios:
       instagram: https://www.instagram.com/cubestudiosuk/
       linkedin: https://www.linkedin.com/company/cubestudio-uk
     added_at: '2026-11-05T18:39:02.588Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
   - name: Tend Studio
     url: https://tend.studio/
     description: Video production and motion design studio with an LED volume. Live action, 2D and 3D animation and virtual production for brands and agencies.
@@ -157,7 +157,7 @@ studios:
       x: https://twitter.com/TendStudio
     added_at: '2026-11-05T18:39:02.590Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Stray Vista Studios
     url: https://www.strayvista.com/
     description: Virtual production and motion capture studio in Texas. LED volume, green screen and production services for film and series.
@@ -179,7 +179,7 @@ studios:
       linkedin: https://www.linkedin.com/company/stray-vista-studios/
     added_at: '2026-11-05T18:39:02.591Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Fuse Technical Group
     url: https://fuse-tg.com/
     description: LED, media server and lighting production partner. Builds and runs LED volumes for virtual production, plus touring and live events.
@@ -205,7 +205,7 @@ studios:
       - Oscars cold open LED volume
     added_at: '2026-11-05T18:39:02.592Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Direct Dimensions
     url: https://dirdim.com/
     description: 3D scanning company with a 160+ camera body scanning rig. Captures cast, sets, props and vehicles for film, TV and games, plus museum and industrial work.
@@ -228,7 +228,7 @@ studios:
       youtube: https://www.youtube.com/@DirectDimensions
     added_at: '2026-11-05T18:39:02.593Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: 555 Studios
     url: https://555studios.com.br/
     description: Virtual production studio with 8K and 4K LED volumes, modular stages and set and costume stock for film, series and ads.
@@ -246,8 +246,8 @@ studios:
       instagram: https://www.instagram.com/555studiosbr/
       linkedin: https://www.linkedin.com/company/studios555
     added_at: '2026-11-05T18:39:02.594Z'
-    url_status: ok
-    url_last_verified: '2026-11-05'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Form Studios
     url: https://formstudios.com/
     description: Virtual production studios with LED volumes, cinema robotics and OptiTrack motion capture. Shoots ads, brand films and game content.
@@ -276,7 +276,7 @@ studios:
       youtube: https://www.youtube.com/@FormStudiosATL
     added_at: '2026-11-05T18:39:02.595Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Narwhal Studios
     url: https://www.narwhalstudios.com/
     description: Virtual art department and visualization studio. Builds real-time sets for LED volume shoots and previs for film and series. Formerly Happy Mushroom.
@@ -307,7 +307,7 @@ studios:
       youtube: https://www.youtube.com/@bynarwhalstudios
     added_at: '2026-11-05T18:39:02.596Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Studio Lab
     url: https://studiolab.one/
     description: Production studios with an XR virtual production stage, motion capture and cinema robotics. Also builds VP stages for others across the US.
@@ -328,7 +328,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studiolabnh/
     added_at: '2026-11-05T18:39:02.602Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Versatile Media
     url: https://www.versatile.media/
     description: Media company running its own virtual production system, performance capture and previs stages. Makes commercials, film and series work.
@@ -360,6 +360,8 @@ studios:
       youtube: https://www.youtube.com/channel/UCeMnFTbrL_nFqHh3givHXgA
       x: https://twitter.com/filmversatile
     added_at: '2026-11-05T18:39:02.608Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
   - name: Antitalent
     url: https://antitalent.hr/
     description: Film, TV and commercial production company running Croatia's first LED virtual production volume.
@@ -379,7 +381,7 @@ studios:
       vimeo: https://vimeo.com/822277611
     added_at: '2026-11-05T18:39:02.609Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Fireframe
     url: https://www.fireframe.fi/
     description: Film studio making immersive-first genre films with its own virtual production and LED volume pipeline.
@@ -394,7 +396,7 @@ studios:
       - film
     added_at: '2026-11-05T18:39:02.610Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Apple Arts Studios
     url: https://www.appleartsstudios.com/
     description: Motion capture studio with a 127-camera stage. Body, face and finger capture plus mocap cleanup and retargeting for films, games and VFX.
@@ -416,7 +418,7 @@ studios:
       x: https://twitter.com/AppleArtsStudio/
     added_at: '2026-11-05T18:39:02.611Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: NeoReel
     url: https://neoreel.com/
     description: 3D animation studio doing previs, postvis, techvis and pitchvis for feature films and series.
@@ -432,7 +434,7 @@ studios:
     founded: 2001
     added_at: '2026-11-05T18:39:02.612Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Silver Studios VFX
     url: http://silvervfx.com/
     description: Previs, postvis and techvis studio for film, TV series and commercials.
@@ -455,7 +457,7 @@ studios:
       linkedin: https://www.linkedin.com/company/silver-studios-vfx/
     added_at: '2026-11-05T18:39:02.613Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: SMASH Virtual
     url: https://www.smashvirtual.com/
     description: LED virtual production studio with a 118 ft wall, virtual art department and grip and electric rentals.
@@ -475,7 +477,7 @@ studios:
       youtube: https://www.youtube.com/@smashvirtual
     added_at: '2026-11-05T18:39:02.614Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Take 2 Studios
     url: https://www.take2studios.at/
     description: Virtual production studio with an LED volume and cyclorama for films, ads, music videos and corporate content.
@@ -493,7 +495,7 @@ studios:
       linkedin: https://www.linkedin.com/company/take2-studios
     added_at: '2026-11-05T18:39:02.615Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Kittiwake Digital
     url: https://kittiwakedigital.com/
     description: 3D scanning and photogrammetry company. Lidar and drone capture of sets and locations for film VFX, plus heritage and architecture work.
@@ -511,7 +513,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kittiwake-digital-ltd/
     added_at: '2026-11-05T18:39:02.616Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Studio Ulster
     url: https://www.studioulster.com/
     description: Virtual production studio with LED volumes, a tall motion capture stage and 3D and 4D volumetric scanning for film, TV and games.
@@ -533,7 +535,7 @@ studios:
       linkedin: https://www.linkedin.com/company/studio-ulster/
     added_at: '2026-11-05T18:39:02.618Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Optic Sky Productions
     url: https://opticskypro.com/
     description: Advertising production company making commercials, virtual production, AR, VR, animation and immersive work for brands and agencies.
@@ -563,7 +565,7 @@ studios:
       x: https://twitter.com/opticskypro
     added_at: '2026-11-05T18:39:02.619Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Immersion Room
     url: https://immersionroom.com/
     description: Virtual production studio with a 47 ft LED volume built on its own LED tech, plus crew and a 3D environment library.
@@ -583,7 +585,7 @@ studios:
       youtube: https://youtube.com/@immersionroom
     added_at: '2026-11-05T18:39:02.620Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: VUFINDER STUDIOS
     url: https://vufinder.co/
     description: Full-service virtual production studio with a large LED volume, for virtual and traditional film and ad shoots.
@@ -601,6 +603,8 @@ studios:
       linkedin: https://www.linkedin.com/company/vufinderstudios/
       vimeo: https://vimeo.com/vufinder
     added_at: '2026-11-05T18:39:02.621Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Motion Capture Orlando
     url: https://motioncaptureorlando.com/
     description: Motion capture stage with a 42-camera Vicon system, plus on-location and remote capture for games, animation, simulation and VFX. Part of Monkey Chow Animation Studios.
@@ -617,7 +621,7 @@ studios:
       linkedin: https://www.linkedin.com/company/orlando-motion-capture
     added_at: '2026-11-05T18:39:02.622Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Scattermesh
     url: https://www.scattermesh.com/
     description: '3D studio making digital humans: scan cleanup and retopology, modeling, texturing, hair grooming, rigging and animation.'
@@ -636,7 +640,7 @@ studios:
       linkedin: https://www.linkedin.com/company/scattermesh
     added_at: '2026-11-05T18:39:02.623Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Vismaya Mocap Studios
     url: https://www.vismayamocapstudios.com/
     description: Motion capture outsourcing studio. Mocap cleanup, tracking, retargeting and in-game and cinematic animation for game and film studios.
@@ -655,7 +659,7 @@ studios:
       youtube: https://www.youtube.com/@vismayamocapstudios
     added_at: '2026-11-05T18:39:02.624Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Digimodo
     url: https://digimodo.co.uk/
     description: Motion capture studio with Vicon optical and markerless capture, previz and on-location setups for games, film and TV.
@@ -678,7 +682,7 @@ studios:
       linkedin: https://www.linkedin.com/company/digimodo/
     added_at: '2026-11-05T18:39:02.625Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ANIMAR MoCap
     url: https://www.animarmocap.com.ar/
     description: Optical motion capture studio with multi-actor capture, real-time preview and remote sessions for film, TV, games and ads.
@@ -698,7 +702,7 @@ studios:
       linkedin: https://ar.linkedin.com/company/animar-mocap
     added_at: '2026-11-05T18:39:02.626Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Nucleus Medical Media
     url: https://www.nucleusmedicalmedia.com/
     description: Medical animation and illustration studio with a large licensable library, making patient education and marketing media for hospitals, pharma and publishers.
@@ -715,6 +719,8 @@ studios:
       linkedin: https://www.linkedin.com/company/nucleus-medical-media
       youtube: https://www.youtube.com/@nucleusmedicalmedia
     added_at: '2026-11-05T18:39:02.627Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: BioDigital
     url: https://www.biodigital.com/
     description: Interactive 3D human anatomy and disease platform with custom visualization services for medical schools, pharma and device makers.
@@ -733,7 +739,7 @@ studios:
       youtube: https://www.youtube.com/c/BioDigital
     added_at: '2026-11-05T18:39:02.628Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Artery Studios
     url: https://www.arterystudios.com/
     description: Medical animation and illustration studio making litigation visuals, medical-legal animations and healthcare communication media.
@@ -755,7 +761,7 @@ studios:
       linkedin: https://www.linkedin.com/company/artery-studios-inc-
     added_at: '2026-11-05T18:39:02.629Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Ella Maru Studio
     url: https://scientific-illustrations.com/
     description: Scientific illustration and animation studio run by PhD scientists, making journal covers, figures and science videos for researchers and biotech.
@@ -772,7 +778,7 @@ studios:
       youtube: https://youtube.com/channel/UCH6cAo-mXCjQzOnhcJy7N-g
     added_at: '2026-11-05T18:39:02.630Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Visual Health Solutions
     url: https://www.visualhealthsolutions.com/
     description: Medical animation studio, formerly Visible Productions, making animations, illustrations and interactive pieces for life science and healthcare clients.
@@ -789,6 +795,8 @@ studios:
       linkedin: https://www.linkedin.com/company/visual-health-solutions/
       youtube: https://www.youtube.com/@visualhealthsolutions
     added_at: '2026-11-05T18:39:02.631Z'
+    url_last_verified: '2026-12-02'
+    url_status: unreachable
   - name: Microverse Studios
     url: https://microversestudios.com/
     description: Scientific and medical animation studio, founded as Cosmocyte, making mechanism and device animations for pharma, biotech and medtech.
@@ -804,7 +812,7 @@ studios:
       linkedin: https://www.linkedin.com/company/microverse-studios/
     added_at: '2026-11-05T18:39:02.632Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: NANOBOT Medical
     url: https://nanobotmedical.com/
     description: Medical animation studio making 3D and 2D animations, scientific illustrations and interactive content for life science and healthcare companies.
@@ -827,7 +835,7 @@ studios:
       youtube: https://www.youtube.com/user/Nanobotmodels
     added_at: '2026-11-05T18:39:02.633Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: ZeroLight
     url: https://zerolight.com/
     description: Real-time 3D product visualisation platform for car brands and retailers, powering online configurators and CG campaign content.
@@ -847,7 +855,7 @@ studios:
       youtube: https://www.youtube.com/user/ZeroLightTV
     added_at: '2026-11-05T18:39:02.634Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Animech
     url: https://animech.com/en/
     description: Uppsala studio building browser-based 3D product configurators, visual CPQ and digital twins for manufacturers and retailers.
@@ -863,7 +871,7 @@ studios:
     careers: https://animech.careers.haileyhr.app/
     added_at: '2026-11-05T18:39:02.635Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Salsita
     url: https://salsita.ai/
     description: Prague studio building 3D product configurators for furniture, kitchen and building-product manufacturers and retailers.
@@ -882,7 +890,7 @@ studios:
       youtube: https://youtube.com/salsitasoft
     added_at: '2026-11-05T18:39:02.636Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Rapid
     url: https://www.rapidimages.com/
     description: Automotive CGI and digital twin studio making campaign imagery and product experiences from reusable 3D models, with a configurator platform.
@@ -901,7 +909,7 @@ studios:
       - brand
     added_at: '2026-11-05T18:39:02.637Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Utopia 360 Studio
     url: https://utopia360.studio/
     description: Furniture CGI studio making photoreal product renders, lifestyle scenes, animations and 360 spins for furniture and decor brands.
@@ -918,7 +926,7 @@ studios:
       linkedin: https://www.linkedin.com/company/utopia360studio
     added_at: '2026-11-05T18:39:02.638Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Focus Graphics
     url: https://focusgraphics.com/
     description: Trial graphics studio making accident, product-defect and surgical animations plus medical illustrations for attorneys.
@@ -935,7 +943,7 @@ studios:
       linkedin: https://www.linkedin.com/company/focusgraphics/
     added_at: '2026-11-05T18:39:02.639Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Biotic Artlab
     url: https://biotic-artlab.com/
     description: Medical illustration and animation studio making device and mechanism visuals for biotech, pharma and healthcare clients.
@@ -953,7 +961,7 @@ studios:
       youtube: https://www.youtube.com/@bioticartlab
     added_at: '2026-11-05T18:39:02.640Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Luzzitelli Danieli
     url: https://www.luzzitellidanieli.com/
     description: Turin studio producing advertising photography, CGI and AI imagery for automotive, food, beauty and pharma brands.
@@ -973,7 +981,7 @@ studios:
       vimeo: https://vimeo.com/luzzitelli
     added_at: '2026-11-05T18:39:02.641Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: EGM Studio
     url: https://egm.studio/
     description: CGI and retouch studio for the automotive industry, making full-CGI car stills and animation for CUPRA and SEAT launches.
@@ -994,7 +1002,7 @@ studios:
       - SEAT SUV range
     added_at: '2026-11-05T18:39:02.642Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'
   - name: Bildergut
     url: https://www.bildergut.com/
     description: High-end post-production studio doing retouching, CGI compositing and look development for automotive and entertainment campaigns.
@@ -1013,4 +1021,4 @@ studios:
       instagram: https://www.instagram.com/bildergut
     added_at: '2026-11-05T18:39:02.643Z'
     url_status: ok
-    url_last_verified: '2026-11-05'
+    url_last_verified: '2026-12-02'

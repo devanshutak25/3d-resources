@@ -21,7 +21,7 @@ studios:
       linkedin: https://www.linkedin.com/company/madisfilms/
       youtube: https://www.youtube.com/@MadisfilmsCL
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.017Z'
   - name: Copernicus Studios
     url: https://copernicusstudios.com/
@@ -41,7 +41,7 @@ studios:
       linkedin: https://www.linkedin.com/company/copernicus-studios
       vimeo: https://vimeo.com/copernicusstudio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.056Z'
   - name: VFX Legion
     url: https://vfxlegion.com/
@@ -65,7 +65,7 @@ studios:
     notable:
       - The First Lady (Showtime)
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.095Z'
   - name: Maere Studios
     url: https://www.maerestudios.com/
@@ -88,7 +88,7 @@ studios:
     social:
       instagram: https://www.instagram.com/maerestudios/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.135Z'
   - name: Sprite Animation Studios
     url: https://www.spriteanimation.com/
@@ -108,7 +108,7 @@ studios:
       - Tinpo
       - 'Kong: King of the Apes'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.175Z'
   - name: Arcana Studio
     url: https://arcana.com/
@@ -133,7 +133,7 @@ studios:
       youtube: https://www.youtube.com/user/arcanamation
       x: https://twitter.com/arcanastudio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.216Z'
   - name: Smog
     url: https://www.smog.tv/
@@ -149,7 +149,7 @@ studios:
       - music-video
       - brand
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.256Z'
   - name: Caballo Loco Studio
     url: https://www.caballolocostudio.com/
@@ -177,7 +177,7 @@ studios:
       linkedin: https://www.linkedin.com/company/caballo-loco-studio/
       behance: https://www.behance.net/caballoloco
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.297Z'
   - name: Dinamita Animación
     url: https://www.dinamitaanimacion.com/
@@ -194,8 +194,8 @@ studios:
       instagram: https://www.instagram.com/dinamita_animacion/
       vimeo: https://vimeo.com/dinamitaanimacion
       youtube: https://www.youtube.com/@dinamita_animacion
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.339Z'
   - name: iKartoons Animation
     url: https://www.ikartoons.com/
@@ -222,7 +222,7 @@ studios:
     social:
       instagram: https://www.instagram.com/ikartoonsanimation/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.381Z'
   - name: Piragna
     url: https://piragna.com/
@@ -244,7 +244,7 @@ studios:
       instagram: https://www.instagram.com/piragna.animacion/
       youtube: https://www.youtube.com/@PiragnaSAS
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.423Z'
   - name: Fortes.Vision
     url: https://fortes.vision/
@@ -271,7 +271,7 @@ studios:
       instagram: https://www.instagram.com/fortes.vision/
       linkedin: https://www.linkedin.com/company/fortesvision/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.464Z'
   - name: HUSH
     url: https://www.heyhush.com/
@@ -291,7 +291,7 @@ studios:
       instagram: https://www.instagram.com/officialhushstudios/
       linkedin: https://www.linkedin.com/company/hush-studios-inc-
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.504Z'
   - name: Transparent House
     url: https://www.transparenthouse.com/
@@ -322,7 +322,7 @@ studios:
       x: https://x.com/thtweets
       behance: https://www.behance.net/transparenthouse
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.545Z'
   - name: Estudio Haini
     url: https://www.haini.com.mx/
@@ -342,7 +342,7 @@ studios:
       - El funeral de Don Jején
       - El Relato de San Brenan
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.585Z'
   - name: ZeroSpace
     url: https://www.zerospace.co/
@@ -364,7 +364,7 @@ studios:
     social:
       instagram: https://www.instagram.com/zerospace
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.626Z'
   - name: Gigante Azul
     url: https://giganteazul.cl/
@@ -387,7 +387,7 @@ studios:
     social:
       instagram: https://www.instagram.com/gigazulproducciones/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.667Z'
   - name: Mami Male
     url: https://mamimale.com/
@@ -408,7 +408,7 @@ studios:
       instagram: https://www.instagram.com/mamimale.prod/
       linkedin: https://cl.linkedin.com/company/mamimaleprods
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.707Z'
   - name: Alter Ego
     url: https://www.alteregopost.com/
@@ -437,7 +437,7 @@ studios:
     social:
       instagram: https://www.instagram.com/alteregopost/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.747Z'
   - name: PiP Animation Services
     url: https://www.pipanimation.com/
@@ -457,7 +457,7 @@ studios:
       - Caillou
       - Lamya's Poem (co-producer)
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:19.788Z'
   - name: 59 Studio
     url: https://59.studio/
@@ -478,7 +478,7 @@ studios:
       - 'Stranger Things: The First Shadow projection'
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.017Z'
   - name: Treatment Studio
     url: https://www.treatmentstudio.com/
@@ -496,7 +496,7 @@ studios:
       - John Mayer residency at The O2
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.071Z'
   - name: Silent Partners Studio
     url: https://www.silentpartnersstudio.com/
@@ -515,7 +515,7 @@ studios:
       - Muse Simulation Theory World Tour
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.123Z'
   - name: Strangeloop Studios
     url: https://www.strangeloop.tv/
@@ -533,7 +533,7 @@ studios:
     founded: 2010
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.165Z'
   - name: Secret Level
     url: https://www.secretlevel.co/
@@ -553,7 +553,7 @@ studios:
       - Terrarium (hybrid feature, in production)
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.210Z'
   - name: Silverside AI
     url: https://www.silverside.ai/
@@ -569,7 +569,7 @@ studios:
       - Svedka Shake Your Bots Off, Super Bowl LX spot
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.250Z'
   - name: Particle6
     url: https://www.particle6.com/
@@ -588,7 +588,7 @@ studios:
       - Tilly Norwood (AI performer)
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.290Z'
   - name: Toonstar
     url: https://www.toonstar.com/
@@ -603,7 +603,7 @@ studios:
       - episodic
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.328Z'
   - name: Kurzgesagt
     url: https://kurzgesagt.org/
@@ -623,7 +623,7 @@ studios:
       - 'Kurzgesagt: In a Nutshell (YouTube)'
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.366Z'
   - name: Ferdio
     url: https://ferdio.com/
@@ -638,7 +638,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.405Z'
   - name: The Visual Agency
     url: https://thevisualagency.com/
@@ -652,7 +652,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.444Z'
   - name: Domestic Data Streamers
     url: https://www.domesticstreamers.com/
@@ -666,7 +666,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.485Z'
   - name: IdeaRocket
     url: https://www.idearocketanimation.com/
@@ -681,8 +681,8 @@ studios:
       - brand
       - advertising
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.530Z'
   - name: Grumo Media
     url: https://www.grumomedia.com/
@@ -697,8 +697,8 @@ studios:
       - brand
       - advertising
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.570Z'
   - name: Wyzowl
     url: https://www.wyzowl.com/
@@ -712,7 +712,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.611Z'
   - name: Breadnbeyond
     url: https://breadnbeyond.com/
@@ -726,7 +726,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.651Z'
   - name: Video Brewery
     url: https://www.videobrewery.com/
@@ -742,8 +742,8 @@ studios:
       - brand
       - advertising
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.693Z'
   - name: Aircards
     url: https://www.aircards.co/
@@ -757,7 +757,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.736Z'
   - name: Rock Paper Reality
     url: https://rockpaperreality.com/
@@ -772,7 +772,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.778Z'
   - name: Trigger XR
     url: https://www.triggerxr.com/
@@ -788,7 +788,7 @@ studios:
       - games
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.820Z'
   - name: Zebrar
     url: https://zebrar.com/
@@ -801,8 +801,8 @@ studios:
       - advertising
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.863Z'
   - name: Compuhire
     url: https://www.compuhire.com/
@@ -816,7 +816,7 @@ studios:
       - episodic
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.906Z'
   - name: Dvein
     url: https://www.dvein.com/
@@ -834,7 +834,7 @@ studios:
       - music-video
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.953Z'
   - name: Vetor Zero
     url: https://vetorzero.com.br/
@@ -850,7 +850,7 @@ studios:
       - advertising
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.000Z'
   - name: Pill & Pillow
     url: https://www.pillandpillow.com/
@@ -865,7 +865,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.044Z'
   - name: Ultra Combos
     url: https://www.ultracombos.com/
@@ -880,8 +880,8 @@ studios:
     markets:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.088Z'
   - name: Maxin10sity
     url: https://www.maxin10sity.net/
@@ -896,7 +896,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.130Z'
   - name: Projection Artworks
     url: https://www.projection-artworks.com/
@@ -911,7 +911,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.174Z'
   - name: TYMOTE
     url: https://tymote.jp/
@@ -925,8 +925,8 @@ studios:
       - advertising
       - music-video
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.220Z'
   - name: Fern
     url: https://www.fern.team/
@@ -945,5 +945,5 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.262Z'

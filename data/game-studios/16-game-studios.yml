@@ -14,7 +14,7 @@ studios:
     notable:
       - BlazBlue Entropy Effect
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: S-Game
     url: https://pbz.s-game.com/en-US/
@@ -27,7 +27,7 @@ studios:
       - console
       - pc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Hotta Studio
     url: http://www.hottagames.com/
@@ -47,7 +47,7 @@ studios:
       - Tower of Fantasy
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Sunborn
     url: https://www.sunborngame.com/
@@ -67,7 +67,7 @@ studios:
       - 'Girls'' Frontline 2: Exilium'
     founded: 2015
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Nekoday
     url: http://www.nekoday.com/
@@ -84,7 +84,7 @@ studios:
       - 'Christmas Tina: Ephemeral Views of Winter'
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Yostar
     url: https://www.yostar.cn/
@@ -102,7 +102,7 @@ studios:
       - Stella Sora
     founded: 2014
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Seasun
     url: https://www.seasungames.cn/
@@ -123,7 +123,7 @@ studios:
       - Mecha Break
     founded: 1995
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Nuverse
     url: https://www.nvsgames.com/
@@ -142,7 +142,7 @@ studios:
       - Crystal of Atlan
     founded: 2019
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Leenzee
     url: http://www.leenzee.com/
@@ -158,8 +158,8 @@ studios:
     notable:
       - 'Wuchang: Fallen Feathers'
     founded: 2016
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Cotton Game
     url: https://www.cottongame.com/
@@ -178,7 +178,7 @@ studios:
       - 'Mr. Pumpkin 2: Kowloon Walled City'
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Aurogon
     url: https://www.aurogon.com/
@@ -196,7 +196,7 @@ studios:
       - Swords of Legends Online
     founded: 2007
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Arrowiz
     url: http://arrowiz.com/
@@ -217,7 +217,7 @@ studios:
       - 'Hermitage: Strange Case Files'
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Duoyi
     url: https://www.duoyi.com/
@@ -235,7 +235,7 @@ studios:
     notable:
       - Gunfire Reborn
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Pixpil
     url: http://www.pixpil.com/
@@ -251,7 +251,7 @@ studios:
     notable:
       - Eastward
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: 24 Entertainment
     url: https://www.24-ent.com/
@@ -268,7 +268,7 @@ studios:
     notable:
       - 'Naraka: Bladepoint'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Yongshi
     url: http://www.ys4fun.com/
@@ -284,7 +284,7 @@ studios:
       - Azur Lane
       - Aether Gazer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Hoolai Games
     url: http://www.hoolaigames.com/
@@ -300,7 +300,7 @@ studios:
       - 'Saint Seiya: Legend of Justice'
     founded: 2008
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Object Software
     url: http://www.objectsw.com/
@@ -316,7 +316,7 @@ studios:
       - Prince of Qin
     founded: 1995
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Never Knows Best
     url: https://www.nkbgame.moe/
@@ -333,7 +333,7 @@ studios:
       - Mystery Lover Nonexistent Summer
       - Reverse Memories
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Han-Squirrel Studio
     url: https://www.hanjiasongshu.com/
@@ -347,7 +347,7 @@ studios:
     notable:
       - Sands of Salzaar
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Elex
     url: https://www.elex-tech.com/en/
@@ -364,7 +364,7 @@ studios:
       - 'The Walking Dead: Survivors'
     founded: 2008
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: TiGames
     url: https://www.tigames.com/
@@ -383,7 +383,7 @@ studios:
       - 'F.I.S.T.: Forged In Shadow Torch'
       - Ancient Amuletor
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Zlongame
     url: https://www.zlongame.com/
@@ -398,7 +398,7 @@ studios:
     notable:
       - Langrisser Mobile
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Manjuu
     url: https://www.manjuu.com/en
@@ -416,7 +416,7 @@ studios:
       - Azur Lane
     founded: 2015
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Perfect World
     url: https://www.pwrd.com/cn/index.html
@@ -434,8 +434,8 @@ studios:
       - Perfect World
       - Jade Dynasty
     founded: 2004
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: unreachable
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: NetDragon
     url: https://netdragon.com/
@@ -453,7 +453,7 @@ studios:
       - Eudemons Online
     founded: 1999
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Changyou
     url: http://www.changyou.com/en/index.shtml
@@ -471,7 +471,7 @@ studios:
       - Tian Long Ba Bu
     founded: 2007
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Hortor Games
     url: https://www.hortorgames.com/
@@ -484,7 +484,7 @@ studios:
     platforms:
       - mobile
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Century Games
     url: https://www.centurygames.com/
@@ -500,7 +500,7 @@ studios:
       - Whiteout Survival
       - Kingshot
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Tap4fun
     url: https://www.tap4fun.com/
@@ -515,7 +515,7 @@ studios:
     notable:
       - Kiss of War
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Bluepoch
     url: https://www.bluepoch.com/
@@ -532,7 +532,7 @@ studios:
     notable:
       - 'Reverse: 1999'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: NetEase Thunder Fire
     url: https://leihuo.163.com/
@@ -550,7 +550,7 @@ studios:
       - Justice Online
     notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Giant Network
     url: https://www.ztgame.com/
@@ -567,7 +567,7 @@ studios:
     notable:
       - ZT Online
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: iDreamSky
     url: https://www.idreamsky.com/
@@ -584,7 +584,7 @@ studios:
     notable:
       - Strinova
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Softstar Entertainment
     url: http://www.softstar.com.tw/
@@ -602,7 +602,7 @@ studios:
       - Xuan-Yuan Sword VII
     founded: 1988
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Joy Brick
     url: https://homepage.joybrick.cc/
@@ -619,7 +619,7 @@ studios:
       - Run Tank Run
     founded: 2018
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Sunhead Games
     url: https://sunheadgames.com/en/
@@ -638,7 +638,7 @@ studios:
       - A Ride into the Mountains
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: UserJoy Technology
     url: https://www.uj.com.tw/
@@ -656,7 +656,7 @@ studios:
       - Angels Online
     founded: 1995
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: X-Legend
     url: https://www.x-legend.tw/en/index.php
@@ -675,7 +675,7 @@ studios:
       - Eden Eternal
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Sigono
     url: https://www.sigono.com/
@@ -694,7 +694,7 @@ studios:
       - 'OPUS: Echo of Starsong'
       - 'OPUS: Prism Peak'
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Enlight Software
     url: http://www.enlight.com/
@@ -713,7 +713,7 @@ studios:
       - Capitalism II
     founded: 1993
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Mad Head
     url: https://www.madhead.com/
@@ -729,7 +729,7 @@ studios:
       - Tower of Saviors
     founded: 2011
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Nimble Neuron
     url: https://www.nimbleneuron.com/
@@ -744,8 +744,8 @@ studios:
     notable:
       - Eternal Return
       - Black Survival
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Devespresso Games
     url: https://www.devespressogames.com/
@@ -763,7 +763,7 @@ studios:
       - 'Vambrace: Cold Soul'
     notes: Site sits behind a Cloudflare browser check (403 to scripts); alive as of 2026-11-03.
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: SEGA
     url: https://www.sega.co.jp/
@@ -786,7 +786,7 @@ studios:
     founded: 1960
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Capcom
     url: https://www.capcom.co.jp/
@@ -808,7 +808,7 @@ studios:
     founded: 1979
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Square Enix
     url: https://www.square-enix.com/
@@ -831,7 +831,7 @@ studios:
     founded: 1975
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Atlus
     url: https://www.atlus.co.jp/
@@ -852,7 +852,7 @@ studios:
       - Persona 3 Reload
     founded: 1986
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Nintendo
     url: https://www.nintendo.com/jp/index.html
@@ -873,7 +873,7 @@ studios:
     founded: 1889
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: HAL Laboratory
     url: https://www.hallab.co.jp/
@@ -893,5 +893,5 @@ studios:
     founded: 1980
     size: large
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'

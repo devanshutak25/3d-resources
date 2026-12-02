@@ -16,7 +16,7 @@ studios:
       linkedin: https://www.linkedin.com/company/98124163
     added_at: '2026-11-08T20:25:13.787Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Quad Head
     url: https://quadhead.games/
     description: Four-person studio behind Pratfall, a co-op cave-digging game for PC.
@@ -31,7 +31,7 @@ studios:
       - Pratfall
     added_at: '2026-11-08T20:25:13.788Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rat King Entertainment
     url: https://www.ratking.de/
     description: 'Small Halle studio making indie games and interactive works, known for TRI: Of Friendship and Madness.'
@@ -47,7 +47,7 @@ studios:
       - 'TRI: Of Friendship and Madness'
     added_at: '2026-11-08T20:25:13.789Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Realgames
     url: https://realgames.dev/
     description: Indie studio behind Bearskull, a free top-down dungeon adventure, with Mindreaders in development.
@@ -63,7 +63,7 @@ studios:
       - Bearskull
     added_at: '2026-11-08T20:25:13.790Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Sleeprunner Studios
     url: https://sleeprunnerstudios.com/
     description: Bayreuth studio making family adventure games and offering development services.
@@ -83,7 +83,7 @@ studios:
       linkedin: https://www.linkedin.com/company/sleeprunner-studios/
     added_at: '2026-11-08T20:25:13.791Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spaceflower
     url: https://spaceflower.de/
     description: Small Nuremberg studio behind the city-builder Let Them Trade.
@@ -99,7 +99,7 @@ studios:
       - Let Them Trade
     added_at: '2026-11-08T20:25:13.792Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Stonebrick Studios
     url: https://www.stonebrickstudios.com/
     description: Studio behind cyubeVR, a procedurally generated voxel world built for VR.
@@ -117,8 +117,8 @@ studios:
     social:
       youtube: https://www.youtube.com/@StonebrickStudios
     added_at: '2026-11-08T20:25:13.793Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Stratosphere Games
     url: https://www.stratosphere-games.com/
     description: 'Berlin studio making mobile games such as The Kingdom: Medieval Tales and The Desolation.'
@@ -135,8 +135,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/stratosphere-games-gmbh/
     added_at: '2026-11-08T20:25:13.794Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Totally Not Aliens
     url: https://totallynotaliens.com/
     description: Bamberg indie studio behind All Quiet in the Trenches, an anti-war game set in WWI.
@@ -154,7 +154,7 @@ studios:
       linkedin: https://www.linkedin.com/company/totallynotaliens/
     added_at: '2026-11-08T20:25:13.795Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: VoodooDuck
     url: https://www.voodooduck.com/
     description: Duisburg studio making cozy and puzzle games such as Collector's Cove and Growth.
@@ -173,7 +173,7 @@ studios:
       instagram: https://instagram.com/voodooduckgames
     added_at: '2026-11-08T20:25:13.796Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: welevel
     url: https://welevel.com/
     description: Munich studio of 20+ people building a survival city-builder with its own AI tech.
@@ -188,7 +188,7 @@ studios:
       linkedin: https://www.linkedin.com/company/welevel-studios/
     added_at: '2026-11-08T20:25:13.797Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Wolpertinger Games
     url: https://wolpertingergames.com/
     description: Munich indie studio behind Survivor Mercs for PC, Xbox and PlayStation.
@@ -206,7 +206,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wolpertingergames
     added_at: '2026-11-08T20:25:13.798Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Turtle Knight Games
     url: https://turtleknightgames.com/
     description: 'Small indie studio making games such as Footgun: Underground and Tap Tap Loot.'
@@ -225,7 +225,7 @@ studios:
       linkedin: https://www.linkedin.com/company/101042301
     added_at: '2026-11-08T20:25:13.799Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Soulven
     url: https://www.soulven.com/
     description: Frankfurt studio making narrative games and real-time 3D software, including Absinth and My Dear Emma.
@@ -244,7 +244,7 @@ studios:
       youtube: https://www.youtube.com/@soulvengames
     added_at: '2026-11-08T20:25:13.800Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: astragon Development
     url: https://www.astragon-development.de/
     description: Hamm studio developing commercial games since 1990, owned by astragon Entertainment since 2023.
@@ -261,8 +261,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/astragon-development/
     added_at: '2026-11-08T20:25:13.801Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: THQ Nordic Mobile
     url: https://www.thqnordicmobile.com/
     description: Formerly HandyGames, the studio develops and publishes indie and premium mobile games.
@@ -282,8 +282,8 @@ studios:
       instagram: https://www.instagram.com/thqnordicmobile/
       youtube: https://www.youtube.com/@THQNordicMobile
     added_at: '2026-11-08T20:25:13.802Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Walking Tree Games
     url: https://walkingtreegames.com/
     description: Karlsruhe studio behind The Tribe Must Survive and Under The Mountain, also offering LiveOps consulting.
@@ -299,7 +299,7 @@ studios:
       - Under The Mountain
     added_at: '2026-11-08T20:25:13.803Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Beyond Worlds
     url: https://beyondworlds.de/
     description: Independent studio building the Silberheim fantasy world and its evolving card game.
@@ -315,8 +315,8 @@ studios:
     social:
       instagram: https://www.instagram.com/beyond_worlds/
     added_at: '2026-11-08T20:25:13.804Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Playing Mantis
     url: https://playing-mantis.io/
     description: Cologne studio making wholesome games with an eerie touch, such as Tiny Capsule Collector and Solstride.
@@ -334,7 +334,7 @@ studios:
       youtube: https://www.youtube.com/@playingmantisstudio
     added_at: '2026-11-08T20:25:13.805Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Twin Harbour Interactive
     url: https://twinharbourinteractive.com/
     description: Hamburg studio behind the free-to-play Supremacy strategy games, joining Bytro Labs and Dorado Games.
@@ -354,7 +354,7 @@ studios:
       - 'Supremacy: World War 3'
     added_at: '2026-11-08T20:25:13.806Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: KIDS interactive
     url: https://www.kids-interactive.de/
     description: Erfurt studio developing interactive learning and play apps for children since 2007.
@@ -370,7 +370,7 @@ studios:
     founded: 2007
     added_at: '2026-11-08T20:25:13.807Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zeitland media & games
     url: https://zeitland.com/
     description: Ludwigsburg studio developing apps and games for client brands.
@@ -385,7 +385,7 @@ studios:
       linkedin: https://www.linkedin.com/company/913132
     added_at: '2026-11-08T20:25:13.808Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tistic Games
     url: https://tistic-games.com/
     description: Munich indie studio behind the 3D roguelike deckbuilder Cardtographer.
@@ -401,7 +401,7 @@ studios:
       - AsteroPIX
     added_at: '2026-11-08T20:25:13.809Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: EdenSpiel
     url: https://edenspiel.com/
     description: Munich studio behind Sixth Force, a family co-op action-adventure for two players.
@@ -419,7 +419,7 @@ studios:
       youtube: https://www.youtube.com/@EdenSpiel
     added_at: '2026-11-08T20:25:13.810Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Andarion Games
     url: https://www.andarion-games.com/
     description: Mainz studio making serious games, learning apps and digital twins, including the times-table game Einmaleinsjagd.
@@ -439,7 +439,7 @@ studios:
       instagram: https://www.instagram.com/andarion_games/
     added_at: '2026-11-08T20:25:13.811Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Food for Thought Media
     url: https://foodforthoughtmedia.com/
     description: Berlin studio making narrative games and workshops on inclusion, identity and social issues for classrooms and youth work.
@@ -459,7 +459,7 @@ studios:
       linkedin: https://linkedin.com/company/food-for-thought-media
     added_at: '2026-11-08T20:25:13.812Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Fictiorama Studios
     url: https://www.fictiorama.com/
     description: Indie studio making narrative games such as Do Not Feed the Monkeys and The Fabulous Fear Machine.
@@ -480,7 +480,7 @@ studios:
       youtube: https://www.youtube.com/user/fictiorama
     added_at: '2026-11-08T20:25:13.813Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kaiju Games
     url: https://kaijugames.es/
     description: Game and app studio making PC, console and mobile titles, including the first-person mystery Room Zero, plus serious games.
@@ -498,7 +498,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kaijugames
     added_at: '2026-11-08T20:25:13.814Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kraken Empire
     url: https://www.krakenempire.com/
     description: Indie studio behind the 3D space shooter Kromaia and the physics-based strategy game Toy Tactics.
@@ -518,7 +518,7 @@ studios:
       x: https://twitter.com/krakenempire
     added_at: '2026-11-08T20:25:13.815Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mechanic Games
     url: https://mechanicgames.net/
     description: Studio making games and apps with a social-impact focus, including Crea tu propio monstruo, plus gamification projects.
@@ -540,7 +540,7 @@ studios:
       youtube: https://www.youtube.com/@mechanicgamestv
     added_at: '2026-11-08T20:25:13.816Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: RolldBox Games
     url: https://rolldbox.com/
     description: 'Indie studio making story-driven games with a positive message, such as Alex & Arty and Masks of the Void: Origins.'
@@ -559,7 +559,7 @@ studios:
       youtube: https://www.youtube.com/@RolldBoxGames
     added_at: '2026-11-08T20:25:13.817Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: The Breach Studios
     url: https://thebreachstudios.com/
     description: Game developer with several teams working on original titles and co-development, including an official LaLiga collectible game.
@@ -576,7 +576,7 @@ studios:
       linkedin: https://www.linkedin.com/company/the-breach-studios/
     added_at: '2026-11-08T20:25:13.818Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: EP Games
     url: https://www.epgames.gg/
     description: Independent studio developing and self-publishing co-op multiplayer games for PC and consoles, including Oppidum and Queendoom.
@@ -598,7 +598,7 @@ studios:
       x: https://twitter.com/EPGames
     added_at: '2026-11-08T20:25:13.819Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bionic Ape
     url: https://bionicape.com/
     description: Studio building games, multiplayer backends, VR/XR systems and Unreal Engine plugins, with its own titles such as The Prison.
@@ -617,7 +617,7 @@ studios:
       youtube: https://www.youtube.com/channel/UC5iBSV_9PGQHyXLFM0Uy8Og
     added_at: '2026-11-08T20:25:13.820Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Didactoons
     url: https://www.didactoons.com/
     description: Educational game studio making story-driven learning games for children on mobile.
@@ -635,7 +635,7 @@ studios:
       youtube: https://www.youtube.com/c/Didactoons
     added_at: '2026-11-08T20:25:13.821Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Daydream Software
     url: https://www.daydreamsoftware.es/
     description: Canary Islands studio making Unity games and apps, including the racket sport game eCrossminton for PS4, Switch and Steam.
@@ -654,7 +654,7 @@ studios:
       x: https://twitter.com/DaydreamSoftwar
     added_at: '2026-11-08T20:25:13.822Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: GGTech Studios
     url: https://ggtechstudios.com/
     description: 'Spanish game developer behind Temtem: Swarm, now working on a new sword-and-sorcery project.'
@@ -669,7 +669,7 @@ studios:
       - 'Temtem: Swarm'
     added_at: '2026-11-08T20:25:13.823Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bluetile Games
     url: https://www.bluetile.com/
     description: Casual mobile game studio making long-lived relaxing games, with over 25 million monthly active users.
@@ -682,7 +682,7 @@ studios:
       - mobile
     added_at: '2026-11-08T20:25:13.824Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DALOAR
     url: https://daloar.com/
     description: Multidisciplinary game studio developing the narrative paranormal horror game The Occultist.
@@ -699,7 +699,7 @@ studios:
       youtube: https://www.youtube.com/@DaloarStudios
     added_at: '2026-11-08T20:25:13.825Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Epictellers Entertainment
     url: https://www.epictellers.com/
     description: 'Remote-first studio founded in Barcelona, making the role-playing game Starfinder: Afterlight.'
@@ -713,7 +713,7 @@ studios:
     founded: 2023
     added_at: '2026-11-08T20:25:13.826Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cosmic Spell
     url: https://www.cosmicspell.com/
     description: Studio making tactical RPGs and card-based adventures, with its first tactical RPG in development.
@@ -726,7 +726,7 @@ studios:
       - pc
     added_at: '2026-11-08T20:25:13.827Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Inverge Studios
     url: https://invergestudios.com/
     description: Indie studio making adventure games for PC and consoles, including Effie and Creatures of Ava.
@@ -745,7 +745,7 @@ studios:
       - Peregrino
     added_at: '2026-11-08T20:25:13.828Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: EF Games
     url: https://ef.games/
     description: Madrid game studio backed by a major industry group, developing original multiplayer IPs.
@@ -758,7 +758,7 @@ studios:
       - pc
     added_at: '2026-11-08T20:25:13.829Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tellmewow
     url: https://tellmewow.com/
     description: Mobile studio making casual games for seniors, educational games for kids and cognitive training apps.
@@ -772,7 +772,7 @@ studios:
       - mobile
     added_at: '2026-11-08T20:25:13.830Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Entalto Studios
     url: https://entaltostudios.com/
     description: 'Studio offering publishing, co-development and porting for indie developers, and making games such as The Alighieri Circle: Dante''s Bloodline.'
@@ -787,7 +787,7 @@ studios:
       - console
     added_at: '2026-11-08T20:25:13.831Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Moonmana
     url: https://moonmana.com/
     description: Game development outsourcing studio providing full-cycle development, 2D and 3D art, animation and porting, alongside its own games.
@@ -802,7 +802,7 @@ studios:
       - mobile
     added_at: '2026-11-08T20:25:13.832Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Quasar Factory Games
     url: https://quasarfactory.com/
     description: Studio behind Master of Cladia, an online strategy card game, and its follow-up Master of Vega.
@@ -816,8 +816,8 @@ studios:
     notable:
       - Master of Cladia
     added_at: '2026-11-08T20:25:13.833Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Sunrock Games
     url: https://sunrockgames.com/
     description: Game development and co-development studio offering full-cycle development, art, multiplayer, porting and LiveOps for publishers.
@@ -832,7 +832,7 @@ studios:
       - mobile
     added_at: '2026-11-08T20:25:13.834Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Aldora Games
     url: https://aldoragames.com/
     description: Málaga studio developing and publishing its own PC games since 2019.
@@ -846,7 +846,7 @@ studios:
     founded: 2019
     added_at: '2026-11-08T20:25:13.835Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DEP Games
     url: https://depgames.es/
     description: Indie studio making games such as Unicorn Wars, based on Alberto Vázquez's animated film, and Microbian.
@@ -859,4 +859,4 @@ studios:
       - pc
     added_at: '2026-11-08T20:25:13.836Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

@@ -17,7 +17,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/toybox-nz/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.047Z'
   - name: DeeDee Animation Studio
     url: https://www.deedeestudio.net/en
@@ -46,8 +46,8 @@ studios:
       vimeo: https://vimeo.com/deedeestudio
       x: https://x.com/deedeeanimation
       behance: https://www.behance.net/deedee-studio
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.088Z'
   - name: Mytoon
     url: https://mytoon.vn/
@@ -67,7 +67,7 @@ studios:
       vimeo: https://vimeo.com/mytoon2danimationstudio
     size: small
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.128Z'
   - name: JAM Animation
     url: https://jamstudio.vn/
@@ -84,7 +84,7 @@ studios:
     social:
       youtube: https://www.youtube.com/user/JamAnimationvn
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.169Z'
   - name: GENO STUDIO
     url: https://www.genostudio.co.jp/
@@ -104,7 +104,7 @@ studios:
     social:
       x: https://x.com/geno_studio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.211Z'
   - name: GEMBA
     url: https://gemba.co.jp/
@@ -127,7 +127,7 @@ studios:
     social:
       x: https://twitter.com/gemba_inc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.252Z'
   - name: ARVO ANIMATION
     url: https://arvo-animation.co.jp/
@@ -152,7 +152,7 @@ studios:
     social:
       x: https://twitter.com/ARVO_ANIMATION
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.291Z'
   - name: REVOROOT
     url: https://revoroot.co.jp/
@@ -166,7 +166,7 @@ studios:
       - advertising
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.331Z'
   - name: THA LTD.
     url: https://tha.jp/
@@ -185,7 +185,7 @@ studios:
       - TOKYO NODE identity
       - Cornelius motion graphics
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.372Z'
   - name: Shortline Studio
     url: https://shortlinestudio.com/
@@ -200,7 +200,7 @@ studios:
     founded: 2019
     careers: https://shortlinestudio.com/career/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.415Z'
   - name: Stellar Horizon Studios
     url: https://stellarhorizonstudios.com/
@@ -220,7 +220,7 @@ studios:
       artstation: https://www.artstation.com/stellarhorizon
       x: https://x.com/StellarHrzn
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.457Z'
   - name: CraveFX
     url: https://cravefx.com/
@@ -245,7 +245,7 @@ studios:
     size: small
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.499Z'
   - name: CRESCENT
     url: https://www.crescentinc.co.jp/
@@ -268,7 +268,7 @@ studios:
       x: https://twitter.com/jp_crescentinc
       youtube: https://www.youtube.com/user/crescentinc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.578Z'
   - name: ZEXCS
     url: https://www.zexcs.co.jp/
@@ -283,7 +283,7 @@ studios:
     social:
       x: https://twitter.com/zexcs_animation
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.620Z'
   - name: Rayven Studios
     url: https://www.rayvenstudios.com/
@@ -304,7 +304,7 @@ studios:
       linkedin: https://pk.linkedin.com/company/rayven-studios
       artstation: https://www.artstation.com/rayvenstudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:48:15.741Z'
   - name: Powerhouse Animation
     url: https://www.powerhouseanimation.com/
@@ -333,7 +333,7 @@ studios:
       instagram: https://www.instagram.com/powerhouseanimation/
       x: https://twitter.com/powerhouseanim
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:17.769Z'
   - name: Slap Happy Cartoons
     url: https://slaphappycartoons.com/
@@ -355,7 +355,7 @@ studios:
       x: https://x.com/slaphappycan
     founded: 2004
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:17.819Z'
   - name: Big Bad Boo Studios
     url: https://bigbadboo.com/
@@ -377,7 +377,7 @@ studios:
       instagram: https://www.instagram.com/bigbadboostudios/
       youtube: https://www.youtube.com/channel/UCRRrZMpb4801TZQ_xdbP1yw
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:17.865Z'
   - name: Wild Canary
     url: https://www.wildcanary.com/
@@ -396,7 +396,7 @@ studios:
       - Mira, Royal Detective
       - Puppy Dog Pals
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:17.911Z'
   - name: Starburns Industries
     url: https://www.starburnsindustries.com/
@@ -412,7 +412,7 @@ studios:
     notable:
       - Anomalisa
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:17.955Z'
   - name: XVIVO
     url: https://xvivo.com/
@@ -432,7 +432,7 @@ studios:
       youtube: https://www.youtube.com/user/XVIVOAnimation
       x: https://twitter.com/XVIVO
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:17.995Z'
   - name: Awesome Inc
     url: https://awesomeinc.com/
@@ -452,7 +452,7 @@ studios:
       x: https://twitter.com/AwesomeInc_Atl
     founded: 2005
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.035Z'
   - name: Phosphene
     url: https://www.phosphenefx.com/
@@ -471,7 +471,7 @@ studios:
       - Escape at Dannemora
       - Hostiles
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.076Z'
   - name: VERSA Studios
     url: https://www.versastudios.com/
@@ -497,7 +497,7 @@ studios:
       instagram: https://www.instagram.com/versastudios
       linkedin: https://www.linkedin.com/company/versastudiosuk
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.118Z'
   - name: Ático
     url: https://www.atico.cr/
@@ -522,7 +522,7 @@ studios:
       vimeo: https://vimeo.com/studioatico
       youtube: https://www.youtube.com/@aticocr
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.159Z'
   - name: Milà Animation
     url: https://milaanimation.com/
@@ -547,7 +547,7 @@ studios:
       instagram: https://www.instagram.com/milaanimation/
       vimeo: https://vimeo.com/milaanimation
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.200Z'
   - name: Marte Studio
     url: https://www.martestudio.com/
@@ -572,7 +572,7 @@ studios:
       instagram: https://www.instagram.com/real.martestudio/
       x: https://twitter.com/MarteCR
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.244Z'
   - name: Makaco
     url: https://www.makaco.pe/
@@ -592,7 +592,7 @@ studios:
       instagram: https://www.instagram.com/makacopost/
       vimeo: https://vimeo.com/makaco
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.285Z'
   - name: Acho Studio
     url: https://achostudio.com/
@@ -616,7 +616,7 @@ studios:
     social:
       instagram: https://www.instagram.com/achostudio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.325Z'
   - name: Morphine
     url: https://www.morphine.com.uy/
@@ -641,7 +641,7 @@ studios:
       vimeo: https://vimeo.com/morphinemotiongraphics
       behance: https://www.behance.net/Morphine-MG
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.364Z'
   - name: Melocotón Studio
     url: https://melocotonstudio.com/
@@ -665,7 +665,7 @@ studios:
       instagram: https://www.instagram.com/melocotonstudiovfx
       youtube: https://www.youtube.com/channel/UCRGF4uR8w9budfHGbym9tEQ
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.405Z'
   - name: Óol Digital
     url: https://www.ooldigital.com/
@@ -684,7 +684,7 @@ studios:
       instagram: https://www.instagram.com/ooldigital/
       linkedin: https://www.linkedin.com/company/ool-digital-studio/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.446Z'
   - name: Antídoto 56
     url: https://www.antidoto56.com/
@@ -709,7 +709,7 @@ studios:
       youtube: https://www.youtube.com/c/Antidoto56
       behance: https://www.behance.net/antidoto56/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.488Z'
   - name: Ntropic
     url: https://www.ntropic.com/
@@ -744,7 +744,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ntropic/
       x: https://twitter.com/ntropic
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.528Z'
   - name: Tryptyc
     url: https://www.tryptyc.com/
@@ -767,7 +767,7 @@ studios:
       instagram: https://www.instagram.com/tryptyc_vfx/
       linkedin: https://ca.linkedin.com/company/tryptycvfxinc
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.568Z'
   - name: Vitality VFX
     url: https://www.vitalityvfx.com/
@@ -789,7 +789,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/vitality-vfx/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.607Z'
   - name: Artanim
     url: https://artanim.ch/
@@ -814,7 +814,7 @@ studios:
       youtube: https://www.youtube.com/@artanim_mocap
       x: http://www.twitter.com/artanim_mocap
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.648Z'
   - name: HouseSpecial
     url: https://housespecial.com/
@@ -840,7 +840,7 @@ studios:
       linkedin: https://www.linkedin.com/company/housespecial
       vimeo: https://vimeo.com/housespecial
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.687Z'
   - name: XR Stage
     url: https://www.xrstage.com/
@@ -858,7 +858,7 @@ studios:
     social:
       x: http://twitter.com/xrstage
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.728Z'
   - name: Kickstart Entertainment
     url: https://www.kickstartent.com/
@@ -885,7 +885,7 @@ studios:
     social:
       instagram: https://www.instagram.com/kickstartent/
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.769Z'
   - name: Pipeline Studios
     url: https://www.pipelinestudios.com/
@@ -910,7 +910,7 @@ studios:
       linkedin: https://www.linkedin.com/company/pipeline-studios-inc/
       x: https://twitter.com/pipelinestudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.809Z'
   - name: Goldtooth
     url: https://goldtooth.com/
@@ -938,7 +938,7 @@ studios:
       vimeo: https://vimeo.com/goldtooth
       x: https://twitter.com/goldtooth_co
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.851Z'
   - name: Dark Bay
     url: https://dark-bay.com/
@@ -952,7 +952,7 @@ studios:
       - film
       - episodic
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.891Z'
   - name: Lion Forge Entertainment
     url: https://www.lionforgeentertainment.com/
@@ -976,7 +976,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lion-forge-ent/
       x: https://x.com/LionForgeEnter
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.935Z'
   - name: Cuppa Coffee Studios
     url: https://www.cuppacoffee.com/
@@ -997,5 +997,5 @@ studios:
       - Ugly Americans
       - Bruno and the Banana Bunch
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:58:18.975Z'

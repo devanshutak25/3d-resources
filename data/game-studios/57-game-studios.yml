@@ -14,7 +14,7 @@ studios:
       - Lithium
     added_at: '2026-11-08T20:25:13.637Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: KUBI Games
     url: https://kubi-games.com/
     description: 'Brno indie studio behind the medieval action RPG 1428: Shadows over Silesia and Kubikon 3D.'
@@ -34,7 +34,7 @@ studios:
       instagram: https://www.instagram.com/kubigamescz
     added_at: '2026-11-08T20:25:13.638Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: The Wild Gentlemen
     url: https://thewildgentlemen.com/
     description: Budapest indie studio of about 23 people behind the noir adventure Chicken Police and its follow-ups.
@@ -53,7 +53,7 @@ studios:
       linkedin: https://www.linkedin.com/company/the-wild-gentlemen
     added_at: '2026-11-08T20:25:13.639Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Primal Game Studio
     url: https://primalgs.com/
     description: Budapest developer of the dark fantasy action RPG Mandragora, making PC and console games and offering co-development.
@@ -73,7 +73,7 @@ studios:
       linkedin: https://www.linkedin.com/company/primal-game-studio
     added_at: '2026-11-08T20:25:13.640Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Yigsoft
     url: https://yigsoft.dev/
     description: Budapest game development company working with CD PROJEKT RED on The Witcher 3 and Cyberpunk 2077 updates, ports and the REDmod tools.
@@ -91,7 +91,7 @@ studios:
       - Cyberpunk 2077 REDmod
     added_at: '2026-11-08T20:25:13.641Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: About Fun
     url: https://www.about-fun.com/
     description: Prague mobile game studio behind the WarFriends PvP shooter, Tiny Miners and Mega Dead Pixel.
@@ -110,8 +110,8 @@ studios:
       - Mega Dead Pixel
       - Cut and Hack
     added_at: '2026-11-08T20:25:13.642Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: AppsGears
     url: https://appsgears.com/
     description: Ostrava indie studio making puzzle and adventure games for Nintendo Switch, PC and mobile, plus math apps for kids.
@@ -135,7 +135,7 @@ studios:
       linkedin: https://www.linkedin.com/company/AppsGears
     added_at: '2026-11-08T20:25:13.643Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Beresnev Games
     url: https://beresnev.games/
     description: Prague mobile game studio making casual and hyper-casual titles such as Race Master 3D and Flippy Knife.
@@ -155,7 +155,7 @@ studios:
       linkedin: https://www.linkedin.com/company/beresnev-games/
     added_at: '2026-11-08T20:25:13.644Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cinemax Games
     url: https://cinemaxgames.com/
     description: Independent Prague developer and publisher since 1998, behind Inquisitor, the Rytmik music apps and The Keep.
@@ -176,7 +176,7 @@ studios:
       - Jim Is Moving Out!
     added_at: '2026-11-08T20:25:13.645Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Flyboys Games
     url: https://www.flyboys.games/
     description: Aviation game studio making airport management and flight games, best known for World of Airports.
@@ -197,7 +197,7 @@ studios:
       instagram: https://www.instagram.com/flyboys.games/
     added_at: '2026-11-08T20:25:13.646Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Flying Rat Studio
     url: https://www.flying-rat.studio/
     description: Prague co-development team handling gameplay systems, optimization and console ports for other studios, and making its own game Pit Panic.
@@ -219,7 +219,7 @@ studios:
       instagram: https://instagram.com/flyingrat.studio
     added_at: '2026-11-08T20:25:13.647Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Fuchs+Dachs
     url: https://www.fuchsdachs.com/
     description: Prague indie studio making story-driven premium games, co-creator of the cinematic platformer Ministry of Broadcast.
@@ -238,7 +238,7 @@ studios:
       instagram: https://instagram.com/fuchsdachs
     added_at: '2026-11-08T20:25:13.648Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Gamajun Games
     url: http://gamajun-games.com/
     description: Brno studio of industry veterans making its own games such as Street Power Football and working on projects for external clients.
@@ -258,7 +258,7 @@ studios:
       linkedin: https://www.linkedin.com/company/gamajun-games/
     added_at: '2026-11-08T20:25:13.649Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Main Quest
     url: https://www.mainquest.com/
     description: Young Brno game studio, maker of the 3D platformer Shy Eye Labyrinth, now working on mobile games.
@@ -275,7 +275,7 @@ studios:
       - 'Shy Eye Labyrinth: The Incredible Mystery'
     added_at: '2026-11-08T20:25:13.650Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: NOXGAMES
     url: https://noxgames.com/
     description: Brno mobile game studio with 150+ released titles across tower defense, strategy, RPG and action genres.
@@ -293,8 +293,8 @@ studios:
       instagram: https://www.instagram.com/nox_games/
       linkedin: https://www.linkedin.com/company/noxgames-s-r-o
     added_at: '2026-11-08T20:25:13.651Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Paper Bunker
     url: https://paperbunker.cz/
     description: Ostrava indie studio making games for mobile, PC, VR and console, including The Pillar, Splash Cars and Socket Fighters.
@@ -316,7 +316,7 @@ studios:
       instagram: https://instagram.com/paperbunkergames/
     added_at: '2026-11-08T20:25:13.652Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zoemi Games
     url: https://zoemigames.com/
     description: Prague indie studio making handcrafted, story-driven games, starting with Subsequence.
@@ -332,7 +332,7 @@ studios:
       - Subsequence
     added_at: '2026-11-08T20:25:13.653Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Leveland Studios
     url: https://www.levelandstudios.com/
     description: Brno studio doing gameplay systems and technical work for game teams, developing its own systems-driven IP and running GamesCrunch events.
@@ -347,7 +347,7 @@ studios:
     founded: 2016
     added_at: '2026-11-08T20:25:13.654Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Lonely Troops
     url: https://www.lonelytroops.com/
     description: Two-person Slovak team behind the Hero of the Kingdom adventure RPG series and the Townopolis city sims.
@@ -367,7 +367,7 @@ studios:
       - Townopolis
     added_at: '2026-11-08T20:25:13.655Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Triple Hill Interactive
     url: https://triple-hill.com/
     description: Košice indie studio behind Die by the Blade, a one-hit-kill samurai sword fighting game.
@@ -382,7 +382,7 @@ studios:
       - Die by the Blade
     added_at: '2026-11-08T20:25:13.656Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Cypronia
     url: http://www.cypronia.com/
     description: 'Michalovce indie developer, publisher and console porting house with 40+ released games such as Cube Life: Island Survival.'
@@ -403,8 +403,8 @@ studios:
     social:
       instagram: https://www.instagram.com/cypronia1/
     added_at: '2026-11-08T20:25:13.657Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Black Deer Games
     url: http://blackdeergames.com/
     description: Prešov indie studio making PC and console games, known for Juro Janosik and the Viking strategy game Hordeguard.
@@ -425,7 +425,7 @@ studios:
       linkedin: https://www.linkedin.com/company/black-deer-games/
     added_at: '2026-11-08T20:25:13.658Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Webnetic
     url: https://webnetic.sk/
     description: Slovak indie studio and publisher bringing small puzzle, arcade and horror games to Nintendo Switch, Xbox and Steam.
@@ -443,7 +443,7 @@ studios:
       instagram: https://www.instagram.com/webnetic_sk/
     added_at: '2026-11-08T20:25:13.659Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rembrosoft
     url: https://www.rembrosoft.com/
     description: Košice indie studio making strategy games such as the colony builder Colonize, plus game art and tools work.
@@ -461,7 +461,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rembrosoft
     added_at: '2026-11-08T20:25:13.660Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Charged Monkey
     url: https://chargedmonkey.com/
     description: Mobile free-to-play game studio with offices in Prague and Bratislava, maker of What The Hen! and Train King Tycoon.
@@ -485,7 +485,7 @@ studios:
       instagram: https://instagram.com/chargedmonkeystudio
     added_at: '2026-11-08T20:25:13.661Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Centurion Developments
     url: https://centuriondevelopments.sk/
     description: Slovak studio making turn-based tactics games, including the WWII title Forgotten but Unbroken and Ghost Justice.
@@ -502,7 +502,7 @@ studios:
       linkedin: https://www.linkedin.com/company/86255179
     added_at: '2026-11-08T20:25:13.662Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zu Digital
     url: https://zu.digital/
     description: Hungarian game developer making mobile and PC games, edutainment titles and work-for-hire projects such as the Sine Mora mobile port.
@@ -520,7 +520,7 @@ studios:
       - Sine Mora (mobile)
     added_at: '2026-11-08T20:25:13.663Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Terahype
     url: https://terahype.com/
     description: Independent Brno mobile game studio with 12 shipped mobile games, now running the tower defense game Boom Castle.
@@ -538,7 +538,7 @@ studios:
       linkedin: https://www.linkedin.com/company/terahype
     added_at: '2026-11-08T20:25:13.664Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Shader Mess
     url: https://shadermess.com/
     description: Two-person Prague indie studio behind the point-and-click adventure Whispers of Prague and the brick-breaker RPG Beyond The Space Wall.
@@ -556,7 +556,7 @@ studios:
       instagram: https://www.instagram.com/shadermess
     added_at: '2026-11-08T20:25:13.665Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Amenti Studio
     url: https://amentistudio.com/
     description: Czech indie studio behind The Book of Aaru, a roguelite action game mixing Egyptian mythology with sci-fi.
@@ -574,7 +574,7 @@ studios:
       linkedin: https://www.linkedin.com/company/amenti-studio
     added_at: '2026-11-08T20:25:13.666Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Troglodyte Studio
     url: https://www.troglodytestudio.com/
     description: 'Two-person Czech indie studio making unusual adventure games, including The Happies: Amber Falcon.'
@@ -589,7 +589,7 @@ studios:
       - 'The Happies: Doomsday Stories'
     added_at: '2026-11-08T20:25:13.667Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SMARTcreative
     url: https://smartcreative.cz/
     description: Czech game studio making strategy and RPG games such as Tiny Pharaoh, Eternis Heroes and the dice roguelike Luck & Loot.
@@ -607,7 +607,7 @@ studios:
       instagram: https://www.instagram.com/smartcreative.games/
     added_at: '2026-11-08T20:25:13.668Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: All Hats
     url: https://allhats.gg/
     description: Studio building Roblox experiences, both original titles and custom branded games for IP holders.
@@ -624,7 +624,7 @@ studios:
       linkedin: https://www.linkedin.com/company/all-hats/
     added_at: '2026-11-08T20:25:13.669Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Channel37
     url: https://channel37.co/
     description: Indie studio developing the survival game The Last Caretaker.
@@ -642,7 +642,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wearechannel37/
     added_at: '2026-11-08T20:25:13.670Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Critical Force
     url: https://criticalforce.fi/
     description: Mobile developer of online multiplayer shooters, best known for the tactical shooter Critical Ops.
@@ -664,7 +664,7 @@ studios:
       linkedin: https://www.linkedin.com/company/criticalforce
     added_at: '2026-11-08T20:25:13.671Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DIRGA Games
     url: https://dirgagames.com/
     description: Five-person indie studio that made the PC game THYSIASTERY.
@@ -681,7 +681,7 @@ studios:
       linkedin: https://www.linkedin.com/company/dirgagames/
     added_at: '2026-11-08T20:25:13.672Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hanki Games
     url: https://hankigames.com/
     description: Indie studio behind Sledders, a physics-based snowmobile game for PC and consoles.
@@ -699,7 +699,7 @@ studios:
       - Sledders
     added_at: '2026-11-08T20:25:13.673Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Horsefly Games
     url: https://horsefly.games/
     description: Indie studio making narrative and arcade games for PC and consoles.
@@ -721,7 +721,7 @@ studios:
       instagram: https://www.instagram.com/horseflygames/
     added_at: '2026-11-08T20:25:13.674Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Hyperkani
     url: https://hyperkani.com/
     description: Casual mobile game developer whose titles have over 200 million downloads.
@@ -737,7 +737,7 @@ studios:
       - Bomber Friends
     added_at: '2026-11-08T20:25:13.675Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mainstay Games
     url: https://mainstaygames.com/
     description: Boutique studio that embeds senior developers in partner teams on live games and new projects.
@@ -748,7 +748,7 @@ studios:
       - co-dev
     added_at: '2026-11-08T20:25:13.676Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MotionVolt Games
     url: https://www.motionvolt.com/
     description: Developer of ragdoll physics stunt games for mobile, Steam and browser.
@@ -769,7 +769,7 @@ studios:
       instagram: https://www.instagram.com/motionvoltgames/
     added_at: '2026-11-08T20:25:13.677Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Normogames
     url: https://normogames.com/
     description: Small studio that has released three casual games since 2022.
@@ -783,7 +783,7 @@ studios:
       linkedin: https://www.linkedin.com/company/normogames
     added_at: '2026-11-08T20:25:13.678Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Platonic Partnership
     url: https://www.platonicpartnership.com/
     description: Narrative game studio with four original PC and console titles plus applied games for companies and the public sector.
@@ -806,7 +806,7 @@ studios:
       linkedin: https://www.linkedin.com/company/platonic-partnership/
     added_at: '2026-11-08T20:25:13.679Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Mainframe Industries
     url: https://themainframe.com/en/
     description: Venture-backed developer of Pax Dei, a social sandbox MMO.
@@ -823,7 +823,7 @@ studios:
       linkedin: https://www.linkedin.com/company/mainframe-industries/
     added_at: '2026-11-08T20:25:13.680Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: FakeFish
     url: https://www.fakefishgames.com/
     description: PC developer of around 20 people, maker of the submarine simulator Barotrauma.
@@ -839,7 +839,7 @@ studios:
       - Barotrauma
     added_at: '2026-11-08T20:25:13.681Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Futureplay
     url: https://www.futureplaygames.com/
     description: Mobile game company that has released six games, including Merge Gardens.
@@ -857,7 +857,7 @@ studios:
       linkedin: https://www.linkedin.com/company/futureplay-games/
     added_at: '2026-11-08T20:25:13.682Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kuuasema
     url: https://www.kuuasema.com/
     description: Cross-platform game developer offering full development, live ops and porting alongside its own titles.
@@ -880,7 +880,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kuuasema
     added_at: '2026-11-08T20:25:13.683Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Kyy Games
     url: https://www.kyygames.com/
     description: Game developer with its own card and RPG titles plus development and art services for other studios.
@@ -899,7 +899,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kyy-games-ltd
     added_at: '2026-11-08T20:25:13.684Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: MiTale
     url: https://www.mitalegames.com/
     description: Indie developer and publisher offering co-development for IP holders and its own story-driven games.
@@ -920,7 +920,7 @@ studios:
       instagram: https://www.instagram.com/mitalegames/
     added_at: '2026-11-08T20:25:13.685Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Rusto Games
     url: https://www.rustogames.com/
     description: Team of veteran developers, together since 2011, building games from prototypes to full multiplatform productions.
@@ -931,4 +931,4 @@ studios:
       - co-dev
     added_at: '2026-11-08T20:25:13.686Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

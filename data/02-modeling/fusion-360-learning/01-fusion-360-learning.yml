@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Autodesk Academy
       - Designers
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -39,7 +39,7 @@ entries:
       - Fusion
       - 30-Day Course
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.568Z'
   - name: Autodesk Fusion (YouTube)
     url: https://www.youtube.com/@adskFusion
@@ -60,7 +60,7 @@ entries:
       - Fusion
       - Official
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.569Z'
   - name: NYC CNC
     url: https://www.youtube.com/@NYCCNC
@@ -80,5 +80,5 @@ entries:
       - Fusion CAM
       - CNC
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.570Z'

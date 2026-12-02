@@ -20,7 +20,7 @@ entries:
       - Video Workshops
       - Industry Pros
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.554Z'
   - name: Coloso
     url: https://coloso.global/en
@@ -42,7 +42,7 @@ entries:
       - Artist Courses
       - Multilingual
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.589Z'
   - name: AnimSchool
     url: https://animschool.edu/
@@ -71,7 +71,7 @@ entries:
     dual_listed_in:
       - animation-rigging/animation-learning-channels
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.590Z'
   - name: iAnimate
     url: https://www.ianimate.net/
@@ -96,8 +96,8 @@ entries:
       - Mentored
     dual_listed_in:
       - animation-rigging/animation-learning-channels
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.591Z'
   - name: VFX Apprentice
     url: https://www.vfxapprentice.com/
@@ -114,3 +114,5 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.436Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

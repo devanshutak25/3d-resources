@@ -15,7 +15,7 @@ entries:
     readme_tags:
       - AI Pipeline
       - Industry-wide
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Real-Time Path Tracing
     url: https://www.nvidia.com/en-us/technologies/rtx/
@@ -34,7 +34,7 @@ entries:
     readme_tags:
       - Real-time RT
       - Neural
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: WebGPU Adoption
     url: https://www.w3.org/TR/webgpu/
@@ -51,7 +51,7 @@ entries:
     readme_tags:
       - WebGPU
       - Browser Compute
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Virtual Production
     url: https://www.disguise.one/
@@ -68,7 +68,7 @@ entries:
     readme_tags:
       - LED Volumes
       - Standardizing
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: redirect
   - name: Neural Rendering
     url: https://developer.nvidia.com/rtx-kit
@@ -82,7 +82,7 @@ entries:
     readme_tags:
       - Neural
       - Research
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: The Pipeline Conference
     url: https://thepipelineconference.com
@@ -97,7 +97,7 @@ entries:
     readme_tags:
       - Conference
       - Pipeline
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Cartoon Brew
     url: https://www.cartoonbrew.com/
@@ -118,7 +118,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/animation-principles
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.526Z'
   - name: GDC State of the Game Industry 2026
     url: https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/
@@ -138,7 +138,7 @@ entries:
       - learning-community-industry/salary-career-data
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.539Z'
   - name: Game Industry Library
     url: https://gameindustrylibrary.com/
@@ -155,7 +155,7 @@ entries:
       - Industry Reports
       - Market Data
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.540Z'
   - name: XDS Insights Report 2026
     url: https://xdsummit.com/xds-insights-report-download/
@@ -173,5 +173,5 @@ entries:
       - Outsourcing
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.601Z'

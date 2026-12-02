@@ -16,7 +16,7 @@ studios:
       x: https://twitter.com/afewdragons
     added_at: '2026-11-08T22:14:00.413Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: We Made A Thing Studios
     url: https://www.wemat.com.au/
     description: Adelaide studio making games and screen projects; released Box Knight on PC in 2026.
@@ -35,7 +35,7 @@ studios:
       x: https://x.com/wematstudios
     added_at: '2026-11-08T22:14:00.414Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Danger Thumbs
     url: https://www.dangerthumbs.com/
     description: Melbourne indie studio making Footy Bash, a fast arcade game based on Australian rules football.
@@ -53,7 +53,7 @@ studios:
       x: https://x.com/dangerthumbs
     added_at: '2026-11-08T22:14:00.415Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SweatyChair
     url: https://www.sweatychair.com/
     description: 'Sydney studio making offbeat mobile and PC games, including Tingus Goose and the Apple Arcade launch title Projection: First Light.'
@@ -76,7 +76,7 @@ studios:
       x: https://x.com/sweatychair
     added_at: '2026-11-08T22:14:00.416Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Tinyware Games
     url: https://www.tinywaregames.com/
     description: Perth indie team behind Misc. A Tiny Tale, an adventure game funded by Screen Australia and Screenwest.
@@ -91,7 +91,7 @@ studios:
       - Misc. A Tiny Tale
     added_at: '2026-11-08T22:14:00.417Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Wombat Brawler
     url: https://www.wombatbrawler.com/
     description: Remote indie studio making relaxing idle games, including the fishing game Cast n Chill.
@@ -114,7 +114,7 @@ studios:
       instagram: https://www.instagram.com/wombatbrawler
     added_at: '2026-11-08T22:14:00.418Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SavySoda
     url: https://savysoda.com/
     description: Melbourne developer of mobile and PC games, best known for the space strategy game Pixel Starships.
@@ -133,7 +133,7 @@ studios:
       x: https://www.x.com/savysoda
     added_at: '2026-11-08T22:14:00.419Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Smash Attack Studios
     url: https://smashattackaus.com/
     description: 'Collective of indie and AAA developers from Australia and Spain; released Nullstar: Solus on PC and consoles in 2026.'
@@ -149,7 +149,7 @@ studios:
       - 'Nullstar: Solus'
     added_at: '2026-11-08T22:14:00.420Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Monster Shop Games
     url: https://monstershopgames.com/
     description: Perth indie studio behind Pie in the Sky, published by indie.io in 2026, and Dungeon Merchant.
@@ -168,7 +168,7 @@ studios:
       youtube: https://www.youtube.com/@MonsterShopGames
     added_at: '2026-11-08T22:14:00.421Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Nomo Games
     url: https://www.nomo.studio/
     description: Small indie studio on the Sunshine Coast making casual, cozy games; co-developed the room decorating game Momento with Fat Alien Cat.
@@ -187,7 +187,7 @@ studios:
       x: https://x.com/wearenomo
     added_at: '2026-11-08T22:14:00.422Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Featherweight Games
     url: https://www.featherweightgames.com/
     description: Small Sydney studio behind the mobile hits Rodeo Stampede, Botworld Adventure and Skiing Yeti Mountain, with the PC game Chained Beasts.
@@ -208,7 +208,7 @@ studios:
       - Auto Pirates
     added_at: '2026-11-08T22:14:00.423Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: PixelCake
     url: https://pixelcake.com.au/
     description: Small studio in the Adelaide Hills making web, mobile and PC games, including the life sim Cozy Commons.
@@ -226,7 +226,7 @@ studios:
       - Cozy Commons
     added_at: '2026-11-08T22:14:00.424Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Vivink Studios
     url: https://www.vivinkstudios.com/
     description: Australian indie studio behind Ailuri, a PC adventure game released in 2025.
@@ -242,8 +242,8 @@ studios:
     social:
       x: https://x.com/vivinkstudios
     added_at: '2026-11-08T22:14:00.425Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Reuben Games
     url: https://www.deadstaticdrive.com/
     description: Melbourne indie developer of Dead Static Drive, a road-trip survival horror game released on PC in 2025.
@@ -258,7 +258,7 @@ studios:
       - Dead Static Drive
     added_at: '2026-11-08T22:14:00.426Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Actuator Digital
     url: https://actuator.digital/
     description: Game and software developer offering technical direction and work-for-hire builds, plus its own PC game On Point.
@@ -276,7 +276,7 @@ studios:
       linkedin: https://www.linkedin.com/company/actuator-digital
     added_at: '2026-11-08T22:14:00.427Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Blue Manchu
     url: https://wildbastards.com/
     description: Canberra indie studio behind the strategy shooters Void Bastards and Wild Bastards.
@@ -295,7 +295,7 @@ studios:
       x: https://twitter.com/BlueManchuGames
     added_at: '2026-11-08T22:14:00.428Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Twice Different
     url: https://winnieshole.com/
     description: Melbourne indie studio that co-developed the roguelike Ring of Pain and released Winnie's Hole in early access in 2026.
@@ -311,7 +311,7 @@ studios:
       - Winnie's Hole
     added_at: '2026-11-08T22:14:00.429Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Paper House
     url: https://www.woodweather.com/
     description: Melbourne indie studio behind the narrative game Paperbark, now making the toy-city god game Wood & Weather.
@@ -327,8 +327,8 @@ studios:
     social:
       x: https://twitter.com/WoodWeather
     added_at: '2026-11-08T22:14:00.430Z'
-    url_status: ok
-    url_last_verified: '2026-11-08'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Ultimerse
     url: https://ultimerse.com/
     description: Indie VR studio in West Melbourne behind Paper Fire Rookie, also offering VR/MR development, porting and consultancy.
@@ -347,7 +347,7 @@ studios:
       x: https://twitter.com/Ultimerse
     added_at: '2026-11-08T22:14:00.431Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Crikey Games
     url: https://crikey.io/
     description: Sydney mobile game studio with 10+ released titles, including the word puzzle Word Tour, and 350M+ total downloads.
@@ -363,7 +363,7 @@ studios:
       - Word Tour
     added_at: '2026-11-08T22:14:00.432Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Glinda Games
     url: https://www.glindagames.com/
     description: Veteran-led Australian studio offering co-development, console ports, remasters and original games, founded after the sale of Wicked Witch.
@@ -376,7 +376,7 @@ studios:
       - console
     added_at: '2026-11-08T22:14:00.433Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: All Possible Futures
     url: https://allpossiblefutures.com/
     description: Australian indie studio founded in 2019, developer of the storybook adventure The Plucky Squire, published by Devolver Digital.
@@ -394,7 +394,7 @@ studios:
       x: https://twitter.com/apossf
     added_at: '2026-11-08T22:14:00.434Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Two and a Half Studios
     url: https://www.twoandahalfstudios.com/
     description: Independent game development and publishing studio making story-rich games, including A Date with Death.
@@ -409,7 +409,7 @@ studios:
       - A Date with Death
     added_at: '2026-11-08T22:14:00.435Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Bungarra Software
     url: http://www.bungarra.com/
     description: Small Fremantle games, 3D modelling and animation studio, developer of Barton Lynch Pro Surfing.
@@ -428,7 +428,7 @@ studios:
       instagram: https://www.instagram.com/bungarrasoftware
     added_at: '2026-11-08T22:14:00.436Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Nonsense Machine
     url: https://nonsensemachine.com.au/
     description: Melbourne indie studio behind Dryft City Kyngs, released on PC in 2024.
@@ -445,7 +445,7 @@ studios:
       x: https://twitter.com/nonsensemachine
     added_at: '2026-11-08T22:14:00.437Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Stellar Advent
     url: https://stellaradvent.com/
     description: Adelaide indie studio making cute, character-driven RPGs, including the shopkeeping game Lucie's Potager.
@@ -463,7 +463,7 @@ studios:
       instagram: https://www.instagram.com/stellaradvent
     added_at: '2026-11-08T22:14:00.438Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: SporkTank
     url: https://sporktank.com/
     description: Melbourne indie studio making cozy puzzle games such as A Symmetric Escape, with Batography in development.
@@ -482,7 +482,7 @@ studios:
       x: https://x.com/TankSpork
     added_at: '2026-11-08T22:14:00.439Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: PuzzLab
     url: https://puzzlab.com.au/
     description: Small indie studio in the Blue Mountains making narrative puzzle games, including Detective Ridelle.
@@ -501,7 +501,7 @@ studios:
       x: https://x.com/PuzzLabGames
     added_at: '2026-11-08T22:14:00.440Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Blue Volcano Studio
     url: https://sidedecide.com/
     description: Sydney indie studio behind the puzzle game Side Decide, released on Steam.
@@ -516,7 +516,7 @@ studios:
       - Side Decide
     added_at: '2026-11-08T22:14:00.441Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Team WIBY
     url: https://www.phantomabyss.com/
     description: Brisbane indie team behind Phantom Abyss, an asynchronous multiplayer temple-raiding game published by Devolver Digital.
@@ -532,7 +532,7 @@ studios:
       - Phantom Abyss
     added_at: '2026-11-08T22:14:00.442Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: XGameDev
     url: https://xgamedev.com/
     description: Sunshine Coast Unity studio building games, apps, HTML5 content and training software for clients since 2010.
@@ -548,7 +548,7 @@ studios:
     founded: 2010
     added_at: '2026-11-08T22:14:00.443Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Ourpalm
     url: http://www.ourpalm.com/
     description: Beijing developer and publisher of mobile games, including licensed King of Fighters and MU card and action RPGs.
@@ -562,7 +562,7 @@ studios:
     founded: 2004
     added_at: '2026-11-08T22:14:00.444Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: G-bits
     url: https://www.g-bits.com/en/
     description: Xiamen developer of online and mobile games, known for the Asktao series and Overmortal.
@@ -584,7 +584,7 @@ studios:
       - 'Aobi Island: Dreamland'
     added_at: '2026-11-08T22:14:00.445Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: FriendTimes
     url: https://www.friendtimes.net/en/
     description: Suzhou mobile game developer of Chinese-style RPGs and casual titles such as Legend of Empress and Culinary Chaos.
@@ -603,7 +603,7 @@ studios:
       - 'Ink Sword: Jianghu'
     added_at: '2026-11-08T22:14:00.446Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Electronic Soul
     url: https://www.dianhun.cn/
     description: Hangzhou developer of PC and mobile online games (Dianhun Network), active since 2008.
@@ -617,7 +617,7 @@ studios:
       - mobile
     added_at: '2026-11-08T22:14:00.447Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Yoka Games
     url: http://www.yokagames.com/
     description: Hangzhou maker of the Legends of the Three Kingdoms (Sanguosha) card game in tabletop, PC and mobile versions.
@@ -634,7 +634,7 @@ studios:
       - War of the Three Kingdoms
     added_at: '2026-11-08T22:14:00.448Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: GLOWRIDER
     url: https://glowrider.cn/
     description: Shanghai game company whose in-house Longchao Pavilion team develops the action RPG Returning Dragon Tides.
@@ -650,7 +650,7 @@ studios:
       - Returning Dragon Tides
     added_at: '2026-11-08T22:14:00.449Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: 37 Interactive Entertainment
     url: https://www.37wan.net/
     description: Listed game company developing (37 Games studio brand) and publishing mobile and web games in China and overseas.
@@ -663,7 +663,7 @@ studios:
       - web
     added_at: '2026-11-08T22:14:00.450Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Fabled Game Studio
     url: https://fabledgame.com/
     description: Shenzhen indie studio making roguelike deckbuilders, including Pirates Outlaws and its sequel.
@@ -685,7 +685,7 @@ studios:
       youtube: https://www.youtube.com/@FabledGame
     added_at: '2026-11-08T22:14:00.451Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Spikewave Games
     url: http://www.spikewavegames.com/
     description: Hangzhou indie team founded by four veteran developers, maker of the stealth action game Evotinction.
@@ -700,7 +700,7 @@ studios:
       - Evotinction
     added_at: '2026-11-08T22:14:00.452Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Candleman Games
     url: https://store.steampowered.com/developer/candlemangames
     description: Beijing indie studio behind the narrative puzzle-platformer Exhausted Man.
@@ -715,7 +715,7 @@ studios:
       - Exhausted Man
     added_at: '2026-11-08T22:14:00.453Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Youthcat Studio
     url: https://store.steampowered.com/developer/YouthcatGames
     description: Small Chongqing indie team behind the factory-building sim Dyson Sphere Program.
@@ -731,7 +731,7 @@ studios:
       - Dyson Sphere Program
     added_at: '2026-11-08T22:14:00.454Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Recreate Games
     url: https://www.partyanimals.com/
     description: Chinese studio founded by an ex-Smartisan design director, developer of the physics brawler Party Animals.
@@ -746,7 +746,7 @@ studios:
       - Party Animals
     added_at: '2026-11-08T22:14:00.455Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Egg Hatcher
     url: https://store.steampowered.com/developer/eggHatcher
     description: Chinese indie studio behind the parenting life sim Volcano Princess.
@@ -761,7 +761,7 @@ studios:
       - Volcano Princess
     added_at: '2026-11-08T22:14:00.456Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: ConchShip Games
     url: https://www.conchship.com.cn/
     description: Kunming indie studio behind the wuxia sandbox RPG The Scroll of Taiwu.
@@ -776,7 +776,7 @@ studios:
       - The Scroll of Taiwu
     added_at: '2026-11-08T22:14:00.457Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Zerocreation Games
     url: https://store.steampowered.com/developer/Zerocreation
     description: Chinese indie developer of narrative mystery adventures set in Chinese history, such as The Hungry Lamb.
@@ -793,7 +793,7 @@ studios:
       - 'Lay a Beauty to Rest: The Darkness Peach Blossom Spring'
     added_at: '2026-11-08T22:14:00.458Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Camel Games
     url: https://www.camelgames.com/
     description: Chinese developer and operator of global mobile strategy games such as Age of Origins and War and Order.
@@ -810,7 +810,7 @@ studios:
       - Infinite Galaxy
     added_at: '2026-11-08T22:14:00.459Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Taomee
     url: https://www.61.com/
     description: Shanghai maker of kids' online and mobile games such as Seer and Mole's World, plus related animated series and films.
@@ -831,7 +831,7 @@ studios:
       - Flower Fairy
     added_at: '2026-11-08T22:14:00.460Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: DreamStep
     url: https://store.steampowered.com/developer/dreamstep
     description: Chinese indie developer of animation-style narrative games, including Songs of Life.
@@ -846,7 +846,7 @@ studios:
       - Songs of Yummy
     added_at: '2026-11-08T22:14:00.461Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
   - name: Wizard Games
     url: https://www.ssjj.cn/
     description: Hangzhou developer and operator of the Battle Teams (Shengsi Juji) online shooter series, founded in 2010.
@@ -864,4 +864,4 @@ studios:
       - Battle Teams 2
     added_at: '2026-11-08T22:14:00.462Z'
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'

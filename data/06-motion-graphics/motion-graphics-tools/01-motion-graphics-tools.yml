@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Creative
       - Visual Tools
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Experimental
       - Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -46,7 +46,7 @@ entries:
     readme_tags:
       - Nuke
       - Lens Sim
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -67,7 +67,7 @@ entries:
     readme_tags:
       - Motion Design
       - Node Compositing
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -85,7 +85,7 @@ entries:
     readme_tags:
       - Motion Design
       - Browser
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -101,7 +101,7 @@ entries:
     readme_tags:
       - Lottie
       - Motion Design
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -117,7 +117,7 @@ entries:
     readme_tags:
       - Motion Design
       - WebGPU
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
@@ -132,7 +132,7 @@ entries:
     description: A 3D plugin for After Effects that allows you to import and animate 3D models.
     license: Paid
     entry_type: plugin
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -148,7 +148,7 @@ entries:
     description: Library for physically accurate animations, works with react-three-fiber.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -173,7 +173,7 @@ entries:
         - win
         - mac
         - linux
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Easing Functions
     url: https://easings.net/
@@ -191,7 +191,7 @@ entries:
         - motion-graphics
       platform:
         - web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: Periodic Table of Motion
     url: http://foxcodex.html.xdomain.jp/index.html
@@ -208,7 +208,7 @@ entries:
         - motion-graphics
       platform:
         - web
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: unreachable
   - name: Motion Canvas
     url: https://motioncanvas.io/
@@ -224,7 +224,7 @@ entries:
       platform:
         - web
     added_at: '2026-10-05T08:51:07.126Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -247,7 +247,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.127Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Open Source
@@ -271,7 +271,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.128Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Freemium
@@ -294,7 +294,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.130Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Paid
@@ -316,7 +316,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.131Z'
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
       - Free
@@ -343,7 +343,7 @@ entries:
       - Motion Design
       - AI
     best_for: Launch films and title sequences from a text brief
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     pricing_last_verified: '2026-10-31'
   - name: EffectCraft
@@ -369,7 +369,7 @@ entries:
       - AE Alternative
       - Rust
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.396Z'
   - name: Lumit
     url: https://lumitlab.com/
@@ -395,7 +395,7 @@ entries:
       - AE Alternative
       - Beta
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.397Z'
   - name: Overlord
     url: https://battleaxe.co/overlord
@@ -415,7 +415,7 @@ entries:
       - After Effects
       - Figma
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.407Z'
   - name: Motion Studio (Mt. Mograph)
     url: https://mtmograph.com/products/motion
@@ -437,7 +437,7 @@ entries:
       - After Effects
       - Easing
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.409Z'
   - name: Newton 4
     url: https://www.motionboutique.com/products/newton-4
@@ -460,7 +460,7 @@ entries:
       - After Effects
       - Physics
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.410Z'
   - name: Bolt CEP
     url: https://github.com/hyperbrew/bolt-cep
@@ -481,7 +481,7 @@ entries:
       - CEP
       - Dev
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.412Z'
   - name: HyperFrames
     url: https://hyperframes.heygen.com/
@@ -504,7 +504,7 @@ entries:
       - HTML to Video
       - Agents
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.430Z'
   - name: Theatre.js
     url: https://www.theatrejs.com/
@@ -524,7 +524,7 @@ entries:
       - Web Animation
       - Three.js
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.432Z'
   - name: Motionity
     url: https://www.motionity.app/
@@ -543,7 +543,7 @@ entries:
       - Browser
       - Keyframes
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.434Z'
   - name: Excalimate
     url: https://excalimate.com/
@@ -564,7 +564,7 @@ entries:
       - Excalidraw
       - Lottie
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.437Z'
   - name: Expressive Animator
     url: https://expressive.app/expressive-animator/
@@ -586,7 +586,7 @@ entries:
       - SVG
       - Lottie
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.438Z'
   - name: Keyshape
     url: https://www.keyshapeapp.com/
@@ -606,7 +606,7 @@ entries:
       - SVG
       - Lottie
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.440Z'
   - name: SVGator
     url: https://www.svgator.com/
@@ -625,7 +625,7 @@ entries:
       - SVG
       - Browser
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.443Z'
   - name: Linearity Move
     url: https://www.linearity.io/move/
@@ -645,7 +645,7 @@ entries:
       - iPad
       - Lottie
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.445Z'
   - name: Choreo
     url: https://www.choreomotion.app/
@@ -664,7 +664,7 @@ entries:
       - UI Motion
       - Browser
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.447Z'
   - name: ThorVG
     url: https://www.thorvg.org/
@@ -693,7 +693,7 @@ entries:
       - Lottie
       - Renderer
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.450Z'
   - name: Kilnframe
     url: https://kilnframe.com/
@@ -717,7 +717,7 @@ entries:
       - Premiere
       - Resolve
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.455Z'
   - name: Shader Lab
     url: https://eng.basement.studio/tools/shader-lab
@@ -740,7 +740,7 @@ entries:
       - Shaders
       - WebGPU
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.496Z'
   - name: Lowkey Studio
     url: https://lowkeyviewer.com/studio/
@@ -762,7 +762,7 @@ entries:
       - Compositor
       - WebGPU
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.506Z'
   - name: 3dsvg
     url: https://3dsvg.design/
@@ -780,7 +780,7 @@ entries:
     readme_tags:
       - SVG to 3D
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.522Z'
   - name: DitherFactory
     url: https://lacimatools.com/ditherfactory
@@ -800,7 +800,7 @@ entries:
       - After Effects
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.891Z'
   - name: Expression Alchemist
     url: https://www.expressionalchemist.com/
@@ -819,7 +819,7 @@ entries:
       - motion-graphics-video/after-effects-learning
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.894Z'
   - name: Vizibeat
     url: https://vizibeat.com/
@@ -847,7 +847,7 @@ entries:
       - vfx-compositing-virtual-production/virtual-production
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.903Z'
   - name: Motion Dock (Motion Fun)
     url: https://motionfun.net/motion-dock
@@ -864,7 +864,7 @@ entries:
       - After Effects
       - Panel
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.911Z'
   - name: Plainly
     url: https://www.plainlyvideos.com/
@@ -886,7 +886,7 @@ entries:
     readme_tags:
       - Template Automation
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.912Z'
   - name: Code Runner 2 (Jake In Motion)
     url: https://www.jakeinmotion.com/code-runner
@@ -908,7 +908,7 @@ entries:
     dual_listed_in:
       - motion-graphics-video/after-effects-learning
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.913Z'
   - name: MatterAE
     url: https://www.matterae.com
@@ -931,7 +931,7 @@ entries:
       - After Effects
       - Physics
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.914Z'
   - name: VKO Shader (VKO1)
     url: https://temperamento.net/vko1/VKO1-AfterEffects.html
@@ -954,7 +954,7 @@ entries:
       - GLSL
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.915Z'
   - name: Citron (Animator NOW)
     url: https://animatornow.com/citron/
@@ -976,7 +976,7 @@ entries:
       - After Effects
       - Graph Editor
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.916Z'
   - name: Anubis
     url: https://battleaxe.co/anubis
@@ -993,6 +993,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.470Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: Buttcapper
     url: https://battleaxe.co/buttcapper
     description: Free Battle Axe script that changes stroke caps and joins on selected paths, layers or the whole comp at once.
@@ -1008,6 +1010,8 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.474Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
   - name: AEUX
     url: https://google.github.io/AEUX/
     description: Open-source panel that transfers Figma and Sketch layers into After Effects as editable shape, text and image layers. Repo archived in 2024.
@@ -1022,3 +1026,5 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.477Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok

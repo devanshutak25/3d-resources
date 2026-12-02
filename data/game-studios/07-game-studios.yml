@@ -18,7 +18,7 @@ studios:
       x: https://x.com/gamecom_team
       instagram: https://www.instagram.com/gamecomteam
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.074Z'
   - name: Mojiken Studio
     url: https://mojikenstudio.com/
@@ -37,7 +37,7 @@ studios:
       - A Raven Monologue
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.082Z'
   - name: Touchten Games
     url: https://www.touchten.com/
@@ -57,7 +57,7 @@ studios:
       instagram: https://www.instagram.com/touchtengames
       linkedin: https://www.linkedin.com/company/touchtengames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.090Z'
   - name: Stairway Games
     url: https://www.stairwaygames.com/
@@ -73,7 +73,7 @@ studios:
     notable:
       - Coral Island
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.099Z'
   - name: Persona Theory Games
     url: https://personatheory.com/
@@ -92,7 +92,7 @@ studios:
       instagram: https://www.instagram.com/personatheory
       linkedin: https://www.linkedin.com/company/persona-theory-games
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.108Z'
   - name: Spacepup Entertainment
     url: https://www.gospacepups.com/
@@ -111,7 +111,7 @@ studios:
     social:
       x: https://x.com/gospacepups
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.116Z'
   - name: Forust Studio
     url: https://foruststudio.com/
@@ -130,7 +130,7 @@ studios:
       instagram: https://instagram.com/foruststudio
       x: https://x.com/foruststudio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.124Z'
   - name: Metronomik
     url: https://www.metronomik.net/
@@ -150,7 +150,7 @@ studios:
     social:
       x: https://x.com/MetronomikIncEN
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.133Z'
   - name: Kaigan Games
     url: https://kaigangames.com/
@@ -168,7 +168,7 @@ studios:
     notable:
       - SIMULACRA
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.142Z'
   - name: Garena
     url: https://www.garena.com/
@@ -188,8 +188,8 @@ studios:
     founded: 2009
     size: large
     careers: https://careers.garena.com
-    url_status: ok
-    url_last_verified: '2026-11-02'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.150Z'
   - name: IGG
     url: https://www.igg.com/
@@ -209,7 +209,7 @@ studios:
     size: large
     careers: https://jobs.igg.com
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.159Z'
   - name: Battlebrew Productions
     url: https://www.battle-brew.com/
@@ -227,7 +227,7 @@ studios:
       instagram: https://www.instagram.com/battlebrewpro
       x: https://x.com/battlebrewpro
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.169Z'
   - name: Koei Tecmo Singapore
     url: https://www.koeitecmo.com.sg/
@@ -249,7 +249,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/koeitecmosingapore
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.177Z'
   - name: Ubisoft Singapore
     url: https://www.ubisoft.com/en-us/company/careers/locations/singapore
@@ -271,7 +271,7 @@ studios:
     social:
       instagram: https://instagram.com/ubisoftsingapore
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.186Z'
   - name: Nabi Studios
     url: https://www.nabistudios.com/
@@ -286,7 +286,7 @@ studios:
       - Toribash
     careers: https://www.nabistudios.com/careers.php
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.194Z'
   - name: The Gentlebros
     url: https://thegentlebros.com/
@@ -310,7 +310,7 @@ studios:
       x: https://x.com/TheGentlebros
       instagram: https://www.instagram.com/gentlebrosgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.203Z'
   - name: Springloaded
     url: https://www.springloadedsoftware.com/
@@ -329,7 +329,7 @@ studios:
       - The Legend of Evil
     careers: https://www.springloadedsoftware.com/Jobs.html
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.212Z'
   - name: General Interactive Co.
     url: http://www.generalinteractive.co/
@@ -346,7 +346,7 @@ studios:
       - Terroir
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.220Z'
   - name: Oh Baby Games
     url: https://www.ohbabygames.com/
@@ -361,7 +361,7 @@ studios:
       - Oh Baby Kart
       - Shogun Curse
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.229Z'
   - name: General Arcade
     url: https://generalarcade.com/
@@ -385,7 +385,7 @@ studios:
       x: https://x.com/generalarcade
       linkedin: https://www.linkedin.com/company/general-arcade
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.238Z'
   - name: AtomicTorch Studio
     url: https://atomictorch.com/
@@ -403,7 +403,7 @@ studios:
     social:
       x: https://x.com/AtomicTorch
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.247Z'
   - name: Sanuk Games
     url: http://www.sanukgames.com/
@@ -426,7 +426,7 @@ studios:
       instagram: https://www.instagram.com/sanukgames
       linkedin: https://www.linkedin.com/company/sanukgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.256Z'
   - name: Urnique Studio
     url: https://www.urniquestudio.com/TH/home
@@ -446,7 +446,7 @@ studios:
       x: https://x.com/UrniqueStudio
       instagram: https://www.instagram.com/urnique_studio
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.265Z'
   - name: GameCrafterTeam
     url: https://www.gamecrafterteam.com/
@@ -463,7 +463,7 @@ studios:
       - Project Nimbus
       - Nimbus INFINITY
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.274Z'
   - name: Corecell Technology
     url: https://www.corecell.co.th/
@@ -483,7 +483,7 @@ studios:
       - AeternoBlade II
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.283Z'
   - name: Tantalus Media
     url: https://www.tantalus.com.au/
@@ -504,7 +504,7 @@ studios:
     founded: 1994
     careers: https://www.tantalus.com.au/jobs.html
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.291Z'
   - name: Greenheart Games
     url: https://greenheart.games/
@@ -522,7 +522,7 @@ studios:
       - Game Dev Tycoon
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.300Z'
   - name: Secret Lab
     url: https://secretlab.games/
@@ -539,7 +539,7 @@ studios:
       - Night in the Woods
     founded: 2008
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.310Z'
   - name: N3V Games
     url: https://www.n3vgames.com/
@@ -558,7 +558,7 @@ studios:
       - Airport Simulator 2019
     founded: 1995
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.319Z'
   - name: Firemonkeys Studios
     url: https://www.ea.com/ea-studios/firemonkeys
@@ -584,7 +584,7 @@ studios:
       x: https://x.com/TheFiremonkeys
       instagram: https://www.instagram.com/thefiremonkeys
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.328Z'
   - name: Samurai Punk
     url: https://samuraipunk.com/
@@ -602,7 +602,7 @@ studios:
       - 'Justice Sucks: Tactical Vacuum Action'
       - The American Dream
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.338Z'
   - name: Sapphire Dragon Productions
     url: http://sapphiredragonproductions.com/
@@ -619,7 +619,7 @@ studios:
       - Love in the Glen
       - Last Days of Spring
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.347Z'
   - name: Mountains
     url: http://mountains.studio/
@@ -639,7 +639,7 @@ studios:
       instagram: https://www.instagram.com/mountainsgames
       x: https://x.com/mountainsgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.356Z'
   - name: Wicked Workshop
     url: https://www.wickedworkshop.com.au/
@@ -661,7 +661,7 @@ studios:
     social:
       x: https://x.com/wickedwitchnews
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.366Z'
   - name: Nnooo
     url: http://www.nnooo.com/
@@ -682,7 +682,7 @@ studios:
     social:
       x: https://x.com/_Nnooo
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.376Z'
   - name: EarthWork Games
     url: https://www.earthworkgames.com/
@@ -699,7 +699,7 @@ studios:
     social:
       x: https://x.com/EarthWorkGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.386Z'
   - name: House House
     url: https://househouse.com/
@@ -718,7 +718,7 @@ studios:
     social:
       x: https://x.com/house_house_
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.396Z'
   - name: Panther Games
     url: http://www.panthergames.com/
@@ -737,7 +737,7 @@ studios:
     social:
       x: https://x.com/PantherGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.406Z'
   - name: Team Cherry
     url: https://www.teamcherry.com.au/
@@ -756,7 +756,7 @@ studios:
     social:
       x: https://x.com/TeamCherryGames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.416Z'
   - name: Black Lab Games
     url: https://blacklab.games/
@@ -779,7 +779,7 @@ studios:
     social:
       x: https://x.com/blacklabgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.426Z'
   - name: Final Scene Dev
     url: https://www.finalscenedev.com/
@@ -795,7 +795,7 @@ studios:
       - Biomass
     founded: 2016
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.436Z'
   - name: Not Doppler
     url: http://www.notdoppler.com/
@@ -815,7 +815,7 @@ studios:
     social:
       x: https://x.com/notdoppler
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.446Z'
   - name: Powerhoof
     url: https://www.powerhoof.com/
@@ -836,7 +836,7 @@ studios:
     social:
       x: https://x.com/powerhoof
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.456Z'
   - name: Dark Gaia Studios
     url: https://darkgaia.com/
@@ -852,7 +852,7 @@ studios:
       - Heroes of Legionwood
     founded: 2010
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.465Z'
   - name: Drop Bear Bytes
     url: https://www.dropbearbytes.com/
@@ -872,7 +872,7 @@ studios:
       x: https://x.com/DropBearBytes
       instagram: https://www.instagram.com/dropbearbytes
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.475Z'
   - name: Cafe Empty
     url: https://cafeempty.games/
@@ -892,7 +892,7 @@ studios:
       x: https://x.com/cafeemptygames
       instagram: https://www.instagram.com/cafeemptygames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.484Z'
   - name: Silly Galah Games
     url: https://sillygalahgames.com/
@@ -911,7 +911,7 @@ studios:
       x: https://x.com/sillygalahgames
       instagram: https://www.instagram.com/sillygalahgames
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.493Z'
   - name: The Voxel Agents
     url: https://www.thevoxelagents.com/
@@ -933,7 +933,7 @@ studios:
       instagram: https://instagram.com/thevoxelagents
       x: https://x.com/thevoxelagents
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.503Z'
   - name: Sky Machine Studios
     url: https://www.skymachine-studios.com/
@@ -952,7 +952,7 @@ studios:
       x: https://x.com/SkyMachineGames
       instagram: https://www.instagram.com/skymachinegamesstudios
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.513Z'
   - name: Hungry Sky
     url: https://www.hungrysky.com/
@@ -970,5 +970,5 @@ studios:
       - Nekograms
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-11-02'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.522Z'

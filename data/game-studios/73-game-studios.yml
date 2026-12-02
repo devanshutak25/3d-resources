@@ -13,7 +13,7 @@ studios:
       - LootLite
     added_at: '2026-11-09T00:44:05.355Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Roshka Studios
     url: https://roshkastudios.com/
     description: Mobile game studio making casual and hybrid-casual games with publishers like Homa and Rollic, with over 30 million downloads.
@@ -32,7 +32,7 @@ studios:
       linkedin: https://www.linkedin.com/company/roshka-studios/
     added_at: '2026-11-09T00:44:05.356Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Forja Games
     url: http://forjagames.com/
     description: Small Argentine indie studio making experimental PC games and Unity tools.
@@ -46,8 +46,8 @@ studios:
       - 'Pixelarium: Free Lands'
       - Singularity
     added_at: '2026-11-09T00:44:05.357Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Ghost Creative Studio
     url: https://ghostcreativestudio.net/
     description: Indie game studio with a team across Argentina and Uruguay making action and casual games for PC.
@@ -63,7 +63,7 @@ studios:
       - Pixi Poxi Autorunner Lab
     added_at: '2026-11-09T00:44:05.358Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Trick Studios
     url: https://www.trickgs.com/
     description: Co-development and work-for-hire game studio of 300+ people covering art, animation, engineering, design, production and testing.
@@ -81,7 +81,7 @@ studios:
       linkedin: https://www.linkedin.com/company/trick-studios
     added_at: '2026-11-09T00:44:05.359Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Soda Den
     url: https://sodaden.com/
     description: Small indie studio run by two brothers with most of its team in Córdoba, making a co-op ancient-era farming sim for PC and consoles.
@@ -101,7 +101,7 @@ studios:
       - Roots of Pacha
     added_at: '2026-11-09T00:44:05.360Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ops Game Studio
     url: https://opsgamestudio.com/
     description: Indie game studio making puzzle adventure games inspired by Brazilian folklore, such as Lunar Axe.
@@ -120,7 +120,7 @@ studios:
       linkedin: https://www.linkedin.com/company/opsgamestudio
     added_at: '2026-11-09T00:44:05.361Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Flying Jack
     url: https://www.flyingjack.com.br/
     description: Indie game studio making Lovecraft-inspired puzzle adventures for PC.
@@ -139,7 +139,7 @@ studios:
       x: https://twitter.com/StudioFJ_BR
     added_at: '2026-11-09T00:44:05.362Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Asantee Games
     url: https://www.asanteegames.com/
     description: Independent studio behind the action RPG platformer Magic Rampage, released on mobile and Steam.
@@ -161,7 +161,7 @@ studios:
       x: https://x.com/asanteegames
     added_at: '2026-11-09T00:44:05.363Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bandsoft
     url: https://bandsoft.sjc.br/
     description: Game studio making simulation and racing games such as Forklift Simulator and Wave Racer.
@@ -183,7 +183,7 @@ studios:
       instagram: https://www.instagram.com/bandsoft
     added_at: '2026-11-09T00:44:05.364Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Clap Clap Games
     url: https://clapclap.games/
     description: Two-person studio making hypercasual mobile and browser games published by Kwalee, Voodoo, Poki and CrazyGames.
@@ -205,7 +205,7 @@ studios:
       linkedin: https://www.linkedin.com/company/clapclap-games
     added_at: '2026-11-09T00:44:05.365Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Cruel Byte
     url: https://cruelbyte.com/
     description: Development studio making games, XR experiences and simulators for its own titles and for clients.
@@ -221,7 +221,7 @@ studios:
       - vr
     added_at: '2026-11-09T00:44:05.366Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Hermit Crab Studio
     url: https://hermitcrabstudio.com/
     description: Game studio making mobile, multiplatform and metaverse games, including licensed football titles.
@@ -242,7 +242,7 @@ studios:
       x: https://twitter.com/hermitcrabgame
     added_at: '2026-11-09T00:44:05.367Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ludact
     url: https://ludact.com/
     description: Full-service game studio making learning, awareness and serious games for brands, schools and NGOs.
@@ -265,7 +265,7 @@ studios:
       x: https://twitter.com/Ludact_Impacts
     added_at: '2026-11-09T00:44:05.368Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: FrontFutur
     url: https://frontfutur.com/
     description: Game co-development studio providing code, art and animation to studios and publishers.
@@ -285,7 +285,7 @@ studios:
       artstation: https://www.artstation.com/frontfutur
     added_at: '2026-11-09T00:44:05.369Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Aiyra
     url: https://www.aiyra.com/site/
     description: Game studio making advergames, edutainment and entertainment games, including Dragon Ball Z advergames.
@@ -308,7 +308,7 @@ studios:
       x: http://www.twitter.com/aiyra
     added_at: '2026-11-09T00:44:05.370Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: 67 Bits
     url: https://www.67bits.com/
     description: Game studio making arcade idle and shooter mobile games, plus branded games for creators and influencers.
@@ -326,7 +326,7 @@ studios:
       - 'Kain Cobra: Autogun Blaster'
     added_at: '2026-11-09T00:44:05.371Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Beta 2 Games
     url: https://www.beta2games.com/
     description: Game studio making its own titles and developing games for clients and partners.
@@ -346,7 +346,7 @@ studios:
       x: https://twitter.com/beta2games
     added_at: '2026-11-09T00:44:05.372Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Fogo Games
     url: https://www.fogogames.com.br/
     description: Indie studio making games inspired by Brazilian popular culture, such as the pixel-art shooter Ghetto Zombies.
@@ -363,7 +363,7 @@ studios:
       linkedin: https://www.linkedin.com/company/fogo-games
     added_at: '2026-11-09T00:44:05.373Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Infinity Green Game Studio
     url: https://infinitygreengames.com/
     description: Game studio making its own puzzle and horror games and applying game tech to client interactive projects.
@@ -379,7 +379,7 @@ studios:
       - Everloop
     added_at: '2026-11-09T00:44:05.374Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Monumental Collab
     url: https://www.monumentalcollab.com/
     description: Remote collective making narrative horror games such as the found-footage game TELEFORUM.
@@ -397,7 +397,7 @@ studios:
       x: https://twitter.com/Monumentallab
     added_at: '2026-11-09T00:44:05.375Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Time Galleon Visual Novels
     url: https://www.timegalleon.com/
     description: Studio making narrative visual novels and short horror stories, led by Brazilian game scriptwriters.
@@ -412,8 +412,8 @@ studios:
     notable:
       - I Did Not Buy This Ticket
     added_at: '2026-11-09T00:44:05.376Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: MadCat Corp
     url: https://madcatcorp.com/
     description: Game studio behind MegaBattle, a sci-fi roguelike deckbuilder co-developed with Cavylabs.
@@ -429,7 +429,7 @@ studios:
       instagram: https://instagram.com/madcatcorp
     added_at: '2026-11-09T00:44:05.377Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Kreativitas Studio
     url: https://www.kreativitasstudio.com/
     description: Mobile studio making hypercasual and hybrid-casual games such as Snake Ball Bounce and Emoji Sort.
@@ -448,7 +448,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kreativitas
     added_at: '2026-11-09T00:44:05.378Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Oaks Games Studio
     url: https://oaksgamestudio.com/
     description: Indie studio making the mobile naval game Cerulean Blitz and the PC game Emptiness Sire.
@@ -468,7 +468,7 @@ studios:
       x: https://twitter.com/oaks_studio
     added_at: '2026-11-09T00:44:05.379Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: TechBooh
     url: https://www.techbooh.com/
     description: 'Indie studio run by young developers, making and publishing action games such as the bullet hell Raining Blood: Hellfire.'
@@ -485,7 +485,7 @@ studios:
       linkedin: https://www.linkedin.com/company/techbooh
     added_at: '2026-11-09T00:44:05.380Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: OTA IMON Studios
     url: https://otaimon.com/
     description: Indie studio behind Zet Zillions, a roguelike deckbuilder published by Raw Fury.
@@ -504,7 +504,7 @@ studios:
       x: https://www.x.com/otaimonstudios
     added_at: '2026-11-09T00:44:05.381Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Pepita Digital
     url: https://pepita.com.br/
     description: Studio making games, films and digital experiences, including the narrative RPG Master Lemon.
@@ -519,7 +519,7 @@ studios:
       - 'Master Lemon: The Quest for Iceland'
     added_at: '2026-11-09T00:44:05.382Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Firecast Studio
     url: https://www.firecaststudio.com/
     description: Game studio adapting Arthurian legends and Brazilian myths into games, plus gamification projects for companies.
@@ -539,7 +539,7 @@ studios:
       x: https://twitter.com/firecaststudio
     added_at: '2026-11-09T00:44:05.383Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Painful Smile
     url: https://www.painfulsmile.com.br/
     description: Indie studio behind the party game series Ultra Foodmess.
@@ -554,7 +554,7 @@ studios:
       - Ultra Foodmess 2
     added_at: '2026-11-09T00:44:05.384Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Smash Mountain Studio
     url: https://smashmountain.com/
     description: Studio behind BEJJ, a Brazilian jiu-jitsu fighting game for mobile.
@@ -571,7 +571,7 @@ studios:
       linkedin: https://www.linkedin.com/company/smash-mountain-studio
     added_at: '2026-11-09T00:44:05.385Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Digital Synapsis
     url: https://digitalsynapsis.com.br/
     description: Indie studio making the strategy tower-building game TowerMancer and its sequel.
@@ -585,7 +585,7 @@ studios:
       - TowerMancer
     added_at: '2026-11-09T00:44:05.386Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Continuum Entertainment
     url: https://continuum.com.br/
     description: Game studio behind Outlive 25, an old-school real-time strategy game for PC.
@@ -603,7 +603,7 @@ studios:
       youtube: https://www.youtube.com/@continuumentertainment
     added_at: '2026-11-09T00:44:05.387Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Dynamic Games Entertainment
     url: https://dynamicgames.com.br/
     description: Game studio making truck and bus driving simulators for mobile and PC, such as World Truck Driving Simulator.
@@ -625,7 +625,7 @@ studios:
       instagram: https://www.instagram.com/dgamesent
     added_at: '2026-11-09T00:44:05.388Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Daydash
     url: https://daydash.com/
     description: Studio making daily web and mobile word games Contexto, Conexo, Letroso and Expresso.
@@ -648,7 +648,7 @@ studios:
       x: https://x.com/daydashgames
     added_at: '2026-11-09T00:44:05.389Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Arca Game Studio
     url: https://arcagamestudio.com/
     description: Studio making custom training games and simulations for companies on web, PC, mobile and VR.
@@ -666,7 +666,7 @@ studios:
       - vr
     added_at: '2026-11-09T00:44:05.390Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gixer Entertainment
     url: https://www.gixer.com.br/
     description: Remote game studio making premium console games and co-development work, with more than 60 released titles.
@@ -684,7 +684,7 @@ studios:
       - Netshoes MiniFut
     added_at: '2026-11-09T00:44:05.391Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Rebelião Studio
     url: https://rebeliaostudio.com/
     description: Indie studio making casual and idle games for Steam and Xbox, such as the Doodle Harmony series and Abyssal Drift.
@@ -707,7 +707,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rebeli%C3%A3o-studio
     added_at: '2026-11-09T00:44:05.392Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Cyber Rhino Studios
     url: https://cyberrhinostudios.com/
     description: Independent game studio behind the action games Gryphon Knight Epic and Musashi vs Cthulhu.
@@ -723,7 +723,7 @@ studios:
       - Musashi vs Cthulhu
     added_at: '2026-11-09T00:44:05.393Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Studio Kraken
     url: https://studiokraken.com.br/
     description: Small narrative game studio making point-and-click and story-driven games.
@@ -741,7 +741,7 @@ studios:
       x: https://twitter.com/StudioKrakenRN
     added_at: '2026-11-09T00:44:05.394Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: BRBOX Game Studio
     url: https://www.brboxes.com.br/
     description: Indie game studio building immersive games and providing game development services, maker of Factory Rally Madness.
@@ -760,7 +760,7 @@ studios:
       x: https://twitter.com/BrboxS
     added_at: '2026-11-09T00:44:05.395Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Alphaquest Games
     url: https://alphaquestgames.com/
     description: Small indie game studio making casual and idle games such as Pet Idle.
@@ -780,7 +780,7 @@ studios:
       x: https://x.com/AlphaQuestGames
     added_at: '2026-11-09T00:44:05.396Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Uruca Game Studio
     url: https://www.urucagames.com.br/
     description: 'Independent game studio making PC games, including Mandinga: A Tale of Banzo.'
@@ -798,7 +798,7 @@ studios:
       x: https://twitter.com/urucagames
     added_at: '2026-11-09T00:44:05.397Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Sen-Sen Games
     url: https://sensengames.com/
     description: Indie studio making typing games and arcade shooters such as Neon Ships and Tyfortress.
@@ -817,7 +817,7 @@ studios:
       x: https://x.com/sensengames
     added_at: '2026-11-09T00:44:05.398Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Black Hole Games
     url: https://www.blackhole.games/
     description: 'Indie game studio making PC games such as Isolated Room and Asleep: Act 1.'
@@ -834,7 +834,7 @@ studios:
       instagram: https://instagram.com/blackholegames
     added_at: '2026-11-09T00:44:05.399Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: B4T Games
     url: https://b4t.games/
     description: VR game studio in the industry since 2017, maker of Epic Roller Coasters and Epic Fun.
@@ -854,7 +854,7 @@ studios:
       x: https://x.com/B4tGames
     added_at: '2026-11-09T00:44:05.400Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Little Leo Games
     url: https://www.littleleogames.com/
     description: 'Small indie studio behind the dice-building roguelike Astrea: Six-Sided Oracles, published by Akupara Games.'
@@ -872,7 +872,7 @@ studios:
       x: https://twitter.com/LittleLeoGames
     added_at: '2026-11-09T00:44:05.401Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Patada!
     url: https://www.patada.studio/
     description: Indie studio making original games and 2D/3D game work for clients on PC, web and mobile.
@@ -895,7 +895,7 @@ studios:
       x: https://x.com/patadastudio
     added_at: '2026-11-09T00:44:05.402Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Plot Interactive
     url: https://plotinteractive.com/
     description: Game and interactive studio providing full-cycle Unity development, art and production, and making the RPG Sunny Trails.
@@ -913,7 +913,7 @@ studios:
       linkedin: https://www.linkedin.com/company/plot-interactive
     added_at: '2026-11-09T00:44:05.403Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Cian Games
     url: https://www.ciangames.com/
     description: Indie game studio behind the sci-fi action-adventure Omega Warp and the game Vibrant Recycling.
@@ -932,4 +932,4 @@ studios:
       x: https://www.twitter.com/ciangames
     added_at: '2026-11-09T00:44:05.404Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

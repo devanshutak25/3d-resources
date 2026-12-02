@@ -13,7 +13,7 @@ studios:
       - Chess Moves 3D
     added_at: '2026-11-09T02:47:52.554Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Tika Studios
     url: https://tikastudios.al/
     description: Independent game studio in Tirana making stylized dark fantasy games rooted in Albanian folklore.
@@ -28,7 +28,7 @@ studios:
       - Carnival of Souls
     added_at: '2026-11-09T02:47:52.555Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Amrita Studio
     url: https://amrita.studio/
     description: Mobile game studio with offices in Limassol, Odesa and Dnipro, releasing casual games on Google Play and the App Store.
@@ -46,7 +46,7 @@ studios:
       - mobile
     added_at: '2026-11-09T02:47:52.556Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ela Game Studio
     url: https://www.elagamestudio.com/
     description: Hyper-casual mobile game studio in Izmir making Unity games for the App Store.
@@ -59,7 +59,7 @@ studios:
       - mobile
     added_at: '2026-11-09T02:47:52.557Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Fusee
     url: https://fusee.com/
     description: Istanbul mobile game studio with 175M+ downloads, maker of Merge Master and Dino io 3D.
@@ -75,7 +75,7 @@ studios:
       - Dino io 3D
     added_at: '2026-11-09T02:47:52.558Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: GeekZoneCouch
     url: https://geekzonecouch.com/
     description: Turkish indie studio making local split-screen couch co-op games such as Towermouth and Oktoraid.
@@ -90,7 +90,7 @@ studios:
       - Oktoraid
     added_at: '2026-11-09T02:47:52.559Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Guli Games
     url: https://guli-games.com/
     description: 'Independent mobile game studio in Paphos, maker of Legendale: Adventure Lands.'
@@ -104,8 +104,8 @@ studios:
     notable:
       - 'Legendale: Adventure Lands'
     added_at: '2026-11-09T02:47:52.560Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Hyperhug
     url: https://hyperhug.io/
     description: 'Limassol game publisher and developer with 100M+ players, maker of the multiplayer survival shooter Oxide: Survival Island.'
@@ -120,8 +120,8 @@ studios:
     notable:
       - 'Oxide: Survival Island'
     added_at: '2026-11-09T02:47:52.561Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: Kiki Games
     url: https://www.kikigames.fun/
     description: PC simulation game studio in Antalya making store and collection sims such as Supercar Collection Simulator.
@@ -140,7 +140,7 @@ studios:
       - Estate Agent Simulator
     added_at: '2026-11-09T02:47:52.562Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: MiroWin
     url: https://www.mirowin.com/
     description: Ukraine-based PC, VR and console game studio behind the VR shooter Boiling Steel and the co-op sim MoonMiners.
@@ -158,8 +158,8 @@ studios:
       - Boiling Steel
       - MoonMiners
     added_at: '2026-11-09T02:47:52.563Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: OyunStudyosu
     url: https://www.oyunstudyosu.com/
     description: Istanbul developer and publisher of Sanalika, a virtual world for Turkey and MENA with 20M+ registered users.
@@ -176,7 +176,7 @@ studios:
       - Sanalika
     added_at: '2026-11-09T02:47:52.564Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: ReactGames Studio
     url: https://react-games.studio/
     description: Mobile game studio in Paphos with 4.5M+ installs across its casual titles.
@@ -190,7 +190,7 @@ studios:
     founded: 2020
     added_at: '2026-11-09T02:47:52.565Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: VOKI Games
     url: https://www.vokigames.com/
     description: Casual mobile game studio based in Limassol with teams in Kyiv and Odesa.
@@ -207,8 +207,8 @@ studios:
     platforms:
       - mobile
     added_at: '2026-11-09T02:47:52.566Z'
-    url_status: ok
-    url_last_verified: '2026-11-09'
+    url_status: redirect
+    url_last_verified: '2026-12-02'
   - name: redux.games
     url: https://redux.games/
     description: Cyprus-based mobile game studio making a hotel-building tycoon game with live events.
@@ -221,7 +221,7 @@ studios:
       - mobile
     added_at: '2026-11-09T02:47:52.567Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Flexus Games
     url: https://flexus.games/
     description: Kyiv game studio founded in 2020 with 25M+ installs across its games, now making the co-op airline game Dear Passengers.
@@ -237,7 +237,7 @@ studios:
     founded: 2020
     added_at: '2026-11-09T02:47:52.568Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Tiny Games
     url: https://www.tinygames.it/
     description: Developer and publisher of casual games for iOS and Android, with 20+ titles released.
@@ -253,7 +253,7 @@ studios:
     founded: 2014
     added_at: '2026-11-09T02:47:52.569Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Idra Interactive Studios
     url: https://idrainteractivestudios.com/en/
     description: Developer of narrative and applied games, including edutainment titles on film history and science.
@@ -271,7 +271,7 @@ studios:
       - 'Code # DNA'
     added_at: '2026-11-09T02:47:52.570Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: RuneHeads
     url: https://www.runeheads.com/
     description: Indie studio making tactical and action games, plus porting and prototype services.
@@ -290,7 +290,7 @@ studios:
       - Conglomerate 451
     added_at: '2026-11-09T02:47:52.571Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Unfinished Pixel
     url: https://www.unfinishedpixel.com/
     description: Indie studio making arcade sports games for PC and consoles.
@@ -309,7 +309,7 @@ studios:
       - NBA Bounce
     added_at: '2026-11-09T02:47:52.572Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: OverPowered Team
     url: https://www.overpoweredteam.com/
     description: Small independent team making strategy, arcade and tycoon games for PC.
@@ -327,7 +327,7 @@ studios:
       - Block Factory
     added_at: '2026-11-09T02:47:52.573Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Patrones & Escondites
     url: https://peworks.info/
     description: Indie studio making narrative games, interactive fiction and point-and-click titles.
@@ -346,7 +346,7 @@ studios:
       - Your House
     added_at: '2026-11-09T02:47:52.574Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Dark Curry
     url: https://darkcurry.com/
     description: Studio of seasoned developers making VR and casual games.
@@ -366,7 +366,7 @@ studios:
       - Equalicious
     added_at: '2026-11-09T02:47:52.575Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Half Sunk Games
     url: https://halfsunkgames.com/
     description: 'Indie team making action games, now working on BLOW-UP: Avenge Humanity, a retro FPS.'
@@ -382,7 +382,7 @@ studios:
       - Prey2Hunter
     added_at: '2026-11-09T02:47:52.576Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Procedural Games
     url: https://proceduralgames.com/
     description: Small studio at Lanzadera in Marina de Valencia making mobile and PC management games.
@@ -401,7 +401,7 @@ studios:
       - Legendary Differences
     added_at: '2026-11-09T02:47:52.577Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: BabelGames
     url: https://babelgames.es/
     description: Indie studio making racing sims, educational games and Unity editor tools.
@@ -417,7 +417,7 @@ studios:
       - 'Speed Rivals: Slot Racing'
     added_at: '2026-11-09T02:47:52.578Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Bowl of Tentacles
     url: https://bowloftentacles.com/
     description: Small studio making VR shooters and horror games.
@@ -435,7 +435,7 @@ studios:
       - Evil Inside VR
     added_at: '2026-11-09T02:47:52.579Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Herobeat Studios
     url: https://store.steampowered.com/developer/HerobeatStudios
     description: 'Studio behind the eco-themed adventure Endling, now making Wilderings: The Lost Spring.'
@@ -451,7 +451,7 @@ studios:
       - 'Endling: Extinction is Forever'
     added_at: '2026-11-09T02:47:52.580Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Appnormals Team
     url: https://appnormals.com/
     description: Indie studio making narrative adventure games.
@@ -468,7 +468,7 @@ studios:
       - STAY
     added_at: '2026-11-09T02:47:52.581Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Flat Cat Games
     url: https://store.steampowered.com/developer/flatcatgames
     description: Indie developer of escape room, jigsaw and maze puzzle games.
@@ -484,7 +484,7 @@ studios:
       - 'Super Jigsaw Puzzle: Generations'
     added_at: '2026-11-09T02:47:52.582Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Tsunoa Games
     url: https://store.steampowered.com/developer/tsunoagames
     description: Indie team making samurai action RPGs.
@@ -499,7 +499,7 @@ studios:
       - Katana Dragon
     added_at: '2026-11-09T02:47:52.583Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Majorariatto
     url: https://store.steampowered.com/developer/majorariatto
     description: Studio of YouTuber Alva Majo making comedy platformers and arcade games.
@@ -515,7 +515,7 @@ studios:
       - Ambidextro
     added_at: '2026-11-09T02:47:52.584Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Anima Project Studio
     url: https://www.animaproject.studio/
     description: 'Studio adapting the Anima: Beyond Fantasy tabletop RPG into action RPGs.'
@@ -533,7 +533,7 @@ studios:
       - 'Anima Gate of Memories: I & II Remaster'
     added_at: '2026-11-09T02:47:52.585Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: WildSphere
     url: https://wildsphere.es/
     description: Indie developer of horror, escape and action games.
@@ -549,7 +549,7 @@ studios:
       - OXIDE Room 208
     added_at: '2026-11-09T02:47:52.586Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: mc2games
     url: https://mc2games.com/
     description: Indie developer of escape room puzzle games for PC.
@@ -565,7 +565,7 @@ studios:
       - 'Mystic Academy: Escape Room'
     added_at: '2026-11-09T02:47:52.587Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Xagu Studios
     url: https://xagustudios.net/
     description: Basque developer of sports management games, including cycling, rally and tennis managers.
@@ -583,7 +583,7 @@ studios:
       - Ace Academy
     added_at: '2026-11-09T02:47:52.588Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Gametopia
     url: https://www.gametopiastudios.com/
     description: Studio making narrative adventures, now working on the sci-fi thriller Red Dreams.
@@ -598,7 +598,7 @@ studios:
       - Allan Poe's Nightmare
     added_at: '2026-11-09T02:47:52.589Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Baroque Decay Games
     url: https://baroquedecay.com/
     description: Indie developer of pixel-art horror adventures, based in Spain and France.
@@ -616,7 +616,7 @@ studios:
       - Catechesis
     added_at: '2026-11-09T02:47:52.590Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Indigo Studios
     url: https://indigostudios.one/es/
     description: Indie studio making narrative mystery adventures and puzzle games.
@@ -632,7 +632,7 @@ studios:
       - Charon's Staircase
     added_at: '2026-11-09T02:47:52.591Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Night Council Studio
     url: https://nightcouncilstudio.com/
     description: 'Independent studio making the dark fantasy horror game Dark Atlas: Infernum.'
@@ -646,7 +646,7 @@ studios:
       - 'Dark Atlas: Infernum'
     added_at: '2026-11-09T02:47:52.592Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Ao Norte
     url: https://aonorte.com/
     description: Galician indie studio making colorful casual and management games.
@@ -660,7 +660,7 @@ studios:
       - Tiny Garden
     added_at: '2026-11-09T02:47:52.593Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: SVC Games
     url: https://www.svcgames.com/
     description: Studio making its own games plus advergames, mixed reality installations, console porting and publishing.
@@ -679,7 +679,7 @@ studios:
       instagram: https://www.instagram.com/svcgames/
     added_at: '2026-11-09T02:47:52.594Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Terahard Studios
     url: https://terahard.games/
     description: Unity studio making its own tactics and RPG games plus apps, VR and AR work for partners.
@@ -703,7 +703,7 @@ studios:
       - RuneSmith
     added_at: '2026-11-09T02:47:52.595Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Master Crowd Games
     url: https://mastercrowdgames.com/
     description: Independent studio at the Polo Nacional de Contenidos Digitales making VR, music and casual games.
@@ -722,7 +722,7 @@ studios:
       - Rock Invasion
     added_at: '2026-11-09T02:47:52.596Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Corex Games
     url: https://corexgames.com/
     description: Mobile studio founded by industry veterans, making racing games.
@@ -738,7 +738,7 @@ studios:
       - Real Car Racing Simulator
     added_at: '2026-11-09T02:47:52.597Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Redvel Games
     url: https://redvelgames.com/
     description: Mobile developer of football and casual hero games, active for over a decade.
@@ -755,7 +755,7 @@ studios:
       - Tap Superheroes
     added_at: '2026-11-09T02:47:52.598Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Under the Bed Games
     url: https://underthebedgames.com/
     description: Indie studio making dark fairy-tale narrative horror adventures.
@@ -771,7 +771,7 @@ studios:
       - 'Wood and Flesh: A Candleforth Short Story'
     added_at: '2026-11-09T02:47:52.599Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Novelingo
     url: https://www.novelingo.com/
     description: Serious games and e-learning studio making educational visual novels and training games.
@@ -790,7 +790,7 @@ studios:
       - Academia Alborán
     added_at: '2026-11-09T02:47:52.600Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: PlayMedusa
     url: https://playmedusa.com/
     description: Game design and development studio shipping its own games and work-for-hire projects since 2009.
@@ -808,7 +808,7 @@ studios:
       - Tinybuns
     added_at: '2026-11-09T02:47:52.601Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Blackmouth Games
     url: https://blackmouthgames.com/
     description: Studio making online multiplayer action games.
@@ -824,7 +824,7 @@ studios:
       - 'Zodiark: Astral Awakening'
     added_at: '2026-11-09T02:47:52.602Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'
   - name: Triple O Games
     url: https://www.tripleogames.com/
     description: Canary Islands studio making Doctrine Strike, a base-building RTS with player-generated units and factions.
@@ -840,4 +840,4 @@ studios:
       - Doctrine Strike
     added_at: '2026-11-09T02:47:52.603Z'
     url_status: ok
-    url_last_verified: '2026-11-09'
+    url_last_verified: '2026-12-02'

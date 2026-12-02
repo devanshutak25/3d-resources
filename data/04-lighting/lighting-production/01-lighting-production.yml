@@ -17,7 +17,7 @@ entries:
     readme_tags:
       - UE5
       - Product Viz
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
   - name: CNDL
     url: https://cndl.io/
@@ -25,7 +25,7 @@ entries:
     description: Web tool to create custom IES light profiles.
     license: Freemium
     entry_type: tool
-    url_last_verified: '2026-11-01'
+    url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       workflow:
@@ -53,7 +53,7 @@ entries:
       - ACEScg
     year: 2026
     url_status: ok
-    url_last_verified: '2026-11-08'
+    url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.878Z'
   - name: Xuan Prada Blog
     url: https://www.xuanprada.com/blog
@@ -66,3 +66,5 @@ entries:
       output:
         - film-vfx
     added_at: '2026-11-10T11:10:44.260Z'
+    url_last_verified: '2026-12-02'
+    url_status: ok
