@@ -63,7 +63,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Cinema 4D: Learning](#cinema-4d-learning) <span class="toc-count">(4 items)</span><br><small class="toc-desc">C4D tutorials and learning hubs.</small>
 - [Cinema 4D: Plugins](#cinema-4d-plugins) <span class="toc-count">(17 items)</span><br><small class="toc-desc">C4D addons and bridges.</small>
 - [Cinema 4D: Tips & Workflows](#cinema-4d-tips--workflows) <span class="toc-count">(2 items)</span><br><small class="toc-desc">Productivity blogs and shader workflow tricks.</small>
-- [3ds Max: Plugins](#3ds-max-plugins) <span class="toc-count">(25 items)</span><br><small class="toc-desc">3ds Max plugins.</small>
+- [3ds Max: Plugins](#3ds-max-plugins) <span class="toc-count">(24 items)</span><br><small class="toc-desc">3ds Max plugins.</small>
 - [Fusion 360: Learning](#fusion-360-learning) <span class="toc-count">(5 items)</span><br><small class="toc-desc">Fusion 360 courses.</small>
 - [Material Creation Tools](#material-creation-tools) <span class="toc-count">(32 items)</span><br><small class="toc-desc">Texture authoring, procedural materials, and baking tools.</small>
 
@@ -126,7 +126,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Game Dev Tools: Dialogue & Narrative](#game-dev-tools-dialogue--narrative) <span class="toc-count">(14 items)</span><br><small class="toc-desc">Dialogue, narrative scripting, and IF tools.</small>
 - [Game Dev Tools: Audio Middleware](#game-dev-tools-audio-middleware) <span class="toc-count">(9 items)</span><br><small class="toc-desc">Adaptive audio and spatial audio middleware.</small>
 - [Game Dev Tools: Networking & Multiplayer](#game-dev-tools-networking--multiplayer) <span class="toc-count">(19 items)</span><br><small class="toc-desc">Multiplayer frameworks and game servers.</small>
-- [Game Dev Tools: Sprite & VFX](#game-dev-tools-sprite--vfx) <span class="toc-count">(53 items)</span><br><small class="toc-desc">Sprite animation, 2D VFX, texture packers.</small>
+- [Game Dev Tools: Sprite & VFX](#game-dev-tools-sprite--vfx) <span class="toc-count">(52 items)</span><br><small class="toc-desc">Sprite animation, 2D VFX, texture packers.</small>
 - [Game Dev Tools: AI & Procedural Generation](#game-dev-tools-ai--procedural-generation) <span class="toc-count">(18 items)</span><br><small class="toc-desc">WFC, noise, procedural pipelines, economy design.</small>
 - [Game Dev Tools: Physics Engines](#game-dev-tools-physics-engines) <span class="toc-count">(16 items)</span><br><small class="toc-desc">Open-source physics engines.</small>
 - [Game Dev Tools: Version Control](#game-dev-tools-version-control) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Version control for binary-heavy game projects.</small>
@@ -1215,7 +1215,6 @@ Productivity blogs and shader workflow tricks.
 - [Project Manager (Kstudio)](https://3d-kstudio.com/product/project-manager/) <span class="lic-pill lic-paid">Paid</span>. On-device asset browser for 3ds Max that auto-classifies models, materials, textures, IES lights and proxies, with text and image similarity search.
 - [Pulldownit](https://www.pulldownit.com/) <span class="lic-pill lic-paid">Paid</span>. Voronoi shattering and rigid body dynamics plugin for 3ds Max and Maya, aimed at destruction effects and large rigid body simulations.
 - [RailClone](https://www.itoosoft.com/railclone) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 3ds Max parametric modeler that assembles geometry segments along splines by rules.
-- [Ripple Pro](https://ldotchopz.gumroad.com/l/RipplePro) <span class="lic-pill lic-paid">Paid</span>. Water-surface modifier for 3ds Max 2024-2027 with deterministic procedural ripples and a height-field wave solver for wakes and rain from points, splines or particles.
 - [Sculpt Mesh (3ds Max)](https://docs.ml-tools.ro/sculptmesh/) <span class="lic-pill lic-paid">Paid</span>. Multiresolution sculpting and texture painting object for 3ds Max with 26 brushes, masks, layers, voxel remesh, quad retopology and map baking.
 - [TenPix Cloth](https://10pixstudio.com/tools/tenpix-cloth/) <span class="lic-pill lic-paid">Paid</span>. GPU cloth simulator for 3ds Max 2024-2027 built as modifiers: layered garments, pins, seams, tearing, weight maps and Alembic caching on NVIDIA RTX cards.
 - [Thinkbox MX Community Builds](https://www.frogsinspace.at/?p=3926). Free community builds of Krakatoa MX, Frost MX, XMesh MX and Stoke MX for 3ds Max 2018-2027, compiled from source code AWS Thinkbox published.
@@ -3491,7 +3490,6 @@ Sprite animation, 2D VFX, texture packers.
 - [Fusion Character Animator](http://loopengo.free.fr/). Small tool for Clickteam Fusion 2.5 to facilitate the animation of 2D character sprites for developers.
 - [GameShipKit](https://gameshipkit.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Browser tools for indie game devs, including 2D sprite rigging, sprite normal maps, an autotile generator and a 2D shader effect maker with Godot 4 and Unity export.
 - [GlueIT](https://github.com/Kavex/GlueIT) <span class="lic-pill lic-unknown" title="No license recorded for this entry">License unspecified</span>. Free Simple Spritesheet Tool.
-- [Jaconir Sprite Sheet Generator](https://jaconir.online/tools/sprite-sheet-generator). Browser sprite packer and slicer that builds texture atlases with PNG plus JSON, XML or CSS data for Godot, Unity and Phaser.
 - [Kavex's Spritesheet Maker](https://github.com/Kavex/Spritesheet-Maker). Free spritesheet maker to replace GlueIT. Has much newer export formats.
 - [Laigter](https://azagaya.itch.io/laigter). Free normal/specular/AO map generator for 2D.
 - [Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/). HTML5 tool for creating, packing, and modifying sprite sheets and texture atlases.
@@ -3649,7 +3647,7 @@ Channels covering game dev technique, design, and industry.
 - [Blackthornprod](https://www.youtube.com/@Blackthornprod). YouTube channel with game dev tutorials covering 2D art, Unity and game design.
 - [Cain On Games](https://www.youtube.com/@CainOnGames). Tim Cain (Fallout creator) on game design philosophy and war stories.
 - [Extra Credits](https://www.youtube.com/@extracredits). YouTube channel of animated video essays about video games and game design.
-- [Freya Holmer](https://www.youtube.com/@acegikmo). Math for game devs, shaders.
+- [Freya Holmer](https://www.youtube.com/@FreyaHolmer). Math for game devs, shaders.
 - [Game Maker's Toolkit](https://www.youtube.com/@GMTK). YouTube channel by Mark Brown analyzing game design through video essays.
 - [GDC Festival of Gaming](https://www.youtube.com/@GDCFestivalofGaming). Official Game Developers Conference YouTube channel with recorded talks, including the Technical Artist Bootcamp VFX sessions.
 - [GDQuest (YouTube)](https://www.youtube.com/@GDQuest). GDQuest YouTube channel with Godot game development tutorials.
