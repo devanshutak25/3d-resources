@@ -191,7 +191,7 @@ entries:
       platform:
         - web
   - name: Freya Holmer
-    url: https://www.youtube.com/@acegikmo
+    url: https://www.youtube.com/@FreyaHolmer
     added_at: '2026-04-16T19:59:30.000Z'
     description: Math for game devs, shaders.
     entry_type: channel
@@ -200,7 +200,7 @@ entries:
       - Math
       - Shaders
     url_last_verified: '2026-12-02'
-    url_status: broken
+    url_status: ok
     tags:
       workflow:
         - creative-coding

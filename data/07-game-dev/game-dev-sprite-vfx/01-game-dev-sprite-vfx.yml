@@ -577,6 +577,8 @@ entries:
     url_status: broken
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.656Z'
+    deprecated: true
+    notes: Tool page returns 404 and is gone from the jaconir.online site (checked 2026-12-02).
   - name: GameShipKit
     url: https://gameshipkit.com/
     added_at: '2026-11-05T15:02:34Z'

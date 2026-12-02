@@ -528,25 +528,6 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
-  - name: Room-C Games
-    url: https://www.roomcgames.com/
-    description: Developer of The Hand of Merlin.
-    hq:
-      city: Zagreb
-      country: Croatia
-    segments:
-      - indie
-    platforms:
-      - pc
-      - console
-    notable:
-      - The Hand of Merlin
-    careers: https://www.roomcgames.com/careers
-    social:
-      youtube: https://www.youtube.com/channel/UCrEPMKFbvcwQF_zPcNKNxGw
-    url_status: broken
-    url_last_verified: '2026-12-02'
-    added_at: '2026-11-02T20:55:47.768Z'
   - name: Paintbucket Games
     url: https://paintbucket.de/
     description: Developer of Through the Darkest of Times and Beholder 3.

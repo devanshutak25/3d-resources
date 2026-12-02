@@ -539,23 +539,6 @@ studios:
     added_at: '2026-11-09T02:47:52.732Z'
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Atlas Creative
-    url: https://atlascreative.com/
-    description: UGC studio building Roblox and Fortnite experiences for brands.
-    hq:
-      city: Bishop
-      country: United States
-    segments:
-      - ugc
-      - co-dev
-    platforms:
-      - pc
-      - mobile
-      - console
-    careers: https://atlascreative.com/careers
-    added_at: '2026-11-09T02:47:52.733Z'
-    url_status: broken
-    url_last_verified: '2026-12-02'
   - name: Off by One Games
     url: https://www.offbyonegames.com/
     description: Indie studio making physics-based multiplayer games, including the raccoon co-op game Trash Day.

@@ -257,21 +257,6 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
-  - name: Liquid Swords
-    url: https://www.liquidswords.com/
-    description: Stockholm studio making a third-person action adventure game.
-    hq:
-      city: Stockholm
-      country: Sweden
-    segments:
-      - aa
-    platforms:
-      - pc
-      - console
-    founded: 2017
-    url_status: broken
-    url_last_verified: '2026-12-02'
-    added_at: '2026-11-02T20:55:47.768Z'
   - name: Paladin Studios
     url: https://paladinstudios.com/
     description: Dutch studio in The Hague making casual games.

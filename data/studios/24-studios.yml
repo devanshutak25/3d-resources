@@ -604,25 +604,6 @@ studios:
       instagram: https://www.instagram.com/kokaachi
       x: https://twitter.com/studiokokaachi
     notes: 'Site: title sequences for 30+ films and web series over 11 years; no AI use.'
-  - name: Kappiri Studio
-    url: https://www.kappiri.studio/
-    description: Kochi design, animation and film studio making visuals for studios, game developers and advertisers.
-    hq:
-      city: Kochi
-      country: India
-    disciplines:
-      - motion-design
-    markets:
-      - advertising
-      - games
-    added_at: '2026-10-31T05:09:10.969Z'
-    url_status: broken
-    url_last_verified: '2026-12-02'
-    social:
-      instagram: https://www.instagram.com/kappiri.studio
-      vimeo: https://vimeo.com/kappiri
-      behance: https://www.behance.net/kappiri
-    notes: No dated work or named clients on site; weak activity signal.
   - name: Qatsi Studio
     url: https://www.qatsi.studio/
     description: Kochi studio working in direction, design, motion and 3D to make product and brand films.

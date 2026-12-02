@@ -228,3 +228,9 @@ Architectural / structural decisions w/ rationale + date.
 
 ## 2026-12-01: PR #78 triage
 - Declined + closed #78 Offline GIF Editor (Sprite Sheet Maker), maker-disclosed, free, client-side. Site is a general GIF suite (~35 SEO tool pages: Discord stickers, Twitch emotes, meme captions); sprite sheet maker is one page. Domain registered 2026-11-26 (5 days). Slot covered by SpriteSheet.dev (#70), which exports more formats. Applies #75 grab-bag-suite rule. Resubmit invited if it becomes a dedicated game-dev tool.
+
+## 2026-12-02: link check #79 + release watch #80
+- Studio rows with a dead site (unclaimed/expired domain, host 404) or a closed company are dropped, not flagged (active-only rule). Liquid Swords dropped after bankruptcy.
+- Ambiguous studio (bot challenge on www, dead bare domain): keep one run as `url_status: broken` + dated note, drop next run if unchanged (Quadron).
+- Big-publisher studio page removed but studio hiring: repoint `url` to the publisher's jobs listing for that studio (EA Tracktwenty).
+- HTTP 456 from the link checker = bot block; site alive in a browser, no change.

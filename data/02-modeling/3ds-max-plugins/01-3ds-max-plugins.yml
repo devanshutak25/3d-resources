@@ -491,3 +491,5 @@ entries:
     url_status: broken
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.673Z'
+    deprecated: true
+    notes: Seller's whole Gumroad store returns 404, no new store found (checked 2026-12-02).

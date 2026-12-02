@@ -471,3 +471,9 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and merge & close.
 
 **Answered:** 0 open issues, 1 PR. Declined + closed #78 Offline GIF Editor sprite sheet page: general GIF suite (#75 rule), domain 5 days old, slot covered by SpriteSheet.dev. No data change.
+
+**Prompt:** (2026-12-02)
+> check issues. merge & close.
+
+**Answered:** 0 PRs; 2 bot issues. #79 link check: 16 broken triaged (1 repoint, 2 deprecated, 4 dead studios dropped, EA Tracktwenty repointed, Quadron flagged, 5 already deprecated, 2 alive). #80 release watch: no change. Committed, pushed, both closed.
+

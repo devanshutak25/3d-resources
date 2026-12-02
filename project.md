@@ -371,6 +371,8 @@ left open, remove when done.
   newsletters, Product Hunt, GSC submission, sending the press outreach in `press/`.
 
 **Catalog (next monthly link run):**
+- 2026-12-02 run: Quadron Studios (studios/40) marked broken, drop if still down next run. 164 unreachable + 646 redirects
+  not triaged; two redirects already point at spam (3DXO, Texture Fun, both deprecated).
 - Still unreachable: Houdini Python Startup Scripts (522), Periodic Table of Motion, Needle USD
   Converter (cert expired), Vu Studios (502), Ponzu. Siemens NX redirects to a generic Siemens CAD page.
 - Pricing mismatches noted but not changed (vendor pages blocked or unclear): Gaussian Splatting for

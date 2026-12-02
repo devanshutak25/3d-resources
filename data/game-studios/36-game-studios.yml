@@ -818,7 +818,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: EA Tracktwenty
-    url: https://www.ea.com/ea-studios/tracktwenty
+    url: https://jobs.ea.com/en_US/careers/SearchJobs/tracktwenty
     description: Mobile game developer behind SimCity BuildIt, owned by Electronic Arts.
     hq:
       city: Helsinki
@@ -831,10 +831,11 @@ studios:
     parent: Electronic Arts
     notable:
       - SimCity BuildIt
-    careers: https://www.ea.com/studios/tracktwenty/careers
-    url_status: broken
+    careers: https://jobs.ea.com/en_US/careers/SearchJobs/tracktwenty
+    url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    notes: EA removed the studio page from ea.com/ea-studios; url points to its live EA jobs listing (checked 2026-12-02).
   - name: Thunderful
     url: https://thunderfulgames.com/
     description: Swedish developer and publisher behind the SteamWorld series.
