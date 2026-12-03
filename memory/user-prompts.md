@@ -477,3 +477,13 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 
 **Answered:** 0 PRs; 2 bot issues. #79 link check: 16 broken triaged (1 repoint, 2 deprecated, 4 dead studios dropped, EA Tracktwenty repointed, Quadron flagged, 5 already deprecated, 2 alive). #80 release watch: no change. Committed, pushed, both closed.
 
+
+**Prompt:** (2026-12-02)
+> https://github.com/devanshutak25/3d-resources/tree/maintenance/freshness-2026-12 can you check this?
+
+**Answered:** Bot freshness branch (1 commit 2111ae1, no PR). 22 repos newly stale, 7 unflagged (all 7 checked: pushed Nov 2026, Sceneform unarchived). Merges clean onto main, validation passes (40 warnings, same as main). Safe to merge; not merged yet.
+
+**Prompt:** (2026-12-03)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** Added #81 3D Molier to §01 model-libraries-specialized (catalog 4,999), closed. Declined + closed #82 3D Molier studio (stock-model vendor, HQ = registered-agent address), #83 Tripo 3D Games (vendor promo page, Tripo listed), #84 Firecrawl Alexandria (general agent data aggregator, UTM links). Committed + pushed.

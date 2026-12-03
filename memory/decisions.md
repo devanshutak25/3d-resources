@@ -234,3 +234,9 @@ Architectural / structural decisions w/ rationale + date.
 - Ambiguous studio (bot challenge on www, dead bare domain): keep one run as `url_status: broken` + dated note, drop next run if unchanged (Quadron).
 - Big-publisher studio page removed but studio hiring: repoint `url` to the publisher's jobs listing for that studio (EA Tracktwenty).
 - HTTP 456 from the link checker = bot block; site alive in a browser, no change.
+
+## 2026-12-03: issues #81/#82 + PRs #83/#84 triage
+- Accept #81 3D Molier (founder-submitted, est. 2003): index site for ~38k real-scale models sold on TurboSquid/CGTrader. §01 model-libraries-specialized, Paid. Same slot as Squir.
+- Declined #82 3D Molier as studio: stock-model catalog vendor, not a production studio; only stated address is a Panama registered-agent office. No stock vendors in /studios/. Resubmit with operating location if custom work is the main business.
+- Declined #83 Tripo 3D Games (Tripo staff): promo page of an already-listed vendor (Tripo v3.0). Rule: one entry per vendor; vendor showcase/marketing pages are not separate entries. Page 403s to fetchers, unverifiable.
+- Declined #84 Firecrawl Alexandria design assets (Firecrawl staff): ~950-provider agent data aggregator; design/game assets is one benchmark page, not a category. The 3D sources it wraps (Poly Haven, ambientCG, Sketchfab, NIH 3D) are listed directly. UTM-tagged URL. #75 grab-bag rule.

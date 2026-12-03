@@ -713,3 +713,23 @@ entries:
     added_at: '2026-11-10T11:10:44.204Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: 3D Molier
+    url: https://3dmolierstudio.com/
+    description: Searchable index of about 38,000 real-scale models of vehicles, aircraft, ships, military equipment, anatomy and landmarks, sold through TurboSquid and CGTrader.
+    license: Paid
+    entry_type: asset-source
+    pricing: Per model ($1 to $2,999)
+    best_for: Real-world vehicles and equipment
+    tags:
+      workflow:
+        - modeling
+      output:
+        - automotive
+        - games
+        - medical
+      platform:
+        - web
+    readme_tags:
+      - Vehicle Models
+    notes: Studio founded 2003, founder-submitted (issue #81). Buy links go to TurboSquid; site is the catalog index.
+    added_at: '2026-12-03T00:00:00.000Z'

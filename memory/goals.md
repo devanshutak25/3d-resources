@@ -16,6 +16,7 @@ Project-level goals and intent for 3d_resources.
 
 ## Done
 - 2026-11-14: SEO plan Phases 0, 1, 2, 4 applied (h1 + titles, data-driven intros, tag links, sitemap lastmod, dateModified, pricing guard). Not committed.
+- 2026-12-03: #81 3D Molier added; #82-#84 declined + closed.
 - 2026-11-10: PRs #52 Imagera, #53 Quady3D, #55 DESIGN:OS accepted with fixes; issue #54 PeerBrush added. Pushed 2026-11-10; PRs merged, #54 closed.
 - 2026-11-09: Studio round 9, North America + Europe second pass: +413 studios, +490 game studios (14 agents); fixed 15 shifted game-studio URLs, normalised 249 US cities. Committed + pushed.
 - 2026-11-09: Studio round 8, South America + Africa by country: +194 studios, +125 game studios (12 agents). Committed + pushed.
