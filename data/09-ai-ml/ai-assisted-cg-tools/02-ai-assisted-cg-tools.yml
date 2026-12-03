@@ -355,3 +355,24 @@ entries:
     added_at: '2026-11-10T11:10:44.587Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: 'Firecrawl Alexandria: design and game assets'
+    url: https://alexandria.firecrawl.dev/benchmarks/design-assets?utm_source=3d-resources&utm_medium=integration
+    description: Lets AI agents search Poly Haven, ambientCG, Sketchfab, NIH 3D, Openverse and other asset libraries through a single Firecrawl API key, over MCP, CLI or API.
+    license: Freemium
+    entry_type: service
+    pricing: Free tier, Firecrawl credits per call
+    tags:
+      workflow:
+        - texturing
+        - lighting
+      output:
+        - games
+        - generalist
+      platform:
+        - cloud
+      tech:
+        - mcp
+    readme_tags:
+      - MCP
+      - API
+    added_at: '2026-12-03T14:56:57.000Z'
