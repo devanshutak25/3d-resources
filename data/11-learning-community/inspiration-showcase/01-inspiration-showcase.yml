@@ -601,3 +601,18 @@ entries:
       - Outreach
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Tripo 3D Games
+    url: https://www.tripo3d.ai/3d-games
+    added_at: '2026-12-03T08:52:12.000Z'
+    description: Free collection of 113 browser 3D games in 14 genres whose characters and props were generated with Tripo, with a page per game listing its 3D models.
+    license: Free
+    entry_type: inspiration
+    best_for: AI-generated 3D assets in real games
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Browser Games
+      - AI 3D
