@@ -28,7 +28,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <summary><a href="#assets--libraries">Assets & Libraries</a> <span class="toc-featured">Poly Haven · Quixel Megascans · Sketchfab</span></summary>
 
 - [Model Libraries: Free & General](#model-libraries-free--general) <span class="toc-count">(38 items)</span><br><small class="toc-desc">General-purpose 3D model libraries with free downloads.</small>
-- [Model Libraries: Specialized](#model-libraries-specialized) <span class="toc-count">(37 items)</span><br><small class="toc-desc">Specialty model sources: characters, scans, anatomy, museums.</small>
+- [Model Libraries: Specialized](#model-libraries-specialized) <span class="toc-count">(38 items)</span><br><small class="toc-desc">Specialty model sources: characters, scans, anatomy, museums.</small>
 - [Model Libraries: Architecture & Furniture](#model-libraries-architecture--furniture) <span class="toc-count">(19 items)</span><br><small class="toc-desc">Arch-viz, furniture, and BIM asset libraries.</small>
 - [Asset Marketplaces](#asset-marketplaces) <span class="toc-count">(13 items)</span><br><small class="toc-desc">General asset marketplaces across multiple engines and tools.</small>
 - [Free Asset Giveaways](#free-asset-giveaways) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Recurring free asset drops. Bookmark these.</small>
@@ -299,6 +299,7 @@ General-purpose 3D model libraries with free downloads.
 Specialty model sources: characters, scans, anatomy, museums.
 
 - [3D MDB](https://3dmdb.com/) <span class="lic-pill lic-unknown" title="No license recorded for this entry">License unspecified</span>. Model search database across many sites.
+- [3D Molier](https://3dmolierstudio.com/) <span class="lic-pill lic-paid">Paid</span>. Searchable index of about 38,000 real-scale models of vehicles, aircraft, ships, military equipment, anatomy and landmarks, sold through TurboSquid and CGTrader.
 - [3D Scan Store](https://www.3dscanstore.com/) <span class="lic-pill lic-paid">Paid</span>. Ten24 store of HD head, body, hand and pose scans, retopologised models, MetaHuman identities and displacement maps.
 - [Ameede](https://www.ameede.net/). Free STL and vector downloads for CNC relief carving, laser cutting and 3D printing.
 - [Anatomy 360](https://anatomy360.info/) <span class="lic-pill lic-paid">Paid</span>. Anatomy 3D reference models for artists, including motion packs that show realistic musculature.
