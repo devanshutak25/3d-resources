@@ -664,7 +664,7 @@ Icon libraries and animation sets.
 - [SVG Repo](https://www.svgrepo.com/) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. 500k+ free SVG vectors and icons across many styles and packs.
 - [SVGL](https://svgl.app/). Library of brand and company logos in SVG, free to copy.
 - [Tabler Icons](https://tablericons.com/). Open-source set of SVG icons, MIT licensed, with a consistent stroke style.
-- [Thridy](https://thridy.com/). 13,000+ free 3D icons in one consistent style; HD transparent PNG downloads, no signup or attribution required.
+- [Thridy](https://thridy.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 21,000+ 3D icons in one consistent style; HD transparent PNG downloads, no signup to browse, free plan allows 5 downloads a day with credit to Thridy.
 - [typicons.font](https://www.s-ings.com/typicons/). 336 pixel-perfect all-purpose vector icons in a web-font kit.
 - [Use Animations](https://useanimations.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Animated icons for web UI.
 
