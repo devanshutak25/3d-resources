@@ -240,3 +240,8 @@ Architectural / structural decisions w/ rationale + date.
 - Declined #82 3D Molier as studio: stock-model catalog vendor, not a production studio; only stated address is a Panama registered-agent office. No stock vendors in /studios/. Resubmit with operating location if custom work is the main business.
 - Declined #83 Tripo 3D Games (Tripo staff): promo page of an already-listed vendor (Tripo v3.0). Rule: one entry per vendor; vendor showcase/marketing pages are not separate entries. Page 403s to fetchers, unverifiable.
 - Declined #84 Firecrawl Alexandria design assets (Firecrawl staff): ~950-provider agent data aggregator; design/game assets is one benchmark page, not a category. The 3D sources it wraps (Poly Haven, ambientCG, Sketchfab, NIH 3D) are listed directly. UTM-tagged URL. #75 grab-bag rule.
+
+## 2026-12-04: issue #85 + Thridy email
+- Declined + closed #85 Mint Free 3D Models (Mint staff). 376 CC0 GLBs, all generator output published 2026-11-24 in one batch, AI origin not disclosed; raw single-mesh ~19.6k tris normalised to ~1.8 m (utility helicopter = toy helicopter size). Vendor already listed (Polycount Checker). Rule: a gallery of a vendor's own AI-generator output is a showcase (#83 rule), even when CC0. Resubmit if cleaned up + AI origin stated.
+- Thridy (vendor email, unprompted correction): verified on thridy.com: 21,265 icons; free plan 5 downloads/day with credit, paid plans drop credit -> license Free -> Freemium, readme_tag Freemium, description rewritten. Vendor corrections are accepted only after checking the live site.
+- project.md catalog count was stale at 4,998 after #81; now 4,999 / 108 deprecated.

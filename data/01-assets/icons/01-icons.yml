@@ -462,12 +462,12 @@ entries:
   - name: Thridy
     url: https://thridy.com/
     added_at: '2026-08-20T20:23:28.000Z'
-    description: 13,000+ free 3D icons in one consistent style; HD transparent PNG downloads, no signup or attribution required.
-    license: Free
+    description: 21,000+ 3D icons in one consistent style; HD transparent PNG downloads, no signup to browse, free plan allows 5 downloads a day with credit to Thridy.
+    license: Freemium
     entry_type: asset-source
     readme_tags:
       - 3D Icons
-      - Free
+      - Freemium
     tags:
       output:
         - motion-graphics

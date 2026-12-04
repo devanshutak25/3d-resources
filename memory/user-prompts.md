@@ -487,3 +487,12 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and merge & close. If ok
 
 **Answered:** Added #81 3D Molier to §01 model-libraries-specialized (catalog 4,999), closed. Declined + closed #82 3D Molier studio (stock-model vendor, HQ = registered-agent address), #83 Tripo 3D Games (vendor promo page, Tripo listed), #84 Firecrawl Alexandria (general agent data aggregator, UTM links). Committed + pushed.
+
+**Prompt:** (2026-12-04)
+> check issues & PRs and merge & close. If ok
+>
+> also
+>
+> [pasted vendor email from Thridy: count now 21,000+, free plan requires credit, suggest license Freemium and new description]
+
+**Answered:** 0 PRs, 1 issue. Declined + closed #85 Mint Free 3D Models (batch of raw AI generator output, undisclosed, vendor showcase, Mint already listed). Thridy: claims verified on thridy.com (21,265 icons, free plan 5/day with credit), entry updated to Freemium + new description. Validated, committed, pushed.
