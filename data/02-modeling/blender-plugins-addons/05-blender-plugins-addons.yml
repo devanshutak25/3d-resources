@@ -1114,6 +1114,24 @@ entries:
     added_at: '2026-11-10T11:10:44.175Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Click Joints
+    url: https://extensions.blender.org/add-ons/click-joints/
+    description: Blender extension that cuts a mesh into two parts with a printable ball-and-socket or pin joint at a set clearance and measures how far each ball joint bends.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender-addon
+    added_at: '2026-12-05T00:00:00.000Z'
+    url_last_verified: '2026-12-05'
+    url_status: ok
   - name: Blenvy
     url: https://github.com/kaosat-dev/Blenvy
     description: Blender add-on and Rust crates that let Blender act as a scene and component editor for the Bevy game engine through glTF. Alpha state.

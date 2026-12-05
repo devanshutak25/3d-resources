@@ -496,3 +496,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > [pasted vendor email from Thridy: count now 21,000+, free plan requires credit, suggest license Freemium and new description]
 
 **Answered:** 0 PRs, 1 issue. Declined + closed #85 Mint Free 3D Models (batch of raw AI generator output, undisclosed, vendor showcase, Mint already listed). Thridy: claims verified on thridy.com (21,265 icons, free plan 5/day with credit), entry updated to Freemium + new description. Validated, committed, pushed.
+
+**Prompt:** (2026-12-05)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** 0 PRs, 1 issue. #86 (dev-disclosed): added free Click Joints (blender.org extension, GPL, 667 downloads) to §02 Blender add-ons (catalog 5,000); declined Click Joints Pro + Click Cuts (Gumroad, 0 ratings, 4 weeks old; SnapSplit covers Cuts). Validated, committed, pushed, closed.

@@ -245,3 +245,7 @@ Architectural / structural decisions w/ rationale + date.
 - Declined + closed #85 Mint Free 3D Models (Mint staff). 376 CC0 GLBs, all generator output published 2026-11-24 in one batch, AI origin not disclosed; raw single-mesh ~19.6k tris normalised to ~1.8 m (utility helicopter = toy helicopter size). Vendor already listed (Polycount Checker). Rule: a gallery of a vendor's own AI-generator output is a showcase (#83 rule), even when CC0. Resubmit if cleaned up + AI origin stated.
 - Thridy (vendor email, unprompted correction): verified on thridy.com: 21,265 icons; free plan 5 downloads/day with credit, paid plans drop credit -> license Free -> Freemium, readme_tag Freemium, description rewritten. Vendor corrections are accepted only after checking the live site.
 - project.md catalog count was stale at 4,998 after #81; now 4,999 / 108 deprecated.
+
+## 2026-12-05: Issue #86 triage
+- Accepted Click Joints (dev-disclosed, #86) into §02 blender-plugins-addons: free GPL-3.0 extension on extensions.blender.org (moderated), v0.1.4, 667 downloads in 4 weeks, dedicated 3D-print joint tool.
+- Declined Click Joints Pro + Click Cuts (same issue): Gumroad, $19 ($12 intro), 0 ratings, ~4 weeks old. #56/#58 freshness rule. Click Cuts slot covered by free SnapSplit. Resubmit invited once rated. UTM links in submission.
