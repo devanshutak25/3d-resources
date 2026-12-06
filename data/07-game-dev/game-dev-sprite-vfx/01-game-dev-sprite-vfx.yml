@@ -742,3 +742,21 @@ entries:
       - Sprites
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Apps66 Sprite Sheet Slicer
+    url: https://apps66.com/sprite-sheet-slicer
+    added_at: '2026-12-06T13:29:54.000Z'
+    description: Browser-local sprite sheet slicer and GPU atlas inspector supporting grid slicing, alpha connected-component island detection, TexturePacker/Phaser/Aseprite JSON import, and live animation preview.
+    license: Freemium
+    entry_type: tool
+    pricing: Free (unlimited inspection, 5 PNG frames), Pro $4.99 7-day pass or $9/mo
+    tags:
+      workflow:
+        - animation
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Web
+      - Sprites
