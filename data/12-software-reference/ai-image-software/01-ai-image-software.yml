@@ -374,8 +374,6 @@ entries:
         - win
         - mac
         - linux
-    stale: true
-    last_pushed: '2020-05-24'
     dual_listed_in:
       - ai-ml-for-cg/image-generation
   - name: Snowpixel

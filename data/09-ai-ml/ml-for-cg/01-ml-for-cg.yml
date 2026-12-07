@@ -354,6 +354,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.873Z'
+    stale: true
+    last_pushed: '2024-08-27'
   - name: RTX Neural Texture Compression SDK
     url: https://github.com/NVIDIA-RTX/RTXNTC
     description: NVIDIA beta SDK that compresses a material's full PBR texture set into latents plus a small neural decoder that runs on the GPU at render time.

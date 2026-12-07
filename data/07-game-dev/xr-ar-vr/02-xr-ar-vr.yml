@@ -147,6 +147,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.794Z'
+    stale: true
+    last_pushed: '2024-06-11'
   - name: Niantic Spatial SDK
     url: https://www.nianticspatial.com/
     description: Developer platform for vision-based positioning (VPS) and reconstructing real places from phone, 360, LiDAR and drone captures; team and enterprise plans.

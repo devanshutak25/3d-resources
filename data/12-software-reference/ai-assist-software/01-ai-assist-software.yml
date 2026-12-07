@@ -256,6 +256,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.334Z'
+    stale: true
+    last_pushed: '2024-08-06'
   - name: Krita AI Diffusion
     url: https://github.com/Acly/krita-ai-diffusion
     description: 'Plugin for Krita that adds AI-assisted painting: inpaint and outpaint with optional text prompts, running open models locally via ComfyUI or on an optional cloud service.'

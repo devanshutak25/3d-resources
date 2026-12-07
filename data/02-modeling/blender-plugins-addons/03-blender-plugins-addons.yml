@@ -218,6 +218,8 @@ entries:
         - linux
       output:
         - games
+    stale: true
+    last_pushed: '2024-12-06'
   - name: Mr Mannequins Tools
     url: https://github.com/Jim-Kroovy/mr_mannequins_tools
     added_at: '2026-04-19T17:29:43.000Z'

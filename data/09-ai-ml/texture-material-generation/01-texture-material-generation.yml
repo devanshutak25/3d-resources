@@ -121,6 +121,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.448Z'
+    stale: true
+    last_pushed: '2024-12-18'
   - name: DreamMat
     url: https://github.com/zzzyuqing/DreamMat
     description: SIGGRAPH 2024 method that generates PBR materials for a mesh from a text prompt using geometry- and light-aware diffusion models.
@@ -147,6 +149,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.449Z'
+    stale: true
+    last_pushed: '2024-09-03'
   - name: Material Palette
     url: https://github.com/astra-vision/MaterialPalette
     description: Extracts a palette of PBR materials (albedo, normals, roughness) from regions of a single real-world photo; CVPR 2024, Inria.
@@ -190,3 +194,5 @@ entries:
     added_at: '2026-11-10T11:10:44.359Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    stale: true
+    last_pushed: '2023-07-20'

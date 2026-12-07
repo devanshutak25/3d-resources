@@ -173,6 +173,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.953Z'
+    stale: true
+    last_pushed: '2024-07-24'
   - name: NeXus (Insydium)
     url: https://insydium.ltd/products/nexus/
     description: 'Vulkan GPU particle and simulation framework for Cinema 4D and Blender: liquids, fire, smoke, grains and a multi-material MPM solver.'
