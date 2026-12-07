@@ -77,7 +77,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Mocap & Animation Libraries](#mocap--animation-libraries) <span class="toc-count">(41 items)</span><br><small class="toc-desc">Downloadable motion-capture and game animation clips: stores, free packs, engine samples, animal mocap.</small>
 - [Mocap Datasets](#mocap-datasets) <span class="toc-count">(44 items)</span><br><small class="toc-desc">Research and open motion-capture datasets in BVH, FBX and SMPL. Most are non-commercial.</small>
 - [Character Rigs: Maya](#character-rigs-maya) <span class="toc-count">(38 items)</span><br><small class="toc-desc">Free and paid Maya animation rigs, rig directories and creator stores.</small>
-- [Character Rigs: Other Apps](#character-rigs-other-apps) <span class="toc-count">(50 items)</span><br><small class="toc-desc">Animation rigs for Blender, 3ds Max, Cinema 4D, Houdini, Unreal, Unity, Daz and 2D apps.</small>
+- [Character Rigs: Other Apps](#character-rigs-other-apps) <span class="toc-count">(51 items)</span><br><small class="toc-desc">Animation rigs for Blender, 3ds Max, Cinema 4D, Houdini, Unreal, Unity, Daz and 2D apps.</small>
 
 </details>
 
@@ -215,11 +215,11 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [3D Software: Free Tier](#3d-software-free-tier) <span class="toc-count">(11 items)</span><br><small class="toc-desc">Freemium 3D software with free tier available.</small>
 - [3D Software: Paid](#3d-software-paid) <span class="toc-count">(42 items)</span><br><small class="toc-desc">Professional paid 3D software.</small>
 - [CAD Software](#cad-software) <span class="toc-count">(27 items)</span><br><small class="toc-desc">Computer-aided design tools.</small>
-- [2D & Animation Software](#2d--animation-software) <span class="toc-count">(59 items)</span><br><small class="toc-desc">Digital painting, illustration, 2D animation.</small>
+- [2D & Animation Software](#2d--animation-software) <span class="toc-count">(60 items)</span><br><small class="toc-desc">Digital painting, illustration, 2D animation.</small>
 - [VFX & Compositing Software](#vfx--compositing-software) <span class="toc-count">(52 items)</span><br><small class="toc-desc">VFX, compositing, and real-time simulation tools.</small>
 - [Render Engines](#render-engines) <span class="toc-count">(45 items)</span><br><small class="toc-desc">Production render engines across CPU, GPU, biased, and unbiased path tracers.</small>
 - [Video Editing Software](#video-editing-software) <span class="toc-count">(46 items)</span><br><small class="toc-desc">NLEs and post-production software.</small>
-- [Audio Software](#audio-software) <span class="toc-count">(47 items)</span><br><small class="toc-desc">Audio editing, mixing, sound design, and SFX generation.</small>
+- [Audio Software](#audio-software) <span class="toc-count">(48 items)</span><br><small class="toc-desc">Audio editing, mixing, sound design, and SFX generation.</small>
 - [Design Software](#design-software) <span class="toc-count">(47 items)</span><br><small class="toc-desc">UI/UX, vector, raster design apps.</small>
 - [Viewers & File Utilities](#viewers--file-utilities) <span class="toc-count">(37 items)</span><br><small class="toc-desc">Image, video, and 3D file viewers.</small>
 - [Game Engines: Free & Open Source](#game-engines-free--open-source) <span class="toc-count">(85 items)</span><br><small class="toc-desc">Free and open-source game engines.</small>
@@ -1629,6 +1629,7 @@ Animation rigs for Blender, 3ds Max, Cinema 4D, Houdini, Unreal, Unity, Daz and 
 - [Beefy4D (Cinema 4D)](https://ace5studios.com/beefy4d/). Free bulky character rig for Cinema 4D converted from the Maya Beefy rig, for body mechanics practice.
 - [Blender Studio Character Library](https://studio.blender.org/characters/) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. Blender Studio library of production character rigs from open movies, free CC-BY rigs plus subscriber-only archive.
 - [Bony4D (Cinema 4D)](https://ace5studios.com/bony4d/). Free mannequin character rig for Cinema 4D by Ace5 Studios for body mechanics practice.
+- [Business Bull Rig (Blender)](https://www.threedee.design/products/3d-models/cartoon-business-bull-mascot/). Free cartoon bull character with body and face rigs, 52 ARKit blendshapes, lip-sync visemes and outfit variants. Blender source plus FBX and GLB.
 - [Cartoon Animator Content Store (Cartoon Animator)](https://www.reallusion.com/contentstore/cartoon-animator/) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. Reallusion store of rigged G3 2D characters and motions for Cartoon Animator, with free resources in-app.
 - [Cascadeur Scenes (RenderHub)](https://www.renderhub.com/casc-scenes) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. RenderHub section of ready-rigged Cascadeur .casc character scenes, free and paid.
 - [Character Object (Cinema 4D)](https://www.maxon.net/en/cinema-4d/features/character-object) <span class="lic-pill lic-paid">Paid</span>. Cinema 4D template rig builder with biped, quadruped, bird and fish presets for fast character rigs.
@@ -2413,6 +2414,7 @@ MG-specific tools and utilities.
 | [PyxelEdit](https://pyxeledit.com/) | Pixel art editor for tilesets, levels, animations. |  | Paid | Tilesets · Pixel Art | Pixel art tilesets/levels |
 | [Rebelle 8 Pro](https://www.escapemotions.com/products/rebelle/about) | Natural-media painting app simulating real watercolor, oil, acrylic, ink with fluid dynamics. |  | Paid | Natural Media · Watercolor Sim | Realistic traditional-media digital painting |
 | [REXPaint](https://www.gridsagegames.com/rexpaint/) | Free ASCII art editor with layers, animation, and palette tools. Built for roguelike and terminal art. |  | Free | ASCII Art · Roguelike | ASCII art, roguelike mockups |
+| [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) | Open-source 2D skeletal animation editor with PSD auto-rig, meshes, IK, physics and audio lip-sync. Exports JSON/.skel with runtimes for Godot, Unity, Defold, Phaser and PixiJS. |  | Open source | Open Source · 2D Skeletal | 2D skeletal animation (OSS) |
 | [Rive](https://rive.app/) | Interactive animation for apps and web. |  | Free tier | Interactive · UI Animation | UI animation, interactive graphics |
 | [RoughAnimator](https://www.roughanimator.com/) | Hand-drawn frame-by-frame animation app with onion skin, unlimited layers, audio import for lip sync and video import for rotoscoping. | $7.99 per platform | Paid | Frame-by-Frame |  |
 | [SkelForm](https://skelform.org/) | 2D skeletal animation editor with IK, mesh deformation, styles and PSD import; exports sheets and video and offers runtimes for game integration. | Free (GPL-3.0) | Open source | Skeletal 2D · Spine Alternative |  |
@@ -2494,6 +2496,7 @@ MG-specific tools and utilities.
 | [FL Studio](https://www.image-line.com/) | Pattern-based DAW with lifetime free updates. | From $99 | Paid | Lifetime Updates · Pattern DAW | Pattern-based production |
 | [Flux Spat Revolution](https://www.flux.audio/project/spat-revolution/) | IRCAM-derived object-based spatializer for immersive mixing. |  | Paid | IRCAM · Spatial | Object-based spatial mixing |
 | [FMOD](https://www.fmod.com/) | Industry-standard adaptive audio. Free for indie &lt;$200k. |  | Free tier | Industry Standard · Indie-Free | Adaptive game audio |
+| [Furnace](https://tildearrow.org/furnace/) | Open-source multi-system chiptune tracker that emulates retro console and computer sound chips. Reads DefleMask modules. |  | Open source | Tracker · Open Source | Chiptune game music |
 | [GameSynth (Tsugi)](https://tsugi-studio.com/web/en/products-gamesynth.html) | Node-based procedural SFX generator for games. |  | Paid | Procedural SFX · Games | Procedural game SFX |
 | [GarageBand](https://apps.apple.com/us/app/garageband/id408709785) | Free Apple DAW with built-in loops, drummers, and amp models. |  | Free | Free · Apple | Free entry-level DAW on Apple |
 | [iZotope RX](https://www.izotope.com/products/rx-advanced) | Industry-standard audio restoration suite. | From $399 | Paid | Audio Repair · Industry Std | Audio repair/restoration |
@@ -6582,6 +6585,7 @@ Digital painting, illustration, 2D animation.
 | [PyxelEdit](https://pyxeledit.com/) | Pixel art editor for tilesets, levels, animations.<br><small class="see-also">See also: <a href="#game-dev-tools-sprite--vfx">Game Development → Game Dev Tools: Sprite & VFX</a></small> |  | Paid | Tilesets · Pixel Art | Pixel art tilesets/levels |
 | [Rebelle 8 Pro](https://www.escapemotions.com/products/rebelle/about) | Natural-media painting app simulating real watercolor, oil, acrylic, ink with fluid dynamics.<br><small class="see-also">See also: <a href="#drawing--painting-for-3d-artists">Art, Design & Visual Storytelling → Drawing & Painting for 3D Artists</a></small> |  | Paid | Natural Media · Watercolor Sim | Realistic traditional-media digital painting |
 | [REXPaint](https://www.gridsagegames.com/rexpaint/) | Free ASCII art editor with layers, animation, and palette tools. Built for roguelike and terminal art. |  | Free | ASCII Art · Roguelike | ASCII art, roguelike mockups |
+| [Rigby2D](https://github.com/jaisurya-dev-art/rigby2d) | Open-source 2D skeletal animation editor with PSD auto-rig, meshes, IK, physics and audio lip-sync. Exports JSON/.skel with runtimes for Godot, Unity, Defold, Phaser and PixiJS. |  | Open source | Open Source · 2D Skeletal | 2D skeletal animation (OSS) |
 | [Rive](https://rive.app/) | Interactive animation for apps and web. |  | Free tier | Interactive · UI Animation | UI animation, interactive graphics |
 | [RoughAnimator](https://www.roughanimator.com/) | Hand-drawn frame-by-frame animation app with onion skin, unlimited layers, audio import for lip sync and video import for rotoscoping. | $7.99 per platform | Paid | Frame-by-Frame |  |
 | [SkelForm](https://skelform.org/) | 2D skeletal animation editor with IK, mesh deformation, styles and PSD import; exports sheets and video and offers runtimes for game integration.<br><small class="see-also">See also: <a href="#game-dev-tools-sprite--vfx">Game Development → Game Dev Tools: Sprite & VFX</a></small> | Free (GPL-3.0) | Open source | Skeletal 2D · Spine Alternative |  |
@@ -6797,6 +6801,7 @@ Audio editing, mixing, sound design, and SFX generation.
 | [FL Studio](https://www.image-line.com/) | Pattern-based DAW with lifetime free updates. | From $99 | Paid | Lifetime Updates · Pattern DAW | Pattern-based production |
 | [Flux Spat Revolution](https://www.flux.audio/project/spat-revolution/) | IRCAM-derived object-based spatializer for immersive mixing. |  | Paid | IRCAM · Spatial | Object-based spatial mixing |
 | [FMOD](https://www.fmod.com/) | Industry-standard adaptive audio. Free for indie &lt;$200k.<br><small class="see-also">See also: <a href="#game-dev-tools-audio-middleware">Game Development → Game Dev Tools: Audio Middleware</a></small> |  | Free tier | Industry Standard · Indie-Free | Adaptive game audio |
+| [Furnace](https://tildearrow.org/furnace/) | Open-source multi-system chiptune tracker that emulates retro console and computer sound chips. Reads DefleMask modules. |  | Open source | Tracker · Open Source | Chiptune game music |
 | [GameSynth (Tsugi)](https://tsugi-studio.com/web/en/products-gamesynth.html) | Node-based procedural SFX generator for games. |  | Paid | Procedural SFX · Games | Procedural game SFX |
 | [GarageBand](https://apps.apple.com/us/app/garageband/id408709785) | Free Apple DAW with built-in loops, drummers, and amp models. |  | Free | Free · Apple | Free entry-level DAW on Apple |
 | [iZotope RX](https://www.izotope.com/products/rx-advanced) | Industry-standard audio restoration suite. | From $399 | Paid | Audio Repair · Industry Std | Audio repair/restoration |
