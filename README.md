@@ -49,7 +49,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <details>
 <summary><a href="#modeling-sculpting--texturing">Modeling, Sculpting & Texturing</a> <span class="toc-featured">Blender · Houdini · Cinema 4D</span></summary>
 
-- [Blender: Plugins & Addons](#blender-plugins--addons) <span class="toc-count">(221 items)</span><br><small class="toc-desc">Notable addons extending Blender.</small>
+- [Blender: Plugins & Addons](#blender-plugins--addons) <span class="toc-count">(222 items)</span><br><small class="toc-desc">Notable addons extending Blender.</small>
 - [Blender: Tutorials](#blender-tutorials) <span class="toc-count">(14 items)</span><br><small class="toc-desc">Blender learning resources, beginner to advanced.</small>
 - [Houdini: Getting Started](#houdini-getting-started) <span class="toc-count">(9 items)</span><br><small class="toc-desc">Beginner-friendly Houdini intros.</small>
 - [Houdini: Essential Learning Resources](#houdini-essential-learning-resources) <span class="toc-count">(20 items)</span><br><small class="toc-desc">Long-form Houdini learning hubs.</small>
@@ -786,6 +786,7 @@ Notable addons extending Blender.
 - [CC/iC Blender Tools](https://github.com/soupday/cc_blender_tools). Add-on that imports Character Creator 3-5 and iClone 7-8 characters and sets up their materials in Blender automatically.
 - [Character Control Rig (Poly Hammer)](https://www.polyhammer.com/character-control-rig-addon) <span class="lic-pill lic-paid">Paid</span>. Blender add-on that builds IK/FK control rigs for MetaHuman characters, retargets marketplace and mocap clips, and exports body and face animation back to Unreal.<br><small class="see-also">See also: <a href="#rigging--animation-tools">Tools, Pipeline & Utilities → Rigging & Animation Tools</a></small>
 - [CharMorph](https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543). Open source character creation tool for Blender, a rewrite of the now-unmaintained MB-Lab.
+- [Click Joints](https://extensions.blender.org/add-ons/click-joints/). Blender extension that cuts a mesh into two parts with a printable ball-and-socket or pin joint at a set clearance and measures how far each ball joint bends.
 - [COA Tools](https://github.com/ndee85/coa_tools). 2D cutout animation suite for Blender, similar to Spine or Spriter.
 - [Conform Object](https://superhivemarket.com/products/conform-object) <span class="lic-pill lic-paid">Paid</span>. Add-on that projects a smaller object onto a larger surface in one direction, non-destructively, with grid and shrinkwrap modes.
 - [Crowdrender](https://www.crowd-render.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Distributed rendering across machines.
