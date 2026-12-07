@@ -870,3 +870,22 @@ entries:
       - STL
       - 3D Printing
     added_at: '2026-11-24T04:23:26Z'
+  - name: Almighty 3D File Tools
+    url: https://almighty.you/tools
+    description: Browser tools that convert GLB, glTF, FBX, OBJ, STL, 3MF, USDZ and VRM models into each other with textures, skeletons and animations, plus a GLB compressor and batch converter, with files processed on your device.
+    pricing: Free
+    license: Free
+    entry_type: tool
+    best_for: Moving rigged game characters between engines
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - Browser
+      - Converter
+    added_at: '2026-12-07T22:59:51Z'
