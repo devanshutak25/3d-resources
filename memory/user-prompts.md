@@ -501,3 +501,10 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and merge & close. If ok
 
 **Answered:** 0 PRs, 1 issue. #86 (dev-disclosed): added free Click Joints (blender.org extension, GPL, 667 downloads) to §02 Blender add-ons (catalog 5,000); declined Click Joints Pro + Click Cuts (Gumroad, 0 ratings, 4 weeks old; SnapSplit covers Cuts). Validated, committed, pushed, closed.
+
+**Prompt:** (2026-12-07)
+> if not present, add the following- https://ldtk.io/ https://pixelorama.org/ https://www.materialmaker.org/ https://github.com/azagaya/laigter https://blockbench.net/ https://goxel.xyz/ https://github.com/jaisurya-dev-art/rigby2d https://www.bfxr.net/ https://tildearrow.org/furnace/ https://dust3d.org/
+>
+> Also, see open issues and PRs. as well as branches that can be merged and deleted
+
+**Answered:** 8 of 10 already listed; added Rigby2D + Furnace. Added #88 Business Bull rig (catalog 5,003). Recommended declining #87/#89/#90; 8 local branches deletable; freshness branch merges clean. Committed locally (push blocked); declines/branch actions awaiting OK.

@@ -847,6 +847,25 @@ entries:
       - Perpetual
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Furnace
+    url: https://tildearrow.org/furnace/
+    added_at: '2026-12-07T00:00:00.000Z'
+    description: Open-source multi-system chiptune tracker that emulates retro console and computer sound chips. Reads DefleMask modules.
+    license: Open Source
+    entry_type: software
+    best_for: Chiptune game music
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+    readme_tags:
+      - Tracker
+      - Open Source
   - name: Bespoke Synth
     url: https://www.bespokesynth.com/
     added_at: '2026-08-03T19:44:41.000Z'

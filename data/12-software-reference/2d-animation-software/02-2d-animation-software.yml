@@ -557,3 +557,26 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.931Z'
+  - name: Rigby2D
+    url: https://github.com/jaisurya-dev-art/rigby2d
+    added_at: '2026-12-07T00:00:00.000Z'
+    description: Open-source 2D skeletal animation editor with PSD auto-rig, meshes, IK, physics and audio lip-sync. Exports JSON/.skel with runtimes for Godot, Unity, Defold, Phaser and PixiJS.
+    license: Open Source
+    entry_type: software
+    best_for: 2D skeletal animation (OSS)
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - mcp
+    readme_tags:
+      - Open Source
+      - 2D Skeletal

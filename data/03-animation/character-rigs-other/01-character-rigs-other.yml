@@ -1085,3 +1085,21 @@ entries:
     added_at: '2026-11-10T11:10:44.445Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Business Bull Rig (Blender)
+    url: https://www.threedee.design/products/3d-models/cartoon-business-bull-mascot/
+    added_at: '2026-12-07T00:00:00.000Z'
+    description: Free cartoon bull character with body and face rigs, 52 ARKit blendshapes, lip-sync visemes and outfit variants. Blender source plus FBX and GLB.
+    license: Free
+    entry_type: asset-source
+    pricing: Free
+    tags:
+      workflow:
+        - animation
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - blender
