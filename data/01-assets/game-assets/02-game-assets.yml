@@ -40,3 +40,22 @@ entries:
     url_status: ok
     url_last_verified: '2026-11-30'
     pricing_last_verified: '2026-11-30'
+  - name: Avramania Free Collection
+    url: https://avramania.itch.io/free-collection
+    added_at: '2026-12-07T20:49:10Z'
+    description: CC0 download of 203 low-poly medieval 3D models in glTF and FBX, the free part of nine packs that share one palette texture.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - cc0
+        - ai-generated
+    readme_tags:
+      - CC0
+      - Low-Poly
+    best_for: Low-poly medieval and fantasy games
+    notes: Submitted by the maker (Avramania). 26 of the 203 models started as meshes from Tripo, an AI tool, then were reshaped, cleaned, repainted and reduced by Blender scripts; the rest were made by Blender scripts written with AI coding assistants. Each pack also has a paid Premium edition with every model.
