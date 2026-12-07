@@ -508,3 +508,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > Also, see open issues and PRs. as well as branches that can be merged and deleted
 
 **Answered:** 8 of 10 already listed; added Rigby2D + Furnace. Added #88 Business Bull rig (catalog 5,003). Recommended declining #87/#89/#90; 8 local branches deletable; freshness branch merges clean. Committed locally (push blocked); declines/branch actions awaiting OK.
+
+**Prompt:** (2026-12-07)
+> ok for all
+
+**Answered:** Merged freshness branch, pushed main (#88 auto-closed), deleted remote freshness branch + 8 local pr branches, closed #87/#89/#90 with decline comments. 0 open issues/PRs.
