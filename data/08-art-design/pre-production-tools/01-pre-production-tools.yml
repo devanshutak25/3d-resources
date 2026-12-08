@@ -794,3 +794,28 @@ entries:
     added_at: '2026-11-10T11:10:44.266Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: FrameThrower
+    url: https://framethrower.ai/
+    added_at: '2026-12-09T00:00:00.000Z'
+    description: Library of 4.3M frames and clips from film, animation and about 36,000 commercials, searchable by shot description, director or brand.
+    license: Freemium
+    pricing: Free tier (50 searches/day); Pro $14/mo or $84/yr
+    entry_type: inspiration
+    best_for: Commercial and film shot references
+    tags:
+      workflow:
+        - reference
+        - storyboard
+      output:
+        - film-vfx
+        - broadcast
+      platform:
+        - web
+      tech:
+        - mcp
+    readme_tags:
+      - Film Stills
+      - Commercials
+    url_last_verified: '2026-12-09'
+    url_status: ok
+    pricing_last_verified: '2026-12-09'

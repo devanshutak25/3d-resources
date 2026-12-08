@@ -513,3 +513,10 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > ok for all
 
 **Answered:** Merged freshness branch, pushed main (#88 auto-closed), deleted remote freshness branch + 8 local pr branches, closed #87/#89/#90 with decline comments. 0 open issues/PRs.
+
+**Prompt:** (2026-12-09)
+> [pasted vendor email: TURNA Render Farm, founder, Blender cloud render farm, Paid, suggests Render Engines next to SheepIt]
+> [pasted vendor email: FrameThrower, founder Leo, 4.3M film/animation/ad frames, free plan, suggests Pre-Production next to ShotDeck/Frame Set, offers free Pro + reader discount]
+> Also, see open issues and PRs. as well as branches that can be merged and deleted
+
+**Answered:** Added FrameThrower (catalog 5,004), committed locally. Recommended declining TURNA (unproven paid, 22 customer renders), #93 PNGPoint, #91 Avramania, #92 Almighty (spam bot account). No branches besides main. Push + closes awaiting OK.
