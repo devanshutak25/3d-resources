@@ -520,3 +520,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > Also, see open issues and PRs. as well as branches that can be merged and deleted
 
 **Answered:** Added FrameThrower (catalog 5,004), committed locally. Recommended declining TURNA (unproven paid, 22 customer renders), #93 PNGPoint, #91 Avramania, #92 Almighty (spam bot account). No branches besides main. Push + closes awaiting OK.
+
+**Prompt:** (2026-12-09)
+> Go with your recommendations. Push, merge close, yes
+
+**Answered:** Pushed main (0c0c39e FrameThrower). Closed #93, #91, #92 with decline comments. 0 open issues/PRs. Drafted email replies to TURNA (decline) and FrameThrower (listed, perks declined).

@@ -17,7 +17,7 @@ Project-level goals and intent for 3d_resources.
 ## Done
 - 2026-11-14: SEO plan Phases 0, 1, 2, 4 applied (h1 + titles, data-driven intros, tag links, sitemap lastmod, dateModified, pricing guard). Not committed.
 - 2026-12-05: #86 Click Joints added; Pro + Click Cuts declined (fresh paid, 0 ratings). Closed.
-- 2026-12-09: FrameThrower added (vendor email). TURNA, #91-#93 recommended decline, awaiting OK.
+- 2026-12-09: FrameThrower added (vendor email), pushed. TURNA declined by email; #91-#93 declined + closed (user OK).
 - 2026-12-07: user list of 10 tools: added Rigby2D + Furnace (8 already listed). #88 Business Bull rig added. #87/#89/#90 declined + closed. Freshness branch merged.
 - 2026-12-03: #81 3D Molier added; #82-#84 declined + closed.
 - 2026-11-10: PRs #52 Imagera, #53 Quady3D, #55 DESIGN:OS accepted with fixes; issue #54 PeerBrush added. Pushed 2026-11-10; PRs merged, #54 closed.
