@@ -153,7 +153,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [Design Tools](#design-tools) <span class="toc-count">(46 items)</span><br><small class="toc-desc">Vector editors, creative effect tools, and design utilities.</small>
 - [General Inspiration](#general-inspiration) <span class="toc-count">(31 items)</span><br><small class="toc-desc">Blogs, feeds, and curated inspiration sources.</small>
 - [2D Art References & Inspiration](#2d-art-references--inspiration) <span class="toc-count">(12 items)</span><br><small class="toc-desc">2D animation sheets, cloth, anime model sheets.</small>
-- [Pre-Production, Storyboarding & Script Tools](#pre-production-storyboarding--script-tools) <span class="toc-count">(43 items)</span><br><small class="toc-desc">Storyboard apps, previs tools, script breakdown, reference managers, moodboarding, and direction-theory channels.</small>
+- [Pre-Production, Storyboarding & Script Tools](#pre-production-storyboarding--script-tools) <span class="toc-count">(44 items)</span><br><small class="toc-desc">Storyboard apps, previs tools, script breakdown, reference managers, moodboarding, and direction-theory channels.</small>
 
 </details>
 
@@ -4183,6 +4183,7 @@ Storyboard apps, previs tools, script breakdown, reference managers, moodboardin
 - [FilmGrab](https://film-grab.com/). Curated film stills archive. Free.<br><small class="see-also">See also: <a href="#motion-graphics-inspiration">Motion Graphics & Video → Motion Graphics: Inspiration</a></small>
 - [Flim AI](https://flim.ai/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Film frame search engine.<br><small class="see-also">See also: <a href="#motion-graphics-inspiration">Motion Graphics & Video → Motion Graphics: Inspiration</a></small>
 - [Frame Set](https://frameset.app/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Searchable stills from films, commercials, and music videos.
+- [FrameThrower](https://framethrower.ai/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Library of 4.3M frames and clips from film, animation and about 36,000 commercials, searchable by shot description, director or brand.
 - [Halon Entertainment](https://halon.com/). Previs, VP, and virtual scouting case studies and tooling writeups.
 - [Lessons from the Screenplay](https://www.youtube.com/@LessonsfromtheScreenplay). Story and screenplay analysis on YouTube.
 - [Magnopus](https://www.magnopus.com/). VP and XR studio. Tooling and case studies.
