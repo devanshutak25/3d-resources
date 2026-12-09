@@ -750,3 +750,25 @@ entries:
     readme_tags:
       - Web
       - glTF
+  - name: Prewalk
+    url: https://prewalk.co/
+    added_at: '2026-12-09T22:15:12.000Z'
+    description: Browser-based 360° virtual tour builder that turns rendered or photographed panoramas into shareable tours with hotspots, embed codes and VR viewing.
+    license: Freemium
+    entry_type: software
+    pricing: Free, Pro $15/mo (billed yearly)
+    best_for: Archviz and real estate 360 tours
+    tags:
+      workflow:
+        - rendering
+      output:
+        - archviz
+        - xr
+      platform:
+        - web
+        - vr
+      tech:
+        - panorama
+    readme_tags:
+      - 360 Tours
+      - Embeddable
