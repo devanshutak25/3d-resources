@@ -680,3 +680,25 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.386Z'
+      - name: 3DAssetDex
+    url: https://3dassetdex.com/free-3d-models/
+    added_at: '2026-12-09T08:30:00.000Z'
+    description: Human-curated directory of 1,400+ free 3D models filterable by PBR, Rigged, Animated, and DCC formats.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr
+      workflow:
+        - modeling
+    readme_tags:
+      - Curated
+      - Free
+      - PBR
+    url_last_verified: '2026-12-09'
+    url_status: ok
+
