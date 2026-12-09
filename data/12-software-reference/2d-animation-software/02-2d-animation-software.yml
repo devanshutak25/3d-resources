@@ -580,3 +580,24 @@ entries:
     readme_tags:
       - Open Source
       - 2D Skeletal
+  - name: SpriteStudio
+    url: https://www.webtech.co.jp/eng/spritestudio/
+    added_at: '2026-12-09T01:37:45.000Z'
+    description: 2D animation tool that adds bones and mesh deformation to illustrations and makes characters, UI and particle effects in one editor for games.
+    license: Freemium
+    entry_type: software
+    pricing: Free license; paid yearly subscription
+    best_for: Character, UI and effect animation for games
+    tags:
+      workflow:
+        - rigging
+        - animation
+        - fx
+      output:
+        - games
+      platform:
+        - win
+        - mac
+    readme_tags:
+      - Game Runtimes
+      - Particle Effects
