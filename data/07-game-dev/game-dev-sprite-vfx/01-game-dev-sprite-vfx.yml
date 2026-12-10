@@ -742,3 +742,26 @@ entries:
       - Sprites
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Spritemo Godot Sprite Sheet Generator
+    url: https://spritemo.com/godot-sprite-sheet-generator
+    added_at: '2026-12-10T12:40:00.000Z'
+    description: Browser-based 2D sprite sheet and 1:1 normal map generator with native Godot 4 SpriteFrames (.tres) and CanvasTexture export.
+    license: Freemium
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+        - texturing
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - ai-generative
+        - godot
+    readme_tags:
+      - Web
+      - Sprites
+      - Godot
+    url_last_verified: '2026-12-10'
+    url_status: ok
