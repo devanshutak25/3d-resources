@@ -440,3 +440,23 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.460Z'
+  - name: Atlas Cloud
+    url: https://www.atlascloud.ai/
+    description: Pay-per-use API platform that runs hosted video, image and 3D generation models such as Kling, Seedance, Veo, Wan, Flux, Hunyuan3D, Tripo and Meshy behind one API key.
+    pricing: Pay per use, no subscription
+    license: Paid
+    entry_type: service
+    tags:
+      platform:
+        - cloud
+      skill:
+        - intermediate
+      tech:
+        - ai-generative
+    readme_tags:
+      - API
+      - Multi-Model
+    dual_listed_in:
+      - ai-ml-for-cg/image-generation
+      - ai-ml-for-cg/3d-generation
+    added_at: '2026-12-11T03:06:47.000Z'
