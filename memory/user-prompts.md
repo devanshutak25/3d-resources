@@ -530,3 +530,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and merge & close. If ok
 
 **Answered:** Merged #94 SpriteStudio + #101 Atlas Cloud (catalog 5,006). Declined + closed #95 3DAssetDex, #96 FrameSprite, #99 Spritemo, #100 AI Game Makers. #97 Prewalk + #98 ThreeDee studio held for user call.
+
+**Prompt:** (2026-12-11)
+> decline both, commit and push
+
+**Answered:** Closed #97 Prewalk + #98 ThreeDee with decline comments. 0 open issues/PRs. Memory committed + pushed.
