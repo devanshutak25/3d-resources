@@ -161,9 +161,9 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <summary><a href="#ai--machine-learning-for-cg">AI & Machine Learning for CG</a> <span class="toc-featured">ComfyUI · Stable Diffusion · Runway</span></summary>
 
 - [Machine Learning for CG](#machine-learning-for-cg) <span class="toc-count">(24 items)</span><br><small class="toc-desc">ML fundamentals and courses for CG artists.</small>
-- [Image Generation](#image-generation) <span class="toc-count">(36 items)</span><br><small class="toc-desc">text-to-image models and platforms.</small>
-- [Video Generation](#video-generation) <span class="toc-count">(55 items)</span><br><small class="toc-desc">AI video generation platforms and models.</small>
-- [3D Generation](#3d-generation) <span class="toc-count">(55 items)</span><br><small class="toc-desc">AI tools for generating 3D models from text or images.</small>
+- [Image Generation](#image-generation) <span class="toc-count">(37 items)</span><br><small class="toc-desc">text-to-image models and platforms.</small>
+- [Video Generation](#video-generation) <span class="toc-count">(56 items)</span><br><small class="toc-desc">AI video generation platforms and models.</small>
+- [3D Generation](#3d-generation) <span class="toc-count">(56 items)</span><br><small class="toc-desc">AI tools for generating 3D models from text or images.</small>
 - [Texture & Material Generation](#texture--material-generation) <span class="toc-count">(17 items)</span><br><small class="toc-desc">AI-generated PBR textures and materials.</small>
 - [ComfyUI Ecosystem](#comfyui-ecosystem) <span class="toc-count">(31 items)</span><br><small class="toc-desc">Node-based AI generation. ComfyUI and its ecosystem.</small>
 - [AI-Assisted CG Tools](#ai-assisted-cg-tools) <span class="toc-count">(78 items)</span><br><small class="toc-desc">AI tools that augment traditional CG workflows.</small>
@@ -4315,6 +4315,7 @@ text-to-image models and platforms.
 | [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) | Modular image and video generation web UI that runs ComfyUI as its backend, with a simple generate tab plus full access to node workflows.<br><small class="see-also">See also: <a href="#comfyui-ecosystem">AI & Machine Learning for CG → ComfyUI Ecosystem</a></small> | Free (MIT) | Open source | Web UI · ComfyUI Backend |  |
 
 **Related:**
+- [Atlas Cloud](https://www.atlascloud.ai/) <span class="lic-pill lic-paid">Paid</span>. Pay-per-use API platform that runs hosted video, image and 3D generation models such as Kling, Seedance, Veo, Wan, Flux, Hunyuan3D, Tripo and Meshy behind one API key.<br><small class="see-also">See also: <a href="#video-generation">AI & Machine Learning for CG → Video Generation</a>, <a href="#3d-generation">AI & Machine Learning for CG → 3D Generation</a></small>
 - [Canva AI Text-to-Image Generator](https://www.canva.com/features/ai-image-generator/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Canva's free built-in text-to-image generator.
 - [DiT360 (Insta360)](https://github.com/Insta360-Research-Team/DiT360). Panoramic image generator trained on perspective and 360 data that outputs high-resolution equirectangular images with clean seams, usable as environment maps.<br><small class="see-also">See also: <a href="#texture--material-generation">AI & Machine Learning for CG → Texture & Material Generation</a></small>
 - [fal](https://fal.ai/) <span class="lic-pill lic-unknown" title="No license recorded for this entry">License unspecified</span>. Hosted API platform giving access to 1,500+ image, video, audio and 3D generation models, plus serverless GPU compute for custom models.
@@ -4374,6 +4375,7 @@ AI video generation platforms and models.
 
 **Related:**
 - [AInVFX Fluid IC-LoRA](https://huggingface.co/AInVFX/ainvfx-fluid). IC-LoRA for LTX-2.5 that replaces flat color blobs painted on keyframes with animated smoke, fire, explosions, water, dust or clouds.
+- [Atlas Cloud](https://www.atlascloud.ai/) <span class="lic-pill lic-paid">Paid</span>. Pay-per-use API platform that runs hosted video, image and 3D generation models such as Kling, Seedance, Veo, Wan, Flux, Hunyuan3D, Tripo and Meshy behind one API key.<br><small class="see-also">See also: <a href="#image-generation">AI & Machine Learning for CG → Image Generation</a>, <a href="#3d-generation">AI & Machine Learning for CG → 3D Generation</a></small>
 - [Deforum Notebook v0.5 (Stable Diffusion animation)](https://www.reddit.com/r/StableDiffusion/comments/xuytx5/deforum_notebook_v05_for_stable_diffusion/). Deforum v0.5 notebook for Stable Diffusion animation with math automation, perspective flips, prompt weights, and video masking.
 - [Deforum Stable Diffusion Animation (Artificial Selections)](https://www.youtube.com/@ArtificialSelections). YouTube channel covering Deforum Stable Diffusion animation techniques.
 - [EdenLive (VAST)](https://github.com/VAST-AI-Research/EdenLive). Open-source real-time generative renderer that turns rough visuals or any visual reference into detailed video at 24+ fps; 5B and 14B weights on Hugging Face.<br><small class="see-also">See also: <a href="#ai-assisted-cg-tools">AI & Machine Learning for CG → AI-Assisted CG Tools</a></small>
@@ -4433,6 +4435,7 @@ AI tools for generating 3D models from text or images.
 - [3D Valley](https://3dvalley.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Web hub with image-to-3D and text-to-3D generation plus in-browser retexture, remesh, repair and reduce tools for GLB, OBJ and STL files.
 - [404-GEN Blender Add-on](https://github.com/404-Repo/404-gen-blender-add-on). Blender add-on that calls the 404-GEN 3D generator, which runs on the Bittensor network.
 - [AnyScene](https://github.com/apekshik/anyscene). Agent pipeline that builds a dressed, lit Blender scene from reference images or a short brief, generating each prop through image-to-3D models on fal.
+- [Atlas Cloud](https://www.atlascloud.ai/) <span class="lic-pill lic-paid">Paid</span>. Pay-per-use API platform that runs hosted video, image and 3D generation models such as Kling, Seedance, Veo, Wan, Flux, Hunyuan3D, Tripo and Meshy behind one API key.<br><small class="see-also">See also: <a href="#video-generation">AI & Machine Learning for CG → Video Generation</a>, <a href="#image-generation">AI & Machine Learning for CG → Image Generation</a></small>
 - [Blender AI Arena](https://blenderai.org/). Blind side-by-side voting site and Glicko-2 leaderboard comparing AI models that write Blender Python scripts for 3D modeling prompts, with a public prompt set.
 - [Cube (Roblox)](https://github.com/Roblox/cube) <span class="lic-pill lic-nc" title="Free for non-commercial use only">Free, non-commercial</span>. Roblox foundation model for text-to-3D shape generation with bounding-box conditioning, plus CubePart for part-controlled mesh synthesis.
 - [HairDeck](https://github.com/hyz317/HairDeck). Generates stylized hair cards with per-card UVs, colors and spring-bone chains from a single character image; exports GLB and VRM 0.x avatars.
