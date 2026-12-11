@@ -525,3 +525,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > Go with your recommendations. Push, merge close, yes
 
 **Answered:** Pushed main (0c0c39e FrameThrower). Closed #93, #91, #92 with decline comments. 0 open issues/PRs. Drafted email replies to TURNA (decline) and FrameThrower (listed, perks declined).
+
+**Prompt:** (2026-12-11)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** Merged #94 SpriteStudio + #101 Atlas Cloud (catalog 5,006). Declined + closed #95 3DAssetDex, #96 FrameSprite, #99 Spritemo, #100 AI Game Makers. #97 Prewalk + #98 ThreeDee studio held for user call.
