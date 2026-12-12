@@ -6543,7 +6543,7 @@ Computer-aided design tools.
 - [BoxesModel](https://boxesmodel.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Browser-based parametric generators and a library of about 800 3D-printable boxes, drawer organizers, pegboards and Gridfinity bins, exported as STL and STEP.
 - [build123d](https://build123d.readthedocs.io/). Python parametric CAD library on OpenCascade that exports STEP and STL.
 - [CadQuery](https://cadquery.github.io/). Python library for parametric CAD models on the OpenCascade kernel.
-- [Gridfinity Gen](https://gridfinitygen.com/). Browser-based parametric generator for Gridfinity storage bins and baseplates with STL and 3MF export.
+- [Gridfinity Gen](https://gridfinitygen.com/). Browser-based parametric generator for Gridfinity storage bins and baseplates with STL, 3MF and STEP export.
 
 ### 2D & Animation Software
 
