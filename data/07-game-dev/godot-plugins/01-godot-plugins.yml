@@ -686,3 +686,22 @@ entries:
     added_at: '2026-11-30T15:35:49.272Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: LRD NPC Bundle
+    url: https://lost-rabbit-digital.itch.io/lrd-npc-bundle
+    description: Godot 4.7+ addon bundle for NPC navigation and action AI, with 50+ actions and 21 demo scenes.
+    license: Paid
+    entry_type: plugin
+    pricing: $49
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - godot
+    readme_tags:
+      - NPC AI
+      - Godot
+    added_at: '2026-12-12T01:59:36.000Z'
