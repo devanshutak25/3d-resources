@@ -525,3 +525,18 @@ entries:
     added_at: '2026-11-10T11:10:44.580Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Stlify AI
+    url: https://stlify.ai/
+    added_at: '2026-12-12T09:03:56Z'
+    description: Browser tool that turns a photo or text prompt into a 3D model and exports an STL at a chosen height in millimetres.
+    license: Paid
+    entry_type: software
+    pricing: Free sample files, custom models use one-time credits starting at US$1.99 for the first standard model
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      tech:
+        - ai-generative
+    best_for: Making printable figurines from photos
