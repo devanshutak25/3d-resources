@@ -540,3 +540,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check issues & PRs and merge & close. If ok
 
 **Answered:** Merged #102 PixelRope + #105 Gridfinity Gen (catalog 5,008). Declined + closed #103, #104 (LRD paid bundles), #106 Stlify AI. #107 TextureForSale held for user call.
+
+**Prompt:** (2026-12-12)
+> decline, close please
+
+**Answered:** Closed #107 TextureForSale with decline comment. 0 open issues/PRs. Memory committed locally, not pushed.
