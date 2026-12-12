@@ -686,3 +686,24 @@ entries:
     added_at: '2026-11-30T15:35:49.272Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: PixelRope
+    url: https://github.com/Lost-Rabbit-Digital/lrd_pixel_rope_physics
+    description: Godot 4.4+ addon in pure GDScript that simulates pixel-perfect 2D Verlet ropes with grabbing, breaking, dynamic anchors and two-way coupling with physics bodies.
+    license: Open Source
+    entry_type: plugin
+    pricing: Free (MPL-2.0)
+    tags:
+      workflow:
+        - simulation
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - godot
+    readme_tags:
+      - 2D Physics
+      - Godot
+    added_at: '2026-12-12T01:59:29.000Z'
