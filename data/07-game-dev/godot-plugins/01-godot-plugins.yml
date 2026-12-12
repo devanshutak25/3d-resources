@@ -686,3 +686,22 @@ entries:
     added_at: '2026-11-30T15:35:49.272Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: LRD Living World Bundle
+    url: https://lost-rabbit-digital.itch.io/lrd-living-world-bundle
+    description: Godot 4.7+ addon bundle that streams a 64 km open-world terrain with 11 biomes and 54 animal species.
+    license: Paid
+    entry_type: plugin
+    pricing: $39
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - godot
+    readme_tags:
+      - Open World
+      - Godot
+    added_at: '2026-12-12T01:59:43.000Z'
