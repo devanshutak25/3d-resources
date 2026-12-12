@@ -597,7 +597,7 @@ entries:
     added_at: '2026-11-23T12:00:00.000Z'
   - name: Gridfinity Gen
     url: https://gridfinitygen.com/
-    description: Browser-based parametric generator for Gridfinity storage bins and baseplates with STL and 3MF export.
+    description: Browser-based parametric generator for Gridfinity storage bins and baseplates with STL, 3MF and STEP export.
     license: Free
     entry_type: tool
     best_for: Sized Gridfinity bins and baseplates for 3D printing
@@ -616,3 +616,5 @@ entries:
       - 3D Printing
       - Gridfinity
     added_at: '2026-12-12T04:39:13.697Z'
+    url_last_verified: '2026-12-12'
+    url_status: ok

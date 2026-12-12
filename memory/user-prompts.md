@@ -535,3 +535,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > decline both, commit and push
 
 **Answered:** Closed #97 Prewalk + #98 ThreeDee with decline comments. 0 open issues/PRs. Memory committed + pushed.
+
+**Prompt:** (2026-12-12)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** Merged #102 PixelRope + #105 Gridfinity Gen (catalog 5,008). Declined + closed #103, #104 (LRD paid bundles), #106 Stlify AI. #107 TextureForSale held for user call.
