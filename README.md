@@ -116,7 +116,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <summary><a href="#game-development">Game Development</a> <span class="toc-featured">Unity · Unreal Engine · Godot</span></summary>
 
 - [Godot: Official Resources](#godot-official-resources) <span class="toc-count">(9 items)</span><br><small class="toc-desc">Official documentation and asset libraries.</small>
-- [Godot: Key Plugins & Addons](#godot-key-plugins--addons) <span class="toc-count">(37 items)</span><br><small class="toc-desc">Essential Godot addons.</small>
+- [Godot: Key Plugins & Addons](#godot-key-plugins--addons) <span class="toc-count">(38 items)</span><br><small class="toc-desc">Essential Godot addons.</small>
 - [Godot: Learning](#godot-learning) <span class="toc-count">(11 items)</span><br><small class="toc-desc">Godot-focused learning channels and courses.</small>
 - [Godot: Communities](#godot-communities) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Godot forums and chat.</small>
 - [Unity Engine: Resources](#unity-engine-resources) <span class="toc-count">(461 items)</span><br><small class="toc-desc">Unity community add-ons, tools, and learning resources.</small>
@@ -2582,6 +2582,7 @@ Essential Godot addons.
 - [Limbo AI](https://github.com/limbonaut/limboai). Behavior trees and state machines.
 - [Orchestrator](https://github.com/CraterCrash/godot-orchestrator). Visual scripting add-on for Godot 4.2+ with a graph editor and hundreds of nodes for game logic.
 - [Phantom Camera](https://github.com/ramokz/phantom-camera). Dynamic camera system (Cinemachine-inspired).
+- [PixelRope](https://github.com/Lost-Rabbit-Digital/lrd_pixel_rope_physics). Godot 4.4+ addon in pure GDScript that simulates pixel-perfect 2D Verlet ropes with grabbing, breaking, dynamic anchors and two-way coupling with physics bodies.
 - [ProtonScatter](https://github.com/HungryProton/scatter). Godot 4 add-on that places props in a scene procedurally and non-destructively.
 - [Sky3D](https://github.com/TokisanGames/Sky3D). Day/night cycle for Godot 4 with rotating sun, moon and stars, moon phases, and fog and clouds that follow the time of day.
 - [SmartShape2D](https://github.com/SirRamEsq/SmartShape2D). Intelligent 2D terrain/shape tool.
