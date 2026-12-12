@@ -214,7 +214,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [3D Software: Free](#3d-software-free) <span class="toc-count">(29 items)</span><br><small class="toc-desc">Free and open-source 3D software.</small>
 - [3D Software: Free Tier](#3d-software-free-tier) <span class="toc-count">(11 items)</span><br><small class="toc-desc">Freemium 3D software with free tier available.</small>
 - [3D Software: Paid](#3d-software-paid) <span class="toc-count">(42 items)</span><br><small class="toc-desc">Professional paid 3D software.</small>
-- [CAD Software](#cad-software) <span class="toc-count">(27 items)</span><br><small class="toc-desc">Computer-aided design tools.</small>
+- [CAD Software](#cad-software) <span class="toc-count">(28 items)</span><br><small class="toc-desc">Computer-aided design tools.</small>
 - [2D & Animation Software](#2d--animation-software) <span class="toc-count">(61 items)</span><br><small class="toc-desc">Digital painting, illustration, 2D animation.</small>
 - [VFX & Compositing Software](#vfx--compositing-software) <span class="toc-count">(52 items)</span><br><small class="toc-desc">VFX, compositing, and real-time simulation tools.</small>
 - [Render Engines](#render-engines) <span class="toc-count">(45 items)</span><br><small class="toc-desc">Production render engines across CPU, GPU, biased, and unbiased path tracers.</small>
@@ -6543,6 +6543,7 @@ Computer-aided design tools.
 - [BoxesModel](https://boxesmodel.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Browser-based parametric generators and a library of about 800 3D-printable boxes, drawer organizers, pegboards and Gridfinity bins, exported as STL and STEP.
 - [build123d](https://build123d.readthedocs.io/). Python parametric CAD library on OpenCascade that exports STEP and STL.
 - [CadQuery](https://cadquery.github.io/). Python library for parametric CAD models on the OpenCascade kernel.
+- [Gridfinity Gen](https://gridfinitygen.com/). Browser-based parametric generator for Gridfinity storage bins and baseplates with STL and 3MF export.
 
 ### 2D & Animation Software
 
