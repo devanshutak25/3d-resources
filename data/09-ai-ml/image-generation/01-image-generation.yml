@@ -75,8 +75,8 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: unreachable
     deprecated: true
-  - name: P-H3-Image (Pruna)
-    url: https://huggingface.co/PrunaAI/P-H3-Image
+  - name: P-Image-OSS (Pruna)
+    url: https://huggingface.co/PrunaAI/P-Image-OSS
     description: Text-to-image and editing model built on MiniMax H3 that renders 8 MP images in 8 steps and edits with up to 8 input images; ComfyUI files fit 21 GB VRAM.
     pricing: Free weights (MiniMax H3 Community License)
     license: Free
@@ -100,8 +100,8 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
-    url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-08T19:03:24.390Z'
   - name: FLUX 3 Image Klein
     url: https://huggingface.co/black-forest-labs/flux-3-image-klein

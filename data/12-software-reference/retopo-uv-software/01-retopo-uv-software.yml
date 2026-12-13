@@ -45,6 +45,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
+    pricing: $149.99 one-time
+    pricing_last_verified: '2026-12-13'
   - name: AutoRemesher
     url: https://github.com/huxingyi/autoremesher
     added_at: '2026-04-19T17:29:43.000Z'
@@ -134,6 +136,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/uv-tools
+    pricing: Professional $330, Hobbyist $200 perpetual
+    pricing_last_verified: '2026-12-13'
   - name: 3D Coat
     url: https://3dcoat.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -263,7 +267,7 @@ entries:
     url: https://exoside.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Auto-quad retopology plugin (Exoside) for Maya, 3ds Max, Blender, C4D, Modo, Houdini, ZBrush. ZRemesher-style algorithm.
-    pricing: ~$110 indie, $200 studio
+    pricing: $59.90 non-commercial, $109.90 Pro perpetual; subscription $15.99 per 3 months
     license: Paid
     entry_type: plugin
     best_for: Cross-DCC auto-retopo
@@ -284,11 +288,12 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
-  - name: RetopoFlow 3
+    pricing_last_verified: '2026-12-13'
+  - name: RetopoFlow
     url: https://superhivemarket.com/products/retopoflow
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Blender retopology suite with sketch, contour, strip, patches, and tweak tools. Sold via Blender Market.
-    pricing: ~$96
+    description: Blender retopology suite for drawing clean low or mid poly meshes over high-resolution sculpts. Sold on Superhive.
+    pricing: $59.99
     license: Paid
     entry_type: plugin
     best_for: Blender manual retopology suite
@@ -308,11 +313,12 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
+    pricing_last_verified: '2026-12-13'
   - name: ZWrap
     url: https://www.russian3dscanner.com/zwrap/
     added_at: '2026-05-22T16:39:01.000Z'
     description: ZBrush plugin (R3DS) that auto-wraps a base topology onto a scan or sculpt. Standard for garment/character retopo.
-    pricing: ~$179
+    pricing: $249/yr node-locked, $375/yr floating
     license: Paid
     entry_type: plugin
     best_for: Topology transfer via Wrap-style projection
@@ -329,6 +335,7 @@ entries:
     url_status: redirect
     dual_listed_in:
       - tools-pipeline-utilities/retopology-mesh-tools
+    pricing_last_verified: '2026-12-13'
   - name: Meshmixer
     url: https://marketplace.autodesk.com/apps/2e40e347-0369-4603-b83f-ecab324aed0f
     added_at: '2026-05-22T16:39:01.000Z'

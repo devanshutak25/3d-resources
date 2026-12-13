@@ -47,6 +47,7 @@ entries:
       - Product Design
     url_last_verified: '2026-12-02'
     url_status: redirect
+    pricing_last_verified: '2026-12-13'
   - name: Vectary
     url: https://www.vectary.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -84,6 +85,8 @@ entries:
         - material-authoring
       platform:
         - win
+    pricing: Free Basic edition; Indie $119, Professional $299 perpetual
+    pricing_last_verified: '2026-12-13'
   - name: Houdini Apprentice
     url: https://www.sidefx.com/get/try-houdini/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -136,7 +139,7 @@ entries:
     url: https://spline.design/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Browser-based 3D design with real-time collaboration. Exports to web, video, code. AI features for prompt-to-3D.
-    pricing: Free tier, Super $9/mo, Business $24/mo
+    pricing: Free tier; Hobby $12/mo, Pro $25/mo, Max $60/mo (annual)
     license: Freemium
     entry_type: software
     best_for: Interactive web 3D, UI mockups, product viz
@@ -164,34 +167,7 @@ entries:
       - Collaborative
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Bezi
-    url: https://www.bezi.com/
-    added_at: '2026-05-22T16:48:26.000Z'
-    description: Collaborative browser 3D design tool. Figma-style multiplayer editing for 3D scenes, prototypes, UI in 3D space.
-    pricing: Free tier, Pro $12/mo
-    license: Freemium
-    entry_type: software
-    best_for: Team 3D design, spatial UI mockups
-    tags:
-      workflow:
-        - modeling
-        - look-dev
-      output:
-        - product-viz
-        - xr
-      platform:
-        - web
-      skill:
-        - beginner
-        - intermediate
-      tech:
-        - collaborative
-        - real-time
-    readme_tags:
-      - Browser
-      - Multiplayer
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Gravity Sketch
     url: https://www.gravitysketch.com/
     added_at: '2026-05-22T16:48:26.000Z'

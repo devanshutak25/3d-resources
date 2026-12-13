@@ -2,8 +2,8 @@ entries:
   - name: AudioCraft (MusicGen / AudioGen / EnCodec)
     url: https://audiocraft.metademolab.com/
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Meta's open audio generation stack. MusicGen for music, AudioGen for SFX, EnCodec for neural audio compression.
-    license: Open Source
+    description: Meta's audio generation stack. MusicGen for music, AudioGen for SFX, EnCodec for neural audio compression.
+    license: Free NC
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -12,7 +12,6 @@ entries:
         - audio-design
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - win
         - mac
@@ -20,6 +19,8 @@ entries:
     readme_tags:
       - Music Gen
       - SFX Gen
+    pricing: Free (code MIT; weights CC BY-NC 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: COVAL
     url: https://app.coval.dev/the-ultimate-voice-ai-stack
     added_at: '2026-04-19T17:29:43.000Z'
@@ -94,7 +95,7 @@ entries:
   - name: Fish Audio Drama 3
     url: https://huggingface.co/fishaudio/drama-3
     description: Open-weights text-to-speech model for multi-character scenes, with up to 16 speakers per script, voice cloning and natural-language delivery control.
-    pricing: Free weights (Fish Audio license)
+    pricing: Free weights (Fish Audio Community License; revenue limit for commercial use)
     entry_type: tool
     tags:
       workflow:
@@ -117,6 +118,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.411Z'
+    license: Free
+    pricing_last_verified: '2026-12-13'
   - name: NVIDIA RE-USE
     url: https://huggingface.co/nvidia/NVIDIA-NemotronLabs-RE-USE
     description: 9.6M-parameter multilingual speech enhancement model that removes noise, reverb, clipping and codec artifacts from dialogue recordings.
@@ -230,7 +233,7 @@ entries:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.419Z'
   - name: ACE-Step
-    url: https://github.com/ace-step/ACE-Step
+    url: https://github.com/ACE-Music/ACE-Step
     description: Open music generation foundation model that makes full songs with vocals from lyrics and tags in many languages; supports LoRA training and editing.
     pricing: Free (Apache 2.0)
     license: Open Source
@@ -256,7 +259,7 @@ entries:
       - software-reference/ai-audio-software
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-08T19:03:24.431Z'
   - name: Kokoro TTS
     url: https://github.com/hexgrad/kokoro

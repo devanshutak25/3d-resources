@@ -69,6 +69,8 @@ entries:
         - web
       workflow:
         - reference
+    deprecated: true
+    notes: 'Merged into Freepik: videvo.net redirects to freepik.com/videos (2026-12-13).'
   - name: ActionVFX
     url: https://www.actionvfx.com/
     added_at: '2026-04-16T19:59:30.000Z'

@@ -234,19 +234,6 @@ studios:
     added_at: '2026-11-08T20:25:13.841Z'
     url_status: ok
     url_last_verified: '2026-12-02'
-  - name: INTAK
-    url: https://intak.tr/en
-    description: Web studio building browser-based 3D scenes and immersive websites for companies.
-    hq:
-      city: Ankara
-      country: Turkey
-    disciplines:
-      - interactive
-    markets:
-      - brand
-    added_at: '2026-11-08T20:25:13.842Z'
-    url_status: ok
-    url_last_verified: '2026-12-02'
   - name: Leopati
     url: https://www.leopati.com/
     description: AI video production studio making AI films, music videos, animation and visual effects for artists and brands.

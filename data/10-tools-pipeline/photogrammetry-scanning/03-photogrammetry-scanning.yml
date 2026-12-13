@@ -79,8 +79,9 @@ entries:
     readme_tags:
       - Historical
       - Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: unreachable
+    deprecated: true
   - name: PTGui Pro
     url: https://ptgui.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -255,6 +256,8 @@ entries:
       - Reality Capture
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: $50/mo or $405/yr
+    pricing_last_verified: '2026-12-13'
   - name: Geomagic Wrap
     url: https://www.oqton.com/geomagic-wrap/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -317,6 +320,8 @@ entries:
       - Mapping
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: From $55/mo
+    pricing_last_verified: '2026-12-13'
   - name: OpenDroneMap / WebODM
     url: https://www.opendronemap.org/
     added_at: '2026-05-22T16:39:01.000Z'

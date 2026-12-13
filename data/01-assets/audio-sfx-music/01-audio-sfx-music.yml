@@ -18,8 +18,8 @@ entries:
   - name: BBC Sound Effects
     url: https://sound-effects.bbcrewind.co.uk/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: BBC's archive of free SFX.
-    license: Free
+    description: BBC's archive of sound effects, free for personal, educational and research use.
+    license: Free NC
     entry_type: asset-source
     tags:
       workflow:
@@ -28,9 +28,11 @@ entries:
         - web
     readme_tags:
       - BBC Archive
-      - Free
+      - Non-commercial
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free for non-commercial use (RemArc licence); commercial licences sold via Pro Sound Effects
+    pricing_last_verified: '2026-12-13'
   - name: Free Music Archive
     url: https://freemusicarchive.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -131,7 +133,7 @@ entries:
     url: https://www.zapsplat.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Large library of free sound effects, with paid plans for more downloads.
-    license: Free
+    license: Freemium
     entry_type: asset-source
     tags:
       workflow:
@@ -143,9 +145,10 @@ entries:
         - web
     readme_tags:
       - Large SFX
-      - Free
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free with attribution; Premium for WAV and unlimited downloads
+    pricing_last_verified: '2026-12-13'
   - name: Uppbeat
     url: https://uppbeat.io/
     added_at: '2026-04-16T19:59:30.000Z'

@@ -61,10 +61,10 @@ entries:
       - Image + Video
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Freepik Spaces
+  - name: Magnific Spaces (formerly Freepik Spaces)
     url: https://www.freepik.com/spaces
     added_at: '2026-06-14T22:09:48.000Z'
-    description: Node workflows tied to the Freepik stock library.
+    description: Node canvas that chains AI image and video steps, tied to the Magnific (formerly Freepik) stock library.
     license: Freemium
     entry_type: software
     best_for: Node workflows with stock

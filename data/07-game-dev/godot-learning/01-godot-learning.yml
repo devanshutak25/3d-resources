@@ -18,7 +18,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
   - name: Brackeys (Godot)
     url: https://www.youtube.com/@Brackeys
@@ -36,7 +35,6 @@ entries:
       skill:
         - beginner
       tech:
-        - opensource-alt
         - godot
       platform:
         - web
@@ -56,7 +54,6 @@ entries:
       skill:
         - intermediate
       tech:
-        - opensource-alt
         - godot
       platform:
         - web
@@ -73,7 +70,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
     readme_tags:
       - Beginner
@@ -100,7 +96,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
   - name: Miziziziz
     url: https://www.youtube.com/@Miziziziz
@@ -118,7 +113,6 @@ entries:
       skill:
         - intermediate
       tech:
-        - opensource-alt
         - godot
       platform:
         - web
@@ -138,7 +132,6 @@ entries:
       skill:
         - intermediate
       tech:
-        - opensource-alt
         - godot
       platform:
         - web
@@ -158,7 +151,6 @@ entries:
       skill:
         - beginner
       tech:
-        - opensource-alt
         - godot
       platform:
         - web

@@ -1,14 +1,15 @@
 entries:
-  - name: Autodesk Flow Studio (Wonder Dynamics)
+  - name: Autodesk Flow Studio (formerly Wonder Studio)
     url: https://www.autodesk.com/products/flow-studio/overview
     added_at: '2026-04-16T19:59:30.000Z'
-    description: AI VFX, auto CG characters in live footage, USD export.
-    license: Paid
+    description: 'AI tool that replaces actors in live footage with CG characters: auto roto, body tracking, relighting and USD export.'
+    license: Freemium
     entry_type: software
     best_for: AI CG characters in live plates
     tags:
       workflow:
         - compositing
+        - animation
       output:
         - film-vfx
       tech:
@@ -23,6 +24,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/ai-assisted-cg-tools
+    pricing: Free tier; Lite from $10/mo, Standard from $45/mo, Pro from $95/mo
+    pricing_last_verified: '2026-12-13'
   - name: Topaz Photo AI / Video AI
     url: https://www.topazlabs.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -43,10 +46,12 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/ai-assisted-cg-tools
-  - name: Magnific AI
+    pricing: Photo $199/yr, Video $299/yr, all apps $499/yr
+    pricing_last_verified: '2026-12-13'
+  - name: Magnific Upscaler (formerly Magnific AI)
     url: https://magnific.ai/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Creative upscaler that adds detail. Folded into Freepik plans Apr 2026.
+    description: Creative AI upscaler that adds detail, part of the Magnific platform (formerly Freepik).
     license: Paid
     entry_type: software
     best_for: Creative AI upscaling
@@ -137,6 +142,8 @@ entries:
         - mac
     dual_listed_in:
       - ai-ml-for-cg/ai-assisted-cg-tools
+    pricing: $29/mo or $149/yr
+    pricing_last_verified: '2026-12-13'
   - name: Upscayl
     url: https://upscayl.org/
     added_at: '2026-06-14T22:09:48.000Z'

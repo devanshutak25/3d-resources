@@ -359,3 +359,24 @@ entries:
     added_at: '2026-11-10T11:10:44.246Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Kate Xagoraris (More FX Help)
+    url: https://www.katexagoraris.com/more-fx-help
+    added_at: '2026-06-03T07:24:09.000Z'
+    description: Free Houdini FX learning hub. Vellum, FLIP, pyro, ocean sims plus downloadable toolkits and junior-artist career advice.
+    license: Free
+    entry_type: reference
+    best_for: Houdini FX fundamentals
+    readme_tags:
+      - Houdini FX
+      - Toolkits
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      tech:
+        - houdini
+      platform:
+        - web

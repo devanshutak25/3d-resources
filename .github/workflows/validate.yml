@@ -37,13 +37,14 @@ jobs:
         run: npm test
       - name: Validate schema + vocab + duplicates
         run: node scripts/validate.js
-      # Full site build (README render, pages, feeds, sitemap) ending in
+      # Full site build (pages, feeds, sitemap) ending in
       # check-built-links.js, so template or link breakage fails here, not on deploy.
       - name: Build site
         run: bash build.sh
-      # README.md is derived from data/. PRs only touch data/, so a stale README is
-      # a notice here; render-readme.yml regenerates it after merge to main.
+      # README.md and catalog/ are derived from data/. PRs only touch data/, so stale files
+      # are a notice here; render-readme.yml regenerates them after merge to main.
       - name: README freshness
         run: |
-          git diff --quiet -- README.md && echo "README.md up to date." \
-            || echo "::notice::README.md differs from a fresh render; render-readme.yml will update it on main."
+          node scripts/render.js
+          [ -z "$(git status --porcelain -- README.md catalog)" ] && echo "README.md and catalog/ up to date." \
+            || echo "::notice::README.md or catalog/ differs from a fresh render; render-readme.yml will update them on main."

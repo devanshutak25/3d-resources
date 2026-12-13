@@ -8,6 +8,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Vertical Kingdom
       - 'Farlight Commanders: Prologue'
@@ -27,6 +28,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Nanuka: Secret of the Shattering Moon'
       - Super Arcade Football
@@ -136,6 +139,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Station to Station
     social:
@@ -261,6 +265,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Finnigan Fox
       - Fox N Forests
@@ -351,8 +356,11 @@ studios:
       country: Poland
     segments:
       - indie
+      - mobile
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Surfingers
     careers: https://www.digitalmelody.eu/inwestorzy/careers
@@ -409,6 +417,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Mordhau
     social:
@@ -475,6 +484,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Histera
     social:
@@ -514,6 +524,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - D-Corp
     social:
@@ -568,6 +579,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Jets'n'Guns
       - Jets'n'Guns 2
@@ -589,6 +602,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Pioneers of Pagonia
     founded: 2013
@@ -676,6 +690,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Wukong
       - Aces of the Multiverse
@@ -753,6 +768,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Radio Commander
       - Heading Out
@@ -794,6 +811,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - vr
     parent: Motorsport Games
     notable:
       - Le Mans Ultimate
@@ -852,6 +870,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Lysfanga: The Time Shift Warrior'
     founded: 2021
@@ -867,6 +886,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Pyrene
       - 'Forward: Escape the Fold - Ultimate Edition'
@@ -904,6 +924,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - SimRail - The Railway Simulator
     url_status: ok

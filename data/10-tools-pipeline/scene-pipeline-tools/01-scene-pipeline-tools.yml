@@ -1,6 +1,6 @@
 entries:
   - name: Dailies
-    url: https://github.com/vfxpaco85/dailies/
+    url: https://github.com/vfxpaco85/vfxdailies
     added_at: '2026-04-16T21:13:44.000Z'
     description: Wraps ffmpeg, Nuke, or RV to process video files and image sequences. Integrates with Shotgun, Ftrack, Kitsu.
     license: Open Source
@@ -20,13 +20,13 @@ entries:
     readme_tags:
       - Dailies
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
   - name: Prisma
     url: https://github.com/patriciogonzalezvivo/prisma
     added_at: '2026-04-16T21:13:44.000Z'
     description: Computational photography pipeline tool that performs multiple inferences (masks, depth, motionvectors) from any image or video.
-    license: Open Source
+    license: Free NC
     entry_type: tool
     best_for: AI image/video inference (depth, masks)
     tags:
@@ -37,15 +37,15 @@ entries:
         - mac
         - linux
       tech:
-        - opensource-alt
         - ai-ml
     readme_tags:
       - Computational Photo
-      - Open Source
     url_last_verified: '2026-12-02'
     url_status: ok
     stale: true
     last_pushed: '2024-02-04'
+    pricing: Free for non-commercial use (CC BY-NC-SA 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: Pipeline Developer Forum
     url: https://pipedev.org
     added_at: '2026-04-16T21:13:44.000Z'
@@ -64,17 +64,17 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
   - name: Field3D
-    url: https://magnuswrenninge.com/field3d
+    url: https://github.com/imageworks/Field3D
     added_at: '2026-04-16T21:37:07.000Z'
-    description: Open-source library for storing voxel data.
+    description: Open-source library for storing voxel data. No longer maintained.
     entry_type: reference
     license: Open Source
     best_for: Voxel data storage
     readme_tags:
       - Voxel Lib
       - Open Source
-    url_last_verified: '2026-12-02'
-    url_status: unreachable
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - film-vfx
@@ -87,7 +87,7 @@ entries:
   - name: OD CopyPasteExternal
     url: https://github.com/heimlich1024/OD_CopyPasteExternal
     added_at: '2026-04-16T21:13:44.000Z'
-    description: Tool to easily copy/paste a geometry across 3D application like Blender <> 3DS Max <> Maya <>.. <>.
+    description: Scripts that copy and paste geometry between 3D apps such as Blender, Maya, Modo and Houdini.
     license: Open Source
     entry_type: tool
     best_for: Cross-DCC geometry transfer

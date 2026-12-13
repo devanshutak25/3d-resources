@@ -20,6 +20,7 @@ const cases = [
   ['hash + tracking + trailing',     'https://www.example.com/Path/?utm_source=x&keep=1#h',     'https://example.com/Path?keep=1'],
   ['empty input',                    '',                                                        ''],
   ['null input',                     null,                                                      ''],
+  ['index.html stripped',            'https://example.com/a/index.html',                        'https://example.com/a'],
   ['invalid URL passthrough',        'not a url',                                               'not a url'],
 ];
 

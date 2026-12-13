@@ -6,8 +6,8 @@ const fs = require('fs');
 const path = require('path');
 const Ajv = require('ajv/dist/2020');
 const addFormats = require('ajv-formats');
-const { marked } = require('marked');
-const { escText, safeJsonLd, isSafeHref, useSafeLinks } = require('./html-safe');
+const { marked, Marked } = require('marked');
+const { escText, safeJsonLd, isSafeHref, unsafeLinks, useSafeLinks } = require('./html-safe');
 const { renderSoftwareTable, processDescription } = require('../render');
 
 useSafeLinks(marked);
@@ -46,6 +46,44 @@ t('isSafeHref blocks script schemes, incl. obfuscated', () => {
   for (const h of ['javascript:alert(1)', 'JaVaScRiPt:1', 'java\tscript:1', ' javascript:1', 'data:text/html,x', 'vbscript:x']) {
     assert.ok(!isSafeHref(h), JSON.stringify(h));
   }
+});
+
+// Targets a browser would run as script once it decodes the attribute.
+const DISGUISED = [
+  'java&#115;cript:alert`1`', '&#x6A;avascript:alert`1`', '&#106avascript:alert`1`', 'JaVa&#115;CrIpT:alert`1`',
+  'javascript&colon;alert`1`', '&Tab;javascript:alert`1`', 'java&NewLine;script:alert`1`', '&#1;javascript:alert`1`',
+  'JAVASCRIPT:alert`1`', 'data&#58;text/html,x'
+];
+
+t('isSafeHref blocks entity-encoded schemes but allows & after the path starts', () => {
+  for (const h of DISGUISED) assert.ok(!isSafeHref(h), h);
+  for (const h of ['https://a.b/?x=1&y=2', 'https://a.b?x=1&amp;y=2', '/p?a&b:c', '#a&b', 'a/b&c:d']) assert.ok(isSafeHref(h), h);
+});
+
+t('disguised links are dead in markdown and repo pills, and the validator sees them', () => {
+  const plain = new Marked();
+  for (const h of DISGUISED) {
+    for (const md of [`see [here](${h})`, `[![][repo]](${h})`, `[![][repo]](${h}`, `[a][b]\n\n[b]: ${h}`]) {
+      const html = marked.parse(processDescription(md));
+      assert.ok(html.includes('href="#"') && !/href="[^#]/.test(html), `${md} -> ${html}`);
+      assert.deepStrictEqual(unsafeLinks(plain, md), [h], md);
+    }
+  }
+  assert.deepStrictEqual(unsafeLinks(plain, '[![][repo]](\x01javascript:alert`1`)'), ['\x01javascript:alert`1`']);
+  assert.ok(processDescription('[![][repo]](\x01javascript:alert`1`)').includes('href="#"'));
+});
+
+t('legitimate links survive in markdown and repo pills', () => {
+  const url = 'https://github.com/a/b?x=1&y=2#readme';
+  for (const md of [`see [here](${url})`, `[![][repo]](${url})`]) {
+    assert.ok(marked.parse(processDescription(md)).includes('href="https://github.com/a/b?x=1&amp;y=2#readme"'), md);
+    assert.deepStrictEqual(unsafeLinks(marked, md), []);
+  }
+});
+
+t('a quote in a repo pill URL cannot add an attribute', () => {
+  const html = processDescription('[![][repo]](https://a.b/"onmouseover=alert`1`//)');
+  assert.ok(html.includes('href="https://a.b/&quot;onmouseover=alert`1`//"'), html);
 });
 
 t('safeJsonLd keeps </script> inside the JSON block and round-trips', () => {

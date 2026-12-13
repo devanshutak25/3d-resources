@@ -75,6 +75,8 @@ entries:
         - illustration
       platform:
         - web
+    deprecated: true
+    notes: Page carries injected casino text. Restore when cleaned (checked 2026-12-13).
   - name: National Gallery of Art (NGA)
     url: https://www.nga.gov/
     added_at: '2026-05-04T10:36:50.000Z'
@@ -235,3 +237,18 @@ entries:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.533Z'
+  - name: Pixel Art Tutorial Basics for Beginners
+    url: https://www.deviantart.com/gasara/art/Pixel-Art-Tutorial-Basics-for-Beginners-356743783
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Pixel art basics for beginners.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - illustration
+      skill:
+        - beginner
+      platform:
+        - web
+    license: Free

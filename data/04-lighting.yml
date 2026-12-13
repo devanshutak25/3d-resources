@@ -17,7 +17,7 @@ subsections:
   - slug: rendering-shader-theory
     title: Rendering & Shader Theory
     description: Foundational rendering and shader theory references.
-    chunks: 5
+    chunks: 6
   - slug: renderer-specific-learning
     title: Renderer-Specific Learning
     description: Deep-dives for specific render engines.

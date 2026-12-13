@@ -97,3 +97,25 @@ entries:
         - web
       tech:
         - blender
+  - name: Chris Brejon
+    url: https://chrisbrejon.com/
+    added_at: '2026-05-01T14:52:40.000Z'
+    description: Free online book on CG cinematography with chapters on colour, light categories, character lighting and compositing.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Solaris
+      - Lookdev
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      tech:
+        - houdini
+      platform:
+        - web

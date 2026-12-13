@@ -13,10 +13,34 @@ function squash(s) {
   return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
 }
 
+// Whole words only, with "match-move" and "match move" treated alike.
+function words(s) {
+  return ` ${String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()} `;
+}
+
+// Words people type for a licence or resource type. "Free" covers every no-cost
+// licence, so "free textures" also finds Open Source and Free NC entries.
+const LICENSE_WORDS = {
+  'Open Source': 'free open source',
+  'Free': 'free',
+  'Free NC': 'free non commercial',
+  'Paid': 'paid'
+};
+const TYPE_WORDS = {
+  'asset-source': 'asset',
+  'plugin': 'plugin addon',
+  'tutorial': 'tutorial course'
+};
+
+function facetWords(e) {
+  const type = e.entry_type || '';
+  return `${LICENSE_WORDS[e.license] || ''} ${TYPE_WORDS[type] || type}`.trim();
+}
+
 function buildAliasIndex(aliases) {
   const byCanon = new Map();
   for (const [alias, canon] of Object.entries(aliases || {})) {
-    const k = String(canon).toLowerCase();
+    const k = words(canon);
     if (!byCanon.has(k)) byCanon.set(k, []);
     byCanon.get(k).push(String(alias).toLowerCase());
   }
@@ -25,15 +49,20 @@ function buildAliasIndex(aliases) {
 
 function aliasesForEntry(e, byCanon) {
   const tags = e.tags || {};
-  const hay = [
+  const hay = words([
     e.name || '',
-    (tags.tech || []).join(' '),
-    (tags.skill || []).join(' '),
+    ...(tags.tech || []),
+    ...(tags.skill || []),
+    ...(tags.workflow || []),
     e.subsection || ''
-  ].join(' ').toLowerCase();
+  ].join(' '));
+  // A mere respelling ("vray" for "v-ray") also counts when only the description has it.
+  const anywhere = hay + words(e.description);
   const out = new Set();
   for (const [canon, list] of byCanon) {
-    if (hay.includes(canon)) for (const a of list) out.add(a);
+    for (const a of list) {
+      if ((squash(a) === squash(canon) ? anywhere : hay).includes(canon)) out.add(a);
+    }
   }
   return [...out];
 }
@@ -80,27 +109,25 @@ function main() {
     ];
     docs.push({
       id,
+      // Aliases of the product itself ("c4d" for Cinema 4D), so filter.js can put it first.
+      aka: byCanon.get(words(e.name).replace(/ \d+ $/, ' '))?.map(squash),
       name: e.name || '',
       nameSquashed: squash(e.name),
       aliases: aliasesForEntry(e, byCanon).join(' '),
-      tags: allTags.join(' '),
+      // "match-move" is indexed as "match move"; the squashed copy answers "matchmove".
+      tags: allTags.concat(allTags.filter(t => t.includes('-')).map(squash)).join(' '),
       subsection: (e.subsection || '').replace(/-/g, ' '),
+      facets: facetWords(e),
       description: e.description || ''
     });
   }
 
-  // MiniSearch options must be byte-identical between build (here) and the
-  // client load call in filter.js. Stick to defaults so no functions need to
-  // cross the wire.
+  // `fields` must match SEARCH_FIELDS in filter.js. Query options (boost, fuzzy)
+  // are not part of the serialized index, so they live only in filter.js.
+  // Stick to the default tokenizer so no functions need to cross the wire.
   const ms = new MiniSearch({
-    fields: ['name', 'nameSquashed', 'aliases', 'tags', 'subsection', 'description'],
-    storeFields: ['id'],
-    searchOptions: {
-      boost: { name: 4, nameSquashed: 4, aliases: 4, tags: 2, subsection: 1.5, description: 1 },
-      prefix: true,
-      fuzzy: 0.2,
-      combineWith: 'AND'
-    }
+    fields: ['name', 'nameSquashed', 'aliases', 'tags', 'subsection', 'facets', 'description'],
+    storeFields: ['id', 'aka']
   });
   ms.addAll(docs);
 

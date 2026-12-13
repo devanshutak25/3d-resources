@@ -3,7 +3,7 @@ entries:
     url: https://github.com/graphdeco-inria/gaussian-splatting
     added_at: '2026-04-16T19:59:30.000Z'
     description: Official INRIA code for the 2023 3D Gaussian Splatting paper, with training, viewer and evaluation scripts.
-    license: Open Source
+    license: Free NC
     entry_type: reference
     tags:
       workflow:
@@ -15,14 +15,14 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
-        - opensource-alt
         - gpu
     readme_tags:
       - Original Impl
       - INRIA
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free for research and evaluation; commercial use needs Inria consent
+    pricing_last_verified: '2026-12-13'
   - name: 4D Gaussian Splatting
     url: https://github.com/hustvl/4DGaussians
     added_at: '2026-04-16T19:59:30.000Z'
@@ -36,7 +36,6 @@ entries:
         - web
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - paper
     year: 2024
@@ -63,7 +62,6 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - gpu
     readme_tags:
@@ -89,7 +87,6 @@ entries:
         - web
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
     readme_tags:
       - Open Source
@@ -137,7 +134,6 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - gpu
     stale: true
@@ -160,7 +156,6 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - gpu
   - name: Pointrix
@@ -181,7 +176,6 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - gpu
   - name: 3DGS.cpp
@@ -204,7 +198,6 @@ entries:
         - ios
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - gpu
   - name: vkgs
@@ -226,7 +219,6 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
         - gpu
   - name: spaTV
@@ -246,7 +238,6 @@ entries:
         - web
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
     stale: true
     last_pushed: '2024-03-26'
@@ -268,7 +259,6 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
   - name: SpectacularAI
     url: https://github.com/SpectacularAI/point-cloud-tools
@@ -287,13 +277,12 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
         - opensource-alt
   - name: msplat
     url: https://github.com/pointrix-project/msplat
     added_at: '2026-04-19T17:29:43.000Z'
     description: A modular differential gaussian rasterization library.
-    license: Open Source
+    license: Free NC
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -307,11 +296,11 @@ entries:
         - linux
       tech:
         - gaussian-splatting
-        - nerf
-        - opensource-alt
         - gpu
     stale: true
     last_pushed: '2024-07-28'
+    pricing: Free for research and evaluation (Inria Gaussian-Splatting License)
+    pricing_last_verified: '2026-12-13'
   - name: 3DGS Introduction
     url: https://huggingface.co/blog/gaussian-splatting
     added_at: '2026-04-19T17:29:43.000Z'
@@ -326,7 +315,6 @@ entries:
         - web
       tech:
         - gaussian-splatting
-        - nerf
   - name: PyTorch Implementation
     url: https://myasincifci.github.io/
     added_at: '2026-04-19T17:29:43.000Z'
@@ -341,7 +329,6 @@ entries:
         - web
       tech:
         - gaussian-splatting
-        - nerf
   - name: 'Gaussian Head Avatars: A Summary'
     url: https://towardsdatascience.com/gaussian-head-avatars-a-summary-2bd17bd48500
     added_at: '2026-04-19T17:29:43.000Z'
@@ -356,7 +343,6 @@ entries:
         - web
       tech:
         - gaussian-splatting
-        - nerf
   - name: Gaussian Splatting for Nuke / After Effects (irrealix)
     url: https://irrealix.com/plugin/gaussian-splatting-nuke
     description: GPU plugins that import, edit and render 3DGS PLY files in Nuke, After Effects and Resolve.

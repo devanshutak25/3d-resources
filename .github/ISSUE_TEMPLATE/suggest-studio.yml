@@ -1,12 +1,12 @@
 name: Suggest a studio
 description: Add an animation, VFX, motion design, CG, arch viz or other studio to /studios/, or a game developer to /game-studios/.
 title: "[Studio] <Studio name>"
-labels: ["studio", "needs-triage"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Studios live in `data/studios/` (schema: `schema/studio.schema.json`), game developers in `data/game-studios/` (schema: `schema/game-studio.schema.json`). A pull request is fastest (see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md)). Otherwise fill this out. Active studios only.
+        Studios live in `data/studios/` (schema: `schema/studio.schema.json`), game developers in `data/game-studios/` (schema: `schema/game-studio.schema.json`). A pull request is fastest (see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md)). Otherwise fill this out. Active studios only: closed studios are not added. A listed studio that closes stays and is marked closed.
   - type: input
     id: name
     attributes:

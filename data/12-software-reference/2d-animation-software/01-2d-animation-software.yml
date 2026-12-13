@@ -27,6 +27,8 @@ entries:
     url_status: redirect
     dual_listed_in:
       - software-reference/design-software
+    pricing: PRO $63, EX $277 perpetual (desktop); plans from $0.99/mo
+    pricing_last_verified: '2026-12-13'
   - name: Procreate
     url: https://procreate.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -59,7 +61,7 @@ entries:
     url: https://www.aseprite.org/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Pixel art editor and sprite animation tool, sold commercially with its source code public on GitHub.
-    license: Open Source
+    license: Paid
     entry_type: software
     best_for: Pixel art, sprite animation, game assets
     tags:
@@ -74,13 +76,13 @@ entries:
         - win
         - mac
         - linux
-      tech:
-        - opensource-alt
     readme_tags:
       - Pixel Art
       - Sprite Animation
     url_last_verified: '2026-12-02'
     url_status: redirect
+    pricing: $19.99 one-time; source can be compiled for personal use
+    pricing_last_verified: '2026-12-13'
   - name: Toon Boom Harmony
     url: https://www.toonboom.com/products/harmony
     added_at: '2026-04-16T19:59:30.000Z'
@@ -103,6 +105,8 @@ entries:
       - TV Animation
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Essentials $25/mo, Advanced $63/mo, Premium $114/mo
+    pricing_last_verified: '2026-12-13'
   - name: Toon Boom Storyboard Pro
     url: https://www.toonboom.com/products/storyboard-pro
     added_at: '2026-04-16T19:59:30.000Z'
@@ -127,11 +131,13 @@ entries:
     url_status: ok
     dual_listed_in:
       - art-design-visual-storytelling/pre-production-tools
-  - name: Pixel Composer (itch.io)
+    pricing: $72/mo or $621/yr
+    pricing_last_verified: '2026-12-13'
+  - name: Pixel Composer
     url: https://makham.itch.io/pixel-composer
     added_at: '2026-04-16T19:59:30.000Z'
     description: Node-based 2D VFX and compositing for pixel art.
-    license: Paid
+    license: Open Source
     entry_type: software
     best_for: Pixel art effects, game VFX
     tags:
@@ -143,13 +149,20 @@ entries:
         - motion-graphics
       platform:
         - win
+        - mac
+        - linux
       tech:
         - node-based
+        - opensource-alt
     readme_tags:
       - Node-based
       - Pixel VFX
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free source (MIT); $15 build on itch.io
+    dual_listed_in:
+      - game-development/game-dev-sprite-vfx
+    pricing_last_verified: '2026-12-13'
   - name: OpenToonz
     url: https://opentoonz.github.io/e/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -254,6 +267,8 @@ entries:
       - UI Animation
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free tier; Cadet $17/mo, Voyager $49/mo per seat
+    pricing_last_verified: '2026-12-13'
   - name: Autograph
     url: https://www.maxon.net/en/autograph
     added_at: '2026-04-19T19:42:59.000Z'
@@ -329,6 +344,8 @@ entries:
       - Game Runtimes
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Professional $449 one-time; Enterprise from $2,499/yr
+    pricing_last_verified: '2026-12-13'
   - name: Procreate Handbook
     url: https://help.procreate.com/procreate/handbook/introduction
     added_at: '2026-04-16T19:59:30.000Z'
@@ -381,6 +398,9 @@ entries:
         - win
         - mac
         - linux
+    license: Open Source
+    pricing: Free (BSD-3-Clause)
+    pricing_last_verified: '2026-12-13'
   - name: Tahoma2D
     url: https://tahoma2d.org/
     added_at: '2026-04-16T21:37:07.000Z'
@@ -491,6 +511,8 @@ entries:
       - Vector Animation
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Pro $399.99, Debut $59.99 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Friction
     url: https://friction.graphics/
     added_at: '2026-04-16T21:13:44.000Z'

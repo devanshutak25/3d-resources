@@ -3,12 +3,11 @@ entries:
     url: https://huggingface.co/stabilityai/sv3d
     added_at: '2026-04-16T19:59:30.000Z'
     description: Orbital video from single image.
-    license: Open Source
+    license: Free NC
     entry_type: reference
     tags:
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - web
       workflow:
@@ -19,16 +18,17 @@ entries:
     notes: entry_type 'reference' used for HF model card; could be 'tool' if treated as runnable model.
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free for non-commercial use (SV3D NC Community License)
+    pricing_last_verified: '2026-12-13'
   - name: Hunyuan Video I2V
     url: https://huggingface.co/tencent/HunyuanVideo-I2V
     added_at: '2026-04-16T19:59:30.000Z'
     description: Image-to-video, multilingual.
-    license: Open Source
+    license: Free
     entry_type: reference
     tags:
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - web
     readme_tags:
@@ -37,6 +37,8 @@ entries:
     notes: entry_type 'reference' used for HF model card; could be 'tool' if treated as runnable model.
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free weights (Tencent community license)
+    pricing_last_verified: '2026-12-13'
   - name: Hugging Face Transformers
     url: https://huggingface.co/docs/transformers/index
     added_at: '2026-04-19T17:15:03.000Z'
@@ -154,9 +156,9 @@ entries:
   - name: MoGe
     url: https://github.com/microsoft/MoGe
     description: Microsoft model that recovers metric point maps, metric depth, normal maps and camera FOV from a single image. Versions 1 to 3.
-    license: Open Source
+    license: Free NC
     entry_type: tool
-    pricing: Free (MIT)
+    pricing: Free; code and v1 weights MIT, v2 and v3 weights CC BY-NC-SA 4.0
     tags:
       workflow:
         - compositing
@@ -171,6 +173,7 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.262Z'
+    pricing_last_verified: '2026-12-13'
   - name: VGGT (Visual Geometry Grounded Transformer)
     url: https://github.com/facebookresearch/vggt
     description: Meta feed-forward model that infers camera parameters, depth maps, point maps and 3D point tracks from one to hundreds of views in seconds. CVPR 2025 best paper.

@@ -65,7 +65,7 @@ const SUB_RULES = [
   [/^video-editing-courses$/,   { tags: { workflow:['editing'] },                  entry_type:'tutorial' }],
 
   // 07-game-dev
-  [/^godot-/,                   { tags: { output:['games'], tech:['opensource-alt'] } }],
+  [/^godot-/,                   { tags: { output:['games'] } }],
   [/^unity-engine-resources$/,  { tags: { output:['games'], tech:['unity-plugin'] } }],
   [/^xr-ar-vr$/,                { tags: { output:['games','xr'], tech:['xr'] } }],
   [/^unreal-engine-resources$/, { tags: { output:['games'], tech:['unreal-plugin'] } }],
@@ -107,12 +107,12 @@ const SUB_RULES = [
   [/^comfyui-ecosystem$/,       { tags: { tech:['ai-generative'] },                entry_type:'tool' }],
   [/^ai-assisted-cg-tools$/,    { tags: { tech:['ai-generative'] },                entry_type:'tool' }],
   [/^ai-audio-music$/,          { tags: { tech:['ai-generative'], workflow:['audio-design'] }, entry_type:'tool' }],
-  [/^open-source-models-hf$/,   { tags: { tech:['ai-generative','opensource-alt'] }, entry_type:'reference' }],
+  [/^open-source-models-hf$/,   { tags: { tech:['ai-generative'] }, entry_type:'reference' }],
 
   // 10-tools-pipeline
   [/^usd$/,                     { tags: { tech:['usd'] },                          entry_type:'tool' }],
   [/^scene-pipeline-tools$/,    { tags: {},                                        entry_type:'tool' }],
-  [/^gaussian-splatting-nerf$/, { tags: { tech:['gaussian-splatting','nerf'] },    entry_type:'tool' }],
+  [/^gaussian-splatting-nerf$/, { tags: { tech:['gaussian-splatting'] },           entry_type:'tool' }],
   [/^photogrammetry-scanning$/, { tags: { tech:['photogrammetry'] },               entry_type:'tool' }],
   [/^retopology-mesh-tools$/,   { tags: { workflow:['retopo'] },                   entry_type:'tool' }],
   [/^uv-tools$/,                { tags: { workflow:['uv'] },                       entry_type:'tool' }],
@@ -138,7 +138,7 @@ const SUB_RULES = [
   [/^industry-trends$/,         { tags: {},                                        entry_type:'reference' }],
 
   // 12-software-reference
-  [/^3d-software-free$/,        { tags: { tech:['opensource-alt'] },               entry_type:'software' }],
+  [/^3d-software-free$/,        { tags: {},                                        entry_type:'software' }],
   [/^3d-software-free-tier$/,   { tags: {},                                        entry_type:'software' }],
   [/^3d-software-paid$/,        { tags: {},                                        entry_type:'software' }],
   [/^cad-software$/,            { tags: { output:['product-viz'] },                entry_type:'software' }],
@@ -149,7 +149,7 @@ const SUB_RULES = [
   [/^audio-software$/,          { tags: { workflow:['audio-design'] },             entry_type:'software' }],
   [/^design-software$/,         { tags: {},                                        entry_type:'software' }],
   [/^viewers-file-utilities$/,  { tags: {},                                        entry_type:'tool' }],
-  [/^game-engines-free-oss$/,   { tags: { output:['games'], tech:['opensource-alt'] }, entry_type:'software' }],
+  [/^game-engines-free-oss$/,   { tags: { output:['games'] },                      entry_type:'software' }],
   [/^game-engines-commercial$/, { tags: { output:['games'] },                      entry_type:'software' }],
 ];
 
@@ -177,7 +177,6 @@ for (const c of allChunks) {
     const h = host(e.url);
     const extra = {};
     if (h === 'youtube.com') extra.platform = ['web'];
-    if (h === 'github.com' || h === 'gitlab.com') extra.tech = ['opensource-alt'];
     if (h === 'arxiv.org') extra.platform = ['web'];
     if (e.license === 'Open Source') extra.tech = [...(extra.tech||[]),'opensource-alt'];
     const combinedTags = mergeTags(mergeTags({}, rule.tags), extra);

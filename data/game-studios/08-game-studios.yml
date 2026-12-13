@@ -24,26 +24,6 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.532Z'
-  - name: 3 Sprockets
-    url: https://3sprockets.com/
-    description: Indie developer of Cubemen and co-developer of Pac-Man 256.
-    hq:
-      country: Australia
-    segments:
-      - indie
-    platforms:
-      - pc
-      - console
-      - mobile
-    notable:
-      - Cubemen
-      - Pac-Man 256
-      - Digby Extreme
-    social:
-      x: https://x.com/3sprockets
-    url_status: ok
-    url_last_verified: '2026-12-02'
-    added_at: '2026-11-02T20:25:50.542Z'
   - name: Studio Drydock
     url: https://studiodrydock.com/
     description: Studio behind the farming and witchcraft sim Wylde Flowers.
@@ -212,6 +192,7 @@ studios:
       - indie
     platforms:
       - pc
+      - web
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.625Z'
@@ -282,6 +263,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - mobile
     notable:
       - Cold Waters
       - War on the Sea
@@ -406,6 +388,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - FightNJokes
     url_status: ok
@@ -908,6 +891,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.999Z'
+    closed: 2026
+    notes: 'Closed: September 2026. https://www.gamedeveloper.com/business/moss-developer-polyarc-has-shut-down'
   - name: Stress Level Zero
     url: https://www.stresslevelzero.com/
     description: VR studio behind Boneworks and Bonelab.

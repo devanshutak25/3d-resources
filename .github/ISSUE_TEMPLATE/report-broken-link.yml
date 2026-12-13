@@ -1,7 +1,7 @@
 name: Report a broken or outdated entry
 description: Flag a dead link, moved URL, wrong license, or stale description.
 title: "[Broken] <Resource name>"
-labels: ["broken-link", "needs-triage"]
+labels: ["maintenance"]
 body:
   - type: input
     id: name

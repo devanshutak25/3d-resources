@@ -89,12 +89,11 @@ function buildTagJsonLd(tag, canonicalUrl, name, desc) {
 
 function renderTagPage(tag, lastUpdated) {
   const canonicalUrl = `${SITE_URL}/tags/${tag.pathSlug}/`;
-  const groupLabel = GROUP_LABEL[tag.group] || tag.group;
   const label = tagLabel(tag.group, tag.value);
   const h1 = copy.tagHeading(tag.group, tag.value, tag.entries);
   const pageTitle = copy.titleTag(h1);
   const n = tag.entries.length;
-  const desc = `${n} curated 3D resource${n === 1 ? '' : 's'} tagged ${label} (${groupLabel}).`;
+  const desc = `${n} curated 3D resource${n === 1 ? '' : 's'} tagged ${label}.`;
 
   const htmlBody = `<h1>${escHtml(h1)}</h1>
       <p class="tag-intro">${escHtml(desc)} <a href="/tags/">Browse all tags</a>.</p>

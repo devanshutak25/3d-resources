@@ -153,8 +153,7 @@ function appendEntry(sectionSlug, subSlug, entry) {
       last.entries.push(entry);
       target = last;
     } else {
-      const nextIdx = String(files.length + 1).padStart(2, '0');
-      const filename = `${nextIdx}-${subSlug}.yml`;
+      const filename = `${nextChunkNumber(files)}-${subSlug}.yml`;
       target = {
         id: chunkId(sectionFile, subSlug, filename),
         sectionFile, subSlug, filename,
@@ -165,6 +164,51 @@ function appendEntry(sectionSlug, subSlug, entry) {
   }
   saveChunk(target);
   return target;
+}
+
+// Highest existing number + 1, never a count: with a gap in the numbering a count names a file that exists.
+function nextChunkNumber(files) {
+  return String(Math.max(0, ...files.map(f => parseInt(f, 10) || 0)) + 1).padStart(2, '0');
+}
+
+// Layout mistakes that hide data: the iterators above only read declared folders, *.yml names
+// and the entries:/studios: key, and skip everything else without a word. Used by validate.js.
+function layoutErrors() {
+  const errors = [];
+  const list = (...parts) => {
+    const dir = path.join(DATA_DIR, ...parts);
+    return fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => !f.startsWith('.')) : [];
+  };
+  const checkFile = (dir, slug, filename, key) => {
+    const loc = `${dir}/${filename}`;
+    if (!/^\d{2,}-/.test(filename) || filename.replace(/^\d+-/, '') !== `${slug}.yml`) {
+      errors.push(`${loc}: never read, file name must be NN-${slug}.yml`);
+      return;
+    }
+    const doc = loadYaml(path.join(DATA_DIR, dir, filename)) || {};
+    if (!Array.isArray(doc[key]) || Object.keys(doc).length !== 1) {
+      errors.push(`${loc}: must hold one "${key}:" list and nothing else`);
+    } else if (doc[key].length > CHUNK_CAP) {
+      errors.push(`${loc}: ${doc[key].length} ${key} (cap ${CHUNK_CAP})`);
+    }
+  };
+
+  const known = new Set(['sections.yml', 'aliases.yml', 'awesome-sources.yml', ...STUDIO_KINDS]);
+  for (const { file } of loadSections().sections) {
+    const sectionDir = file.replace(/\.yml$/, '');
+    known.add(file).add(sectionDir);
+    const subs = loadSection(file).subsections || [];
+    for (const name of list(sectionDir)) {
+      if (!subs.some(s => s.slug === name)) errors.push(`${sectionDir}/${name}: never read, not a subsection declared in ${file}`);
+    }
+    for (const sub of subs) {
+      const files = list(sectionDir, sub.slug);
+      for (const f of files) checkFile(`${sectionDir}/${sub.slug}`, sub.slug, f, 'entries');
+    }
+  }
+  for (const kind of STUDIO_KINDS) for (const f of list(kind)) checkFile(kind, kind, f, 'studios');
+  for (const name of list()) if (!known.has(name)) errors.push(`${name}: never read, not declared in sections.yml`);
+  return errors;
 }
 
 // Optional top-level data files (not part of the section/chunk tree).
@@ -241,9 +285,23 @@ function appendStudio(studio, kind = 'studios') {
     saveStudioChunk(last.file, last.studios, kind);
     return last.file;
   }
-  const file = `${String(chunks.length + 1).padStart(2, '0')}-${kind}.yml`;
+  const file = `${nextChunkNumber(chunks.map(c => c.file))}-${kind}.yml`;
   saveStudioChunk(file, [studio], kind);
   return file;
+}
+
+// Entries named by a section's `featured` list in sections.yml, matched on the exact
+// name anywhere in the catalog (most featured software lives in Software Reference).
+let _byName = null;
+function featuredEntries(meta) {
+  if (!_byName) {
+    _byName = new Map();
+    for (const { entry } of iterEntries()) {
+      const k = String(entry.name || '').toLowerCase();
+      if (!entry.deprecated && !_byName.has(k)) _byName.set(k, entry);
+    }
+  }
+  return (meta.featured || []).map(n => _byName.get(String(n).toLowerCase())).filter(Boolean);
 }
 
 module.exports = {
@@ -262,7 +320,9 @@ module.exports = {
   saveChunk,
   iterChunks,
   iterEntries,
+  featuredEntries,
   appendEntry,
+  layoutErrors,
   loadAliases,
   loadAwesomeSources,
   publicCountLabel

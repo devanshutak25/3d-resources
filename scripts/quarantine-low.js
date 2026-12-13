@@ -2,6 +2,7 @@
 // Conservative quarantine: move entries that fail ≥2 weak-quality signals to
 // _maintenance/quarantine.yml. Skips entries with only a single-heuristic miss
 // (to avoid false positives like "Poly Haven HDRIs" that don't match a regex).
+// Dry run by default; pass "apply" to write.
 
 const fs = require('fs');
 const path = require('path');
@@ -103,18 +104,18 @@ function main() {
     }
   }
 
+  if (process.argv[2] !== 'apply') {
+    for (const q of quarantined) console.log(`  ${q.file}::${q.sub} :: ${q.entry.name} (${q.signals.join(', ')})`);
+    console.log(`\nWould quarantine: ${quarantined.length}\n(dry run — pass "apply" to write changes)`);
+    return;
+  }
+
   // Write quarantine.yml — grouped by original location, easy to restore later
   const grouped = {};
   for (const q of quarantined) {
     const key = `${q.file}::${q.sub}`;
     if (!grouped[key]) grouped[key] = { file: q.file, sub: q.sub, title: q.subTitle, entries: [] };
-    grouped[key].entries.push({
-      name: q.entry.name,
-      url: q.entry.url,
-      description: q.entry.description,
-      original_entry_type: q.entry.entry_type,
-      signals: q.signals
-    });
+    grouped[key].entries.push({ ...q.entry, signals: q.signals });
   }
   const qDoc = {
     quarantined_at: new Date().toISOString().slice(0, 10),

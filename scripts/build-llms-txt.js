@@ -10,16 +10,16 @@ const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 const catalog = require('./lib/catalog');
+const seo = require('./lib/seo-pages');
 
 const SITE_URL = 'https://3d.devanshutak.xyz';
 const OUT_DIR = path.join(__dirname, '..', '_site');
-const PICKS_PER_SECTION = 12; // for thin llms.txt
 
 const TOPICS = [
   'Blender', 'Houdini', 'Maya', '3ds Max', 'Cinema 4D',
   'Unreal Engine', 'Unity', 'Godot',
   'USD', 'Nuke', 'Substance', 'Marvelous Designer', 'ZBrush',
-  'RealityCapture', 'ComfyUI', 'Stable Diffusion',
+  'RealityScan', 'ComfyUI', 'Stable Diffusion',
   'Gaussian Splatting', 'NeRF', 'photogrammetry',
   'PBR', 'HDRI', 'motion capture', 'virtual production', 'ray tracing'
 ];
@@ -73,47 +73,6 @@ function collectPerSubsection() {
   return bySection;
 }
 
-function flattenSection(subMap) {
-  if (!subMap) return [];
-  const out = [];
-  for (const entries of subMap.values()) out.push(...entries);
-  return out;
-}
-
-// Featured-name + alpha fallback, mirrors render.js lite mode picks logic.
-function pickTop(meta, entries) {
-  const featured = (meta.featured || []).map(n => n.toLowerCase());
-  const picked = [];
-  const used = new Set();
-
-  for (const want of featured) {
-    const hit = entries.find(e => {
-      const url = (e.url || '').toLowerCase();
-      if (used.has(url)) return false;
-      const name = String(e.name || '').toLowerCase();
-      return name === want || name.includes(want);
-    });
-    if (hit) {
-      picked.push(hit);
-      used.add((hit.url || '').toLowerCase());
-    }
-  }
-
-  const remaining = entries.filter(e => !used.has((e.url || '').toLowerCase()));
-  const sorted = [...remaining].sort((a, b) => {
-    const aSw = a.entry_type === 'software' ? 0 : 1;
-    const bSw = b.entry_type === 'software' ? 0 : 1;
-    if (aSw !== bSw) return aSw - bSw;
-    return String(a.name || '').localeCompare(String(b.name || ''), 'en', { sensitivity: 'base' });
-  });
-
-  for (const e of sorted) {
-    if (picked.length >= PICKS_PER_SECTION) break;
-    picked.push(e);
-  }
-  return picked;
-}
-
 function bulletFor(e, descLen) {
   const name = clean(e.name) || '(unnamed)';
   const desc = truncate(clean(e.description || ''), descLen);
@@ -131,7 +90,7 @@ function buildHeader() {
 }
 
 function buildIntro(opts) {
-  const { lastUpdated, totalEntries, sectionCount, includeFullPointer } = opts;
+  const { lastUpdated, totalEntries, sectionCount, format } = opts;
   const lines = [
     `Interactive site: ${SITE_URL}`,
     'Repo: https://github.com/devanshutak25/3d-resources',
@@ -142,13 +101,9 @@ function buildIntro(opts) {
     '',
     `Topics covered: ${TOPICS.join(', ')}.`,
     '',
-    'Format: each bullet is `[name](url): one-line description`. The thin file (this one) lists curated picks per section; the full file lists every entry grouped by subsection.',
+    format,
     ''
   ];
-  if (includeFullPointer) {
-    lines.push(`Full index: ${SITE_URL}/llms-full.txt`);
-    lines.push('');
-  }
   return lines;
 }
 
@@ -157,26 +112,42 @@ function buildThin(sectionsFile, bySection, lastUpdated) {
   const sectionCount = countSectionsWithEntries(sectionsFile, bySection);
   const lines = [
     ...buildHeader(),
-    ...buildIntro({ lastUpdated, totalEntries, sectionCount, includeFullPointer: true })
+    ...buildIntro({
+      lastUpdated, totalEntries, sectionCount,
+      format: 'Format: links are `[name](url): description`. Each section lists its pages on this site, then a few featured resources. llms-full.txt lists every entry.'
+    }),
+    '## Site pages',
+    '',
+    `- [Full index](${SITE_URL}/llms-full.txt): every entry and studio as text`,
+    `- [All sections](${SITE_URL}/sections/): the catalog by section`,
+    `- [All tags](${SITE_URL}/tags/): the catalog by workflow, output, platform, skill level and tech`,
+    `- [Studios directory](${SITE_URL}/studios/): ${catalog.loadStudios('studios').length.toLocaleString()} animation, VFX, motion design, CG and arch viz studios`,
+    `- [Game studios directory](${SITE_URL}/game-studios/): ${catalog.loadStudios('game-studios').length.toLocaleString()} game developers`,
+    `- [Catalog data](${SITE_URL}/data.json): JSON with license, platform and workflow tags for every entry`,
+    `- [Atom feed](${SITE_URL}/feed.xml): latest additions`,
+    ''
   ];
+  const subPages = seo.subsectionPages();
 
   for (const meta of sectionsFile.sections) {
-    const subMap = bySection.get(meta.file);
-    const entries = flattenSection(subMap);
-    if (!entries.length) continue;
-    const picks = pickTop(meta, entries);
+    const subs = subPages.filter(p => p.sectionFile === meta.file && p.entries.length);
+    if (!subs.length) continue;
     lines.push(`## ${meta.title}`);
     lines.push('');
     if (meta.description) {
       lines.push(`> ${meta.description}`);
       lines.push('');
     }
-    for (const e of picks) lines.push(bulletFor(e, 140));
-    lines.push('');
-    lines.push(`Full section (${entries.length} entries): ${SITE_URL}/sections/${meta.slug}/`);
+    const sectionUrl = `${SITE_URL}/sections/${meta.slug}/`;
+    lines.push(`- [${meta.title}](${sectionUrl}): the whole section`);
+    for (const p of subs) {
+      const n = p.entries.length;
+      lines.push(`- [${p.subTitle}](${sectionUrl}${p.subSlug}/): ${n} ${n === 1 ? 'entry' : 'entries'}. ${clean(p.subDescription)}`);
+    }
+    lines.push('', 'Featured:', '');
+    for (const e of catalog.featuredEntries(meta)) lines.push(bulletFor(e, 140));
     lines.push('');
   }
-  lines.push(...buildStudios(false));
   return lines.join('\n');
 }
 
@@ -185,7 +156,10 @@ function buildFull(sectionsFile, bySection, lastUpdated) {
   const sectionCount = countSectionsWithEntries(sectionsFile, bySection);
   const lines = [
     ...buildHeader(),
-    ...buildIntro({ lastUpdated, totalEntries, sectionCount, includeFullPointer: false })
+    ...buildIntro({
+      lastUpdated, totalEntries, sectionCount,
+      format: `Format: every entry, grouped by subsection, as \`[name](url): one-line description\`. License, platform and workflow tags are in ${SITE_URL}/data.json.`
+    })
   ];
 
   for (const meta of sectionsFile.sections) {
@@ -207,6 +181,8 @@ function buildFull(sectionsFile, bySection, lastUpdated) {
       if (!entries.length) continue;
       lines.push(`### ${sub.title}`);
       lines.push('');
+      lines.push(`Page: ${SITE_URL}/sections/${meta.slug}/${sub.slug}/`);
+      lines.push('');
       if (sub.description) {
         lines.push(`> ${sub.description}`);
         lines.push('');
@@ -215,12 +191,12 @@ function buildFull(sectionsFile, bySection, lastUpdated) {
       lines.push('');
     }
   }
-  lines.push(...buildStudios(true));
+  lines.push(...buildStudios());
   return lines.join('\n');
 }
 
-// Studio directories (data/studios/, data/game-studios/): thin file gets pointers, full file lists every studio.
-function buildStudios(full) {
+// Studio directories (data/studios/, data/game-studios/): the full file lists every studio.
+function buildStudios() {
   const { DISCIPLINES, SEGMENTS, placeLabel } = require('./lib/studios');
   const dirs = [
     ['studios', 'Studios directory', 'animation, VFX, motion design, CG and arch viz studios with location, disciplines and careers pages.', s => s.disciplines.map(d => DISCIPLINES[d] || d)],
@@ -233,9 +209,9 @@ function buildStudios(full) {
       .sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
     if (!studios.length) continue;
     lines.push(`## ${title}`, '', `> ${studios.length.toLocaleString()} ${what}`, '', `Directory: ${SITE_URL}/${kind}/`, '');
-    if (!full) continue;
     for (const s of studios) {
-      lines.push(`- [${clean(s.name)}](${s.url}): ${clean(s.description)} (${placeLabel(s.hq)}; ${tags(s).join(', ')})`);
+      const name = s.closed ? `${clean(s.name)} (closed ${s.closed})` : `[${clean(s.name)}](${s.url})`;
+      lines.push(`- ${name}: ${clean(s.description)} (${placeLabel(s.hq)}; ${tags(s).join(', ')})`);
     }
     lines.push('');
   }

@@ -230,14 +230,14 @@ entries:
         - advanced
       platform:
         - web
-  - name: 'Interactive Computer Graphics: A Top-Down Approach with Shader-Based OpenGL, 6/E'
-    url: http://www.pearsonhighered.com/educator/product/Interactive-Computer-Graphics-A-TopDown-Approach-with-ShaderBased-OpenGL/9780132545235.page
+  - name: 'Interactive Computer Graphics: A Top-Down Approach with WebGL, 8/E'
+    url: https://www.pearson.com/en-us/pearsonplus/p/9780135217160
     added_at: '2026-04-19T17:29:43.000Z'
-    description: Textbook on interactive computer graphics with shader-based OpenGL (6th ed.).
+    description: Textbook by Edward Angel and Dave Shreiner on interactive computer graphics with WebGL (8th ed.).
     entry_type: reference
     license: Paid
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       workflow:
         - rendering
@@ -453,12 +453,12 @@ entries:
       platform:
         - web
   - name: Scene.js
-    url: https://scenejs.org/
+    url: https://github.com/xeolabs/scenejs
     added_at: '2026-04-19T17:29:43.000Z'
-    description: Extensible WebGL-based engine for high-detail 3D visualisation.
+    description: WebGL-based engine for high-detail 3D visualisation. Archived project.
     entry_type: reference
-    license: Free
-    url_last_verified: '2026-12-02'
+    license: Open Source
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:

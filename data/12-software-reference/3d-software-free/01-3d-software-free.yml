@@ -15,7 +15,6 @@ entries:
         - web
       tech:
         - real-time
-        - opensource-alt
     readme_tags:
       - Browser
       - Dynamic Topology
@@ -38,8 +37,6 @@ entries:
         - web
       skill:
         - beginner
-      tech:
-        - opensource-alt
     readme_tags:
       - Browser
       - Education
@@ -88,7 +85,6 @@ entries:
       tech:
         - path-tracing
         - gpu
-        - opensource-alt
     readme_tags:
       - Voxel
       - Path Tracing
@@ -112,7 +108,6 @@ entries:
       tech:
         - real-time
         - procedural
-        - opensource-alt
     readme_tags:
       - SDF
       - Windows-only
@@ -135,8 +130,6 @@ entries:
       platform:
         - win
         - mac
-      tech:
-        - opensource-alt
     readme_tags:
       - Anime Characters
       - VTuber
@@ -161,7 +154,6 @@ entries:
       tech:
         - procedural
         - node-based
-        - opensource-alt
     readme_tags:
       - SDF
       - Non-destructive
@@ -179,8 +171,6 @@ entries:
         - sculpting
       platform:
         - win
-      tech:
-        - opensource-alt
     readme_tags:
       - Free
       - Introductory Sculpt
@@ -224,7 +214,7 @@ entries:
   - name: Goxel
     url: https://github.com/guillaumechereau/goxel
     added_at: '2026-04-19T17:29:43.000Z'
-    description: Create voxel graphics. Export to obj, pyl, png, magica voxel, qubicle.
+    description: Voxel editor with layers, unlimited undo and ray tracing. Exports OBJ, PLY, PNG, MagicaVoxel and Qubicle.
     entry_type: software
     license: Open Source
     url_last_verified: '2026-12-02'
@@ -319,10 +309,10 @@ entries:
         - procedural
       platform:
         - win
-  - name: Make Human
+  - name: MakeHuman
     url: http://www.makehumancommunity.org/
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Open-source tool for making 3D characters. (blender addon) [![][repo]](https://github.com/makehumancommunity/makehuman)
+    description: Open-source tool for making 3D characters. (blender addon)
     entry_type: software
     license: Open Source
     readme_tags:

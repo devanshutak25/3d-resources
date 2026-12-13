@@ -91,6 +91,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Gold Rush! 2
       - Two Hundred Ways
@@ -175,6 +176,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 911 Operator
       - Infection Free Zone
@@ -263,7 +266,7 @@ studios:
     url: http://www.porcelainfortress.com/
     description: Developer of No Time to Relax.
     hq:
-      city: Reykjavík
+      city: Reykjavik
       country: Iceland
     segments:
       - indie
@@ -305,6 +308,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Bulánci
       - Bulánci 2
@@ -378,6 +382,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Zeus Quest: The Rebirth of Earth'
       - 'Crazy Athletics: Summer Sports and Games'
@@ -417,6 +423,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Pirate's Gold
       - Hammer Kid
@@ -435,6 +443,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Stay Safe
       - Mech Rage
@@ -453,6 +462,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Vaporum
       - Gravelord
@@ -571,6 +581,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Bridge Constructor Portal
       - 'Avencast: Rise of the Mage'
@@ -637,6 +650,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Phoenix 2
       - Pocket Quest
@@ -658,6 +672,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - web
     notable:
       - Forgotten Hill Tales
       - Forgotten Hill First Steps
@@ -716,6 +733,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Drowning Cross
       - Unstrong Legacy
@@ -753,6 +771,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Aeon Drive
       - Dimension Drive
@@ -811,6 +830,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Unmatched: Digital Edition'
       - 'Concordia: Digital Edition'
@@ -850,6 +871,8 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - Rally Point 2
       - Rally Point 3
@@ -891,6 +914,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Treasure Temples
       - 'HIX: Puzzle Islands'
@@ -909,6 +934,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Automachef
       - Power to the People
@@ -927,6 +953,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Pendula Swing: The Complete Journey'
       - Kaleidocraft
@@ -946,6 +973,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Inua – A Story in Ice and Time
     founded: 2009

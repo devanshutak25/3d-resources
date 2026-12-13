@@ -46,6 +46,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
+    pricing: $62/mo or $325/yr; perpetual $655
+    pricing_last_verified: '2026-12-13'
   - name: 3DEqualizer
     url: https://www.3dequalizer.com/
     added_at: '2026-04-16T19:59:30.000Z'

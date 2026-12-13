@@ -33,7 +33,8 @@ Rules for what a studio is live in `project.md` §4b; this file is the how.
    cities beyond the capital, niches (archviz, product CGI, medical, stop-motion, projection, WebGL, co-dev)>.
    ```
    Each agent takes 25-65 min. Their final reports flag drops, existing-row errors and weak rows: note them as they land
-   (`$R/drop.txt`, a todo list for existing rows).
+   (`$R/drop.txt`, a todo list for existing rows). An existing row whose studio has closed is not deleted: set
+   `closed: <year>` and put the source in `notes`. Only announced: no `closed` yet, put the announced date in `notes`.
 6. **Import dry run + probe.** `node scripts/import-studios.js $R --probe`. Review every reject:
    - `spam/parked` hits: check context with the snippet below. Usually false positives (Judith, prejudice, Judicial,
      game titles like "Idle Casino Manager", casino ad clients). Real: hidden off-screen casino links, 1xbet links,
@@ -176,6 +177,7 @@ A production company that does VFX/animation in-house is fine.
 
 ### Inclusion (both)
 - Active today (site live, recent work or news within ~2 years). No closed, merged-away or dormant studios.
+  If a listed studio has closed, do not write a row: name it in your final message with the year and the source.
 - HQ city + country verified on the studio's own site (contact/about/footer/imprint/Impressum/mentions légales/aviso
   legal), LinkedIn, or press. Never from a directory listing alone. Not sure of the city? Give country only.
 - Not in Russia (open question for the maintainer; skip Russia-HQ studios).

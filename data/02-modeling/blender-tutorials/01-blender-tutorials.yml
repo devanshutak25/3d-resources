@@ -79,11 +79,11 @@ entries:
         - web
       tech:
         - blender
-  - name: 📖 User Manual
+  - name: Blender Manual
     url: https://docs.blender.org/manual/en/latest/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Official Blender user manual.
-    entry_type: community
+    entry_type: reference
     license: Free
     readme_tags:
       - Blender Docs
@@ -97,11 +97,11 @@ entries:
         - web
       tech:
         - blender
-  - name: Animation & Rigging Manual
+  - name: 'Blender Manual: Animation & Rigging'
     url: https://docs.blender.org/manual/en/latest/animation/index.html
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender manual section on keyframes, drivers, constraints, shape keys and armature rigging.
-    entry_type: community
+    entry_type: reference
     license: Free
     readme_tags:
       - Blender Docs
@@ -115,11 +115,11 @@ entries:
         - web
       tech:
         - blender
-  - name: Compositing Nodes List
+  - name: 'Blender Manual: Compositing Nodes'
     url: https://docs.blender.org/manual/en/latest/compositing/index.html#node-types
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender manual section listing every compositor node type and what it does.
-    entry_type: community
+    entry_type: reference
     license: Free
     readme_tags:
       - Blender Docs
@@ -133,11 +133,11 @@ entries:
         - web
       tech:
         - blender
-  - name: Motion Tracking Manual
+  - name: 'Blender Manual: Motion Tracking'
     url: https://docs.blender.org/manual/en/latest/movie_clip/tracking/introduction.html
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender manual section on motion tracking and camera solving in the Movie Clip editor.
-    entry_type: community
+    entry_type: reference
     license: Free
     readme_tags:
       - Blender Docs
@@ -155,7 +155,7 @@ entries:
     url: https://docs.blender.org/api/current/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Official Blender Python API Documentation.
-    entry_type: community
+    entry_type: reference
     license: Free
     readme_tags:
       - Blender Docs
@@ -256,3 +256,131 @@ entries:
     added_at: '2026-11-10T11:10:44.227Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Blender 2.8 Beginner 3D Modeling Tutorial (tutor4u)
+    url: https://www.youtube.com/watch?v=elUJCEC06r8
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Video tutorial for beginners that models a hammer in Blender 2.8.
+    entry_type: tutorial
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - blender
+    license: Free
+  - name: Artisticrender
+    url: https://artisticrender.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tutorials, tips and resources for Blender and 3D.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - beginner
+      platform:
+        - web
+    license: Free
+  - name: Interplanety
+    url: https://b3d.interplanety.org/en/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender tutorials, articles and Python scripting notes.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - intermediate
+      platform:
+        - web
+    license: Free
+  - name: Blender 3D Architect
+    url: https://www.blender3darchitect.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: News, tutorials and training for architectural visualization in Blender.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - archviz
+      skill:
+        - intermediate
+      platform:
+        - web
+    license: Free
+  - name: Darkfall (blog)
+    url: https://darkfallblender.blogspot.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender Python and node tutorials.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - advanced
+      platform:
+        - web
+    license: Free
+  - name: The CG Essentials
+    url: https://thecgessentials.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender tutorials covering modeling, rendering, animation and particle simulation.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - beginner
+      platform:
+        - web
+    license: Free
+  - name: BlenderNation
+    url: https://www.blendernation.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Daily news, art and tutorials for Blender.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    license: Free
+  - name: 'Blender 3D: Noob to Pro/Python Scripting'
+    url: https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Python_Scripting/Introduction
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 'Python scripting chapter from the Blender 3D: Noob to Pro wikibook.'
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - beginner
+      platform:
+        - web
+    license: Free

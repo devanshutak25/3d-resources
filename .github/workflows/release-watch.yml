@@ -43,7 +43,7 @@ jobs:
           fi
       - name: Open issue with release summary
         if: steps.check.outputs.has_releases == 'true'
-        uses: peter-evans/create-issue-from-file@v6
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: "New releases detected: review needed"
           content-filepath: _maintenance/release-report.md

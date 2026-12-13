@@ -1,6 +1,6 @@
 entries:
   - name: Move AI
-    url: https://www.moveai.com/
+    url: https://move.ai/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Highest-accuracy AI mocap with multi-camera triangulation.
     license: Paid
@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - High Accuracy
       - Multi-Camera
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     dual_listed_in:
       - animation-rigging/ai-motion-capture
@@ -67,6 +67,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - animation-rigging/ai-motion-capture
+    pricing: Free tier; Starter $9/mo, Professional $39/mo, billed annually
+    pricing_last_verified: '2026-12-13'
   - name: Plask
     url: https://plask.ai/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -132,7 +134,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - animation-rigging/ai-motion-capture
-  - name: Free Mo Cap
+  - name: FreeMoCap
     url: https://freemocap.org/
     added_at: '2026-04-16T21:37:07.000Z'
     description: Free open-source motion capture system (traditional, not AI).
@@ -300,11 +302,13 @@ entries:
       - Freemium
       - Markerless
     best_for: Video mocap
+    pricing: Free tier; Basic $14.90/mo, Pro $49.90/mo
+    pricing_last_verified: '2026-12-13'
   - name: Remocapp
     url: https://remocapp.com/
     description: Desktop app for real-time markerless body and face capture from two webcams, with Unreal Live Link.
-    pricing: Free tier, from $9.99/mo (annual)
-    license: Paid
+    pricing: Free (30 s captures); from $9.99/mo (annual)
+    license: Freemium
     entry_type: software
     tags:
       workflow:
@@ -322,9 +326,9 @@ entries:
     added_at: '2026-10-05T08:51:07.006Z'
     url_last_verified: '2026-12-02'
     url_status: ok
-    pricing_last_verified: '2026-11-14'
+    pricing_last_verified: '2026-12-13'
     readme_tags:
-      - Subscription
+      - Free Tier
       - Markerless
     best_for: Webcam real-time mocap
   - name: Uthana

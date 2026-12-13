@@ -400,26 +400,6 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:49.819Z'
-  - name: Chaos Minds Games
-    url: https://www.chaosmindsgames.com/
-    description: Indie developer and publisher of horror, platformer and escape-room games.
-    hq:
-      city: Haifa
-      country: Israel
-    segments:
-      - indie
-    platforms:
-      - pc
-      - console
-    notable:
-      - Luciform
-      - 'Forgiveness: Escape Room'
-    founded: 2019
-    social:
-      x: https://x.com/ChaosMindsGames
-    url_status: redirect
-    url_last_verified: '2026-12-02'
-    added_at: '2026-11-02T20:25:49.827Z'
   - name: Capricia Productions
     url: https://www.capriciaproductions.com/
     description: Studio making music-driven story games such as Of Bird and Cage.
@@ -614,6 +594,7 @@ studios:
       - indie
     platforms:
       - pc
+      - web
     careers: https://clockworkacorn.com/careers/
     social:
       instagram: https://www.instagram.com/clockwork_acorn
@@ -774,6 +755,7 @@ studios:
       - indie
     platforms:
       - pc
+      - web
     social:
       instagram: https://www.instagram.com/studio.oleomingus
     url_status: ok
@@ -905,6 +887,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - DERE EVIL .EXE
       - The Last Yandere

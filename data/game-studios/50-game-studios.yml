@@ -143,7 +143,8 @@ studios:
     url: https://gamehermits.com/
     description: Game studio offering multiplayer, gameplay and VR training development to clients while building its own action RPG Metro Surge.
     hq:
-      country: Egypt
+      city: Riyadh
+      country: Saudi Arabia
     segments:
       - co-dev
       - indie
@@ -160,6 +161,8 @@ studios:
     added_at: '2026-11-05T21:33:58.615Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    offices:
+      - country: Egypt
   - name: Bedaoius
     url: https://www.bedaoius.com/
     description: Indie studio making mobile games drawn from Emirati culture, starting with Yowlah Superstars.

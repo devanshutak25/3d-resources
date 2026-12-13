@@ -25,7 +25,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Steam Core updated for Unreal Engine 5.
     entry_type: plugin
-    license: Open Source
+    license: Free
     readme_tags:
       - unreal
       - plugin
@@ -40,8 +40,9 @@ entries:
         - linux
       tech:
         - unreal-plugin
-        - opensource-alt
     archived: true
+    pricing: Free source; Unreal Marketplace terms apply
+    pricing_last_verified: '2026-12-13'
   - name: ALS Refactored
     url: https://github.com/Sixze/ALS-Refactored
     added_at: '2026-04-19T17:29:43.000Z'
@@ -66,15 +67,15 @@ entries:
       workflow:
         - animation
   - name: GASP ALS
-    url: https://github.com/PolygonHive/GASP-ALS
+    url: https://github.com/PolygonHive/GASPALS
     added_at: '2026-04-19T17:29:43.000Z'
     description: Game Animation Sample with ALS locomotion layering.
     entry_type: plugin
-    license: Open Source
+    license: Free
     readme_tags:
       - animation
       - locomotion
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -85,32 +86,10 @@ entries:
         - linux
       tech:
         - unreal-plugin
-        - opensource-alt
       workflow:
         - animation
-  - name: LeapUnreal
-    url: https://github.com/leapmotion/leapunreal
-    added_at: '2026-04-19T17:29:43.000Z'
-    description: Leap Motion hand-tracking SDK for Unreal Engine.
-    entry_type: plugin
-    license: Open Source
-    readme_tags:
-      - leap-motion
-      - sdk
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      output:
-        - games
-      platform:
-        - win
-        - mac
-        - linux
-      tech:
-        - unreal-plugin
-        - opensource-alt
-    stale: true
-    last_pushed: '2024-06-26'
+    pricing: Free (UE-Only Content license)
+    pricing_last_verified: '2026-12-13'
   - name: Myo Ue4
     url: https://github.com/getnamo/myo-ue4
     added_at: '2026-04-19T17:29:43.000Z'
@@ -246,7 +225,7 @@ entries:
         - opensource-alt
     stale: true
     last_pushed: '2024-11-06'
-  - name: UE4 Game Lift Client SDK
+  - name: UE4 GameLift Client SDK
     url: https://github.com/YetiTech-Studios/UE4GameLiftClientSDK
     added_at: '2026-04-19T17:29:43.000Z'
     description: AWS GameLift client SDK for Unreal Engine 4.
@@ -343,7 +322,7 @@ entries:
         - animation
     archived: true
   - name: Articy Importer For Unreal
-    url: https://github.com/ArticySoftware/ArticyImporterForUnreal
+    url: https://github.com/ArticySoftware/Articy3ImporterForUnreal
     added_at: '2026-04-19T17:29:43.000Z'
     description: Imports articy:draft narrative data into Unreal Engine.
     entry_type: plugin
@@ -351,7 +330,7 @@ entries:
     readme_tags:
       - articy
       - narrative
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -387,7 +366,7 @@ entries:
   - name: Realtime Mesh Component
     url: https://github.com/TriAxis-Games/RealtimeMeshComponent
     added_at: '2026-04-19T17:29:43.000Z'
-    description: Unreal Engine 5 component for rendering runtime-generated meshes.
+    description: Unreal Engine component for rendering runtime-generated meshes. Formerly Runtime Mesh Component.
     entry_type: plugin
     license: Open Source
     readme_tags:
@@ -408,7 +387,7 @@ entries:
       workflow:
         - modeling
   - name: PluginTemplate
-    url: https://github.com/Sythenz/PluginTemplate
+    url: https://github.com/shaderwitch/PluginTemplate
     added_at: '2026-04-19T17:29:43.000Z'
     description: Starter Unreal plugin template with editor and runtime modules.
     entry_type: plugin
@@ -416,7 +395,7 @@ entries:
     readme_tags:
       - template
       - boilerplate
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -430,7 +409,7 @@ entries:
         - opensource-alt
     stale: true
     last_pushed: '2024-05-16'
-  - name: My SQL Connector UE4 Plugin
+  - name: MySQL Connector UE4 Plugin
     url: https://github.com/KhArtNJava/MySQLConnectorUE4Plugin
     added_at: '2026-04-19T17:29:43.000Z'
     description: MySQL database connector plugin for Unreal Engine 4.
@@ -477,7 +456,7 @@ entries:
     stale: true
     last_pushed: '2016-06-18'
   - name: UE4 Aurora Effect
-    url: https://github.com/Hideous/UE4-AuroraEffect
+    url: https://github.com/Andicraft/UE4-AuroraEffect
     added_at: '2026-04-19T17:29:43.000Z'
     description: Raymarched aurora borealis effect for Unreal Engine 4.
     entry_type: plugin
@@ -485,7 +464,7 @@ entries:
     readme_tags:
       - aurora
       - shader
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -572,29 +551,6 @@ entries:
         - simulation
     stale: true
     last_pushed: '2021-05-26'
-  - name: Runtime Mesh Component
-    url: https://github.com/Koderz/RuntimeMeshComponent
-    added_at: '2026-04-19T17:29:43.000Z'
-    description: Unreal Engine 4 component for rendering runtime-generated meshes.
-    entry_type: plugin
-    license: Open Source
-    readme_tags:
-      - runtime-mesh
-      - procedural
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      output:
-        - games
-      platform:
-        - win
-        - mac
-        - linux
-      tech:
-        - unreal-plugin
-        - opensource-alt
-      workflow:
-        - modeling
   - name: Greebler
     url: https://github.com/alexismorin/Greebler
     added_at: '2026-04-19T17:29:43.000Z'
@@ -646,7 +602,7 @@ entries:
     stale: true
     last_pushed: '2024-12-10'
   - name: OpenLand
-    url: https://github.com/GameDev4K/unreal-open-land
+    url: https://github.com/GDi4K/unreal-openland
     added_at: '2026-04-19T17:29:43.000Z'
     description: Open source landscape auto-material for Unreal Engine.
     entry_type: plugin
@@ -654,7 +610,7 @@ entries:
     readme_tags:
       - landscape
       - auto-material
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -694,7 +650,7 @@ entries:
       workflow:
         - modeling
   - name: UE4 Custom Gravity Plugin
-    url: https://github.com/mhousse1247/UE4-CustomGravityPlugin
+    url: https://github.com/HoussineMehnik/UE4-CustomGravityPlugin
     added_at: '2026-04-19T17:29:43.000Z'
     description: Custom directional gravity plugin for Unreal Engine 4.
     entry_type: plugin
@@ -702,7 +658,7 @@ entries:
     readme_tags:
       - gravity
       - physics
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -1011,7 +967,7 @@ entries:
     stale: true
     last_pushed: '2023-08-31'
   - name: UE4 BYG Localization
-    url: https://github.com/BraceYourselfGames/UE4-BYGLocalization
+    url: https://github.com/BraceYourselfGames/UE-BYGLocalization
     added_at: '2026-04-19T17:29:43.000Z'
     description: Simple CSV-based localization system for Unreal Engine 4.
     entry_type: plugin
@@ -1019,7 +975,7 @@ entries:
     readme_tags:
       - localization
       - csv
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -1034,7 +990,7 @@ entries:
     stale: true
     last_pushed: '2022-03-26'
   - name: Tensorflow Ue4
-    url: https://github.com/getnamo/tensorflow-ue4
+    url: https://github.com/getnamo/TensorFlow-Unreal
     added_at: '2026-04-19T17:29:43.000Z'
     description: TensorFlow machine-learning plugin for Unreal Engine 4.
     entry_type: plugin
@@ -1042,7 +998,7 @@ entries:
     readme_tags:
       - tensorflow
       - ml
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:

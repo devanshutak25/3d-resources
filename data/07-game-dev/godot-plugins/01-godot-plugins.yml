@@ -63,7 +63,7 @@ entries:
       tech:
         - opensource-alt
         - godot
-  - name: Limbo AI
+  - name: LimboAI
     url: https://github.com/limbonaut/limboai
     added_at: '2026-04-16T19:59:30.000Z'
     description: Behavior trees and state machines.
@@ -535,8 +535,8 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.635Z'
-  - name: GodotHub
-    url: https://github.com/RykoTheDev/GodotHub
+  - name: Golem (formerly GodotHub)
+    url: https://github.com/Rykode/Golem
     description: Desktop launcher for Godot that installs and switches engine versions per project, with templates, Git tools and export helpers.
     pricing: Free (MIT)
     license: Open Source
@@ -555,8 +555,8 @@ entries:
     readme_tags:
       - Launcher
     year: 2026
-    url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-08T19:03:24.686Z'
   - name: GATE
     url: https://github.com/Blade67/GATE

@@ -116,11 +116,16 @@ entries:
         - texturing
       platform:
         - win
+        - mac
+        - linux
     readme_tags:
       - Pre-1.0
       - Photo→Texture
     url_last_verified: '2026-12-02'
     url_status: ok
+    license: Free
+    pricing: Name your own price
+    pricing_last_verified: '2026-12-13'
   - name: Sprite Stacker
     url: https://berlinnights.itch.io/sprite-stacker
     added_at: '2026-04-16T19:59:30.000Z'
@@ -131,11 +136,16 @@ entries:
         - games
       platform:
         - win
+        - mac
+        - linux
     readme_tags:
       - Sprite Stacks
       - Pre-1.0
     url_last_verified: '2026-12-02'
     url_status: ok
+    license: Free
+    pricing: Name your own price
+    pricing_last_verified: '2026-12-13'
   - name: Sorcar
     url: https://aachman98.itch.io/sorcar
     added_at: '2026-04-16T21:13:44.000Z'
@@ -243,7 +253,7 @@ entries:
     url: https://github.com/dem-net/DEM.Net
     added_at: '2026-04-16T21:13:44.000Z'
     description: Terrain generation from real data with textures, normal maps, glTF, OBJ, STL support.
-    license: Open Source
+    license: Free
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -257,8 +267,8 @@ entries:
         - win
         - mac
         - linux
-      tech:
-        - opensource-alt
+    pricing: Free for personal use and companies under $100K a year
+    pricing_last_verified: '2026-12-13'
   - name: WebGL Texture Tester
     url: https://toji.github.io/texture-tester/
     added_at: '2026-04-19T17:29:43.000Z'
@@ -391,7 +401,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Standalone app for Blender auto-update, project management, time tracking, addon control and render management.
     entry_type: tool
-    license: Open Source
+    license: Free NC
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -399,11 +409,12 @@ entries:
         - generalist
       tech:
         - blender
-        - opensource-alt
       platform:
         - win
         - mac
         - linux
+    pricing: Free for non-commercial use
+    pricing_last_verified: '2026-12-13'
   - name: Blender Scripting
     url: https://github.com/njanakiev/blender-scripting
     added_at: '2026-04-19T17:29:43.000Z'
@@ -986,3 +997,22 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.872Z'
+  - name: Phototiler
+    url: https://halfmaps.itch.io/phototiler
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Lightweight photorealistic map renderer that allows quick rendering of 3D maps for creative cartography.
+    entry_type: tool
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      workflow:
+        - rendering
+    license: Paid
+    pricing: $45 one-time
+    pricing_last_verified: '2026-12-13'

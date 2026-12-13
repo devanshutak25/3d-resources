@@ -22,7 +22,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/comfyui-ecosystem
-  - name: Midjourney v7
+  - name: Midjourney
     url: https://www.midjourney.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Industry-leading artistic coherence and stylized output.
@@ -44,6 +44,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: $10, $30, $60 or $120/mo
+    pricing_last_verified: '2026-12-13'
   - name: FLUX 3 (Black Forest Labs)
     url: https://bfl.ai/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -68,14 +70,13 @@ entries:
   - name: Stable Diffusion 3.5
     url: https://huggingface.co/stabilityai
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source diffusion (Large, Medium, Turbo sizes).
-    license: Open Source
+    description: Open-weight diffusion image model in Large, Medium and Turbo sizes.
+    license: Free
     entry_type: software
     best_for: Self-hosted image gen
     tags:
       tech:
         - ai-generative
-        - opensource-alt
       workflow:
         - concept
       platform:
@@ -83,12 +84,14 @@ entries:
         - mac
         - linux
     readme_tags:
-      - Open Source
+      - Open Weights
       - Self-Host
     url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: Free weights (Stability AI Community License; enterprise license above $1M revenue)
+    pricing_last_verified: '2026-12-13'
   - name: GPT Image (OpenAI)
     url: https://openai.com/
     added_at: '2026-06-14T22:09:48.000Z'
@@ -110,7 +113,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
-  - name: Adobe Firefly 3
+  - name: Adobe Firefly
     url: https://firefly.adobe.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Commercial-safe, deep Creative Cloud integration.
@@ -156,7 +159,9 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
-  - name: Ideogram 2.0
+    pricing: Free tier; Essential $12/mo, Premium $30/mo, Ultimate $60/mo
+    pricing_last_verified: '2026-12-13'
+  - name: Ideogram
     url: https://ideogram.ai/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Best-in-class typography and text rendering, canvas mode.
@@ -177,6 +182,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: Plus $20/mo, Pro $60/mo, Max $125/mo
+    pricing_last_verified: '2026-12-13'
   - name: Nano Banana Pro (Google Gemini)
     url: https://gemini.google.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -223,7 +230,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
-  - name: Recraft V3
+  - name: Recraft
     url: https://www.recraft.ai/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Design-oriented gen. Vector, icons, brand assets.
@@ -244,6 +251,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: Free tier; from $10/mo billed annually
+    pricing_last_verified: '2026-12-13'
   - name: Krea AI
     url: https://www.krea.ai/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -266,6 +275,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: Basic $9/mo, Pro $35/mo, Max from $70/mo
+    pricing_last_verified: '2026-12-13'
   - name: Playground v3
     url: https://playground.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -315,14 +326,13 @@ entries:
   - name: HunyuanDiT (Tencent)
     url: https://github.com/Tencent-Hunyuan/HunyuanDiT
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source DiT-based, strong Chinese text.
-    license: Open Source
+    description: Open-weight DiT-based image model with strong Chinese text rendering.
+    license: Free
     entry_type: software
     best_for: Chinese text rendering
     tags:
       tech:
         - ai-generative
-        - opensource-alt
       workflow:
         - concept
       platform:
@@ -335,6 +345,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: Free weights (Tencent community license; excludes EU)
+    pricing_last_verified: '2026-12-13'
   - name: Jimeng / Dreamina (ByteDance)
     url: https://jimeng.jianying.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -400,7 +412,7 @@ entries:
     license: Freemium
     entry_type: software
     best_for: AI PBR textures
-    notes: entry_type=software but lives under AI/ML section; AI texture platform, not a DCC.
+    notes: Now an AI cloud file browser, no longer a texture generator (checked 2026-12-13).
     tags:
       tech:
         - ai-generative
@@ -417,11 +429,12 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
+    deprecated: true
   - name: Scenario
     url: https://www.scenario.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Game-ready PBR materials, full map sets.
-    license: Paid
+    license: Freemium
     entry_type: software
     best_for: Game-ready AI materials
     notes: entry_type=software but is an AI material generation platform under §9.
@@ -443,6 +456,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
+    pricing: Free tier (50 daily credits, personal use); Starter $15/mo, Pro $45/mo, Max $75/mo
+    pricing_last_verified: '2026-12-13'
   - name: Meshy Textures
     url: https://www.meshy.ai/features/ai-texture-generator
     added_at: '2026-04-16T19:59:30.000Z'
@@ -496,7 +511,7 @@ entries:
     license: Freemium
     entry_type: software
     best_for: Mesh-aware AI textures
-    notes: entry_type=software but is AI text-to-texture tool; possible tool reclass.
+    notes: entry_type=software but is AI text-to-texture tool; possible tool reclass. Domain is for sale (checked 2026-12-13).
     tags:
       tech:
         - ai-generative
@@ -512,6 +527,7 @@ entries:
     url_status: unreachable
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
+    deprecated: true
   - name: InstaMAT
     url: https://instamaterial.com/
     added_at: '2026-04-16T19:59:30.000Z'

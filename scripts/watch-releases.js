@@ -10,10 +10,11 @@ const STATE_PATH = path.join(STATE_DIR, 'release-state.json');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Software to watch. Each entry: { name, type: 'github'|'url-json', config, affectsTag }
+// config.tags = regex of stable version tags, for repos that push tags but publish no GitHub releases.
 // affectsTag = value to grep in data/ to count affected entries when a new release drops.
 const WATCHLIST = [
   // Engines
-  { name: 'Blender',           type: 'github', config: { repo: 'blender/blender' },                   affectsTag: 'blender-addon' },
+  { name: 'Blender',           type: 'github', config: { repo: 'blender/blender', tags: /^v\d+\.\d+\.\d+$/ }, affectsTag: 'blender-addon' },
   { name: 'Godot',             type: 'github', config: { repo: 'godotengine/godot' },                 affectsTag: null },
   { name: 'Bevy',              type: 'github', config: { repo: 'bevyengine/bevy' },                   affectsTag: null },
   { name: 'Flax',              type: 'github', config: { repo: 'FlaxEngine/FlaxEngine' },             affectsTag: null },
@@ -35,8 +36,8 @@ const WATCHLIST = [
   { name: 'Babylon.js',        type: 'github', config: { repo: 'BabylonJS/Babylon.js' },              affectsTag: null },
   { name: 'PlayCanvas',        type: 'github', config: { repo: 'playcanvas/engine' },                 affectsTag: null },
   // DCC adjacent
-  { name: 'Krita',             type: 'github', config: { repo: 'KDE/krita' },                         affectsTag: null },
-  { name: 'GIMP',              type: 'github', config: { repo: 'GNOME/gimp' },                        affectsTag: null },
+  { name: 'Krita',             type: 'github', config: { repo: 'KDE/krita', tags: /^v\d\.\d+\.\d+(\.\d+)?$/ }, affectsTag: null },
+  { name: 'GIMP',              type: 'github', config: { repo: 'GNOME/gimp', tags: /^GIMP_\d+_\d*[02468]_\d+$/ }, affectsTag: null },
   { name: 'Inkscape',          type: 'github', config: { repo: 'inkscape/inkscape' },                 affectsTag: null },
   { name: 'Natron',            type: 'github', config: { repo: 'NatronGitHub/Natron' },               affectsTag: null },
   // AI / ML tooling
@@ -57,8 +58,8 @@ const WATCHLIST = [
   { name: 'FBX2glTF',          type: 'github', config: { repo: 'facebookincubator/FBX2glTF' },        affectsTag: null }
 ];
 
-async function latestGithubRelease(repo) {
-  const url = `https://api.github.com/repos/${repo}/releases/latest`;
+async function githubGet(repo, endpoint) {
+  const url = `https://api.github.com/repos/${repo}/${endpoint}`;
   const headers = { 'Accept': 'application/vnd.github+json', 'User-Agent': 'release-watcher' };
   if (process.env.GITHUB_TOKEN) headers['Authorization'] = `Bearer ${process.env.GITHUB_TOKEN}`;
   const res = await fetch(url, { headers });
@@ -66,8 +67,22 @@ async function latestGithubRelease(repo) {
     if (res.status === 404) return null;
     throw new Error(`${repo}: HTTP ${res.status}`);
   }
-  const data = await res.json();
-  return { tag: data.tag_name, name: data.name, published: data.published_at, html_url: data.html_url };
+  return res.json();
+}
+
+function highestTag(tags, pattern) {
+  return tags.filter(t => pattern.test(t)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true })).pop();
+}
+
+async function latestGithubRelease({ repo, tags }) {
+  if (tags) {
+    const refs = await githubGet(repo, 'git/matching-refs/tags/');
+    const tag = highestTag((refs || []).map(r => r.ref.replace('refs/tags/', '')), tags);
+    return tag ? { tag, html_url: `https://github.com/${repo}/releases/tag/${tag}` } : null;
+  }
+  // releases/latest is 404 for a project that only publishes pre-releases.
+  const data = await githubGet(repo, 'releases/latest') || (await githubGet(repo, 'releases?per_page=1') || [])[0];
+  return data ? { tag: data.tag_name, name: data.name, published: data.published_at, html_url: data.html_url } : null;
 }
 
 async function main() {
@@ -81,8 +96,8 @@ async function main() {
   for (const item of WATCHLIST) {
     try {
       if (item.type === 'github') {
-        const latest = await latestGithubRelease(item.config.repo);
-        if (!latest) continue;
+        const latest = await latestGithubRelease(item.config);
+        if (!latest) { console.error(`${item.name}: no release or version tag found, not tracked`); continue; }
         const prev = state[item.name];
         if (!prev || prev.tag !== latest.tag) {
           newReleases.push({ ...item, latest, prev });
@@ -114,7 +129,7 @@ async function main() {
     lines.push('');
     lines.push(`- Previous: \`${prevTag}\``);
     lines.push(`- Release notes: ${r.latest.html_url}`);
-    lines.push(`- Published: ${r.latest.published}`);
+    if (r.latest.published) lines.push(`- Published: ${r.latest.published}`);
     if (r.affectsTag) {
       lines.push(`- Entries tagged \`${r.affectsTag}\` may need compatibility review.`);
     }
@@ -124,4 +139,6 @@ async function main() {
   console.log(`Wrote ${newReleases.length} new releases → release-report.md`);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
+
+module.exports = { highestTag, WATCHLIST };

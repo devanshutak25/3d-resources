@@ -152,10 +152,10 @@ entries:
         - web
       skill:
         - intermediate
-  - name: Pointer Tracking Animation Implemented in Webflow
+  - name: Jeff McAvoy
     url: https://www.youtube.com/@jeffamcavoy
     added_at: '2026-04-19T17:15:03.000Z'
-    description: How to set up a Rive file with pointer tracking for Webflow implementation.
+    description: YouTube channel with Rive tips and demos, including Rive files in Webflow sites.
     entry_type: channel
     license: Free
     readme_tags:
@@ -201,12 +201,12 @@ entries:
         - beginner
         - intermediate
   - name: SwiftUI Animated Login Screen using Rive
-    url: https://www.youtube.com/@HarsivoCareerStack
+    url: https://www.youtube.com/watch?v=xKNHzWCl6Bc
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Teddy Bear Animation, create an animated and interactive Login screen.
-    entry_type: channel
+    description: Video tutorial that builds an interactive animated login screen in SwiftUI with Rive.
+    entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:
@@ -215,10 +215,10 @@ entries:
         - web
       skill:
         - intermediate
-  - name: Create animated UI in Unity using Rive and Noesis
+  - name: Rive (YouTube)
     url: https://www.youtube.com/@Rive_app
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Tutorial on how to add Rive to your Unity games using Noesis.
+    description: Official Rive channel with editor tutorials, feature demos and videos on using Rive files in Unity.
     entry_type: channel
     license: Free
     url_last_verified: '2026-12-02'
@@ -230,13 +230,13 @@ entries:
         - web
       skill:
         - intermediate
-  - name: Adding Animation to Buttons in Flutter using Rive
-    url: https://www.youtube.com/@anantpro
+  - name: Animated Buttons with Flutter and Rive (codingBlaze)
+    url: https://www.youtube.com/watch?v=HdsDvU6h7NY
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Simple Animated Menu Toggle Button in Rive.
-    entry_type: channel
+    description: Step-by-step video tutorial on adding Rive animations to buttons in a Flutter app.
+    entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:
@@ -274,7 +274,7 @@ entries:
   - name: 'The Power of Rive: A New Standard for Interactive Animations'
     url: https://plumcatstudio.com/blog/the-power-of-rive-a-new-standard-for-interactive-animations
     added_at: '2026-04-19T17:15:03.000Z'
-    description: '"We''ve been playing around with this awesome interactive animation tool called Rive, and it''s blown us away!".'
+    description: Plumcat Studio article on using Rive for interactive animation.
     entry_type: reference
     license: Free
     url_last_verified: '2026-12-02'
@@ -325,13 +325,13 @@ entries:
         - animation
       platform:
         - web
-  - name: Flutter Community
-    url: https://www.youtube.com/@FlutterCommunity
+  - name: Adding Rive Animations to a Flutter Project (Flutter Puzzle Hack)
+    url: https://www.youtube.com/watch?v=9F6dxDDh9yk
     added_at: '2026-04-19T19:05:38.000Z'
-    description: Demonstrating Rive on the Flutter Community live stream for the 2022 Flutter Puzzle Hack.
-    entry_type: channel
+    description: Live stream with two Rive team members on adding Rive animations to a Flutter project, part 3 of the Flutter Puzzle Hack series.
+    entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:
@@ -429,7 +429,7 @@ entries:
     url: https://www.rivemasterclass.com/
     description: Project-based Rive course covering animation, state machines, data binding and scripting through one product build, with a separate scripting course.
     entry_type: tutorial
-    pricing: $299
+    pricing: $149 one-time
     tags:
       workflow:
         - animation
@@ -443,6 +443,8 @@ entries:
     added_at: '2026-11-10T11:10:44.513Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
+    license: Paid
   - name: 'LERP: Luau Education for Rive Professionals'
     url: https://forge.mograph.life/apps/lerp/
     description: Free MIT-licensed interactive course on Luau scripting for Rive, with lessons, exercises, quizzes and reference pages.
@@ -461,3 +463,56 @@ entries:
     added_at: '2026-11-10T11:10:44.515Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Pomeroy Art Academy
+    url: https://www.youtube.com/@pomeroyartacademy
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel on hand-drawn animation and drawing, with Disney animators fixing and reviewing work.
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - illustration
+      skill:
+        - beginner
+      platform:
+        - web
+      workflow:
+        - animation
+    license: Free
+  - name: Rive Crash Course (DesignCourse)
+    url: https://www.youtube.com/watch?v=9_Gz-fFfFek
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Video crash course on making interactive animations in Rive.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Rive
+      - YouTube
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      skill:
+        - beginner
+      platform:
+        - web
+  - name: Build an iOS App with Rive Animations (DesignCode)
+    url: https://www.youtube.com/watch?v=h4vyOz4Tztg
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Three-hour video course on building a SwiftUI app with Rive animations.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Rive
+      - SwiftUI
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - motion-graphics
+      skill:
+        - intermediate
+      platform:
+        - web

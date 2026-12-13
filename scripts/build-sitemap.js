@@ -12,6 +12,7 @@ const path = require('path');
 const catalog = require('./lib/catalog');
 const seo = require('./lib/seo-pages');
 const { lastModified } = require('./lib/seo-copy');
+const { UPDATED: PRIVACY_UPDATED } = require('./build-privacy-page');
 
 const SITE_URL = 'https://3d.devanshutak.xyz';
 const SITE_DIR = path.join(__dirname, '..', '_site');
@@ -20,7 +21,7 @@ function exists(rel) {
   return fs.existsSync(path.join(SITE_DIR, rel));
 }
 
-// <lastmod> = newest added_at / url_last_verified / pricing_last_verified over the page's
+// <lastmod> = newest added_at / pricing_last_verified over the page's
 // entries (seo-copy.lastModified), so it only moves when the page's data does. Hubs and the
 // homepage take the catalog-wide max. <changefreq>/<priority> are omitted: Google ignores both.
 function main() {
@@ -57,6 +58,10 @@ function main() {
     if (exists(path.join(kind, 'index.html'))) {
       urls.push({ loc: `${SITE_URL}/${kind}/`, lastmod: lastModified(catalog.loadStudios(kind)) || siteDate });
     }
+  }
+
+  if (exists(path.join('privacy', 'index.html'))) {
+    urls.push({ loc: `${SITE_URL}/privacy/`, lastmod: PRIVACY_UPDATED });
   }
 
   // Tag index pages (indexable + on disk). data.json may not exist on a partial build.

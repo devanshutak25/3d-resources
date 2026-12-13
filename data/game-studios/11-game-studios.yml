@@ -247,6 +247,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.386Z'
+    notes: 'Closure announced 2026-12-07, not finished on 2026-12-13: game servers stop 2026-12-31. https://gamesbeat.com/arkheron-dev-bonfire-studios-is-shutting-down/'
   - name: Theorycraft Games
     url: https://www.theorycraftgames.com/
     description: Studio of former Riot and Blizzard developers, maker of the action game Supervive.
@@ -497,6 +498,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Thirty Flights of Loving
       - Quadrilateral Cowboy
@@ -546,6 +549,7 @@ studios:
       - 'Oxenfree II: Lost Signals'
       - Afterparty
     founded: 2014
+    closed: 2026
     careers: https://nightschoolstudio.com/work-with-us/
     social:
       x: https://x.com/nightschoolers
@@ -554,6 +558,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.556Z'
+    notes: 'Closed: shut down by Netflix 2026-08-13. https://www.gamedeveloper.com/business/netflix-closing-oxenfree-developer-night-school-studio-and-moonloot-games'
   - name: The Behemoth
     url: https://www.thebehemoth.com/
     description: Indie studio behind Castle Crashers and Alien Hominid.
@@ -611,6 +616,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Overgrowth
       - Lugaru
@@ -922,6 +928,7 @@ studios:
       - aa
     platforms:
       - pc
+      - mobile
     notable:
       - Galactic Civilizations IV
       - Ashes of the Singularity

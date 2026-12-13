@@ -254,25 +254,6 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
-  - name: iNiS
-    url: https://www.inis.co.jp/
-    description: Tokyo rhythm game developer behind Osu! Tatakae! Ouendan and Elite Beat Agents.
-    hq:
-      city: Tokyo
-      country: Japan
-    segments:
-      - aa
-    platforms:
-      - console
-    notable:
-      - Osu! Tatakae! Ouendan
-      - Elite Beat Agents
-      - Lips
-    founded: 1997
-    notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
-    url_status: unreachable
-    url_last_verified: '2026-12-02'
-    added_at: '2026-11-02T20:35:19.369Z'
   - name: indieszero
     url: https://indieszero.co.jp/
     description: Tokyo developer of rhythm and music games such as Theatrhythm Final Fantasy.

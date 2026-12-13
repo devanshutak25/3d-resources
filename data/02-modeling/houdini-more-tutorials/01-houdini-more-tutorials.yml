@@ -235,7 +235,6 @@ entries:
         - intermediate
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - web
     readme_tags:
@@ -382,3 +381,22 @@ entries:
     added_at: '2026-11-10T11:10:44.258Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Tech Gear HDA
+    url: https://www.sidefx.com/tutorials/tech-gear-generator/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Houdini HDA tutorial for generating cylindrical hard-surface details like gears and bolts for sci-fi assets.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+    license: Free

@@ -128,6 +128,8 @@ entries:
     tags:
       platform:
         - web
+    deprecated: true
+    notes: Netlify "Site not found" page (checked 2026-12-13).
   - name: ContentCore
     url: https://contentcore.xyz/
     added_at: '2026-04-16T19:59:30.000Z'

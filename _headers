@@ -1,0 +1,6 @@
+# Cloudflare Pages response headers. build.sh copies this file into _site/.
+# No Content-Security-Policy: the pages use inline scripts and several outside hosts, so it needs its own tested change.
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

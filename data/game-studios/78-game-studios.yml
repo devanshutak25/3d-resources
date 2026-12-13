@@ -564,7 +564,7 @@ studios:
     url_status: redirect
     url_last_verified: '2026-12-02'
   - name: Iconik
-    url: https://kingpong-vr.com/
+    url: https://store.steampowered.com/developer/ICONIK
     description: La Ciotat studio that made KING PONG, a VR table tennis game nominated at Laval Virtual.
     hq:
       city: La Ciotat
@@ -581,8 +581,8 @@ studios:
       instagram: https://www.instagram.com/iconik.hybridmedia/
       linkedin: https://www.linkedin.com/company/iconikgg
     added_at: '2026-11-09T02:47:52.485Z'
-    url_status: unreachable
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
   - name: Gaman Games
     url: https://www.gaman.games/
     description: Studio in Saint-Hilaire-de-Riez making ethical games, including the co-op game Moonwakers and its board game version.
@@ -652,6 +652,8 @@ studios:
     added_at: '2026-11-09T02:47:52.489Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    closed: 2026
+    notes: 'Closed: PULLUP Entertainment announced it in January 2026. https://worthplaying.com/article/2026/1/16/news/148725-metal-slug-tactics-developer-leikir-studio-shut-down/'
   - name: Wild Sheep Studio
     url: https://store.steampowered.com/developer/wildsheepstudio
     description: French indie studio behind Adorable Adventures, published by PQube.

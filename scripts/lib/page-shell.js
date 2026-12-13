@@ -30,6 +30,10 @@ function analyticsAttrs(ctx) {
     .join(' ');
 }
 
+// Smooth scrolling starts with the first pointer or key press: with it on during load,
+// Chrome and WebKit stop short of a #fragment while the page is still growing.
+const SMOOTH_SCROLL_SCRIPT = `<script>['pointerdown','keydown'].forEach(function(t){addEventListener(t,function(){document.documentElement.classList.add('smooth-scroll')},{once:true,passive:true})})</script>`;
+
 function pageShell({ canonicalUrl, ogImage, pageTitle, desc, noindex, jsonLd,
                      breadcrumbHtml, headerHtml, subNavHtml, htmlBody, navHtml, lastUpdated,
                      analyticsContext }) {
@@ -71,27 +75,15 @@ ${safeJsonLd(jsonLd)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <style>
-    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; background: #0d1117; color: #e6edf3; }
-    .wrapper { max-width: 1100px; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
-    header { display: flex; justify-content: space-between; padding-bottom: 0.5rem; align-items: center; gap: 1rem; }
-    h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin: 0.8rem 0 0.6rem; }
-    a { color: #58a6ff; }
-    .skip-link { position: absolute; left: -9999px; }
-    .skip-link:focus { left: 0; top: 0; padding: 0.5rem 0.8rem; background: #388bfd; color: #fff; }
-  </style>
-  <link rel="preload" as="style" href="/assets/css/style.css" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="stylesheet" href="/assets/css/style.css" media="print" onload="this.media='all'">
+  <!-- style.css blocks first paint on purpose: loading it async made the whole page jump. Fonts stay async. -->
+  <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" media="print" onload="this.media='all'">
   <noscript>
-    <link rel="stylesheet" href="/assets/css/style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&display=swap">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
   </noscript>
+  ${SMOOTH_SCROLL_SCRIPT}
   <script defer src="/assets/js/analytics.js"></script>
 </head>
 <body${bodyAttrs ? ' ' + bodyAttrs : ''}>
@@ -115,7 +107,7 @@ ${subNavHtml || ''}      ${htmlBody}
       <i class="mdi mdi-arrow-up" aria-hidden="true"></i>
     </a>
     <footer class="site-footer">
-      <p><a href="/">3d.devanshutak.xyz</a> · <a href="${REPO_URL}">GitHub</a> · <a href="https://thetoolbox.art/" rel="noopener">Some entries sourced from thetoolbox.art</a> · <small>Site updated ${lastUpdated}</small></p>
+      <p><a href="/">3d.devanshutak.xyz</a> · <a href="${REPO_URL}">GitHub</a> · <a href="https://thetoolbox.art/" rel="noopener">Some entries sourced from thetoolbox.art</a> · <a href="/privacy/">Privacy</a> · <small>Site updated ${lastUpdated}</small></p>
     </footer>
     <script>
       (function(){
@@ -134,4 +126,4 @@ ${subNavHtml || ''}      ${htmlBody}
 </html>`;
 }
 
-module.exports = { SITE_URL, REPO_URL, escHtml, pageShell };
+module.exports = { SITE_URL, REPO_URL, SMOOTH_SCROLL_SCRIPT, escHtml, pageShell };

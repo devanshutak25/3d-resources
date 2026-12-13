@@ -483,3 +483,19 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.581Z'
+  - name: Slynyrd
+    url: https://www.patreon.com/slynyrd
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Patreon of Slynyrd with pixel art and pixel art tutorials.
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      workflow:
+        - texturing

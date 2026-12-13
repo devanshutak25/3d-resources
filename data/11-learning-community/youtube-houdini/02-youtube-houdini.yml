@@ -1,84 +1,4 @@
 entries:
-  - name: Rendering Engine Architecture Conference
-    url: https://www.youtube.com/@renderingenginearchitectur3543
-    added_at: '2026-04-19T19:05:38.000Z'
-    description: 'SIGGRAPH 2021 REAC: Unity Rendering Architecture.'
-    license: Free
-    entry_type: channel
-    readme_tags:
-      - Rendering
-      - SIGGRAPH
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - rendering
-      output:
-        - games
-      skill:
-        - advanced
-      platform:
-        - web
-  - name: Next-Generation 3D Graphics on the Web
-    url: https://www.youtube.com/@ChromeDevs
-    added_at: '2026-04-19T17:29:43.000Z'
-    description: Talk at Google I/O 19 from Ricardo Cabello (MrDoob).
-    license: Free
-    entry_type: channel
-    readme_tags:
-      - WebGL
-      - Talk
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - creative-coding
-      output:
-        - generalist
-      skill:
-        - advanced
-      platform:
-        - web
-  - name: Inigo Quilez
-    url: https://www.youtube.com/@InigoQuilez
-    added_at: '2026-04-19T19:05:38.000Z'
-    description: The principles of painting with maths.
-    license: Free
-    entry_type: channel
-    readme_tags:
-      - Shaders
-      - Math
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - creative-coding
-      output:
-        - generalist
-      skill:
-        - advanced
-      platform:
-        - web
-  - name: Codegram
-    url: https://www.youtube.com/@Codegram
-    added_at: '2026-04-19T19:05:38.000Z'
-    description: 'Full Stack Fest 2015: The Pixel Factory (Great visuals to gain insights into what''s going on with concepts such as UV''s, and Rastering)'
-    license: Free
-    entry_type: channel
-    readme_tags:
-      - Fundamentals
-      - Talk
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - creative-coding
-      output:
-        - generalist
-      skill:
-        - intermediate
-      platform:
-        - web
   - name: WhatIFound (Jason Harmon)
     url: https://www.youtube.com/@WhatIFound
     added_at: '2026-04-16T19:59:30.000Z'
@@ -120,10 +40,10 @@ entries:
         - houdini
       platform:
         - web
-  - name: 2D Cel Flames with Pyro
+  - name: Michael Stark
     url: https://www.youtube.com/@MichaelStarkTV
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Stylized 2D flame with pyro sim.
+    description: YouTube channel of an FX artist with over 10 years in the industry, with Houdini and compositing tutorials.
     license: Free
     entry_type: channel
     readme_tags:
@@ -160,10 +80,10 @@ entries:
         - houdini
       platform:
         - web
-  - name: Voxel/Lego Pyro Explosion
+  - name: Kevfx Studio
     url: https://www.youtube.com/@kevfx
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Stylized voxel explosion.
+    description: YouTube channel with Houdini, KineFX rigging, Maya and ZBrush tutorials and personal work.
     license: Free
     entry_type: channel
     readme_tags:
@@ -227,49 +147,6 @@ entries:
     entry_type: channel
     readme_tags:
       - FX
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - fx
-      output:
-        - film-vfx
-      tech:
-        - houdini
-      platform:
-        - web
-  - name: Chris Brejon
-    url: https://chrisbrejon.com/
-    added_at: '2026-05-01T14:52:40.000Z'
-    description: CG cinematography guide and Solaris/USD reference.
-    license: Free
-    entry_type: tutorial
-    readme_tags:
-      - Solaris
-      - Lookdev
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - look-dev
-      output:
-        - film-vfx
-      skill:
-        - advanced
-      tech:
-        - houdini
-      platform:
-        - web
-  - name: Kate Xagoraris (More FX Help)
-    url: https://www.katexagoraris.com/more-fx-help
-    added_at: '2026-06-03T07:24:09.000Z'
-    description: Free Houdini FX learning hub. Vellum, FLIP, pyro, ocean sims plus downloadable toolkits and junior-artist career advice.
-    license: Free
-    entry_type: reference
-    best_for: Houdini FX fundamentals
-    readme_tags:
-      - Houdini FX
-      - Toolkits
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -363,3 +240,26 @@ entries:
     added_at: '2026-11-10T11:10:44.257Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: RMA FIRE
+    url: https://www.youtube.com/@RMAFIRE
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Houdini MPM, liquid and fracture tutorials. Some full lessons are paid.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Houdini
+      - YouTube
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - houdini
+      workflow:
+        - simulation
+        - fx

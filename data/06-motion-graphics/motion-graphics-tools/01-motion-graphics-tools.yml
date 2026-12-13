@@ -92,6 +92,8 @@ entries:
         - motion-graphics
       platform:
         - web
+    pricing: Free tier; Pro $19/mo, Max $49/mo per editor
+    pricing_last_verified: '2026-12-13'
   - name: Lottielab
     url: https://www.lottielab.com/
     added_at: '2026-05-21T15:18:32.000Z'
@@ -142,6 +144,8 @@ entries:
       platform:
         - win
         - mac
+    pricing: $199.95 one-time
+    pricing_last_verified: '2026-12-13'
   - name: React Spring
     url: https://www.react-spring.dev/
     added_at: '2026-04-19T17:29:43.000Z'
@@ -208,8 +212,9 @@ entries:
         - motion-graphics
       platform:
         - web
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: unreachable
+    deprecated: true
   - name: Motion Canvas
     url: https://motioncanvas.io/
     description: TypeScript library and editor for code-driven explainer animations synced to audio.

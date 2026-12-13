@@ -213,24 +213,6 @@ studios:
     added_at: '2026-11-09T00:44:05.521Z'
     url_status: ok
     url_last_verified: '2026-12-02'
-  - name: Fresh VFX
-    url: https://www.freshvfx.co.za/
-    description: Johannesburg VFX and online finishing studio for TV commercials and brand films.
-    hq:
-      city: Johannesburg
-      country: South Africa
-    disciplines:
-      - vfx
-    markets:
-      - advertising
-    founded: 2014
-    notable:
-      - 'South African Tourism: South Africa Awaits'
-      - 'Nando''s: Imposter'
-      - 'Harpic: White and Shine'
-    added_at: '2026-11-09T00:44:05.522Z'
-    url_status: ok
-    url_last_verified: '2026-12-02'
   - name: Buthano Pictures
     url: https://www.buthanopictures.com/
     description: Johannesburg animation development studio creating 2D preschool and family series, with visual development, storyboard and animatic services.
@@ -955,7 +937,7 @@ studios:
     url: https://arcanetech.io/
     description: Québec City studio building VR, AR and real-time 3D applications for training, retail, construction and events.
     hq:
-      city: Québec City
+      city: Quebec City
       country: Canada
     disciplines:
       - xr

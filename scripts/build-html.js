@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Build: README.md → _site/index.html with heading IDs + SEO enhancements.
+// Build: data/ (rendered by render.js) → _site/index.html with heading IDs + SEO enhancements.
 // Also emits _site/404.html and _site/robots.txt. (sitemap.xml is built last by
 // scripts/build-sitemap.js so it can include subsection + tag pages.)
 
@@ -10,7 +10,9 @@ const path = require('path');
 const { execSync } = require('child_process');
 const catalog = require('./lib/catalog');
 const { labelTableCells } = require('./lib/table-labels');
-const { safeJsonLd } = require('./lib/html-safe');
+const { safeJsonLd, escText } = require('./lib/html-safe');
+const { SMOOTH_SCROLL_SCRIPT } = require('./lib/page-shell');
+const { renderSite } = require('./render');
 
 const SITE_URL = 'https://3d.devanshutak.xyz';
 const REPO_URL = 'https://github.com/devanshutak25/3d-resources';
@@ -25,7 +27,7 @@ function lastUpdatedDate() {
     return new Date().toISOString().slice(0, 10);
   }
 }
-const TITLE = '3D Resources: Software, Assets, Tutorials & Tools for 3D Artists';
+const TITLE = '3D Resources: Software, Assets & Tutorials for 3D Artists';
 const DESCRIPTION = `Curated hub of ${catalog.publicCountLabel()} free and paid 3D resources: textures, HDRIs, models, tutorials, render engines, USD, VFX, and AI/ML. Filter by license and workflow.`;
 
 // GitHub-flavored anchor slugify. Differs from a naive slug in two ways:
@@ -33,7 +35,7 @@ const DESCRIPTION = `Curated hub of ${catalog.publicCountLabel()} free and paid 
 //      surrounding spaces are preserved — which means " & " collapses to "  "
 //      and then becomes "--" after the space→dash pass. This matches GitHub's
 //      auto-generated heading anchors (e.g. "Motion Graphics & Video" →
-//      "motion-graphics--video") so README ToC links and deployment H2/H3 IDs
+//      "motion-graphics--video") so ToC links and deployment H2/H3 IDs
 //      resolve to the same target.
 //   2. `\s` (not `\s+`) is used for the final replace so consecutive spaces
 //      become consecutive dashes — same reason.
@@ -42,24 +44,6 @@ const { headingId: slugify } = require('./lib/heading-id');
 
 // --- Load section structure for SEO enumeration ---
 function loadSections() {
-  const counts = new Map(); // `${sectionFile}::${subSlug}` → count
-  const slugToFile = new Map();
-  for (const meta of catalog.loadSections().sections) slugToFile.set(meta.slug, meta.file);
-  for (const { sectionFile, subSlug, entry } of catalog.iterEntries()) {
-    const seen = new Set();
-    const primary = `${sectionFile}::${subSlug}`;
-    counts.set(primary, (counts.get(primary) || 0) + 1);
-    seen.add(primary);
-    for (const p of entry.dual_listed_in || []) {
-      const [secSlug, subOnly] = String(p).split('/');
-      const file = slugToFile.get(secSlug);
-      if (!file || !subOnly) continue;
-      const k = `${file}::${subOnly}`;
-      if (seen.has(k)) continue;
-      seen.add(k);
-      counts.set(k, (counts.get(k) || 0) + 1);
-    }
-  }
   const out = [];
   for (const meta of catalog.loadSections().sections) {
     const doc = catalog.loadSection(meta.file);
@@ -72,8 +56,7 @@ function loadSections() {
         slug: s.slug,
         title: s.title,
         description: s.description,
-        anchor: slugify(s.title),
-        entryCount: counts.get(`${meta.file}::${s.slug}`) || 0
+        anchor: slugify(s.title)
       }))
     });
   }
@@ -81,7 +64,6 @@ function loadSections() {
 }
 
 const sections = loadSections();
-const totalEntries = sections.reduce((s, sec) => s + sec.subsections.reduce((t, ss) => t + ss.entryCount, 0), 0);
 const LAST_UPDATED = lastUpdatedDate();
 
 // --- Structured data (@graph) ---
@@ -115,7 +97,6 @@ const jsonLd = {
       author: { '@id': `${SITE_URL}/#person` },
       inLanguage: 'en',
       isAccessibleForFree: true,
-      numberOfItems: totalEntries,
       about: [
         '3D Modeling', 'Sculpting', 'Texturing', 'Rendering', 'Animation', 'Rigging',
         'Visual Effects', 'Compositing', 'Motion Graphics', 'Game Development',
@@ -137,7 +118,7 @@ const jsonLd = {
         '@type': 'ListItem',
         position: i + 1,
         name: s.title,
-        url: `${SITE_URL}/#${s.anchor}`,
+        url: `${SITE_URL}/sections/${s.slug}/`,
         description: s.description
       }))
     }
@@ -145,11 +126,7 @@ const jsonLd = {
 };
 
 // --- Render HTML ---
-let md = fs.readFileSync('README.md', 'utf8');
-// Strip GitHub-only blocks; uncomment site-only blocks.
-md = md.replace(/<!--\s*only:readme\s*-->[\s\S]*?<!--\s*\/only:readme\s*-->\n?/g, '');
-md = md.replace(/<!--\s*only:site\s*\n([\s\S]*?)\n\s*-->/g, '$1');
-let html = marked.parse(md);
+let html = marked.parse(renderSite());
 
 // C1: per-discipline icons keyed by section anchor (slugified section title).
 // Keys match the GitHub-style anchor slugs (see slugify above). Headings with
@@ -206,11 +183,34 @@ html = html.replace(/<h2 id="([^"]+)"([^>]*)>([\s\S]*?)<\/h2>/g, (full, id, attr
   return `<h2 id="${id}"${attrs}>${inner}${editLink}</h2>`;
 });
 
+// Link every section and subsection to its own page, at the end of the description
+// paragraph: filter.js moves a heading's children into its toggle button, so a link
+// inside the heading would end up nested in a button.
+(() => {
+  const pages = new Map();
+  for (const sec of sections) {
+    pages.set(sec.anchor, { text: 'Full section page', href: `/sections/${sec.slug}/` });
+    for (const sub of sec.subsections) pages.set(sub.anchor, { text: `${sub.title} page`, href: `/sections/${sec.slug}/${sub.slug}/` });
+  }
+  let linked = 0;
+  html = html.replace(/(<h([23]) id="([^"]+)"[^>]*>(?:(?!<\/h)[\s\S])*<\/h\2>\s*<p>[\s\S]*?)<\/p>/g, (full, lead, lvl, id) => {
+    const page = pages.get(id);
+    if (!page) return full;
+    linked++;
+    return `${lead} <a href="${page.href}">${escText(page.text)}</a></p>`;
+  });
+  if (linked !== pages.size) throw new Error(`page links: ${linked} of ${pages.size} headings linked (missing description?)`);
+})();
+
 // Inject "Expand all" button inline on the Contents heading (right-aligned).
 html = html.replace(
   /<h2 id="contents"([^>]*)>([\s\S]*?)<\/h2>/,
   '<h2 id="contents"$1><span class="contents-label">$2</span><button type="button" id="expand-all-btn" class="expand-all-btn" aria-pressed="false">Expand all</button></h2>'
 );
+
+// Class on the Contents blocks only, so style.css can hide them without also
+// hiding the Attribution <details> further down the page.
+html = html.replace(/<h2 id="contents"[\s\S]*?(?=<h2 )/, toc => toc.replace(/<details>/g, '<details class="toc-block">'));
 
 // A5: heading hierarchy assertion — fail build if h4/h5/h6 appears as a
 // direct sibling of h2 without an intervening h3 (i.e. skipping a level).
@@ -263,12 +263,16 @@ html = html.replace(
 html = labelTableCells(html);
 
 // SSR shell for the filter bar — gives crawlers a <search> landmark and
-// no-JS users a visible affordance. filter.js removes this on init and
-// builds the real interactive bar in its place.
+// no-JS users a notice. People can type in the box while the data loads:
+// filter.js builds the real bar around this same input, so the text stays.
 const filterShell = `<div id="filter-shell" role="search">
-  <input type="search" placeholder="Search resources…" aria-label="Search resources" disabled>
+  <div class="filter-top">
+    <input type="search" id="filter-search" placeholder="Search resources, e.g. HDRIs or Houdini tutorials" aria-label="Search resources" autocomplete="off">
+    <span id="filter-count">Search loading…</span>
+  </div>
   <noscript>
-    <p class="filter-noscript-notice">Filtering and search need JavaScript. The full table of contents below works without it. Pick a section and browse.</p>
+    <style>#filter-shell .filter-top { display: none; }</style>
+    <p class="filter-noscript-notice">Filtering and search need JavaScript. <a href="/sections/">Browse all sections</a> works without it.</p>
   </noscript>
 </div>`;
 html = html.replace(/(<h2 id="contents")/, `${filterShell}\n$1`);
@@ -319,33 +323,18 @@ ${safeJsonLd(jsonLd)}
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <!-- Critical CSS inlined so first paint doesn't wait on the full stylesheet. -->
-  <style>
-    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; background: #0d1117; color: #e6edf3; }
-    .wrapper { max-width: 1100px; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
-    header { display: flex; justify-content: flex-end; padding-bottom: 0.5rem; }
-    h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin: 0.8rem 0 0.6rem; }
-    h1 a { color: inherit; text-decoration: none; }
-    main details > summary { cursor: pointer; }
-    a { color: #58a6ff; }
-    .skip-link { position: absolute; left: -9999px; }
-    .skip-link:focus { left: 0; top: 0; padding: 0.5rem 0.8rem; background: #388bfd; color: #fff; }
-  </style>
-  <!-- Non-critical stylesheets — loaded via media="print" trick so they don't block first paint. -->
-  <link rel="preload" as="style" href="/assets/css/style.css" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="stylesheet" href="/assets/css/style.css" media="print" onload="this.media='all'">
+  <!-- style.css blocks first paint on purpose: loading it async made the whole page jump. Fonts stay async. -->
+  <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&display=swap" media="print" onload="this.media='all'">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css" media="print" onload="this.media='all'">
   <noscript>
-    <link rel="stylesheet" href="/assets/css/style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
     <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@400,500,600,700&display=swap">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
   </noscript>
+  ${SMOOTH_SCROLL_SCRIPT}
   <script defer src="/assets/js/vendor/minisearch.js"></script>
   <script defer src="/assets/js/filter.js"></script>
+  <link rel="preload" as="fetch" href="/data.json" crossorigin>
   <script defer src="/assets/js/analytics.js"></script>
 </head>
 <body data-page-type="catalog">
@@ -357,22 +346,6 @@ ${safeJsonLd(jsonLd)}
     <main id="main-content" tabindex="-1">
       ${html}
     </main>
-    <a href="#main-content" class="back-to-top" aria-label="Back to top">
-      <i class="mdi mdi-arrow-up" aria-hidden="true"></i>
-    </a>
-    <script>
-      (function(){
-        var btn = document.querySelector('.back-to-top');
-        if (!btn) return;
-        var threshold = 600;
-        function onScroll(){
-          if (window.scrollY > threshold) btn.classList.add('visible');
-          else btn.classList.remove('visible');
-        }
-        window.addEventListener('scroll', onScroll, { passive: true });
-        onScroll();
-      })();
-    </script>
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-col">
@@ -394,6 +367,7 @@ ${safeJsonLd(jsonLd)}
             <li><a href="${REPO_URL}">GitHub repo</a></li>
             <li><a href="/feed.xml">RSS feed</a></li>
             <li><a href="/llms.txt">llms.txt</a></li>
+            <li><a href="/privacy/">Privacy</a></li>
             <li><a href="https://creativecommons.org/publicdomain/zero/1.0/">License: CC0-1.0</a></li>
           </ul>
         </div>
@@ -416,7 +390,7 @@ Sitemap: ${SITE_URL}/sitemap.xml
 
 // --- 404 page ---
 const notFoundCards = sections
-  .map(s => `        <li><a href="/#${s.anchor}"><i class="mdi mdi-${SECTION_ICONS[s.anchor] || 'folder-outline'}" aria-hidden="true"></i> ${s.title}</a></li>`)
+  .map(s => `        <li><a href="/sections/${s.slug}/"><i class="mdi mdi-${SECTION_ICONS[s.anchor] || 'folder-outline'}" aria-hidden="true"></i> ${s.title}</a></li>`)
   .join('\n');
 
 const notFoundPage = `<!DOCTYPE html>
@@ -430,7 +404,6 @@ const notFoundPage = `<!DOCTYPE html>
   <meta name="robots" content="noindex, follow">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
@@ -449,7 +422,7 @@ ${notFoundCards}
       <p><small>Spotted a broken link inside the catalog? <a href="${REPO_URL}/issues/new?template=report-broken-link.yml">Report it on GitHub</a> and we'll fix it.</small></p>
     </main>
     <footer class="site-footer">
-      <p><a href="/">3d.devanshutak.xyz</a> · <a href="${REPO_URL}">GitHub</a></p>
+      <p><a href="/">3d.devanshutak.xyz</a> · <a href="${REPO_URL}">GitHub</a> · <a href="/privacy/">Privacy</a></p>
     </footer>
   </div>
 </body>

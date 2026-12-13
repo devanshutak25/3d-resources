@@ -555,3 +555,558 @@ entries:
     added_at: '2026-11-10T11:10:44.146Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: 3D Gaussian Splatting Explained (IndividualKex)
+    url: https://www.youtube.com/watch?v=HVv_IQKlafQ
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Short video explainer on 3D Gaussian splatting.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - 3DGS
+      - YouTube
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+  - name: 3D Gaussian Splatting (Computerphile)
+    url: https://www.youtube.com/watch?v=VkIJbpdTujE
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Computerphile video that explains how 3D Gaussian splatting works.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - 3DGS
+      - YouTube
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+  - name: Tutorial from the authors of 3DGS
+    url: https://3dgstutorial.github.io/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Gaussian splatting tutorial from the authors of 3DGS.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - 3DGS
+      - Tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+  - name: SuperSplat
+    url: https://github.com/playcanvas/supersplat
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: A browser-based tool for inspecting, editing, optimizing and publishing 3D Gaussian Splats.
+    license: Open Source
+    entry_type: tool
+    best_for: Browser splat editor
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+    readme_tags:
+      - Browser
+      - Splat Editor
+  - name: Gaussian Splatting is pretty cool
+    url: https://aras-p.info/blog/2023/09/05/Gaussian-Splatting-is-pretty-cool/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Aras Pranckevicius blog. How Gaussian Splatting works under the hood.
+    license: Free
+    entry_type: reference
+    best_for: Gaussian splat blog post
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2023
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Blog
+      - Gaussian Splat
+  - name: Making Gaussian Splats smaller
+    url: https://aras-p.info/blog/2023/09/13/Making-Gaussian-Splats-smaller/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Aras Pranckevicius blog. Shrinking Gaussian Splat file sizes.
+    license: Free
+    entry_type: reference
+    best_for: Gaussian splat blog post
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2023
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Blog
+      - Optimization
+  - name: Making Gaussian Splats more smaller
+    url: https://aras-p.info/blog/2023/09/27/Making-Gaussian-Splats-more-smaller/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Aras Pranckevicius blog. Further Gaussian Splat size reduction.
+    license: Free
+    entry_type: reference
+    best_for: Gaussian splat blog post
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2023
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Blog
+      - Optimization
+  - name: Compressing Gaussian Splats
+    url: https://blog.playcanvas.com/compressing-gaussian-splats/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: PlayCanvas blog. Compressing Gaussian Splat data for the web.
+    license: Free
+    entry_type: reference
+    best_for: Gaussian splat blog post
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2023
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Blog
+      - Compression
+  - name: '3D in Geospatial: NeRFs, Gaussian Splatting, and Spatial Computing'
+    url: https://ckoziol.com/blog/2024/radiance_methods/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Blog. Applying NeRFs and Gaussian Splatting to geospatial 3D mapping.
+    license: Free
+    entry_type: reference
+    best_for: Geospatial radiance methods overview
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2024
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - gaussian-splatting
+    readme_tags:
+      - Blog
+      - Geospatial
+    deprecated: true
+  - name: NeRF
+    url: https://github.com/bmild/nerf
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Mildenhall et al., 2020. Original NeRF reference implementation.
+    license: Open Source
+    entry_type: reference
+    best_for: Original NeRF source repo
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2020
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+        - paper
+    readme_tags:
+      - GitHub
+      - Original
+  - name: NeRF-PyTorch (yenchenlin)
+    url: https://github.com/yenchenlin/nerf-pytorch
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Yen-Chen Lin, 2020. Faithful PyTorch reimplementation of NeRF.
+    license: Open Source
+    entry_type: reference
+    best_for: PyTorch NeRF impl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2020
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - PyTorch
+      - GitHub
+    stale: true
+    last_pushed: '2024-07-25'
+  - name: NeRF-PyTorch-Lightning (nerf_pl)
+    url: https://github.com/kwea123/nerf_pl
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: kwea123, 2020. NeRF in PyTorch-Lightning.
+    license: Open Source
+    entry_type: reference
+    best_for: PyTorch Lightning NeRF
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2020
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - PyTorch Lightning
+      - GitHub
+    stale: true
+    last_pushed: '2023-08-03'
+  - name: NeRF-W (nerf_pl)
+    url: https://github.com/kwea123/nerf_pl/tree/nerfw
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: kwea123, 2021. NeRF in the Wild reimplementation.
+    license: Open Source
+    entry_type: reference
+    best_for: NeRF-W impl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2021
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - NeRF-W
+      - GitHub
+    stale: true
+    last_pushed: '2023-08-03'
+  - name: NeRF (PyTorch3D)
+    url: https://github.com/facebookresearch/pytorch3d/tree/master/projects/nerf
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: facebookresearch, 2020. NeRF project inside PyTorch3D.
+    license: Open Source
+    entry_type: reference
+    best_for: PyTorch3D NeRF
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    year: 2020
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - PyTorch3D
+      - GitHub
+  - name: JaxNeRF
+    url: https://github.com/google-research/google-research/tree/master/jaxnerf
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Deng et al., 2020. JAX NeRF with multi-device training.
+    license: Open Source
+    entry_type: reference
+    best_for: JAX NeRF impl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2020
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - JAX
+      - GitHub
+  - name: Mip-NeRF
+    url: https://github.com/google/mipnerf
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: google, 2021. Anti-aliased NeRF reference implementation.
+    license: Open Source
+    entry_type: reference
+    best_for: Mip-NeRF impl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    year: 2021
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - nerf
+        - opensource-alt
+    readme_tags:
+      - Mip-NeRF
+      - GitHub
+    archived: true
+    stale: true
+    last_pushed: '2022-10-10'
+  - name: Awesome 3D Gaussian Splatting (MrNeRF)
+    url: https://github.com/MrNeRF/awesome-3D-gaussian-splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Curated list of 3D Gaussian Splatting papers and tools, with a searchable web version covering 500+ papers.
+    license: Free
+    entry_type: reference
+    best_for: Awesome list for Gaussian splatting
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+    readme_tags:
+      - Awesome List
+      - GitHub
+  - name: Nerfstudio gsplat
+    url: https://github.com/nerfstudio-project/gsplat
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: CUDA-accelerated Gaussian Splatting library integrated with Nerfstudio (Apache-2.0).
+    license: Open Source
+    entry_type: tool
+    best_for: Nerfstudio gsplat lib
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+        - gpu
+    readme_tags:
+      - Nerfstudio
+      - Apache-2.0
+  - name: Gaussian Splatting 3D
+    url: https://github.com/heheyas/gaussian_splatting_3d
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Python/CUDA Gaussian Splatting implementation.
+    license: Open Source
+    entry_type: reference
+    best_for: Gaussian splat impl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+    readme_tags:
+      - Python
+      - CUDA
+    stale: true
+    last_pushed: '2023-07-27'
+  - name: 3D Gaussian Splatting (WangFeng18 reimpl)
+    url: https://github.com/WangFeng18/3d-gaussian-splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Python/CUDA Gaussian Splatting reimplementation (MIT).
+    license: Open Source
+    entry_type: reference
+    best_for: Gaussian splat reimpl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+    readme_tags:
+      - MIT
+      - Reimpl
+    stale: true
+    last_pushed: '2024-10-25'
+  - name: 3D Gaussian Splatting (joeyan reimpl)
+    url: https://github.com/joeyan/gaussian_splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Python/CUDA Gaussian Splatting reimplementation (MIT).
+    license: Open Source
+    entry_type: reference
+    best_for: Gaussian splat reimpl
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+    readme_tags:
+      - MIT
+      - Reimpl
+  - name: 'Direct Gaussian Style Optimization (DGSO): Stylizing 3D Gaussian Splats'
+    url: https://github.com/An-u-rag/stylized-gaussian-splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Applying style transfer during gaussian optimization to produce stylized gaussian splats of a scene.
+    license: Open Source
+    entry_type: reference
+    best_for: Stylized splat research
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+    readme_tags:
+      - Style Transfer
+      - GitHub
+    stale: true
+    last_pushed: '2024-05-09'
+  - name: Nerfstudio Unofficial
+    url: https://github.com/yzslab/nerfstudio/tree/gaussian_splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Unofficial Nerfstudio fork adding Gaussian Splatting support.
+    license: Open Source
+    entry_type: reference
+    best_for: Nerfstudio gsplat fork
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - gaussian-splatting
+        - opensource-alt
+    readme_tags:
+      - Nerfstudio
+      - Fork
+    stale: true
+    last_pushed: '2024-06-28'
+  - name: Gaussian Splatting Lightning
+    url: https://github.com/yzslab/gaussian-splatting-lightning
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A 3D Gaussian Splatting framework with various derived algorithms and an interactive web viewer.
+    entry_type: tool
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - photogrammetry
+        - opensource-alt
+        - gaussian-splatting
+        - gpu
+    readme_tags:
+      - gaussian-splatting
+      - opensource
+  - name: 360 Gaussian Splatting
+    url: https://github.com/inuex35/360-gaussian-splatting
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Generate gaussian splatting directly from 360 images.
+    entry_type: tool
+    license: Free NC
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - generalist
+      platform:
+        - win
+        - linux
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+        - gpu
+    readme_tags:
+      - gaussian-splatting
+      - '360'
+    stale: true
+    last_pushed: '2024-09-29'
+    pricing: Free for research and evaluation (Inria Gaussian-Splatting License)
+    pricing_last_verified: '2026-12-13'
+  - name: Overview of Gaussian Splatting
+    url: https://towardsdatascience.com/a-comprehensive-overview-of-gaussian-splatting-e7d570081362
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Towards Data Science article. End-to-end overview of Gaussian Splatting.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      tech:
+        - photogrammetry
+        - gaussian-splatting
+    readme_tags:
+      - gaussian-splatting
+      - article

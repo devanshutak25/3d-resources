@@ -400,7 +400,7 @@ entries:
       tech:
         - xr
   - name: 'ViroCore: A cross-platform AR/VR renderer'
-    url: https://github.com/ViroCommunity/virocore
+    url: https://github.com/ReactVision/virocore
     added_at: '2026-04-19T17:29:43.000Z'
     description: Open-source cross-platform AR/VR renderer, with ViroReact for React Native.
     entry_type: tool
@@ -408,7 +408,7 @@ entries:
     readme_tags:
       - AR/VR
       - Renderer
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -425,8 +425,8 @@ entries:
   - name: 8th Wall
     url: https://8thwall.org/
     added_at: '2026-05-22T16:48:26.000Z'
-    description: Niantic's WebAR platform. Markerless world tracking, image targets, face effects via the browser. No app required.
-    license: Paid
+    description: Free toolkit for browser AR and 3D with world, image-target and face tracking. MIT code plus a free-to-use engine binary. The hosted platform has been retired.
+    license: Free
     entry_type: software
     best_for: Marketing WebAR, branded AR experiences
     tags:
@@ -435,14 +435,18 @@ entries:
         - event-experiential
       platform:
         - web
+        - win
+        - mac
       tech:
         - real-time
         - xr
     readme_tags:
       - WebAR
-      - Niantic
+      - Free
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free
+    pricing_last_verified: '2026-12-13'
   - name: Hubs (Hubs Foundation)
     url: https://hubsfoundation.org/
     added_at: '2026-05-22T16:48:26.000Z'

@@ -322,44 +322,10 @@ entries:
         - blender
       platform:
         - web
-  - name: 3DCoat Training Channel
-    url: https://www.youtube.com/@3DCoatTrainingChannel
-    added_at: '2026-04-19T19:05:38.000Z'
-    description: 3DCoat sculpting and texturing tutorials, with native Blender AppLink workflow.
-    entry_type: channel
-    license: Free
-    readme_tags:
-      - 3DCoat
-      - Sculpt
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      output:
-        - generalist
-      platform:
-        - web
-  - name: YanSculpts' Channel
-    url: https://www.youtube.com/channel/UCfjswDVU0XHyBN7UFG0Mi5Q/videos
-    added_at: '2026-04-19T17:15:03.000Z'
-    description: Blender sculpting tutorials.
-    entry_type: channel
-    license: Free
-    readme_tags:
-      - Sculpting
-      - Blender
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      output:
-        - generalist
-      tech:
-        - blender
-      platform:
-        - web
-  - name: Modeling a character BaseMesh in Blender
+  - name: sociamix
     url: https://www.youtube.com/@sociamix
     added_at: '2026-04-19T19:05:38.000Z'
-    description: Character base-mesh modeling in Blender.
+    description: YouTube channel with Blender modeling and character tutorials, plus game programming and digital painting.
     entry_type: channel
     license: Free
     readme_tags:
@@ -374,10 +340,10 @@ entries:
         - blender
       platform:
         - web
-  - name: How to composite renders in Blender
+  - name: BlenderBrit
     url: https://www.youtube.com/@BlenderBrit
     added_at: '2026-04-19T19:05:38.000Z'
-    description: Compositing Blender renders.
+    description: YouTube channel with in-depth Blender tutorials and quick tips for beginner to advanced users.
     entry_type: channel
     license: Free
     readme_tags:
@@ -386,18 +352,16 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
-      workflow:
-        - compositing
       output:
-        - film-vfx
+        - generalist
       tech:
         - blender
       platform:
         - web
-  - name: Blender Render Passes and Very Basic Compositing
+  - name: Kev Binge
     url: https://www.youtube.com/@KevBinge
     added_at: '2026-04-19T19:05:38.000Z'
-    description: Blender render passes and basic compositing.
+    description: YouTube channel of a 3D generalist with over 25 years in production, with Blender effects and environment tutorials.
     entry_type: channel
     license: Free
     readme_tags:
@@ -406,18 +370,16 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
-      workflow:
-        - compositing
       output:
         - film-vfx
       tech:
         - blender
       platform:
         - web
-  - name: Render Passes in Blender - What are they and why even use them?
+  - name: Dylan Neill
     url: https://www.youtube.com/@DylanNeill3D
     added_at: '2026-04-19T17:15:03.000Z'
-    description: What Blender render passes are and why to use them.
+    description: YouTube channel with Blender and Houdini tutorials from an artist with over 20 years in 3D animation and VFX.
     entry_type: channel
     license: Free
     readme_tags:
@@ -426,18 +388,16 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
-      workflow:
-        - compositing
       output:
         - film-vfx
       tech:
         - blender
       platform:
         - web
-  - name: How to use blender's compositor to improve a rendered frame sequence
+  - name: GarageFarm Academy
     url: https://www.youtube.com/@garagefarmacademy
     added_at: '2026-04-19T19:05:38.000Z'
-    description: Using Blender's compositor to improve a rendered frame sequence.
+    description: YouTube channel with 3D tutorials, including Blender compositing.
     entry_type: channel
     license: Free
     readme_tags:
@@ -446,18 +406,16 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
-      workflow:
-        - compositing
       output:
-        - film-vfx
+        - generalist
       tech:
         - blender
       platform:
         - web
-  - name: Blender Compositor for Post Processing
+  - name: RenderRides (YouTube)
     url: https://www.youtube.com/@RenderRides
     added_at: '2026-04-19T19:05:38.000Z'
-    description: YouTube channel with tutorials on using Blender's compositor to post-process renders.
+    description: YouTube channel with Blender tutorials on materials, composition, camera animation and cinematic renders.
     entry_type: channel
     license: Free
     readme_tags:
@@ -466,10 +424,8 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
-      workflow:
-        - compositing
       output:
-        - film-vfx
+        - generalist
       tech:
         - blender
       platform:

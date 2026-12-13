@@ -609,8 +609,6 @@ entries:
         - rendering
       platform:
         - web
-      tech:
-        - opensource-alt
     readme_tags:
       - Curated
       - VFX Reading

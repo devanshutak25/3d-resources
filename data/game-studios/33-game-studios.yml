@@ -9,6 +9,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Truck Driver
     founded: 2001
@@ -114,6 +115,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Crimsonland
       - Dysmantle
@@ -195,6 +198,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Dangerous Driving
       - Danger Zone
@@ -235,6 +240,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Verdun
       - Tannenberg
@@ -257,6 +263,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Battlefleet Gothic: Armada'
       - 'Battlefleet Gothic: Armada 2'
@@ -344,6 +351,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - web
     notable:
       - Verdun
       - Tannenberg
@@ -383,6 +393,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Empire of Sin
     founded: 2015
@@ -486,6 +497,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - V Rising
       - Bloodline Champions
@@ -508,6 +520,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Tricky Towers
       - 99 Bricks Wizard Academy
@@ -545,6 +559,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Midnight Protocol
       - Runes of Brennos
@@ -561,6 +576,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Pharaonic
       - Ziggurat
@@ -580,6 +596,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Hard West
       - 'Postal: Brain Damaged'
@@ -601,6 +618,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Wandering Village
       - Nimbatus - The Space Drone Constructor
@@ -613,7 +632,7 @@ studios:
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Coffee Stain Studios
     url: https://coffeestain.com/
-    description: Developer of Sanctum and Sanctum 2, owned by Embracer Group.
+    description: Developer of Satisfactory, Goat Simulator and Sanctum, part of Coffee Stain Group.
     hq:
       city: Skövde
       country: Sweden
@@ -623,7 +642,7 @@ studios:
       - pc
       - console
       - mobile
-    parent: Embracer Group
+    parent: Coffee Stain Group
     notable:
       - Sanctum
       - Sanctum 2
@@ -646,6 +665,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'NyxQuest: Kindred Spirits'
       - 'Dive: The Medes Islands Secret'
@@ -687,6 +708,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Tchia
       - Fossil Echo
@@ -725,6 +747,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Orwell: Keeping an Eye On You'
       - 'Orwell: Ignorance is Strength'
@@ -771,6 +794,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    closed: 2026
+    notes: 'Closed: development ended and staff laid off 2026-10-01. https://www.gamedeveloper.com/business/nerial-to-enter-hibernation-mode-and-lay-off-developers'
   - name: Weappy Studio
     url: https://weappy-studio.com/
     description: Developer of This Is the Police and Rebel Cops.
@@ -781,6 +806,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - This Is the Police
       - Rebel Cops
@@ -816,6 +843,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Reus
       - Renowned Explorers
@@ -856,6 +884,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - web
     notable:
       - Dead Cells
       - My Brute
@@ -877,6 +908,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Fotonica
       - Wheels of Aurelia
@@ -898,6 +931,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Kholat
     url_status: ok
@@ -913,6 +947,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Frozen Synapse
       - Frozen Synapse 2
@@ -954,6 +989,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Zombie Driver
       - 'X-Morph: Defense'
@@ -970,8 +1007,11 @@ studios:
       country: Finland
     segments:
       - indie
+      - mobile
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - East India Company
       - Pirates of Black Cove
@@ -992,6 +1032,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Oceanhorn: Monster of Uncharted Seas'
       - 'Oceanhorn: Chronos Dungeon'

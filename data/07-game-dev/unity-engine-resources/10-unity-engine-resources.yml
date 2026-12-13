@@ -1,11 +1,11 @@
 entries:
   - name: SpriteDicing
-    url: https://github.com/Elringus/SpriteDicing
+    url: https://github.com/elringus/sprite-dicing
     added_at: '2026-04-19T17:15:03.000Z'
     description: Unity extension for reusing sprite texture areas to cut memory.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -43,7 +43,7 @@ entries:
         - unity-plugin
     stale: true
     last_pushed: '2014-06-12'
-  - name: U Texture Send Receive
+  - name: uTextureSendReceive
     url: https://github.com/BarakChamo/uTextureSendReceive
     added_at: '2026-04-19T17:15:03.000Z'
     description: Unity network texture sender and receiver for video and frame streaming.
@@ -113,12 +113,12 @@ entries:
     stale: true
     last_pushed: '2017-09-01'
   - name: Unity Preview Generator
-    url: https://github.com/klhurley/UnityPreviewGenerator
+    url: https://github.com/Super-Genius/UnityPreviewGenerator
     added_at: '2026-04-19T17:15:03.000Z'
     description: Generates preview textures and icons for Unity models and sprites.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -507,7 +507,7 @@ entries:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:35:14.924Z'
   - name: Amplify Shader Editor
-    url: https://amplify.pt/unity/amplify-shader-editor/
+    url: https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570
     description: Node-based shader editor for Unity covering Built-in, URP and HDRP pipelines.
     license: Paid
     entry_type: plugin
@@ -526,8 +526,8 @@ entries:
         - node-based
     readme_tags:
       - Shaders
-    url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T18:35:14.926Z'
   - name: VContainer
     url: https://github.com/hadashiA/VContainer
@@ -655,3 +655,196 @@ entries:
     added_at: '2026-11-30T15:34:44.708Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Unity Gems Wordpress
+    url: https://unitygem.wordpress.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: WordPress blog with Unity tutorials and articles on C# scripting.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unity
+    license: Free
+  - name: Design Patterns in Unity Example
+    url: https://github.com/marwie/Design-Patterns-in-Unity-Example
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Derek Banas's design patterns tutorial series translated to C# in Unity.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unity
+    stale: true
+    last_pushed: '2015-07-19'
+  - name: Unity Readme
+    url: https://github.com/JohnAlbin/UnityReadme
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Adds a readme / tutorial panel to the inspector tab of a Unity project.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - unity
+    stale: true
+    last_pushed: '2019-02-03'
+  - name: Roll A-Ball ECS Style
+    url: https://github.com/KptEmreU/Roll-A-Ball-ECS-style
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Unity Roll-A-Ball tutorial recreated with the Entity Component System.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Unity
+      - ECS
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unity
+    stale: true
+    last_pushed: '2019-02-06'
+  - name: Character Customization Tutorial
+    url: https://github.com/Glauz/Unity3D-CharacterCustomizationTutorial
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Finished project for a Unity blendshape character customization tutorial series.
+    license: Open Source
+    entry_type: reference
+    readme_tags:
+      - Unity
+      - Character
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unity
+    stale: true
+    last_pushed: '2020-07-20'
+  - name: Mix and Jam (GitHub)
+    url: https://github.com/mixandjam
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Source for the mix and jam Unity video tutorials.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Unity
+      - GitHub
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unity
+  - name: Unity Game Programming Patterns
+    url: https://github.com/TarasOsiris/unity-game-programming-patterns
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Game Programming Pattern Examples in Unity3D.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unity-plugin
+    stale: true
+    last_pushed: '2015-05-07'
+  - name: Unity in Action (book)
+    url: https://www.manning.com/books/unity-in-action-second-edition
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Hands-on Unity game development book (Manning).
+    entry_type: book
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity-plugin
+  - name: Unity Audio Manager
+    url: https://github.com/MathewHDYT/Unity-Audio-Manager
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Plugin to play, change, stop, and mute 2D/3D sounds in Unity.
+    entry_type: plugin
+    license: Open Source
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unity-plugin
+    stale: true
+    last_pushed: '2024-09-05'
+  - name: Unity Technologies
+    url: https://github.com/unity-technologies
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Unity Technologies on GitHub. Official Unity repos and samples.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - unity-plugin

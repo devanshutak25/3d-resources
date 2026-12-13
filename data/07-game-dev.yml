@@ -25,11 +25,11 @@ subsections:
   - slug: xr-ar-vr
     title: "XR, AR & VR: Resources"
     description: AR/VR/XR SDKs, frameworks, tools, and references across ARKit, ARCore, WebXR, and VR platforms.
-    chunks: 1
+    chunks: 2
   - slug: unreal-engine-resources
     title: "Unreal Engine: Resources"
     description: Unreal Engine resources and marketplace picks.
-    chunks: 4
+    chunks: 5
   - slug: game-dev-level-design
     title: "Game Dev Tools: Level Design"
     description: Level editors and blockout tools.

@@ -21,7 +21,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
-  - name: Tripo v3.0
+  - name: Tripo
     url: https://www.tripo3d.ai/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Sculpture-level precision, clean quad topology.
@@ -42,10 +42,10 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
-  - name: Rodin Gen-2 (Hyper3D)
+  - name: Rodin (Hyper3D)
     url: https://hyper3d.ai/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: 10B params, photorealistic, free generation tier.
+    description: Text or image to 3D with box, voxel and point-cloud guidance. Free starter credits.
     license: Freemium
     entry_type: software
     best_for: Photorealistic AI 3D
@@ -57,7 +57,7 @@ entries:
       platform:
         - web
     readme_tags:
-      - 10B Params
+      - 3D ControlNet
       - Free Tier
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -108,6 +108,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
+    deprecated: true
+    notes: Luma sunset Genie on 2026-01-01; lumalabs.ai/genie redirects to the home page (checked 2026-12-13).
   - name: Kaedim
     url: https://www.kaedim3d.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -245,14 +247,13 @@ entries:
   - name: Stability SPAR3D
     url: https://stability.ai/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source single-image 3D reconstruction.
-    license: Open Source
+    description: Open-weight model that reconstructs a 3D object from a single image.
+    license: Free
     entry_type: software
-    best_for: Single-image open-source 3D
+    best_for: Single-image 3D reconstruction
     tags:
       tech:
         - ai-generative
-        - opensource-alt
       workflow:
         - modeling
       platform:
@@ -260,11 +261,13 @@ entries:
         - linux
     readme_tags:
       - Stability AI
-      - Open Source
+      - Open Weights
     url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
+    pricing: Free weights (Stability AI Community License; enterprise license above $1M revenue)
+    pricing_last_verified: '2026-12-13'
   - name: 3DTopia
     url: https://github.com/3DTopia/3DTopia
     added_at: '2026-04-16T19:59:30.000Z'

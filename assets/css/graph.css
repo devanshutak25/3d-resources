@@ -130,6 +130,7 @@ button {
 .g-search input:focus { border-color: var(--g-accent); box-shadow: inset 0 1px 0 rgba(255,255,255,0.04), 0 0 0 3px rgba(125,211,252,0.18); }
 .g-search::before {
   content: '';
+  z-index: 1; /* the input's backdrop-filter would paint over it */
   position: absolute;
   left: 12px;
   top: 50%;
@@ -289,8 +290,7 @@ button {
   transition: background 0.15s ease;
 }
 .g-panel .legend-row:hover { background: rgba(255, 255, 255, 0.04); }
-.g-panel .legend-row.disabled { opacity: 0.4; }
-.g-panel .legend-row.disabled .swatch { opacity: 0.3; }
+.g-panel .legend-row.disabled { color: var(--g-text-dim); }
 .g-panel .legend-row .swatch {
   width: 10px;
   height: 10px;
@@ -313,24 +313,11 @@ button {
   transition: color 0.15s ease;
 }
 .g-panel .legend-row[aria-pressed="true"] .glyph { color: var(--g-accent); }
-.g-panel .legend-row .glyph.glyph-hexagon,
-.g-panel .legend-row .glyph.glyph-square,
-.g-panel .legend-row .glyph.glyph-triangle,
-.g-panel .legend-row .glyph.glyph-pentagon {
-  background: currentColor;
-}
-.g-panel .legend-row .glyph.glyph-hexagon {
-  clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
-}
-.g-panel .legend-row .glyph.glyph-square {
-  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
-}
-.g-panel .legend-row .glyph.glyph-triangle {
-  clip-path: polygon(50% 0, 100% 100%, 0 100%);
-}
-.g-panel .legend-row .glyph.glyph-pentagon {
-  clip-path: polygon(50% 0, 100% 38%, 82% 100%, 18% 100%, 0 38%);
-}
+.g-panel .legend-row .glyph { background: currentColor; }
+.g-panel .legend-row .glyph.glyph-section { clip-path: circle(50%); }
+.g-panel .legend-row .glyph.glyph-subsection { clip-path: circle(36%); }
+.g-panel .legend-row .glyph.glyph-entry { clip-path: circle(20%); }
+.g-panel .legend-row .glyph.glyph-tag { clip-path: polygon(50% 5%, 95% 50%, 50% 95%, 5% 50%); }
 .g-panel details.sections-block { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.06); }
 .g-panel details.sections-block > summary {
   list-style: none;
@@ -531,6 +518,9 @@ button {
 }
 .g-onboard.hidden { display: none; }
 .g-onboard .card {
+  box-sizing: border-box;
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
   background: var(--g-panel-strong);
   border: 1px solid var(--g-border);
   border-radius: 12px;
@@ -663,6 +653,16 @@ button {
 }
 .g-toast.visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 /* Skip link */
 .skip-link {
   position: absolute;
@@ -744,10 +744,11 @@ button {
     border-right: none;
     border-bottom: none;
     transform: translateY(100%);
-    transition: transform 0.25s ease;
+    visibility: hidden; /* keeps the closed panel out of the tab order */
+    transition: transform 0.25s ease, visibility 0.25s;
     z-index: 9;
   }
-  .g-panel.open { transform: translateY(0); }
+  .g-panel.open { transform: translateY(0); visibility: visible; }
 
   /* Info card: bottom sheet, hidden by default; .visible (set by graph.js) shows it */
   .g-info {
@@ -762,5 +763,9 @@ button {
   }
 
   .g-search { max-width: none; }
+  .g-search input { font-size: 16px; } /* iOS zooms the page on focus below 16px */
+  .g-search-results { position: fixed; top: 58px; left: 12px; right: 12px; }
+  /* Icon only: the name stays readable for assistive tech. */
+  .g-title { font-size: 0; gap: 0; padding: 14px; }
   .g-crumb { display: none !important; }
 }

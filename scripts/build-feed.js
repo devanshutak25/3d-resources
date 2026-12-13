@@ -87,7 +87,7 @@ function buildFeed(items, lastUpdated) {
     lines.push(`    <updated>${xmlEscape(e.added_at)}</updated>`);
     if (summary) lines.push(`    <summary>${summary}</summary>`);
     lines.push(`    <category term="${xmlEscape(section)}"/>`);
-    if (e.license) lines.push(`    <category term="${xmlEscape(String(e.license).toLowerCase())}" scheme="license"/>`);
+    if (e.license) lines.push(`    <category term="${xmlEscape(String(e.license).toLowerCase())}"/>`);
     lines.push('  </entry>');
   }
 

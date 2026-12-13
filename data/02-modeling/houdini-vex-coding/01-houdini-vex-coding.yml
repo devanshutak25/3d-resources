@@ -157,8 +157,9 @@ entries:
       tech:
         - houdini
         - python
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: unreachable
+    deprecated: true
   - name: Learning VEX via Bees and Bombs
     url: https://forums.odforce.net/topic/24056-learning-vex-via-animated-gifs-bees-bombs/
     added_at: '2026-06-17T07:16:34.000Z'

@@ -25,6 +25,7 @@ entries:
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
       - tools-pipeline-utilities/matchmoving-tracking
+    pricing_last_verified: '2026-12-13'
   - name: Silhouette
     url: https://borisfx.com/products/silhouette/
     added_at: '2026-05-05T11:50:37.000Z'
@@ -49,6 +50,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
+    pricing_last_verified: '2026-12-13'
   - name: Sapphire
     url: https://borisfx.com/products/sapphire/
     added_at: '2026-04-19T17:15:03.000Z'
@@ -73,6 +75,7 @@ entries:
       - VFX
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Continuum
     url: https://borisfx.com/products/continuum/
     added_at: '2026-05-05T11:50:37.000Z'
@@ -96,6 +99,7 @@ entries:
       - Broadcast
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Mocha AE
     url: https://borisfx.com/products/mocha-ae-cc-mocha-for-after-effects/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -122,7 +126,7 @@ entries:
     url: https://borisfx.com/products/optics/
     added_at: '2026-05-22T16:39:01.000Z'
     description: Photo and film stylization plugin and standalone. Filters, grain, lens FX, color.
-    pricing: $9.99/mo or $149/yr; perpetual $199
+    pricing: $9/mo or $99/yr; perpetual $149
     license: Paid
     entry_type: software
     best_for: Film/photo stylization
@@ -141,6 +145,7 @@ entries:
       - Lens FX
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Boris FX Particle Illusion
     url: https://borisfx.com/products/particle-illusion/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -163,6 +168,8 @@ entries:
       - Particle Library
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Pro $32/mo or $215/yr
+    pricing_last_verified: '2026-12-13'
   - name: Boris Title Studio
     url: https://borisfx.com/products/title-studio/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -234,11 +241,11 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
-  - name: Nuke (Foundry)
+  - name: Nuke
     url: https://www.foundry.com/products/nuke-family/nuke
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Industry-standard compositing. Non-Commercial free version available.
-    license: Paid
+    description: Industry-standard node-based compositing software by Foundry. Free non-commercial edition available.
+    license: Freemium
     notes: Non-Commercial edition free for learning/non-commercial use.
     entry_type: software
     best_for: Film VFX compositing
@@ -259,6 +266,8 @@ entries:
       - Node-based
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Paid editions; Nuke Non-commercial is free
+    pricing_last_verified: '2026-12-13'
   - name: DaVinci Resolve Fusion
     url: https://www.blackmagicdesign.com/products/davinciresolve/fusion
     added_at: '2026-04-16T19:59:30.000Z'
@@ -285,6 +294,8 @@ entries:
       - Free with Resolve
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free with DaVinci Resolve; Studio $295 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Natron (community fork)
     url: https://natrongithub.github.io/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -338,6 +349,8 @@ entries:
       - Fire/Smoke
     url_last_verified: '2026-12-02'
     url_status: redirect
+    pricing: Indie $300, Studio $1,600 perpetual (1 yr updates)
+    pricing_last_verified: '2026-12-13'
   - name: LiquiGen
     url: https://jangafx.com/software/liquigen/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -363,6 +376,8 @@ entries:
       - Liquids
     url_last_verified: '2026-12-02'
     url_status: redirect
+    pricing: Indie $300, Studio $1,600 perpetual (1 yr updates)
+    pricing_last_verified: '2026-12-13'
   - name: IlluGen
     url: https://jangafx.com/software/illugen/
     added_at: '2026-05-08T14:07:42.000Z'
@@ -521,6 +536,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
+    pricing: Avenue €299, Arena €799 per computer
+    pricing_last_verified: '2026-12-13'
   - name: MadMapper
     url: https://madmapper.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -593,6 +610,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
+    pricing: Free non-commercial; Commercial $600 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Magic Animator
     url: https://magicanimator.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -638,25 +657,6 @@ entries:
       - Script QC
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Nuke
-    url: https://www.foundry.com/products/nuke-family
-    added_at: '2026-04-19T17:15:03.000Z'
-    description: Industry-standard node-based compositing software by The Foundry. Free non-commercial version available.
-    entry_type: software
-    license: Freemium
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - compositing
-      output:
-        - film-vfx
-      platform:
-        - win
-        - mac
-        - linux
-      tech:
-        - node-based
   - name: Fusion
     url: https://www.blackmagicdesign.com/de/products/fusion
     added_at: '2026-04-19T17:15:03.000Z'
@@ -726,7 +726,7 @@ entries:
   - name: Autodesk Flame
     url: https://www.autodesk.com/products/flame/overview
     description: Compositing, finishing and VFX software with node compositing, conform and ML depth and face tools.
-    pricing: $5,215/yr
+    pricing: $650/mo or $5,215/yr
     license: Paid
     entry_type: software
     tags:
@@ -747,6 +747,7 @@ entries:
       - Industry Standard
       - Finishing
     best_for: High-end finishing and VFX
+    pricing_last_verified: '2026-12-13'
   - name: VDBRender
     url: https://www.nukepedia.com/tools/plugins/3d/vdb-render-v3/
     description: Nuke plugin that renders OpenVDB volumes natively, with deep output and motion blur.
@@ -1079,7 +1080,7 @@ entries:
   - name: Volumetric Noise (Compositing Academy)
     url: https://www.compositingacademy.com/volumetric-noise
     description: Nuke plugin that raymarches procedural 3D noise into fog, smoke and cloud volumes with a directional light, depth or P-pass occlusion and motion blur.
-    pricing: $99 solo perpetual; studio tiers up to $4,500
+    pricing: $99 solo perpetual; studio tiers $350 to $3,500
     license: Paid
     entry_type: plugin
     tags:
@@ -1105,6 +1106,7 @@ entries:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.896Z'
+    pricing_last_verified: '2026-12-13'
   - name: DespillMadness
     url: https://www.nukepedia.com/tools/gizmos/keyer/despillmadness/
     description: Nuke gizmo bundling several despill algorithms with fine-tuning controls and spill matte export; one of Nukepedia's most downloaded keying tools.

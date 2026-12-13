@@ -1,11 +1,13 @@
 #!/usr/bin/env node
-// Generator: reads data/*.yml → emits README.md.
-// Hybrid (c) — data files are source of truth; README is derived.
+// Generator: reads data/*.yml → writes README.md (index) + catalog/NN-<section>.md (one per section).
+// Hybrid (c) — data files are source of truth; README and catalog/ are derived.
+// renderSite() gives build-html.js the whole catalog as one document, in process.
 
 const fs = require('fs');
 const path = require('path');
 const catalog = require('./lib/catalog');
-const { escText } = require('./lib/html-safe');
+const { escText, isSafeHref } = require('./lib/html-safe');
+const { brokenMdLinks } = require('./lib/check-md-links');
 
 // Build a map: "<sectionSlug>/<subSlug>" → { sectionTitle, subTitle, anchor }
 // for B4 ToC scent + B5 "See also" cross-links. Anchor = subsection slugified
@@ -24,7 +26,8 @@ function getSubMap() {
         subSlug: sub.slug,
         subTitle: sub.title,
         subDescription: sub.description || '',
-        anchor: githubAnchor(sub.title)
+        anchor: githubAnchor(sub.title),
+        catalogFile: catalogFile(meta)
       });
     }
   }
@@ -120,15 +123,18 @@ function loadSubEntries(sectionFile, subSlug, sectionSlug) {
 // B5: build the "See also" inline string for an entry, given the location
 // where it's currently being rendered. Lists every other location it appears
 // in (primary or mirror) as anchor links.
-// Cross-subsection links. README and index.html hold every subsection, so an
-// in-page "#anchor" works there; standalone /sections/ pages only hold their own
-// section, so they link to the target subsection page instead.
+// Cross-subsection links. index.html holds every subsection, so an in-page
+// "#anchor" works there ('anchor'); standalone /sections/ pages only hold their own
+// section, so they link to the target subsection page instead ('pages'); catalog/
+// files link to the target section's file ('files').
 let linkMode = 'anchor';
 function setLinkMode(mode) {
-  linkMode = mode === 'pages' ? 'pages' : 'anchor';
+  linkMode = mode;
 }
 function subHref(sectionSlug, subSlug, anchor) {
-  return linkMode === 'pages' ? `/sections/${sectionSlug}/${subSlug}/` : `#${anchor}`;
+  if (linkMode === 'pages') return `/sections/${sectionSlug}/${subSlug}/`;
+  if (linkMode === 'files') return `${getSubMap().get(`${sectionSlug}/${subSlug}`).catalogFile}#${anchor}`;
+  return `#${anchor}`;
 }
 
 function seeAlsoLinks(entry, currentLoc) {
@@ -161,9 +167,10 @@ function alphaSort(entries) {
 
 // §8 GitHub repo pill — replace broken `![][repo]` markup with an inline pill.
 const GH_ICON = '<svg viewBox="0 0 16 16" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>';
+// href comes out of text that escText already escaped, so only quotes are left to encode.
 function repoPill(href) {
   if (href) {
-    return `<a href="${href}" class="repo-pill" target="_blank" rel="noopener noreferrer">${GH_ICON}GitHub</a>`;
+    return `<a href="${isSafeHref(href) ? href.replace(/"/g, '&quot;') : '#'}" class="repo-pill" target="_blank" rel="noopener noreferrer">${GH_ICON}GitHub</a>`;
   }
   return `<span class="repo-pill">${GH_ICON}GitHub</span>`;
 }
@@ -258,14 +265,12 @@ function githubAnchor(title) {
 const REPO_URL = 'https://github.com/devanshutak25/3d-resources';
 const CONTRIBUTING_URL = `${REPO_URL}/blob/main/CONTRIBUTING.md`;
 const SUGGEST_URL = `${REPO_URL}/issues/new?template=suggest-resource.yml`;
+const SITE_BASE = 'https://3d.devanshutak.xyz';
 
-// README and site share this header. `only:readme` blocks are stripped from the
-// site build; `only:site` blocks are uncommented there. The site gets a short
-// title and a one-line purpose so search is the first thing a visitor meets;
-// the README keeps the long descriptive title and intro for GitHub.
-function header() {
+// The site gets a short title and a one-line purpose so search is the first thing a
+// visitor meets; the README keeps the long descriptive title and intro for GitHub.
+function readmeHeader() {
   return [
-    '<!-- only:readme -->',
     '# [3D Resources: Software, Assets, Tutorials & Tools for 3D Artists](https://3d.devanshutak.xyz)',
     '',
     '[![Stars](https://img.shields.io/github/stars/devanshutak25/3d-resources?style=flat&logo=github&color=24292e)](https://github.com/devanshutak25/3d-resources/stargazers)',
@@ -279,24 +284,23 @@ function header() {
     '',
     `Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Suggest a resource](${SUGGEST_URL}) · [Contribute](${CONTRIBUTING_URL}) · [Studios directory](${SITE_BASE}/studios/) · [Game studios](${SITE_BASE}/game-studios/)`,
     '',
-    `> <span aria-hidden="true">⚠️</span> **Heads up:** links rot, licenses drift, prices age. Flag anything off via [GitHub](${REPO_URL}/issues/new?template=report-broken-link.yml).`,
-    '<!-- /only:readme -->',
-    '<!-- only:site',
-    '# 3D Resources',
+    `> <span aria-hidden="true">⚠️</span> **Heads up:** links rot, licenses drift, prices age. Flag anything off via [GitHub](${REPO_URL}/issues/new?template=report-broken-link.yml) or [email](mailto:3dresources@devanshutak.xyz).`,
     '',
-    '<p class="site-tagline">Curated catalog of 3D software, assets, tutorials and tools. Search below or browse by section.</p>',
-    '',
-    `<p class="site-meta">Curated by <a href="https://devanshutak.xyz">Devanshu Tak</a> · <a href="${SUGGEST_URL}">Suggest a resource</a> · <a href="${CONTRIBUTING_URL}">Contribute</a> · <a href="/graph">Explore the graph</a> · <a href="/studios/">Studios directory</a> · <a href="/game-studios/">Game studios</a></p>`,
-    '-->',
-    '',
-    // Blank line so the HTML block above cannot swallow the next heading.
     ''
   ].join('\n');
 }
 
-function tocEntry(title, depth = 0) {
-  const indent = '  '.repeat(depth);
-  return `${indent}- [${title}](#${githubAnchor(title)})`;
+function siteHeader() {
+  return [
+    '# 3D Resources',
+    '',
+    '<p class="site-tagline">Curated catalog of 3D software, assets, tutorials and tools. Search below or browse by <a href="/sections/">section</a> or <a href="/tags/">tag</a>.</p>',
+    '',
+    `<p class="site-meta">Curated by <a href="https://devanshutak.xyz">Devanshu Tak</a> · <a href="${SUGGEST_URL}">Suggest a resource</a> · <a href="${CONTRIBUTING_URL}">Contribute</a> · <a href="/graph">Explore the graph</a> · <a href="/studios/">Studios directory</a> · <a href="/game-studios/">Game studios</a></p>`,
+    '',
+    // Blank line so the HTML block above cannot swallow the next heading.
+    ''
+  ].join('\n');
 }
 
 // B4: ToC entry with item count and descriptor for information scent.
@@ -368,7 +372,8 @@ function renderSoftwareTable(entries, currentLoc) {
     if (hasPricing) {
       // Pricing carries its own verification date when the catalog has one, so
       // "last updated" in the footer is never mistaken for a price check.
-      let pricing = e.pricing ? cellText(e.pricing) : '';
+      let pricing = e.pricing ? cellText(e.pricing)
+        : ['Paid', 'Freemium', 'Mixed'].includes(e.license) ? 'Price not recorded' : '';
       if (pricing && e.pricing_last_verified) {
         pricing = `<span title="Pricing checked ${escText(String(e.pricing_last_verified).slice(0, 10))}">${pricing}</span>`;
       }
@@ -412,14 +417,14 @@ function renderMirrorBlocks(sectionSlug) {
 // blocks, no trailing rule).
 function renderSubsection(section, sub, sectionFile) {
   const lines = [];
-  lines.push(`### ${sub.title}`);
+  lines.push(`### ${escText(sub.title)}`);
   lines.push('');
   if (sub.description) {
-    lines.push(sub.description);
+    lines.push(escText(sub.description));
     lines.push('');
   }
 
-  // Skip editorially deprecated entries from README.
+  // Skip editorially deprecated entries.
   const rawEntries = loadSubEntries(sectionFile, sub.slug, section.slug);
   const active = alphaSort(rawEntries.filter(e => !e.deprecated));
   const software = active.filter(e => e.entry_type === 'software');
@@ -458,10 +463,10 @@ function renderSubsectionMarkdown(sectionFile, subSlug) {
 
 function renderSection(section, sectionFile) {
   const lines = [];
-  lines.push(`## ${section.title}`);
+  lines.push(`## ${escText(section.title)}`);
   lines.push('');
   if (section.description) {
-    lines.push(section.description);
+    lines.push(escText(section.description));
     lines.push('');
   }
 
@@ -528,159 +533,89 @@ function footer() {
   ].join('\n');
 }
 
-// ---- Lite mode --------------------------------------------------------------
-// Lite README: landing page only. Hero + badges + per-section top picks + footer.
-// Full catalog stays on the live site (3d.devanshutak.xyz/sections/<slug>/).
-// Goal: README < 80KB so github.com renders it without truncation.
-
-const SITE_BASE = 'https://3d.devanshutak.xyz';
-const LITE_PICKS_PER_SECTION = 5;
-
-// Flatten one section's non-deprecated entries across all subsections.
-// Dedupes by URL. Used by lite mode to pick top picks.
-function collectSectionEntries(sectionFile, sectionSlug) {
-  const out = [];
-  const seen = new Set();
-  const section = catalog.loadSection(sectionFile);
-  for (const sub of section.subsections || []) {
-    const entries = loadSubEntries(sectionFile, sub.slug, sectionSlug);
-    for (const e of entries) {
-      if (e.deprecated) continue;
-      const k = (e.url || e.name || '').toLowerCase();
-      if (!k || seen.has(k)) continue;
-      seen.add(k);
-      out.push(Object.assign({}, e, { _sub: sub.title, _subSlug: sub.slug }));
-    }
-  }
-  return out;
-}
-
-// Pick top N entries for a section. Prefer names that match meta.featured
-// (case-insensitive substring). Top up with alpha-sorted entries (software
-// first, then references) until N reached.
-function pickTopForSection(meta) {
-  const all = collectSectionEntries(meta.file, meta.slug);
-  const featured = (meta.featured || []).map(n => String(n).toLowerCase());
-  const picked = [];
-  const usedUrls = new Set();
-
-  // Pass 1: featured matches, in featured order.
-  for (const want of featured) {
-    const hit = all.find(e => {
-      const url = (e.url || '').toLowerCase();
-      if (usedUrls.has(url)) return false;
-      const name = String(e.name || '').toLowerCase();
-      return name === want || name.includes(want);
-    });
-    if (hit) {
-      picked.push(hit);
-      usedUrls.add((hit.url || '').toLowerCase());
-    }
-  }
-
-  // Pass 2: top up — software first, then references, both alpha.
-  const remaining = all.filter(e => !usedUrls.has((e.url || '').toLowerCase()));
-  const software = alphaSort(remaining.filter(e => e.entry_type === 'software'));
-  const refs = alphaSort(remaining.filter(e => e.entry_type !== 'software'));
-  for (const e of [...software, ...refs]) {
-    if (picked.length >= LITE_PICKS_PER_SECTION) break;
-    picked.push(e);
-  }
-
-  return { picks: picked.slice(0, LITE_PICKS_PER_SECTION), total: all.length };
-}
-
-// Strip HTML tags + collapse whitespace for clean bullet descriptions.
-function stripHtmlForLite(s) {
-  if (!s) return '';
-  return String(s)
-    .replace(/<[^>]+>/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function renderLite() {
-  const sectionsFile = catalog.loadSections();
-  let out = '';
-  out += header();
-
-  out += '## Browse the catalog\n\n';
-  out += `Full catalog lives on the [interactive site](${SITE_BASE}) with search, filter, and graph view. This README is a curated landing page; below is a hand-picked sample from each section.\n\n`;
-
-  for (const meta of sectionsFile.sections) {
-    const full = path.join(catalog.DATA_DIR, meta.file);
-    if (!fs.existsSync(full)) continue;
-    const { picks, total } = pickTopForSection(meta);
-    const sectionLink = `${SITE_BASE}/sections/${meta.slug}/`;
-
-    out += `### ${meta.title}\n\n`;
-    if (meta.description) {
-      out += `${meta.description}\n\n`;
-    }
-    if (picks.length) {
-      for (const e of picks) {
-        const name = wrapEmoji(escText(e.name));
-        const pill = licensePill(e.license, e.entry_type);
-        const desc = stripHtmlForLite(processDescription(e.description || ''));
-        const descTail = desc ? `. ${desc}` : '';
-        out += `- [${name}](${mdUrl(e.url)})${pill}${descTail}\n`;
-      }
-      out += '\n';
-    }
-    out += `→ **[Browse all ${total} entries in ${meta.title} →](${sectionLink})**\n\n`;
-  }
-
-  out += '---\n\n';
-  out += footer();
-  return out;
-}
-
-// ---- Arg parsing -----------------------------------------------------------
-
-function parseArgs(argv) {
-  const args = { mode: 'full', onlyFile: null, linkMode: 'anchor' };
-  for (const a of argv.slice(2)) {
-    if (a.startsWith('--mode=')) args.mode = a.slice('--mode='.length);
-    else if (a.startsWith('--link-mode=')) args.linkMode = a.slice('--link-mode='.length);
-    else if (!a.startsWith('--')) args.onlyFile = a;
-  }
-  return args;
-}
-
-// Markdown for one whole section (H2, subsections, mirror blocks, trailing rule):
-// exactly what `node render.js <sectionFile>` prints.
+// Markdown for one whole section (H2, subsections, mirror blocks, trailing rule).
 function renderSectionFile(sectionFile) {
   return renderSection(catalog.loadSection(sectionFile), sectionFile);
 }
 
-function main() {
-  const args = parseArgs(process.argv);
-  setLinkMode(args.linkMode);
-
-  if (args.mode === 'lite') {
-    process.stdout.write(renderLite());
-    return;
-  }
-
+// The whole catalog as one markdown document, for build-html.js.
+function renderSite() {
   const sectionsFile = catalog.loadSections();
-  const onlyFile = args.onlyFile;
-
-  let out = '';
-  if (!onlyFile) {
-    out += header();
-    out += buildToC(sectionsFile);
-  }
+  let out = siteHeader() + buildToC(sectionsFile);
   for (const meta of sectionsFile.sections) {
-    if (onlyFile && meta.file !== onlyFile) continue;
     const full = path.join(catalog.DATA_DIR, meta.file);
     if (!fs.existsSync(full)) continue;
-    const section = catalog.loadSection(meta.file);
-    out += renderSection(section, meta.file);
+    out += renderSectionFile(meta.file);
   }
-  if (!onlyFile) {
-    out += footer();
+  return out + footer();
+}
+
+// ---- GitHub files: README.md index + catalog/ ------------------------------
+// GitHub cuts a front-page README off at 512,000 bytes, so each section has its own file.
+
+// "01-assets.yml" + "assets-libraries" → "01-assets-libraries.md"
+function catalogFile(meta) {
+  return `${meta.file.match(/^\d+/)[0]}-${meta.slug}.md`;
+}
+
+// One README block per section. The H2 text must stay the section title:
+// links to README.md#<section> predate the split.
+function readmeSection(meta) {
+  const section = catalog.loadSection(meta.file);
+  const href = `catalog/${catalogFile(meta)}`;
+  const subs = section.subsections || [];
+  const urls = new Set();
+  for (const sub of subs) {
+    for (const e of loadSubEntries(meta.file, sub.slug, section.slug)) {
+      if (!e.deprecated) urls.add(e.url.toLowerCase());
+    }
   }
-  process.stdout.write(out);
+  return [
+    `## ${escText(section.title)}`,
+    '',
+    escText(section.description),
+    '',
+    `**[Open all ${urls.size} entries](${href})**`,
+    '',
+    ...subs.map(sub => {
+      const n = getSubCounts().get(`${section.slug}/${sub.slug}`) || 0;
+      return `- [${escText(sub.title)}](${href}#${githubAnchor(sub.title)}) (${n})`;
+    }),
+    '',
+    ''
+  ].join('\n');
+}
+
+// Map of repo-relative path → content for every generated markdown file.
+function renderFiles() {
+  setLinkMode('files');
+  const { sections } = catalog.loadSections();
+  const files = new Map();
+  files.set('README.md', readmeHeader() + sections.map(readmeSection).join('') + '---\n\n' + footer());
+  sections.forEach((meta, i) => {
+    const prev = sections[i - 1], next = sections[i + 1];
+    const nav = [
+      prev && `[← ${escText(prev.title)}](${catalogFile(prev)})`,
+      `[All sections](../README.md#${githubAnchor(meta.title)})`,
+      next && `[${escText(next.title)} →](${catalogFile(next)})`
+    ].filter(Boolean).join(' · ');
+    const dir = `data/${meta.file.replace(/\.yml$/, '')}/`;
+    const note = `<sub>Generated file. To change an entry, edit the YAML in [${dir}](../${dir}).</sub>`;
+    files.set(`catalog/${catalogFile(meta)}`, `${nav}\n\n${note}\n\n${renderSectionFile(meta.file)}\n${nav}\n`);
+  });
+  return files;
+}
+
+// Writes README.md and catalog/ under root. catalog/ holds nothing but generated
+// files, so it is emptied first: a renamed section leaves no stale file behind.
+function writeFiles(root) {
+  const files = renderFiles();
+  const broken = brokenMdLinks(files);
+  if (broken.length) throw new Error(`broken links in the generated markdown:\n  ${broken.join('\n  ')}`);
+  fs.rmSync(path.join(root, 'catalog'), { recursive: true, force: true });
+  fs.mkdirSync(path.join(root, 'catalog'));
+  for (const [file, content] of files) fs.writeFileSync(path.join(root, file), content);
+  console.log(`Wrote README.md + ${files.size - 1} catalog/ files`);
 }
 
 // Exported for reuse by build-section-pages.js (subsection pages) and
@@ -700,9 +635,12 @@ module.exports = {
   renderSubsection,
   renderSubsectionMarkdown,
   renderSectionFile,
+  renderSite,
+  renderFiles,
+  writeFiles,
   setLinkMode
 };
 
 if (require.main === module) {
-  main();
+  writeFiles(path.join(__dirname, '..'));
 }

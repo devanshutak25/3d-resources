@@ -302,6 +302,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Sea of Solitude
     founded: 2009
@@ -399,8 +400,11 @@ studios:
       country: Poland
     segments:
       - indie
+      - co-dev
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Tools Up!
       - Card Hunter
@@ -514,6 +518,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Labyrinth
     url_status: ok
@@ -546,8 +551,11 @@ studios:
       country: United Kingdom
     segments:
       - indie
+      - mobile
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Jumanji: The Curse Returns'
       - The Game of Life 2
@@ -611,6 +619,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Nippon Marathon
     url_status: ok
@@ -626,6 +635,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Gunslugs
       - Snake Core
@@ -707,6 +718,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Synthetik: Legion Rising'
       - SYNTHETIK 2
@@ -746,6 +758,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - Mad Games Tycoon
       - Mad Games Tycoon 2
@@ -785,6 +798,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Castle Crumble
       - Spire Blast
@@ -806,6 +821,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Passpartout: The Starving Artist'
       - Forge and Fight!
@@ -887,6 +904,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - The Collage Atlas
       - Rumu
@@ -903,6 +921,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Deep Rock Galactic
     founded: 2016
@@ -912,6 +931,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    parent: Coffee Stain Group
   - name: Crazy Labs
     url: https://www.crazylabs.com/
     description: 'Developer of Dig Deep and Miraculous: Ladybug & Cat Noir.'

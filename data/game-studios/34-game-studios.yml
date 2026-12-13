@@ -9,6 +9,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Among the Sleep
       - Mosaic
@@ -140,6 +142,8 @@ studios:
       - aaa
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - World of Tanks
       - World of Tanks Blitz
@@ -155,16 +159,19 @@ studios:
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Next Games
     url: https://www.nextgames.com/
-    description: 'Developer of The Walking Dead: No Man''s Land.'
+    description: Netflix game studio in Helsinki making mobile, web and TV games such as Netflix Puzzled.
     hq:
       city: Helsinki
       country: Finland
     segments:
-      - indie
-    platforms:
-      - pc
       - mobile
+    platforms:
+      - mobile
+      - web
     notable:
+      - Netflix Puzzled
+      - Scrabble Shake-Up
+      - Netflix Minigolf
       - 'The Walking Dead: No Man''s Land'
     founded: 2013
     careers: https://www.nextgames.com/careers
@@ -173,6 +180,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    parent: Netflix
   - name: T-Bull
     url: https://t-bull.com/
     description: 'Developer of Zombie Call: Trigger 3D.'
@@ -198,6 +206,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Turmoil
       - Lake
@@ -218,6 +228,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Chariots of War
       - Spartan
@@ -237,6 +249,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Show
     founded: 1998
@@ -299,6 +313,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - Fernbus Simulator
       - The Bus
@@ -349,11 +364,12 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    parent: Zynga
   - name: Playrix
     url: https://playrix.com/en/
     description: Mobile game developer behind Homescapes and Gardenscapes.
     hq:
-      city: Nicosia
+      city: Dublin
       country: Ireland
     segments:
       - mobile
@@ -421,6 +437,8 @@ studios:
       - aa
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Earth 2150
       - Jack Orlando
@@ -441,6 +459,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Darkness Within: In Pursuit of Loath Nolder'
       - Conarium
@@ -559,6 +578,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Hyperspaced
     founded: 2006
@@ -579,6 +600,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - vr
     notable:
       - RaceRoom Racing Experience
       - Volvo – The Game
@@ -637,6 +659,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Surgeon Simulator
       - I am Bread
@@ -659,6 +684,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Yo-Ho Kablammo
       - Little Awesome Dudes
@@ -700,6 +727,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Tycoon City: New York'
       - Hospital Tycoon
@@ -722,6 +751,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Red Strings Club
       - Gods Will Be Watching
@@ -758,6 +789,8 @@ studios:
       - aa
     platforms:
       - pc
+      - console
+      - vr
     parent: Ubisoft
     notable:
       - TrackMania Turbo
@@ -778,6 +811,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - My Brother Rabbit
       - 'Grim Legends 3: The Dark City'
@@ -841,6 +876,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - 'Tank Battle: Blitzkrieg'
       - Napoleon in Russia
@@ -879,6 +915,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Baldo
       - Operation Air Assault
@@ -898,6 +936,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - 'Dr. Langeskov, The Tiger and The Terribly Cursed Emerald: A Whirlwind Heist'
       - Accounting
@@ -919,6 +960,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Woodle Tree Adventures
       - 'Woodle Tree 2: Deluxe Plus'
@@ -939,6 +983,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Shadowhand
       - Regency Solitaire
@@ -960,6 +1005,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Blackwood Crossing
     founded: 2011
@@ -996,6 +1042,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Penguins Arena: Sedna''s World'
       - Farabel

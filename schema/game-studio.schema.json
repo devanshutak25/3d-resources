@@ -117,6 +117,12 @@
       "minimum": 1850,
       "maximum": 2100
     },
+    "closed": {
+      "description": "Year the studio closed. Set only with proof that it has closed, not on an announcement.",
+      "type": "integer",
+      "minimum": 1850,
+      "maximum": 2100
+    },
     "careers": {
       "$ref": "#/$defs/httpUrl"
     },

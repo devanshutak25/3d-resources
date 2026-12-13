@@ -9,6 +9,7 @@ studios:
       - aa
     platforms:
       - pc
+      - console
     notable:
       - Europa Universalis
       - Age of Wonders
@@ -32,6 +33,8 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
+      - vr
     notable:
       - 'Mystery Case Files: Ravenhearst Unlocked'
       - 'Mystery Case Files: Key to Ravenhearst'
@@ -75,6 +78,7 @@ studios:
       - indie
     platforms:
       - pc
+      - web
     notable:
       - Transformice
       - Dead Maze
@@ -120,6 +124,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Trüberbrook
       - The Berlin Apartment
@@ -173,6 +178,7 @@ studios:
       - indie
     platforms:
       - pc
+      - vr
     notable:
       - Derail Valley
       - Switchcars
@@ -192,6 +198,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Hero Defense - Haunted Island
     careers: http://jobs.happy-tuesday.com/
@@ -228,6 +235,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Artifact Seekers
       - 'Lost Lands: Sand Captivity Collector''s Edition'
@@ -308,6 +317,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Out of the Park Baseball 17
       - Out of the Park Baseball 23
@@ -476,6 +486,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Wild Case
       - 'Stormhill Mystery: Family Shadows'
@@ -497,6 +509,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Soldat
       - BUTCHER
@@ -553,6 +566,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Teslagrad
       - Teslagrad 2
@@ -617,6 +632,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - R.U.S.E.
       - 'Act of War: Direct Action'
@@ -681,6 +697,7 @@ studios:
       - aa
     platforms:
       - pc
+      - console
     notable:
       - 'Sniper: Ghost Warrior'
       - 'Sniper: Ghost Warrior 2'
@@ -726,6 +743,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - mobile
     parent: Sega
     notable:
       - Football Manager 2013
@@ -772,6 +791,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Scrap Mechanic
     size: boutique
@@ -815,6 +835,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Factorio
     founded: 2014
@@ -856,6 +877,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Virginia
       - Last Stop
@@ -874,6 +896,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Owlboy
       - Savant - Ascent
@@ -933,6 +957,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - vr
     parent: Paradox Interactive
     notable:
       - Surviving the Aftermath
@@ -996,6 +1022,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Forced: Showdown'
       - Forced

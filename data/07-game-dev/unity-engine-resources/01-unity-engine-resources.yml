@@ -173,7 +173,7 @@ entries:
     added_at: '2026-09-02T17:38:57.000Z'
     description: Unity editor authoring in VR. Formerly EditorVR.
     entry_type: plugin
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -187,6 +187,8 @@ entries:
         - xr
     stale: true
     last_pushed: '2022-05-17'
+    pricing: Free (Unity Companion License)
+    pricing_last_verified: '2026-12-13'
   - name: Cheatography Unity Cheatsheet
     url: https://cheatography.com/narren/cheat-sheets/unity-3d-engine/
     added_at: '2026-04-19T17:15:03.000Z'

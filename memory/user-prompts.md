@@ -545,3 +545,15 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > decline, close please
 
 **Answered:** Closed #107 TextureForSale with decline comment. 0 open issues/PRs. Then pushed on user OK (2026-12-12).
+
+**Prompt:** (2026-12-13)
+> Full audit report is at _maintenance/site-audit-2026-12-13.md. Fix all the important issues. Be critical and check before solving Use as many sub-agents as possible. Keep the main chat context as lean as possible. Go ham!
+
+**Answered:** Fixed 14 of 16 High items (G2 and part of L1 need the user) and most Medium ones with 22 agents; build, tests and validation pass. Not committed. Owner decisions listed.
+
+**Prompt:** (2026-12-13)
+> 1. leave as is
+> 2. split it into multiples
+> 3. Mark closed
+
+**Answered:** Recording unchanged. README split into index + `catalog/` (12 files). 16 closed studios restored and marked, 3 restored unflagged (announced only). Push not confirmed yet.

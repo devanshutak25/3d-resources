@@ -43,6 +43,8 @@ entries:
       - Reference
     url_last_verified: '2026-12-02'
     url_status: ok
+    deprecated: true
+    notes: Home page returns 503 and the site carries injected casino text. Restore when cleaned (checked 2026-12-13).
   - name: Anatomy For Sculptors
     url: https://www.artstation.com/anatomy4sculptors
     added_at: '2026-04-16T19:59:30.000Z'
@@ -234,7 +236,7 @@ entries:
   - name: Quaternius
     url: https://quaternius.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Free low-poly game assets.
+    description: Free CC0 low-poly model packs for games.
     license: Free
     entry_type: asset-source
     tags:
@@ -251,6 +253,8 @@ entries:
       - Game-Ready
     url_last_verified: '2026-12-02'
     url_status: ok
+    dual_listed_in:
+      - assets-libraries/model-libraries-free-general
   - name: Wire Wheels Club
     url: https://wirewheelsclub.com/models/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -731,5 +735,41 @@ entries:
         - web
     readme_tags:
       - Vehicle Models
-    notes: Studio founded 2003, founder-submitted (issue #81). Buy links go to TurboSquid; site is the catalog index.
+    notes: Studio founded 2003, founder-submitted (issue
     added_at: '2026-12-03T00:00:00.000Z'
+  - name: Free Hard Surface KitBash Models
+    url: https://olegushenok.gumroad.com/?sort=page_layout&tags=free
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Free hard-surface and sci-fi kitbash model sets.
+    entry_type: asset-source
+    license: Free
+    readme_tags:
+      - Kitbash
+      - Free
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - modeling
+      output:
+        - generalist
+      platform:
+        - web
+  - name: Free VDB Clouds
+    url: https://assetsvfx.gumroad.com/l/RcgNe?recommended_by=search
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Pack of 3 cloud VDBs for large aerial views.
+    entry_type: asset-source
+    license: Free
+    readme_tags:
+      - VDB
+      - Clouds
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - fx
+      output:
+        - film-vfx
+      platform:
+        - web

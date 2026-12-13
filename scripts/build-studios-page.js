@@ -11,7 +11,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 const catalog = require('./lib/catalog');
 const { pageShell, SITE_URL, REPO_URL, escHtml } = require('./lib/page-shell');
-const { isSafeHref } = require('./lib/html-safe');
+const { isSafeHref, safeJsonLd } = require('./lib/html-safe');
 const { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, REGIONS, regionOf, decadeOf, studioSlugs, placeLabel } = require('./lib/studios');
 
 const SITE_DIR = path.join(__dirname, '..', '_site');
@@ -27,14 +27,14 @@ const SOCIAL = {
 const PAGES = [
   {
     kind: 'studios', games: false, crumb: 'Studios', h1: 'Studios directory',
-    pageTitle: 'Studios directory: animation, VFX, motion and arch viz studios · 3D Resources',
+    pageTitle: 'Studios directory: animation, VFX, arch viz · 3D Resources',
     what: 'animation, VFX, motion design, CG and arch viz studios',
     credit: `Missing one? <a href="${SUGGEST_URL}">Suggest a studio</a>. Game developers have their own <a href="/game-studios/">game studios directory</a>.`,
     next: ['/game-studios/', 'Game studios']
   },
   {
     kind: 'game-studios', games: true, crumb: 'Game studios', h1: 'Game studios directory',
-    pageTitle: 'Game studios directory: AAA, indie, mobile and co-dev game developers · 3D Resources',
+    pageTitle: 'Game studios directory: AAA, indie, mobile · 3D Resources',
     what: 'game developers (AAA, indie, mobile, co-dev, VR)',
     credit: `Missing one? <a href="${SUGGEST_URL}">Suggest a studio</a>. Animation, VFX, motion and viz studios are in the <a href="/studios/">studios directory</a>.`,
     next: ['/studios/', 'Studios directory']
@@ -74,7 +74,7 @@ function cardHtml(s, id, games) {
   const facts = [];
   if (s.size) facts.push(`<span>${escHtml(SIZES[s.size])}</span>`);
   if (s.founded) {
-    const age = BUILD_YEAR - s.founded;
+    const age = (s.closed || BUILD_YEAR) - s.founded;
     facts.push(`<span>Est. ${s.founded}${age > 0 ? ` (${age} yr${age === 1 ? '' : 's'})` : ''}</span>`);
   }
   const rows = [];
@@ -89,16 +89,20 @@ function cardHtml(s, id, games) {
     const shown = short.slice(0, 3).map(escHtml).join(' · ') + (all.length > 3 ? ` <span class="studio-more-n">+${all.length - 3}</span>` : '');
     rows.push(`<p class="studio-row" title="${escHtml(all.join(' · '))}"><span class="studio-k">Also in</span> ${shown}</p>`);
   }
-  const main = [extLink(s.url, 'Site', 'mdi-web', 'no-ext-icon')];
-  if (s.careers) main.push(extLink(s.careers, 'Careers', 'mdi-briefcase-outline', 'no-ext-icon'));
-  if (s.reel) main.push(extLink(s.reel, 'Reel', 'mdi-play-circle-outline', 'no-ext-icon'));
-  const social = Object.keys(SOCIAL).filter(k => s.social && s.social[k]).map(k => socialLink(s.social[k], k));
+  // A closed studio gets no links: expired domains and handles are taken over by spam sites.
+  if (!s.closed) {
+    const main = [extLink(s.url, 'Site', 'mdi-web', 'no-ext-icon')];
+    if (s.careers) main.push(extLink(s.careers, 'Careers', 'mdi-briefcase-outline', 'no-ext-icon'));
+    if (s.reel) main.push(extLink(s.reel, 'Reel', 'mdi-play-circle-outline', 'no-ext-icon'));
+    const social = Object.keys(SOCIAL).filter(k => s.social && s.social[k]).map(k => socialLink(s.social[k], k));
+    rows.push(`<div class="studio-links"><span>${main.join('')}</span>${social.length ? `<span class="studio-social">${social.join('')}</span>` : ''}</div>`);
+  }
+  const name = s.closed ? `${escHtml(s.name)} <span class="disc-pill d-closed">Closed ${s.closed}</span>` : extLink(s.url, s.name);
   return `<article class="studio-card" id="${id}">
-  <h3 class="studio-name">${extLink(s.url, s.name)}</h3>
+  <h3 class="studio-name">${name}</h3>
   <p class="studio-loc"><i class="mdi mdi-map-marker-outline" aria-hidden="true"></i>${escHtml(placeLabel(s.hq))}</p>
   <ul class="studio-discs" aria-label="${games ? 'Segments' : 'Disciplines'}">${disc}</ul>
   ${rows.join('\n  ')}
-  <div class="studio-links"><span>${main.join('')}</span>${social.length ? `<span class="studio-social">${social.join('')}</span>` : ''}</div>
 </article>`;
 }
 
@@ -118,7 +122,7 @@ function record(s, id, games) {
     d, m, p: s.parent || '', c: countries,
     r: [...new Set(countries.map(regionOf).filter(Boolean))],
     hc: s.hq.country, hr: regionOf(s.hq.country) || '',
-    s: s.size || '', a: decadeOf(s.founded), j: s.careers ? 1 : 0
+    s: s.size || '', a: decadeOf(s.founded), j: s.careers && !s.closed ? 1 : 0
   };
 }
 
@@ -159,7 +163,10 @@ function filterFormHtml(studios, games) {
     ? chipRow('studio-m-label', 'Platforms', 'm', PLATFORMS, countBy(studios, s => s.platforms || []), false)
     : chipRow('studio-m-label', 'Works for', 'm', MARKETS, countBy(studios, s => s.markets || []), false);
 
+  // Visible but disabled until studios.js has the list, so it never pushes the cards down.
+  // Without JavaScript the inline script does not run and the form stays hidden.
   return `<form id="studio-filters" class="studio-filters" role="search" aria-label="Filter studios" hidden>
+        <fieldset disabled>
         <div class="studio-search"><i class="mdi mdi-magnify" aria-hidden="true"></i><input type="search" id="studio-q" name="q" placeholder="Search studios, cities, ${games ? 'games' : 'projects'}…" aria-label="Search studios" autocomplete="off"></div>
         ${dRow}
         <div class="studio-filter-pair">
@@ -172,13 +179,16 @@ function filterFormHtml(studios, games) {
             <option value="">None</option><option value="r">Region</option><option value="c">Country</option><option value="s">Size</option><option value="a">Age</option>${games ? '<option value="p">Parent company</option>' : ''}
           </select></label>
           <label class="studio-careers"><input type="checkbox" id="studio-careers"> Has a careers page</label>
-          <p class="studio-count" id="studio-count" aria-live="polite"></p>
+          <p class="studio-count" id="studio-count" aria-live="polite">Loading all ${studios.length.toLocaleString('en-US')} studios…</p>
           <button type="button" class="studio-clear" id="studio-clear" hidden>Clear filters</button>
         </div>
-      </form>`;
+        </fieldset>
+      </form>
+      <script>document.getElementById('studio-filters').hidden = false;</script>
+      <p class="studio-empty" id="studio-error" role="alert" hidden>Could not load the full list. <button type="button" class="studio-clear" id="studio-retry">Retry</button></p>`;
 }
 
-function jsonLd(studios, canonicalUrl, desc, cfg) {
+function jsonLd(canonicalUrl, desc, cfg) {
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -197,19 +207,24 @@ function jsonLd(studios, canonicalUrl, desc, cfg) {
         description: desc,
         isPartOf: { '@id': `${SITE_URL}/#website` },
         inLanguage: 'en'
-      },
-      {
-        '@type': 'ItemList',
-        name: cfg.crumb,
-        numberOfItems: studios.length,
-        // Kept minimal (like tag pages). Cards past FIRST load client-side, so this is the crawlable full list.
-        itemListElement: studios.map((s, i) => ({
-          '@type': 'ListItem',
-          position: i + 1,
-          item: { '@type': 'Organization', name: s.name, url: s.url, address: { '@type': 'PostalAddress', addressCountry: s.hq.country } }
-        }))
       }
     ]
+  };
+}
+
+// About 900 KB, so it goes at the end of the body, not in <head> where it would delay the stylesheet.
+function itemListLd(studios, cfg) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: cfg.crumb,
+    numberOfItems: studios.length,
+    // Kept minimal (like tag pages). Cards past FIRST load client-side, so this is the crawlable full list.
+    itemListElement: studios.map((s, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: { '@type': 'Organization', name: s.name, ...(s.closed ? { dissolutionDate: String(s.closed) } : { url: s.url }), address: { '@type': 'PostalAddress', addressCountry: s.hq.country } }
+    }))
   };
 }
 
@@ -233,9 +248,11 @@ function buildPage(cfg) {
 ${records.slice(0, FIRST).map(r => r.h).join('\n')}
       </div>
       <div class="studio-sentinel" id="studio-sentinel"></div>
+      <button type="button" class="studio-clear studio-more" id="studio-more" hidden>Show more studios</button>
       <noscript><p class="studio-noscript">Showing the first ${FIRST} of ${n} studios. The full list needs JavaScript, or browse <a href="${REPO_URL}/tree/main/data/${cfg.kind}">the data on GitHub</a>.</p></noscript>
       <p class="studio-empty" id="studio-empty" hidden>No studios match. <button type="button" class="studio-clear" data-clear>Clear filters</button></p>
-      <script defer src="/assets/js/studios.js"></script>`;
+      <script defer src="/assets/js/studios.js"></script>
+      <script type="application/ld+json">${safeJsonLd(itemListLd(studios, cfg), 0)}</script>`;
 
   const html = pageShell({
     canonicalUrl,
@@ -243,7 +260,7 @@ ${records.slice(0, FIRST).map(r => r.h).join('\n')}
     pageTitle: cfg.pageTitle,
     desc,
     noindex: false,
-    jsonLd: jsonLd(studios, canonicalUrl, desc, cfg),
+    jsonLd: jsonLd(canonicalUrl, desc, cfg),
     breadcrumbHtml: `<a href="/">3D Resources</a> / <span>${cfg.crumb}</span>`,
     headerHtml: `<p class="view"><a href="/">← All resources</a></p>\n      <p class="view"><a href="${REPO_URL}">View on GitHub</a></p>`,
     subNavHtml: '',
@@ -262,4 +279,6 @@ ${records.slice(0, FIRST).map(r => r.h).join('\n')}
   console.log(`Wrote /${cfg.kind}/ (${studios.length} studios, ${countries.size} countries, page ${kb(html)} KB, json ${kb(json)} KB)`);
 }
 
-for (const cfg of PAGES) buildPage(cfg);
+if (require.main === module) for (const cfg of PAGES) buildPage(cfg);
+
+module.exports = { record, itemListLd };

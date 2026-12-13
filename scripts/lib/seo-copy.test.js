@@ -35,6 +35,14 @@ t('titleTag: suffix kept when it fits, dropped first, then trimmed to 60', () =>
   assert.ok(long.length <= 60);
   assert.strictEqual(copy.titleTag(long), long);
   assert.ok(copy.titleTag('word '.repeat(20)).length <= 60);
+  assert.strictEqual(copy.titleTag('YouTube Channels: Sculpting & Characters: 15 tutorials and channels'),
+    'YouTube Channels: Sculpting & Characters | 3D Resources');
+});
+
+t('tagHeading: the noun is not said twice', () => {
+  const book = { name: 'B', url: 'https://b/', entry_type: 'book' };
+  assert.strictEqual(copy.tagHeading('tech', 'maya', [tool('A'), tool('B')]), 'Maya resources: 2 tools');
+  assert.strictEqual(copy.tagHeading('tech', 'maya', [tool('A'), book]), 'Maya: 2 resources');
 });
 
 t('intro: lead, counts, buckets; picks name first', () => {
@@ -42,11 +50,12 @@ t('intro: lead, counts, buckets; picks name first', () => {
     tool('Zeta', { license: 'Open Source', url_status: 'ok' }),
     tool('Alpha', { license: 'Open Source' }),
     tool('Web1', { license: 'Freemium', tags: { platform: ['web'] } }),
+    tool('Web0', { license: 'Paid', entry_type: 'tutorial', tags: { platform: ['web'] } }),
     tool('Paid1', { license: 'Paid' })
   ];
   const s = copy.intro({ title: 'X', description: 'tools for x', picks: ['https://alpha.test/'] }, entries);
   assert.strictEqual(s[0], 'Tools for x.');
-  assert.strictEqual(s[1], '4 tools listed. 3 are free or have a free tier, 2 are open source.');
+  assert.strictEqual(s[1], '5 tools listed. 3 are free or have a free tier, 2 are open source.');
   assert.strictEqual(s[2], 'Open source: Alpha, Zeta.');
   assert.strictEqual(s[3], 'Runs in the browser: Web1.');
   const o = copy.intro({ title: 'X', description: 'd', intro: 'Hand written' }, entries);
@@ -58,19 +67,24 @@ t('metaDescription fits 155 chars', () => {
   assert.ok(copy.metaDescription(['x '.repeat(200)]).length <= 155);
 });
 
-t('lastModified: newest date field, null when none', () => {
-  assert.strictEqual(copy.lastModified([
+t('lastModified: newest content date, link checks kept apart, null when none', () => {
+  const dated = [
     { added_at: '2026-01-02T00:00:00Z', url_last_verified: '2026-03-01' },
     { pricing_last_verified: '2026-02-01' }
-  ]), '2026-03-01');
+  ];
+  assert.strictEqual(copy.lastModified(dated), '2026-02-01');
+  assert.strictEqual(copy.linksChecked(dated), '2026-03-01');
   assert.strictEqual(copy.lastModified([{}]), null);
 });
 
-t('narrowLinks: only tags at catalog threshold, top by local count', () => {
-  const entries = [tool('A', { tags: { platform: ['web'], tech: ['rare'] } }), tool('B', { tags: { platform: ['web'], tech: ['rare'] } })];
-  const counts = new Map([['platform::web', 10], ['tech::rare', 2]]);
-  const links = copy.narrowLinks(entries, counts, 3);
-  assert.deepStrictEqual(links, [{ href: '/tags/platform/web/', label: 'Web', count: 2 }]);
+t('narrowLinks: catalog-wide count, no thin tags, no platform shared by the whole page', () => {
+  const tags = { platform: ['web', 'win'], tech: ['rare', 'usd'] };
+  const entries = [tool('A', { tags }), tool('B', { tags }), tool('C', { tags: { platform: ['win'] } })];
+  const counts = new Map([['platform::web', 10], ['platform::win', 20], ['tech::rare', 2], ['tech::usd', 5]]);
+  assert.deepStrictEqual(copy.narrowLinks(entries, counts, 3), [
+    { href: '/tags/platform/web/', label: 'Web', count: 10 },
+    { href: '/tags/tech/usd/', label: 'USD', count: 5 }
+  ]);
 });
 
 // --- Real catalog -----------------------------------------------------------

@@ -45,8 +45,11 @@ studios:
       country: Germany
     segments:
       - indie
+      - mobile
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - Travian
       - Arkheim - Realms at War
@@ -69,6 +72,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Mushrooms: Forest Walker'
     social:
@@ -101,6 +105,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Big Pharma
       - Megaquarium
@@ -168,6 +173,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    parent: Activision
   - name: Bithell Games
     url: https://www.bithellgames.com/
     description: 'Developer of Tron: Identity and John Wick Hex.'
@@ -277,6 +283,8 @@ studios:
       - aa
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Dofus
       - Islands of Wakfu
@@ -299,6 +307,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Shapeshifting Detective
       - The Infectious Madness of Doctor Dekker
@@ -318,6 +327,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - 'Dominions II: The Ascension Wars'
       - 'Dominions 3: The Awakening'
@@ -469,6 +479,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Democracy 4
       - Democracy 3
@@ -508,6 +519,8 @@ studios:
       - aaa
     platforms:
       - pc
+      - console
+      - mobile
     parent: Sega
     notable:
       - 'Rome: Total War'
@@ -591,6 +604,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     parent: Paradox Interactive
     notable:
       - Overlord
@@ -633,6 +647,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - What the Golf?
       - What the Car?
@@ -651,6 +668,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Genesis Alpha One
     url_status: ok
@@ -686,6 +704,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Sigma Theory: Global Cold War'
       - 'Out There: Oceans of Time'
@@ -722,6 +741,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Lion's Song
       - 'Nancy Drew: Midnight in Salem'
@@ -742,6 +763,8 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
+      - vr
     notable:
       - Crawling Of The Dead
       - The Prison
@@ -782,6 +805,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Observation
     founded: 2015
@@ -822,8 +846,11 @@ studios:
       country: Belgium
     segments:
       - indie
+      - vr
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Breachers
       - Hyper Dash

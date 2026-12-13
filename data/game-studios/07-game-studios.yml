@@ -282,6 +282,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Toribash
     careers: https://www.nabistudios.com/careers.php
@@ -357,6 +359,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Oh Baby Kart
       - Shogun Curse
@@ -535,6 +538,8 @@ studios:
       - co-dev
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Night in the Woods
     founded: 2008
@@ -604,6 +609,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.338Z'
+    closed: 2023
+    notes: 'Closed: announced 2023-11-10, own site says it has ceased development. https://www.pcgamer.com/after-nearly-10-years-australian-developer-samurai-punk-is-shutting-down/'
   - name: Sapphire Dragon Productions
     url: http://sapphiredragonproductions.com/
     description: Visual novel and adventure studio behind The Walsingham Files and Love in the Glen.

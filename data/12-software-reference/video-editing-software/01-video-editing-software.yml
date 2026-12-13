@@ -25,6 +25,8 @@ entries:
       - Full Post Pipeline
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free; Studio $295 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Adobe Premiere
     url: https://www.adobe.com/products/premiere.html
     added_at: '2026-04-16T19:59:30.000Z'
@@ -70,6 +72,8 @@ entries:
       - Magnetic Timeline
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: $299.99 one-time (Mac) or Apple Creator Studio $12.99/mo
+    pricing_last_verified: '2026-12-13'
   - name: Kdenlive
     url: https://kdenlive.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -214,7 +218,7 @@ entries:
     url: https://www.avid.com/media-composer
     added_at: '2026-05-22T16:39:01.000Z'
     description: Long-standing film/TV finishing NLE. Standard for collaborative editorial in features and broadcast post.
-    pricing: From $23.99/mo (Ultimate $79.99/mo)
+    pricing: From $39.99/mo or $259.99/yr (Ultimate $79.99/mo)
     license: Paid
     entry_type: software
     best_for: Film and TV editorial
@@ -234,11 +238,12 @@ entries:
       - Film/TV
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Vegas Pro
-    url: https://www.vegascreativesoftware.com/us/vegas-pro/
+    url: https://www.vegascreativesoftware.com/vegas-pro/
     added_at: '2026-05-22T16:39:01.000Z'
-    description: Magix Windows NLE with track-based timeline, HDR, and AI-assisted tools.
-    pricing: From $19.99/mo (perpetual $599)
+    description: Boris FX Windows NLE with track-based timeline, HDR, and AI-assisted tools.
+    pricing: $17.95/mo, $99.95/yr or $219.95 perpetual
     license: Paid
     entry_type: software
     best_for: Windows-only pro editing
@@ -254,8 +259,9 @@ entries:
     readme_tags:
       - Windows Pro NLE
       - Track-based
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Vegas Movie Studio
     url: https://www.vegascreativesoftware.com/us/vegas-movie-studio/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -278,6 +284,8 @@ entries:
       - Windows
     url_last_verified: '2026-12-02'
     url_status: redirect
+    deprecated: true
+    notes: Discontinued. The product page redirects to the Vegas home page, which lists only Vegas Pro, Sound Forge and Acid Pro (2026-12-13).
   - name: DaVinci Resolve Studio
     url: https://www.blackmagicdesign.com/products/davinciresolve/studio
     added_at: '2026-05-22T16:39:01.000Z'
@@ -306,11 +314,12 @@ entries:
       - One-time Buy
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Lightworks
     url: https://lwks.com/
     added_at: '2026-05-22T16:39:01.000Z'
     description: Pro NLE with free tier (1080p export) and paid Pro/Create tiers. Used on feature films historically.
-    pricing: Free / $9.99/mo Create / $23.99/mo Pro
+    pricing: Free / $20/mo Create / $35/mo Pro
     license: Freemium
     entry_type: software
     best_for: Pro NLE on a budget
@@ -329,6 +338,7 @@ entries:
       - Pro NLE
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: HitFilm
     url: https://fxhome.com/product/hitfilm
     added_at: '2026-05-22T16:39:01.000Z'
@@ -376,7 +386,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: redirect
   - name: Apple Motion
-    url: https://www.apple.com/final-cut-pro/motion/
+    url: https://apps.apple.com/us/app/motion/id434290957
     added_at: '2026-05-22T16:39:01.000Z'
     description: Motion graphics app and FCP template authoring tool from Apple.
     pricing: $49.99 perpetual
@@ -396,10 +406,11 @@ entries:
     readme_tags:
       - FCP Companion
       - Mac
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Apple Compressor
-    url: https://www.apple.com/final-cut-pro/compressor/
+    url: https://apps.apple.com/us/app/compressor/id424390742
     added_at: '2026-05-22T16:39:01.000Z'
     description: Encoding and delivery companion app for Final Cut Pro.
     pricing: $49.99 perpetual
@@ -416,8 +427,9 @@ entries:
     readme_tags:
       - FCP Encode
       - Mac
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Premiere Rush
     url: https://www.adobe.com/products/premiere-rush.html
     added_at: '2026-05-22T16:39:01.000Z'
@@ -446,8 +458,8 @@ entries:
   - name: Premiere Elements
     url: https://www.adobe.com/products/premiere-elements.html
     added_at: '2026-05-22T16:39:01.000Z'
-    description: One-time-purchase consumer Premiere variant.
-    pricing: ~$99 perpetual
+    description: Consumer Premiere variant sold as a one-time purchase with a 3-year license.
+    pricing: One-time purchase, 3-year license
     license: Paid
     entry_type: software
     best_for: Consumer Adobe editing without subscription
@@ -459,8 +471,6 @@ entries:
       platform:
         - win
         - mac
-      tech:
-        - perpetual
       skill:
         - beginner
     readme_tags:
@@ -468,6 +478,7 @@ entries:
       - Consumer
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: CapCut Desktop
     url: https://www.capcut.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -495,7 +506,7 @@ entries:
     url: https://www.descript.com/
     added_at: '2026-05-22T16:39:01.000Z'
     description: Transcript-driven video and podcast editor. Edits by editing the text.
-    pricing: Free / $15/mo Creator / $30/mo Pro
+    pricing: Free / $16/mo Hobbyist / $24/mo Creator / $50/mo Business (annual)
     license: Freemium
     entry_type: software
     best_for: Podcast and talking-head editing
@@ -514,6 +525,7 @@ entries:
       - Podcast
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: VEED
     url: https://www.veed.io/
     added_at: '2026-05-22T16:39:01.000Z'

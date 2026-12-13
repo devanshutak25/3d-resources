@@ -9,6 +9,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Harms Way
       - Motocross Madness
@@ -28,6 +29,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Book of Demons
     founded: 2012
@@ -46,6 +48,9 @@ studios:
       - co-dev
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - 'Rome: Total War'
       - 'Batman: Arkham City'
@@ -69,6 +74,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Streets of Rage 4
       - 'Wonder Boy: The Dragon''s Trap'
@@ -86,6 +93,7 @@ studios:
       - indie
     platforms:
       - pc
+      - vr
     notable:
       - 'X3: Reunion'
       - 'X4: Foundations'
@@ -108,6 +116,7 @@ studios:
       - co-dev
     platforms:
       - pc
+      - console
     notable:
       - 'Red Wings: American Aces'
       - 'Red Wings: Aces of the Sky'
@@ -144,6 +153,8 @@ studios:
       - co-dev
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Donkey Kong Country Returns HD
       - Sparkle 3 Genesis
@@ -183,6 +194,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Deep Sky Derelicts
     founded: 2015
@@ -293,6 +305,8 @@ studios:
       - aa
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - RuneScape
       - Ace of Spades
@@ -339,6 +353,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Space Haven
       - 'Battlevoid: Sector Siege'
@@ -444,6 +459,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Othercide
       - Games of Glory
@@ -483,6 +499,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Workers & Resources: Soviet Republic'
       - Air Conflicts
@@ -520,6 +537,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Submersed
     founded: 2019
@@ -580,6 +598,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Werewolf: The Apocalypse – Heart of the Forest'
       - Wanderlust Travel Stories
@@ -657,6 +676,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Stacklands
       - Grunn
@@ -678,6 +698,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - 'Stronghold: Crusader'
       - Stronghold 2
@@ -705,10 +726,12 @@ studios:
       - Hover
       - Edge of Memories
     founded: 2008
+    closed: 2026
     careers: http://www.midgar-studio.com/careers/
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    notes: 'Closed: court-ordered liquidation, July 2026. https://www.gamedeveloper.com/business/edge-of-memories-developer-midgar-studio-is-being-liquidated'
   - name: Draw Distance
     url: https://drawdistance.dev/
     description: 'Developer of Vampire: The Masquerade – Coteries of New York and Serial Cleaners.'
@@ -739,6 +762,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Bomb Rush Cyberfunk
       - Lethal League
@@ -802,6 +826,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Dreii
     founded: 2008
@@ -869,6 +894,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Spectromancer
       - Astral Masters
@@ -876,24 +902,6 @@ studios:
       - Astral Tournament
     founded: 2005
     size: boutique
-    url_status: ok
-    url_last_verified: '2026-12-02'
-    added_at: '2026-11-02T20:55:47.768Z'
-  - name: Hydra Games
-    url: https://hydragames.pl/
-    description: Developer of Don't Be Afraid.
-    hq:
-      city: Warsaw
-      country: Poland
-    segments:
-      - indie
-    platforms:
-      - pc
-      - console
-    notable:
-      - Don't Be Afraid
-    social:
-      instagram: https://www.instagram.com/hydra_games_official
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
@@ -927,6 +935,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Yet Another Zombie Defense
       - Fury Unleashed
@@ -988,6 +998,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Super Jumpy Ball
       - Total Arcade Racing

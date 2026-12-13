@@ -124,11 +124,11 @@ entries:
         - generalist
       platform:
         - web
-  - name: Kaimoisch
-    url: https://kaimoisch.com/free-textures/
+  - name: Texxary
+    url: https://texxary.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Scanned PBR textures, now under Texxary and being redeveloped.
-    license: Free
+    description: Scanned PBR textures, formerly Kaimoisch, plus the Lamron AI PBR toolkit. Parts of the texture library are offline during a rebuild.
+    license: null
     entry_type: asset-source
     tags:
       tech:
@@ -143,7 +143,7 @@ entries:
     readme_tags:
       - Scanned
       - Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
   - name: Texture Supply (Gumroad)
     url: https://texturesupply.gumroad.com

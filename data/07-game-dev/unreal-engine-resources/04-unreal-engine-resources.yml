@@ -1,11 +1,11 @@
 entries:
   - name: Ue4MarchingCubes
-    url: https://github.com/mikhomak/Ue4MarchingCubes
+    url: https://github.com/mishanyaqq/Ue4MarchingCubes
     added_at: '2026-04-19T17:29:43.000Z'
     description: 3D Perlin noise meshing via marching cubes for Unreal Engine 4.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -80,12 +80,12 @@ entries:
     stale: true
     last_pushed: '2024-04-23'
   - name: Unreal Bp Csv Parsing
-    url: https://github.com/IncantaGames/unreal-bp-csv-parsing
+    url: https://github.com/Incanta/unreal-bp-csv-parsing
     added_at: '2026-04-19T17:29:43.000Z'
     description: Adds CSV parsing Blueprint nodes to Unreal Engine.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -195,7 +195,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Multiple customizable viewports for Unreal Engine, in C++.
     entry_type: reference
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -207,7 +207,8 @@ entries:
         - linux
       tech:
         - unreal-plugin
-        - opensource-alt
+    pricing: Free (Unreal Engine EULA terms)
+    pricing_last_verified: '2026-12-13'
   - name: Sublime Unreal Snippets
     url: https://github.com/awforsythe/sublime-unreal-snippets
     added_at: '2026-04-19T17:29:43.000Z'
@@ -245,12 +246,12 @@ entries:
     stale: true
     last_pushed: '2021-01-26'
   - name: Easy Json Parser
-    url: https://github.com/ayumax/EasyJsonParser
+    url: https://github.com/AyumaxSoft/EasyJsonParser
     added_at: '2026-04-19T17:29:43.000Z'
     description: JSON parsing library for Unreal Engine.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -264,12 +265,12 @@ entries:
         - opensource-alt
     archived: true
   - name: EasyXMLParser
-    url: https://github.com/ayumax/EasyXMLParser
+    url: https://github.com/AyumaxSoft/EasyXMLParser
     added_at: '2026-04-19T17:29:43.000Z'
     description: XML parsing library for Unreal Engine.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -375,7 +376,7 @@ entries:
     url: https://github.com/benui-dev/UE-BUITween
     added_at: '2026-04-19T17:29:43.000Z'
     description: UMG UI tweening library for Unreal Engine, usable from C++.
-    entry_type: reference
+    entry_type: plugin
     license: Open Source
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -391,6 +392,9 @@ entries:
         - opensource-alt
     stale: true
     last_pushed: '2023-08-05'
+    readme_tags:
+      - tween
+      - umg
   - name: Game Development & Unreal Engine Programming Guide
     url: https://github.com/ikrima/gamedevguide
     added_at: '2026-04-19T17:29:43.000Z'
@@ -427,7 +431,7 @@ entries:
         - opensource-alt
     stale: true
     last_pushed: '2024-11-29'
-  - name: 📺📜 Control Rig ~ Ask A Dev
+  - name: Ask A Dev
     url: https://www.youtube.com/@livinfreestyle6727
     added_at: '2026-04-19T17:15:03.000Z'
     description: Control Rig tutorials for character animation. 22 videos.
@@ -564,15 +568,15 @@ entries:
     stale: true
     last_pushed: '2021-01-21'
   - name: ALS Community
-    url: https://github.com/dyanikoglu/ALS-Community
+    url: https://github.com/PanicPetal/ALS-Community
     added_at: '2026-04-19T17:29:43.000Z'
     description: Replicated, optimized community fork of Advanced Locomotion System V4.
-    entry_type: community
+    entry_type: plugin
     license: Open Source
     readme_tags:
       - Unreal
       - Locomotion
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -589,15 +593,15 @@ entries:
     stale: true
     last_pushed: '2024-07-10'
   - name: UE4 Plugin Resources
-    url: https://github.com/Sythenz/UE4-Plugin-Resources
+    url: https://github.com/shaderwitch/UE4-Plugin-Resources
     added_at: '2026-04-19T17:29:43.000Z'
     description: Community resource list for Slate, graphs, and UE4 plugin development.
-    entry_type: community
+    entry_type: reference
     license: Open Source
     readme_tags:
       - Unreal
       - Plugin Dev
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -630,7 +634,7 @@ entries:
     url: https://github.com/Megafunk/MassSample
     added_at: '2026-04-19T17:29:43.000Z'
     description: Community sample project for the Mass Entity (ECS) framework.
-    entry_type: community
+    entry_type: reference
     license: Open Source
     readme_tags:
       - Unreal

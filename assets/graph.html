@@ -40,6 +40,8 @@
 <body>
   <a href="/" class="skip-link">Skip to structured (accessible) view</a>
 
+  <h1 class="sr-only">3D knowledge graph</h1>
+
   <div id="graph-container" role="application" aria-label="3D node graph of 3D Resources catalog. Use the search and filters to navigate, or visit the structured view at /."></div>
 
   <header class="g-topbar" role="banner">
@@ -50,11 +52,11 @@
     <div class="g-search" role="search">
       <input id="search" type="text" placeholder="Search nodes..." autocomplete="off" spellcheck="false"
         aria-label="Search nodes by name"
-        aria-controls="search-results"
+        aria-controls="search-listbox"
         aria-expanded="false"
         aria-autocomplete="list"
         role="combobox">
-      <div id="search-results" class="g-search-results" role="listbox" aria-label="Search results"></div>
+      <div id="search-results" class="g-search-results"></div>
     </div>
   </header>
 
@@ -81,7 +83,8 @@
       function setOpen(open) {
         panel.classList.toggle('open', open);
         toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (open) info.classList.remove('open');
+        // A closed panel is hidden, so do not leave keyboard focus inside it.
+        if (!open && panel.contains(document.activeElement)) toggle.focus();
       }
       toggle.addEventListener('click', () => setOpen(!panel.classList.contains('open')));
 
@@ -95,10 +98,8 @@
       // Auto-close legend when an info card opens (node selected) on mobile
       const infoObs = new MutationObserver(() => {
         if (!mq.matches) return;
-        if (info.classList.contains('visible')) {
-          info.classList.add('open');
-          setOpen(false);
-        }
+        // Never change a class on the card here: this observer would fire itself forever.
+        if (info.classList.contains('visible')) setOpen(false);
       });
       infoObs.observe(info, { attributes: true, attributeFilter: ['class'] });
 
@@ -111,7 +112,7 @@
         x.setAttribute('aria-label', 'Close details');
         x.innerHTML = '&times;';
         x.addEventListener('click', () => {
-          info.classList.remove('visible', 'open');
+          info.classList.remove('visible');
         });
         info.appendChild(x);
       }
@@ -121,6 +122,9 @@
       infoObs2.observe(info, { attributes: true, childList: true, attributeFilter: ['class'] });
     })();
   </script>
+
+  <!-- Below the info card (z-index), so a selected node covers it. -->
+  <footer style="position:fixed;right:12px;bottom:12px;z-index:1;font-size:12px"><a href="/privacy/" style="display:block;padding:6px;color:var(--g-text-dim)">Privacy</a></footer>
 
   <!-- Polite announcer for SR-only short messages -->
   <div id="announce" aria-live="polite" aria-atomic="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);"></div>

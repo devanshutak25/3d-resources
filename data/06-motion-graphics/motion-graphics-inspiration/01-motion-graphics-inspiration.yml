@@ -353,26 +353,6 @@ entries:
       platform:
         - win
         - mac
-  - name: Rubberhose 2
-    url: https://battleaxe.co/rubberhose
-    added_at: '2026-04-19T17:15:03.000Z'
-    description: Shape-layer-based IK limb rigging system for fast character animation with one-click rig creation.
-    entry_type: plugin
-    license: Paid
-    readme_tags:
-      - AE Rigging
-      - Character
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - rigging
-        - animation
-      output:
-        - motion-graphics
-      platform:
-        - win
-        - mac
   - name: Commotion (Blender add-on)
     url: https://github.com/mrachinskiy/commotion
     added_at: '2026-04-19T17:29:43.000Z'
@@ -396,31 +376,6 @@ entries:
       tech:
         - opensource-alt
         - blender-addon
-  - name: React UMG
-    url: https://github.com/ncsoft/React-UMG
-    added_at: '2026-04-19T17:29:43.000Z'
-    description: A React renderer for Unreal Motion Graphics with Unreal.js.
-    entry_type: reference
-    license: Open Source
-    readme_tags:
-      - Unreal UMG
-      - React
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - creative-coding
-      output:
-        - motion-graphics
-      platform:
-        - win
-        - mac
-        - linux
-      tech:
-        - opensource-alt
-        - unreal-plugin
-    stale: true
-    last_pushed: '2022-12-20'
   - name: Hall of Frame
     url: https://hallofframe.in/
     added_at: '2026-08-31T17:04:12.000Z'

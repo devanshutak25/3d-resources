@@ -26,6 +26,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Tavern Talk
     founded: 2014
@@ -76,6 +78,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Descenders
       - Action Henk
@@ -95,6 +98,8 @@ studios:
       - co-dev
     platforms:
       - pc
+      - console
+      - mobile
     parent: Embracer Group
     notable:
       - Truxton
@@ -200,6 +205,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Shadows of the Afterland
       - Intruder In Antiquonia
@@ -216,6 +222,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Deluxe Ski Jump 4
     founded: 2000
@@ -285,6 +292,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 1971 Project Helios
       - Kyurinaga's Revenge
@@ -303,6 +311,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - Drug Dealer Simulator 2
     social:
@@ -429,6 +438,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Operator
     founded: 2024
@@ -446,6 +456,7 @@ studios:
       - aa
     platforms:
       - pc
+      - console
     parent: Ubisoft
     notable:
       - Anno 1701 History Edition
@@ -475,6 +486,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Beasties - Monster Trainer Puzzle RPG
       - The Forgotten Land
@@ -528,6 +540,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Guns of Fury
     founded: 2017
@@ -545,6 +559,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - 'Piecework: The Jigsaw Museum'
       - Coin Smith
@@ -576,6 +591,7 @@ studios:
       - aa
     platforms:
       - pc
+      - console
     notable:
       - MindsEye
     size: mid
@@ -593,6 +609,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Godus
       - Curiosity – What's Inside the Cube?
@@ -632,6 +650,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Garry's Mod
       - Rust
@@ -691,7 +710,7 @@ studios:
     url: https://myrkur.is/
     description: Icelandic developer of the action-adventure Echoes of the End.
     hq:
-      city: Reykjavík
+      city: Reykjavik
       country: Iceland
     segments:
       - indie
@@ -751,6 +770,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Manual Samuel
       - The Holy Gosh Darn
@@ -803,6 +823,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Mail Time
     careers: https://appelmoes.games/jobs
@@ -831,6 +852,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Here Comes Niko!
     url_status: ok
@@ -864,6 +886,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Tiny Terry's Turbo Trip
     url_status: ok

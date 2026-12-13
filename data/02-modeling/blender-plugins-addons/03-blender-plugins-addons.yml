@@ -397,7 +397,7 @@ entries:
         - archviz
     stale: true
     last_pushed: '2024-04-21'
-  - name: Blender XR
+  - name: BlenderXR
     url: https://github.com/MARUI-PlugIn/BlenderXR
     added_at: '2026-04-19T17:29:43.000Z'
     description: VR and mixed-reality interface for editing Blender scenes with a headset and controllers.
@@ -877,13 +877,13 @@ entries:
     stale: true
     last_pushed: '2021-01-09'
   - name: Tilecam
-    url: https://github.com/stuffmatic/tilecam
+    url: https://github.com/perarnia/tilecam
     added_at: '2026-04-19T17:29:43.000Z'
     description: Renders tileable images in Blender.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - generalist

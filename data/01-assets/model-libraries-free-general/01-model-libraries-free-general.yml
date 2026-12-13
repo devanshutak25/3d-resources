@@ -488,9 +488,13 @@ entries:
         - web
       tech:
         - pbr
+        - cc0
       workflow:
         - modeling
         - texturing
+    license: Free
+    pricing: Free (CC0)
+    pricing_last_verified: '2026-12-13'
   - name: Free3DBase
     url: https://free3dbase.com/
     added_at: '2026-04-19T17:15:03.000Z'
@@ -503,23 +507,6 @@ entries:
         - generalist
       platform:
         - web
-      workflow:
-        - modeling
-  - name: Quaternius's Ultimate Low-Poly Models
-    url: https://quaternius.com/index.html
-    added_at: '2026-04-19T17:15:03.000Z'
-    description: Ultimate low-poly model packs (CC0).
-    license: Free
-    entry_type: asset-source
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      output:
-        - games
-      platform:
-        - web
-      tech:
-        - cc0
       workflow:
         - modeling
   - name: Chocofur Free

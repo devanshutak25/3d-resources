@@ -80,3 +80,44 @@ studios:
     added_at: '2026-11-09T02:47:52.808Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+  - name: Boomfire Games
+    url: https://store.steampowered.com/search/?developer=Boomfire%20Games
+    description: Developer of The Creepy Syndrome, Cards of the Dead and the upcoming Cards after Midnight.
+    hq:
+      city: Córdoba
+      country: Spain
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - The Creepy Syndrome
+      - Cards of the Dead
+      - Furwind
+      - Cards after Midnight
+    founded: 2015
+    social:
+      instagram: https://www.instagram.com/boomfiregames
+    url_status: ok
+    url_last_verified: '2026-12-13'
+    added_at: '2026-11-02T20:55:47.768Z'
+  - name: Eneida Games
+    url: https://store.steampowered.com/publisher/eneidagames
+    description: 'Publisher of Don''t Be Afraid: The First Toy and co-developer of ADA: Tainted Soil. Named Hydra Games until 2023.'
+    hq:
+      city: Warsaw
+      country: Poland
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Don't Be Afraid
+      - 'ADA: Tainted Soil'
+    social:
+      instagram: https://www.instagram.com/hydra_games_official
+    url_status: ok
+    url_last_verified: '2026-12-13'
+    added_at: '2026-11-02T20:55:47.768Z'

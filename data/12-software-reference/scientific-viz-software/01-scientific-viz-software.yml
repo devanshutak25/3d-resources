@@ -410,7 +410,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
   - name: Horos
-    url: https://horosproject.org/
+    url: https://github.com/horosproject/horos
     added_at: '2026-05-22T16:39:01.000Z'
     description: Open DICOM viewer for macOS. OsiriX fork.
     license: Open Source
@@ -424,8 +424,8 @@ entries:
     readme_tags:
       - DICOM
       - Mac
-    url_last_verified: '2026-12-02'
-    url_status: unreachable
+    url_last_verified: '2026-12-13'
+    url_status: ok
   - name: ImageJ / Fiji
     url: https://fiji.sc/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -508,7 +508,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
   - name: Celestia
-    url: https://celestia.space/
+    url: https://celestiaproject.space/
     added_at: '2026-05-22T16:39:01.000Z'
     description: Real-time 3D space simulator.
     license: Open Source
@@ -524,7 +524,7 @@ entries:
     readme_tags:
       - Space Sim
       - Educational
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
   - name: Stellarium
     url: https://stellarium.org/

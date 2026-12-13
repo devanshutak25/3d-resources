@@ -9,7 +9,7 @@ subsections:
   - slug: youtube-blender
     title: "YouTube Channels: Blender"
     description: Blender-focused creators.
-    chunks: 1
+    chunks: 2
   - slug: youtube-houdini
     title: "YouTube Channels: Houdini"
     description: Houdini-focused channels.
@@ -21,7 +21,7 @@ subsections:
   - slug: paid-tutorial-platforms
     title: Paid Tutorial Platforms
     description: Subscription and course-based learning platforms.
-    chunks: 2
+    chunks: 3
   - slug: patreon-creators
     title: Patreon Creators
     description: Creators on Patreon offering tutorials, files, and tips.

@@ -45,7 +45,7 @@ entries:
         - win
         - mac
         - linux
-  - name: Hi Phy Engine
+  - name: HiPhyEngine
     url: https://hiphyengine.github.io/
     added_at: '2026-04-19T20:40:29.000Z'
     description: High-fidelity physics engine addon with a unified solver for rigid body, cloth, hair, soft body and MPM snow/sand, with intersection-free continuous collision detection.

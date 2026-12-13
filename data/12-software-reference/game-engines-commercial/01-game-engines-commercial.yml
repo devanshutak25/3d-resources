@@ -28,6 +28,8 @@ entries:
       - Virtual Production
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free, 5% royalty above $1M; $1,850/seat/yr for non-game use above $10M revenue
+    pricing_last_verified: '2026-12-13'
   - name: Unity
     url: https://unity.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -54,6 +56,8 @@ entries:
       - XR
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free Personal under $200k revenue; Pro $210/mo per seat (annual plan)
+    pricing_last_verified: '2026-12-13'
   - name: GameMaker
     url: https://gamemaker.io/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -134,6 +138,8 @@ entries:
       - JavaScript
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: $79.99 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Ren'Py
     url: https://www.renpy.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -196,6 +202,8 @@ entries:
       - JavaScript
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free tier; Personal $15/mo, Organization $50/seat/mo
+    pricing_last_verified: '2026-12-13'
   - name: Unbound
     url: https://www.unbound.io/
     added_at: '2026-04-16T20:54:45.000Z'
@@ -221,7 +229,7 @@ entries:
     url: https://evergine.com/
     added_at: '2026-04-16T21:37:07.000Z'
     description: Enterprise-focused graphics engine for 3D business and industry applications.
-    license: Open Source
+    license: Free
     entry_type: software
     best_for: Enterprise 3D apps
     tags:
@@ -323,3 +331,28 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.694Z'
+  - name: Leadwerks
+    url: https://www.leadwerks.com/
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Easy-to-learn game engine for 3D and VR.
+    license: Paid
+    entry_type: software
+    best_for: Beginner 3D/VR
+    tags:
+      output:
+        - games
+        - xr
+      platform:
+        - win
+        - linux
+      skill:
+        - beginner
+      tech:
+        - real-time
+    readme_tags:
+      - Beginner-Friendly
+      - VR
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing: $49.99 on Steam
+    pricing_last_verified: '2026-12-13'

@@ -2,3 +2,6 @@
 * text=auto eol=lf
 *.png binary
 *.af binary
+# Written by scripts/render.js: collapsed in diffs.
+README.md linguist-generated
+catalog/*.md linguist-generated

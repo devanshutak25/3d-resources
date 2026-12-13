@@ -344,6 +344,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Sands of Salzaar
     url_status: ok
@@ -659,7 +660,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: X-Legend
-    url: https://www.x-legend.tw/en/index.php
+    url: https://www.x-legend.com.tw/
     description: Taipei developer of anime-style MMORPGs such as Aura Kingdom and Grand Fantasia.
     hq:
       city: Taipei
@@ -675,7 +676,7 @@ studios:
       - Eden Eternal
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Sigono
     url: https://www.sigono.com/
@@ -741,6 +742,7 @@ studios:
       - aa
     platforms:
       - pc
+      - mobile
     notable:
       - Eternal Return
       - Black Survival
@@ -777,7 +779,7 @@ studios:
       - console
       - pc
       - mobile
-    parent: Sega
+    parent: Sega Sammy Holdings
     notable:
       - Sonic Frontiers
       - Super Monkey Ball Banana Rumble

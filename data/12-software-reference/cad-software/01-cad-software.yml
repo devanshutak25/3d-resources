@@ -3,7 +3,7 @@ entries:
     url: https://www.autodesk.com/products/inventor
     added_at: '2026-05-05T11:50:37.000Z'
     description: Mechanical 3D CAD for product design, simulation, and tooling.
-    pricing: $310/mo or $2,500/yr
+    pricing: $320/mo or $2,585/yr
     license: Paid
     entry_type: software
     best_for: Mechanical engineering and product design
@@ -17,6 +17,7 @@ entries:
       - Industry Standard
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: PTC Creo
     url: https://www.ptc.com/en/products/creo
     added_at: '2026-05-05T11:50:37.000Z'
@@ -79,8 +80,8 @@ entries:
     url: https://www.shapr3d.com/
     added_at: '2026-05-05T11:50:37.000Z'
     description: Touch-first parametric/direct CAD on iPad, Vision Pro, Mac, and Windows.
-    pricing: Pro $299/yr
-    license: Paid
+    pricing: Free (2 projects); Solo $199.99/yr; Studio $449.99/yr per editor
+    license: Freemium
     entry_type: software
     best_for: Tablet-first concept and product CAD
     tags:
@@ -95,6 +96,7 @@ entries:
       - Cross-Platform
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: FreeCAD
     url: https://www.freecad.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -141,6 +143,8 @@ entries:
       - Collaborative
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free; Standard $1,500/yr, Professional $2,500/yr per user
+    pricing_last_verified: '2026-12-13'
   - name: Fusion 360 Personal
     url: https://www.autodesk.com/products/fusion-360/personal
     added_at: '2026-04-16T19:59:30.000Z'
@@ -216,7 +220,7 @@ entries:
     url: https://www.autodesk.com/products/autocad
     added_at: '2026-04-16T19:59:30.000Z'
     description: Industry-standard 2D/3D CAD.
-    pricing: $210/mo
+    pricing: $260/mo or $2,095/yr
     license: Paid
     entry_type: software
     best_for: Architecture, engineering, drafting
@@ -234,6 +238,7 @@ entries:
       - 2D/3D Drafting
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: SolidWorks
     url: https://www.solidworks.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -255,6 +260,7 @@ entries:
       - Simulation
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: CATIA
     url: https://www.3ds.com/products/catia
     added_at: '2026-04-16T19:59:30.000Z'
@@ -299,6 +305,7 @@ entries:
       - Grasshopper
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Solvespace
     url: https://solvespace.com/index.pl
     added_at: '2026-04-16T21:37:07.000Z'
@@ -340,7 +347,6 @@ entries:
       tech:
         - node-based
         - procedural
-        - opensource-alt
     readme_tags:
       - Browser
       - Parametric
@@ -432,6 +438,8 @@ entries:
       - Freemium
       - Code CAD
     best_for: Code-based CAD design
+    pricing: Free tier; Plus $20/mo, Pro $99/mo
+    pricing_last_verified: '2026-12-13'
   - name: build123d
     url: https://build123d.readthedocs.io/
     description: Python parametric CAD library on OpenCascade that exports STEP and STL.

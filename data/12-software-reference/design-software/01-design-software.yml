@@ -139,6 +139,8 @@ entries:
       - UI/UX
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free tier; Professional from $20/mo, or $16/mo billed annually, per full seat
+    pricing_last_verified: '2026-12-13'
   - name: ProtoPie
     url: https://www.protopie.io/
     added_at: '2026-06-14T22:09:48.000Z'
@@ -162,6 +164,8 @@ entries:
       - Interaction
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free tier; Basic $29/mo, Pro $59/mo per editor
+    pricing_last_verified: '2026-12-13'
   - name: Affinity
     url: https://affinity.studio/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -313,6 +317,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     pricing: $49.99 one-time (Mac) or Apple Creator Studio $12.99/mo
+    pricing_last_verified: '2026-12-13'
   - name: PixiEditor
     url: https://pixieditor.net/
     added_at: '2026-04-16T21:37:07.000Z'
@@ -421,8 +426,6 @@ entries:
         - illustration
       platform:
         - web
-      tech:
-        - opensource-alt
     readme_tags:
       - Browser
       - Illustrator-alt

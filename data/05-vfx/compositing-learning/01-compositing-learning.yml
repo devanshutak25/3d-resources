@@ -104,6 +104,8 @@ entries:
       - Pro
     url_last_verified: '2026-12-02'
     url_status: ok
+    deprecated: true
+    notes: Domain parked, redirects to a /lander sale page. His FX Ecademy training site has also closed (checked 2026-12-13).
   - name: VFX Apprentice (Allan McKay)
     url: https://allanmckay.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -126,8 +128,10 @@ entries:
       - Allan McKay
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: 'Book: Digital Compositing for Film and Video (Steve Wright, 4th ed.)'
-    url: https://www.routledge.com/Digital-Compositing-for-Film-and-Video-Production-Workflows-and-Techniques/Wright/p/book/9781138240407
+    deprecated: true
+    notes: Domain serves only the Nexcess hosting placeholder, inner pages 404; Wayback shows the same placeholder on 2026-06-01 (checked 2026-12-13).
+  - name: 'Book: Digital Compositing for Film and Video (Steve Wright, 5th ed.)'
+    url: https://www.routledge.com/Digital-Compositing-for-Film-and-Video-Production-Workflows-and-Techniques/Wright/p/book/9781032417998
     added_at: '2026-05-22T16:39:01.000Z'
     description: Standard text on digital compositing. Math + practical workflow.
     license: Paid
@@ -145,7 +149,7 @@ entries:
     readme_tags:
       - Canon
       - Routledge
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
   - name: 'Book: The Art and Science of Digital Compositing (Brinkmann, 2nd ed.)'
     url: https://shop.elsevier.com/books/the-art-and-science-of-digital-compositing/brinkmann/978-0-12-370638-6
@@ -168,8 +172,8 @@ entries:
       - Brinkmann
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: 'Book: Compositing Visual Effects (Lee Lanier)'
-    url: https://www.routledge.com/Compositing-Visual-Effects-in-After-Effects/Lanier/p/book/9780367403027
+  - name: 'Book: Compositing Visual Effects in After Effects (Lee Lanier)'
+    url: https://www.routledge.com/Compositing-Visual-Effects-in-After-Effects-Essential-Techniques/Lanier/p/book/9781138803282
     added_at: '2026-05-22T16:39:01.000Z'
     description: Lee Lanier. Applied, project-based comp instruction.
     license: Paid
@@ -187,7 +191,7 @@ entries:
     readme_tags:
       - Applied
       - Routledge
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
   - name: Befores & Afters
     url: https://beforesandafters.com/
@@ -281,8 +285,9 @@ entries:
     readme_tags:
       - Archive
       - Print Canon
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: unreachable
+    deprecated: true
   - name: VFX Voice
     url: https://www.vfxvoice.com/
     description: Visual Effects Society magazine covering VFX in film, TV, games and commercials; quarterly issues plus web-only articles.
@@ -358,3 +363,24 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.909Z'
+  - name: Corridor Crew
+    url: https://www.youtube.com/@CorridorCrew
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel where VFX artists review and break down film effects and CGI.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Animation
+      - VFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - beginner
+      platform:
+        - web
+      workflow:
+        - fx
+        - compositing

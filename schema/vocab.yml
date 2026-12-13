@@ -124,7 +124,7 @@ tech:
   - cloud
   - xr
   - blender
-  - opensource-alt    # open-source alternative to a paid tool
+  - opensource-alt    # shown as "Open Source"; only for items under an open-source licence
   # Host apps / engines (added 2026-10-05: already used widely as freeform tags).
   - houdini
   - maya

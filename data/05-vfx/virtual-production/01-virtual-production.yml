@@ -8,7 +8,6 @@ entries:
     tags:
       tech:
         - usd
-        - opensource-alt
       output:
         - film-vfx
         - broadcast
@@ -82,3 +81,43 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.881Z'
+  - name: Joshua M Kerr
+    url: https://www.youtube.com/@JoshuaMKerr
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel on virtual production and Unreal Engine filmmaking for small teams.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unreal
+      - Optimization
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Dean Yurke
+    url: https://www.youtube.com/@DeanYurke
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel of a senior compositor at ILM with green screen virtual production tutorials in Unreal Engine and DaVinci Resolve.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unreal
+      - VFX
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unreal

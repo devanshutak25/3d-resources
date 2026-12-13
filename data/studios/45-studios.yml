@@ -570,7 +570,7 @@ studios:
     offices:
       - city: Montreal
         country: Canada
-      - city: MÃ¡laga
+      - city: Málaga
         country: Spain
     disciplines:
       - archviz
@@ -621,7 +621,7 @@ studios:
     added_at: '2026-11-05T18:39:02.561Z'
     url_status: ok
     url_last_verified: '2026-12-02'
-  - name: "La Fabrique Ã\_ Perspectives"
+  - name: La Fabrique à Perspectives
     url: https://lafabriqueaperspectives.fr/
     description: Real estate visualization studio making 3D perspectives, films and virtual models for developers, architects and asset managers.
     hq:

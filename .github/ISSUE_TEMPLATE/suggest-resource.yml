@@ -1,12 +1,14 @@
 name: Suggest a resource
 description: Suggest a new tool, asset source, tutorial, channel, or community to add to the catalog.
 title: "[Suggest] <Resource name>"
-labels: ["suggestion", "needs-triage"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for suggesting a resource! Source of truth lives in `data/`. If you're comfortable with YAML, a pull request is fastest (see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md)). Otherwise fill this out.
+
+        New tools, free or paid, need a track record before they are listed: independent reviews, user ratings or published work made with them.
   - type: input
     id: name
     attributes:
@@ -77,3 +79,4 @@ body:
           required: true
         - label: This is not an affiliate or sponsored submission.
           required: true
+        - label: I made this resource or work for its maker. (Tick only if true.)

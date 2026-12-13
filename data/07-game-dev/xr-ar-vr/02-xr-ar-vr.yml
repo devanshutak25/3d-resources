@@ -214,3 +214,157 @@ entries:
     added_at: '2026-11-10T11:10:44.591Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Unity EditorVR Hello World (BunnyGun Games)
+    url: https://www.youtube.com/watch?v=U0gBRIY3TpE
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Video walkthrough of a first project in Unity 5 EditorVR with Oculus Touch.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Unity
+      - VR
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+  - name: FlodLab
+    url: https://www.youtube.com/channel/UCV82jCz4CnkXtIoSWqM0-5Q
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel on VR and game development, with a Unity SteamVR beginner series in English and German.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unity
+      - SteamVR
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+  - name: Debug Log
+    url: https://www.youtube.com/channel/UCS9ZUr3LQrrsaxO_3MVnA-g
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with a short HTC Vive and SteamVR tutorial series for Unity.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unity
+      - Vive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+  - name: Unity SteamVR Tutorial for the HTC Vive (Taylor Shockey)
+    url: https://www.youtube.com/watch?v=uDwAIveGDU0
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Beginner video that builds a Unity VR scene with the SteamVR plugin, ProBuilder and The Lab Renderer. The author notes it is dated.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Unity
+      - Vive
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+  - name: VR with Andrew
+    url: https://www.youtube.com/@VRwithAndrew
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Unity VR tutorials, including an XR Toolkit series.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unity
+      - Vive
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+  - name: 'Unity VR Tutorial with VRTK: Intro and UI (Syntonic)'
+    url: https://www.youtube.com/watch?v=fzRVTjUp00w
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: First video of a five-part Unity VR series that uses VRTK, with example scenes on GitHub.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Unity
+      - VRTK
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+  - name: Unity in HoloLens
+    url: https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/unity-development-overview
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Microsoft's official tutorials for building HoloLens apps in Unity.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unity
+    license: Free
+  - name: Unity tutorials in AR
+    url: https://learn.unity.com/search?k=%5B%22q%3Aar%22%5D
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Unity Learn tutorials filtered for augmented reality.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - xr
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unity
+    license: Free

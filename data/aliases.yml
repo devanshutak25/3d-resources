@@ -2,9 +2,9 @@
 #
 # Format: { alias: canonical_phrase }
 #   - "alias"            — short form / variant the user might type (lowercase)
-#   - "canonical_phrase" — substring that must appear (case-insensitively) in
-#                          an entry's name, tech tags, skill tags, or
-#                          subsection slug for the alias to apply to it.
+#   - "canonical_phrase" — whole word(s) that must appear (case and hyphens
+#                          ignored) in an entry's name, tech, skill or workflow
+#                          tags, or subsection slug for the alias to apply.
 #
 # At search-index build time:
 #   for each entry, every canonical phrase that matches the entry adds its
@@ -71,6 +71,7 @@ aliases:
   usd: openusd
   hydra: openusd
   alembic: alembic
+  mtlx: materialx
   fbx-format: fbx
 
   # --- Workflow shorthand ---
@@ -79,7 +80,12 @@ aliases:
   pbr: physically based rendering
   ibl: image based lighting
   hdri: high dynamic range
+  hdris: hdr
   mocap: motion capture
+  facial capture: face capture
+  matchmoving: match move
+  rotoscoping: roto
+  rotoscope: roto
   comp: compositing
   vp: virtual production
   vfx: visual effects

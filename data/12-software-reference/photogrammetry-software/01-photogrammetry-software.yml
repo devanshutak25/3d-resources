@@ -40,10 +40,10 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
-  - name: RealityCapture
+  - name: RealityScan (formerly RealityCapture)
     url: https://www.realityscan.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Fast, high-quality photogrammetry (now Epic Games). PPI pricing.
+    description: Epic Games photogrammetry software that builds 3D models from photos and laser scans.
     license: Freemium
     entry_type: software
     best_for: Production photogrammetry
@@ -59,6 +59,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free under $1M annual revenue, $1,250/seat/yr above
+    pricing_last_verified: '2026-12-13'
   - name: Agisoft Metashape
     url: https://www.agisoft.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -80,6 +82,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Standard $179, Professional $3,499 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Polycam
     url: https://poly.cam/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -101,6 +105,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free tier; Basic $150/yr, Business $400/yr per user
+    pricing_last_verified: '2026-12-13'
   - name: KIRI Engine
     url: https://www.kiriengine.app/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -121,6 +127,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free tier; Pro $79.99/yr
+    pricing_last_verified: '2026-12-13'
   - name: 3DF Zephyr
     url: https://www.3dflow.net/3df-zephyr-photogrammetry-software/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -140,27 +148,32 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free (50 photos); Lite €199 perpetual; full version €250/mo or €4,200 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Scaniverse (Niantic)
     url: https://scaniverse.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Free mobile scanning, Gaussian splat support.
-    license: Free
+    description: Phone scanning app that makes Gaussian splats and meshes, with a web workspace. Commercial rights start at the Pro plan.
+    license: Freemium
     entry_type: software
     best_for: Mobile scan, Gaussian splat
     tags:
       platform:
         - ios
         - android
+        - web
       tech:
         - photogrammetry
         - gaussian-splatting
     readme_tags:
-      - Free Mobile
+      - Mobile Scan
       - Gaussian Splat
     url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free plan; Plus $20/mo; Pro $50/mo adds commercial rights
+    pricing_last_verified: '2026-12-13'
   - name: Postshot
     url: https://www.jawset.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -181,6 +194,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/photogrammetry-scanning
+    pricing: Free non-commercial; Indie €17/mo, Studio €39/mo, billed annually
+    pricing_last_verified: '2026-12-13'
   - name: CloudCompare
     url: https://www.danielgm.net/cc/
     added_at: '2026-04-16T21:13:44.000Z'

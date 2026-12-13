@@ -163,8 +163,8 @@ entries:
         - web
   - name: YanSculpts
     url: https://www.youtube.com/@yansculpts
-    added_at: '2026-04-19T19:05:38.000Z'
-    description: Blender sculpting tutorials, including beginner sword modeling.
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Blender sculpting tutorials and character sculpting timelapses.
     entry_type: channel
     license: Free
     readme_tags:
@@ -179,6 +179,10 @@ entries:
         - generalist
       platform:
         - web
+      tech:
+        - blender
+    dual_listed_in:
+      - learning-community-industry/youtube-blender
   - name: Yu Fujishiro (NTRCT)
     url: https://www.youtube.com/@YFJSR
     added_at: '2026-04-19T19:05:38.000Z'
@@ -276,3 +280,19 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.560Z'
+  - name: 3DCoat Training Channel
+    url: https://www.youtube.com/@3DCoatTrainingChannel
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: 3DCoat sculpting and texturing tutorials, with native Blender AppLink workflow.
+    entry_type: channel
+    license: Free
+    readme_tags:
+      - 3DCoat
+      - Sculpt
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      platform:
+        - web

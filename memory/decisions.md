@@ -277,3 +277,12 @@ Architectural / structural decisions w/ rationale + date.
 - Declined + closed #103 LRD NPC Bundle ($49) + #104 LRD Living World Bundle ($39): both published on itch 2026-12-10, AI-assisted. #56/#58 rule (fresh paid).
 - Declined + closed #106 Stlify AI: first Wayback capture 2026-11-24, paid-only generation, sole proprietor. #96 rule (new paid AI generators).
 - Declined + closed (user 2026-12-12) #107 TextureForSale (founder-submitted): paid EUR 59-1,499 per texture. Domain registered 2025-03 but still parked 2025-07; store products date from 2026-08. Site claims "over 2,000 textures", sitemap lists about 500. No outside reviews found. Photos only, no PBR maps stated. #56/#58 rule. Resubmit invited once reviewed.
+
+## 2026-12-13: Site audit fixes
+- README is an index; entries live in generated `catalog/NN-<section>.md` (user). Reason: GitHub cut the 1.34 MB README at 512,000 bytes.
+- Closed studios keep their row with `closed: <year>` and no links (user). Never flag without proof.
+- Hijacked links: repoint to a verified official page, else delete (studio) or deprecate (entry).
+- `opensource-alt` is shown as "Open Source" and stays only on Open Source rows.
+- Code under MIT with non-commercial weights is Free NC (F5-TTS, MoGe).
+- Auto-opened groups close on clear (reverses the 2026-05-04 rule).
+- Session recording stays at 100%, no consent prompt (user). No CSP yet.

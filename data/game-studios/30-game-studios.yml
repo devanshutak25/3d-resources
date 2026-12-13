@@ -9,6 +9,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Cat Cafe Manager
     url_status: ok
@@ -24,6 +25,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - Car Dealer Simulator
     url_status: ok
@@ -58,6 +60,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Charlie the Duck
     url_status: ok
@@ -225,6 +228,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Far Far West
     founded: 2020
@@ -277,6 +281,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Looking For Fael
     founded: 2018
@@ -295,6 +300,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Lempo
     founded: 2021
@@ -395,6 +401,8 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - Cult Vacui
     url_status: ok
@@ -408,8 +416,10 @@ studios:
       country: Spain
     segments:
       - indie
+      - vr
     platforms:
       - pc
+      - vr
     notable:
       - Maestro VR
     founded: 2022
@@ -528,6 +538,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'ZanZarah: The Hidden Portal'
       - Valhalla Hills
@@ -548,6 +559,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - mobile
     notable:
       - American Truck Simulator
       - Bus Driver
@@ -571,6 +583,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Amnesia: The Dark Descent'
       - SOMA
@@ -808,6 +821,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Long Live the Queen
       - Black Closet
@@ -873,6 +887,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Warhammer 40,000: Space Wolf'
       - Postal Babes
@@ -895,6 +911,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     parent: Microids
     notable:
       - 'Runaway 2: The Dream of the Turtle'
@@ -917,6 +935,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Mutazione
       - Sportsfriends
@@ -956,6 +976,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Blocks That Matter
       - Seasons After Fall

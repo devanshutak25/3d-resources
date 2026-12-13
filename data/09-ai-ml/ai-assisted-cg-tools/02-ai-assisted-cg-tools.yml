@@ -2,7 +2,7 @@ entries:
   - name: EdenLive (VAST)
     url: https://github.com/VAST-AI-Research/EdenLive
     description: Open-source real-time generative renderer that turns rough visuals or any visual reference into detailed video at 24+ fps; 5B and 14B weights on Hugging Face.
-    pricing: Free (Apache 2.0)
+    pricing: Free (Apache 2.0); workbench uses non-commercial FLUX weights
     license: Open Source
     entry_type: tool
     tags:
@@ -29,6 +29,7 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.396Z'
+    pricing_last_verified: '2026-12-13'
   - name: LTX-2.5 Alpha Gen IC-LoRA
     url: https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Alpha-Gen
     description: IC-LoRA for LTX-2.5 that turns an RGB video into a frame-aligned grayscale alpha matte without green screen, masks or prompts; up to 1920x1088, 145 frames.
@@ -355,3 +356,30 @@ entries:
     added_at: '2026-11-10T11:10:44.587Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Bezi
+    url: https://www.bezi.com/
+    added_at: '2026-05-22T16:48:26.000Z'
+    description: Desktop AI assistant that connects to Unity and Unreal Engine projects to edit scenes, scripts and assets.
+    pricing: Free trial, Pro $20/mo
+    license: Paid
+    entry_type: software
+    best_for: AI help inside Unity and Unreal projects
+    tags:
+      output:
+        - games
+      platform:
+        - win
+        - mac
+      skill:
+        - beginner
+        - intermediate
+      tech:
+        - ai-generative
+        - unity
+        - unreal
+    readme_tags:
+      - Unity
+      - Unreal Engine
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    pricing_last_verified: '2026-12-13'

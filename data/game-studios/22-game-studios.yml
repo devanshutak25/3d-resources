@@ -49,6 +49,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Trailer Trashers
       - Rover Wars
@@ -88,6 +90,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Railroad Ink Challenge
       - 'Similo: The Card Game'
@@ -144,6 +147,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Fights in Tight Spaces
       - Knights in Tight Spaces
@@ -184,6 +188,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Shelter
       - Pid
@@ -226,6 +231,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Futuridium EP Deluxe
       - On Your Tail
@@ -258,7 +265,7 @@ studios:
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Iron Gate Studio
     url: https://irongate.se/
-    description: Developer of Valheim, owned by Coffee Stain Studios.
+    description: Independent developer of Valheim. Coffee Stain publishes the game and holds a minority stake.
     hq:
       country: Sweden
     segments:
@@ -266,7 +273,6 @@ studios:
     platforms:
       - pc
       - console
-    parent: Coffee Stain Studios
     notable:
       - Valheim
     founded: 2019
@@ -301,6 +307,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Cobalt WASD
       - 'Harvest: Massive Encounter'
@@ -319,6 +326,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Double Kick Heroes
     founded: 2016
@@ -355,6 +363,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Scribble It!
     founded: 2019
@@ -373,6 +382,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Sune och hans Värld - Pussjakten
       - Backpacker 3
@@ -389,8 +399,11 @@ studios:
       country: Serbia
     segments:
       - indie
+      - mobile
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Farm It!
     social:
@@ -501,6 +514,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - I Hate Running Backwards
     social:
@@ -518,6 +532,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Blek
       - Frost
@@ -599,6 +615,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Zenge
       - OXXO
@@ -651,8 +669,11 @@ studios:
       country: Spain
     segments:
       - indie
+      - vr
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Red Matter
       - Red Matter 2
@@ -734,6 +755,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Gord
     founded: 2020
@@ -804,6 +826,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Tainted Grail: Conquest'
     social:
@@ -820,6 +843,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Amber's Magic Shop
       - The Curse Of Mantras
@@ -840,6 +865,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Minute of Islands
       - The Inner World
@@ -885,9 +912,10 @@ studios:
       city: Copenhagen
       country: Denmark
     segments:
-      - indie
+      - mobile
     platforms:
       - pc
+      - mobile
     notable:
       - Simon's Cat - Story Time
     founded: 2009

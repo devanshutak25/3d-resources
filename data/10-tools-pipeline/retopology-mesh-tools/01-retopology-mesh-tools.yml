@@ -41,8 +41,8 @@ entries:
   - name: Retopo MT
     url: https://gumroad.com/l/cNGNb
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Tool for retopo, you use it in addition with other addons or tools in Blender, in Edit Mode.
-    license: Paid
+    description: Blender Edit Mode add-on for retopology that works alongside other add-ons such as BSurfaces.
+    license: Free
     entry_type: plugin
     readme_tags:
       - Blender
@@ -60,6 +60,8 @@ entries:
         - linux
       tech:
         - blender-addon
+    pricing: Pay what you want ($0+)
+    pricing_last_verified: '2026-12-13'
   - name: Instant Meshes Remesh
     url: https://blenderartists.org/t/instant-meshes-remesh/1114982
     added_at: '2026-04-19T17:15:03.000Z'

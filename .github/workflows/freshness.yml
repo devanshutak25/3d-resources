@@ -38,12 +38,6 @@ jobs:
       - name: Ingest 80 Level
         run: node scripts/ingest-80lvl.js
         continue-on-error: true
-      - name: Ingest YouTube channels
-        run: node scripts/ingest-youtube.js
-        continue-on-error: true
-      - name: Ingest Gumroad creators
-        run: node scripts/ingest-gumroad.js
-        continue-on-error: true
 
       # --- Digest ---
       - name: Build freshness digest
@@ -52,9 +46,17 @@ jobs:
           node scripts/freshness-digest.js
           echo "month=$(date -u +%Y-%m)" >> $GITHUB_OUTPUT
 
+      # Before the PR step: the digest exists only on this runner, so a PR failure must not lose it.
+      - name: Open digest issue
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
+        with:
+          title: "Freshness digest: ${{ steps.digest.outputs.month }}"
+          content-filepath: _maintenance/freshness-${{ steps.digest.outputs.month }}.md
+          labels: maintenance,freshness
+
       # PR-based: avoids branch protection on main and surfaces changes for review.
       - name: Open PR with stale/archived flags + digest artifacts
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "chore(maintenance): freshness ${{ steps.digest.outputs.month }}"
@@ -71,11 +73,4 @@ jobs:
           # data/** ONLY. Everything under _maintenance/ is gitignored, so listing it
           # here can never produce a commit and makes the action `git add` ignored paths.
           add-paths: data/**
-          labels: maintenance,freshness
-
-      - name: Open digest issue
-        uses: peter-evans/create-issue-from-file@v6
-        with:
-          title: "Freshness digest: ${{ steps.digest.outputs.month }}"
-          content-filepath: _maintenance/freshness-${{ steps.digest.outputs.month }}.md
           labels: maintenance,freshness

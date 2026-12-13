@@ -654,7 +654,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
   - name: RDBK Studios
-    url: https://www.rdbkstudios.com/
+    url: https://playrenown.com/
     description: Melbourne indie studio run by a small team of artists, making Renown, a PC game in Steam early access since 2025.
     hq:
       city: Melbourne
@@ -666,8 +666,8 @@ studios:
     notable:
       - Renown
     added_at: '2026-11-08T22:14:00.404Z'
-    url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
   - name: Radiobush
     url: https://radiobush.com/
     description: Independent puzzle game studio, started in Tasmania and now based in Melbourne, maker of Lighthaze World and the fishing automation game FishOmatic.

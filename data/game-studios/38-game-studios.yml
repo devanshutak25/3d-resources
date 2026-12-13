@@ -268,6 +268,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    closed: 2024
+    notes: 'Closed: own site says it shut down on 2024-05-01.'
   - name: Jyamma Games
     url: https://jyammagames.com/
     description: 'Italian developer of the soulslike action RPG Enotria: The Last Song.'
@@ -303,6 +305,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    closed: 2025
+    notes: 'Closed: insolvent November 2024, founder announced the closure in March 2025. https://www.vidaextra.com/industria/estudio-espanol-tequila-works-dejarnos-juegazos-como-rime-song-of-nunu-ha-cerrado-sus-puertas-definitivamente'
   - name: Reikon Games
     url: https://reikongames.com/
     description: Warsaw developer of the cyberpunk action game Ruiner.
@@ -344,6 +348,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'The Red Solstice 2: Survivors'
     url_status: ok
@@ -755,6 +760,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - BeamNG.drive
     url_status: redirect

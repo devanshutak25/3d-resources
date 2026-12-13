@@ -85,8 +85,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:30:25.405Z'
-  - name: Yourside 3D
-    url: https://en.yourside3d.com.br/
+  - name: Yourside Maquetes
+    url: https://yourside.com.br/en
     description: Architectural visualization company making 3D images, video, 360 tours, VR and AR.
     hq:
       city: São Paulo
@@ -98,7 +98,7 @@ studios:
     markets:
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:30:25.448Z'
   - name: MOSO Studio
     url: https://moso-studio.com/

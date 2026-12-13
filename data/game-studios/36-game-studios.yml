@@ -154,6 +154,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Mother Russia Bleeds
       - Heave Ho
@@ -240,6 +241,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Unforeseen Incidents
     social:
@@ -256,6 +259,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Monster Sanctuary
       - Aethermancer
@@ -277,9 +281,11 @@ studios:
       - GP Challenge
       - California Watersports
     founded: 1998
+    closed: 2024
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    notes: 'Closed: company 03663604 dissolved 2024-02-13. https://find-and-update.company-information.service.gov.uk/company/03663604'
   - name: megazebra
     url: https://www.megazebra.com/
     description: 'Mobile game developer behind Desperate Housewives: The Game.'
@@ -331,6 +337,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Unexplored
       - 'Unexplored 2: The Wayfarer''s Legacy'
@@ -347,8 +355,10 @@ studios:
       country: Netherlands
     segments:
       - indie
+      - vr
     platforms:
       - pc
+      - vr
     notable:
       - Combat Tested
       - RUMBLE
@@ -457,6 +467,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - RailWorks
       - Train Sim World
@@ -486,11 +498,13 @@ studios:
       - Swords & Soldiers
       - Blightbound
     founded: 2007
+    closed: 2023
     social:
       instagram: https://www.instagram.com/ronimogamesofficial
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    notes: 'Closed: declared bankrupt 2023-08-22. https://en.wikipedia.org/wiki/Ronimo_Games'
   - name: Senile Team
     url: https://www.senileteam.com/
     description: Developer of Beats of Rage and Rush Rush Rally Racing.
@@ -540,6 +554,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Journey Down
       - 'The Journey Down: Chapter Two'
@@ -561,6 +577,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Insane
       - Project Torque
@@ -682,6 +701,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Keep Driving
       - Sea Salt
@@ -720,6 +740,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Oil Rush
     founded: 2005
@@ -805,6 +826,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Lords of the Fallen
       - The Surge
@@ -891,6 +913,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Night Call
     social:
@@ -927,6 +950,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Unruly Heroes
       - Have a Nice Death

@@ -165,12 +165,12 @@ entries:
         - mac
         - linux
   - name: BookGen
-    url: https://www.oweissbarth.de/software/book-gen-blender-addon/
+    url: https://www.oweissbarth.de/software/bookgen/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Generates rows of books on shelves in Blender.
     entry_type: plugin
-    license: Free
-    url_last_verified: '2026-12-02'
+    license: Open Source
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -184,6 +184,8 @@ entries:
         - win
         - mac
         - linux
+    pricing: Free (GPL-3.0)
+    pricing_last_verified: '2026-12-13'
   - name: QBlocker
     url: https://qblockerdocs.readthedocs.io/
     added_at: '2026-04-19T17:15:03.000Z'
@@ -307,6 +309,8 @@ entries:
         - win
         - mac
         - linux
+    pricing: $79 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Jet Fluids
     url: https://github.com/PavelBlend/blender-jet-fluids-addon
     added_at: '2026-04-19T17:29:43.000Z'

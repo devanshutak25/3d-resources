@@ -210,7 +210,7 @@ entries:
         - blender
     deprecated: true
     notes: Site is a read-only archive since 2026-10-12, posting closed (checked 2026-11-05).
-  - name: ☕Blender.Today
+  - name: Blender.Today
     url: https://blender.community/c/today/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Community-driven Blender news, chat, and live streams! Stream playlist.
@@ -226,7 +226,7 @@ entries:
         - web
       tech:
         - blender
-  - name: 🖱️Right-Click Select
+  - name: Right-Click Select
     url: https://blender.community/c/rightclickselect/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Got an idea for a feature that you think Blender absolutely must have?
@@ -479,7 +479,7 @@ entries:
         - web
       tech:
         - ai-generative
-  - name: 🌐 Visual Production ~ reddit
+  - name: r/virtualproduction
     url: https://www.reddit.com/r/virtualproduction/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Virtual production subreddit. LED stages and real-time workflows for movies and live events.
@@ -495,7 +495,7 @@ entries:
         - web
       output:
         - film-vfx
-  - name: 🌐 UnrealEngine5 ~ reddit
+  - name: r/UnrealEngine5
     url: https://www.reddit.com/r/UnrealEngine5/
     added_at: '2026-04-19T17:15:03.000Z'
     description: UE5 technical posts, rarely showcase.

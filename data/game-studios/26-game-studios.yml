@@ -44,6 +44,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Across the Grooves
       - Seers Isle
@@ -133,6 +134,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Bug Butcher
     social:
@@ -150,6 +152,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Ground of Aces
       - 'First Strike: Final Hour'
@@ -166,9 +170,11 @@ studios:
       city: Gdańsk
       country: Poland
     segments:
-      - indie
+      - mobile
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Cooking Festival
     url_status: ok
@@ -318,8 +324,11 @@ studios:
       country: Germany
     segments:
       - indie
+      - co-dev
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - 'Crashday: Redline Edition'
     url_status: ok
@@ -354,6 +363,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Eternal Threads
     founded: 2015
@@ -372,6 +382,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Motor Strike: Racing Rampage'
     careers: https://fivexgames.com/join-us/
@@ -405,6 +416,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Welcome to Elk
       - Spitkiss
@@ -717,6 +730,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Floodland
       - Weedcraft Inc
@@ -736,6 +751,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Smells Like a Mushroom
       - Kamikaze Veggies
@@ -774,6 +791,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Ultimate Ski Jumping 2020
       - 'Go All Out: Free To Play'
@@ -786,7 +805,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: weltenbauer.
-    url: https://website-dev.weltenbauer-se.com/
+    url: https://weltenbauer-se.com/
     description: Developer of Construction Simulator.
     hq:
       city: Wiesbaden
@@ -802,8 +821,8 @@ studios:
     founded: 2008
     social:
       linkedin: https://www.linkedin.com/company/weltenbauer-se
-    url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Fireline Games
     url: https://firelinegames.com/
@@ -907,6 +926,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 'Bud Spencer & Terence Hill: Slaps and Beans'
       - The Darkest Tales

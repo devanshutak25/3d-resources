@@ -91,10 +91,10 @@ entries:
         - opensource-alt
       platform:
         - web
-  - name: axys
+  - name: Axmol
     url: https://github.com/axmolengine/axmol
     added_at: '2026-04-16T21:13:44.000Z'
-    description: A fork of Cocos2d-x-4.0, it has Full Support OpenAL for all platforms, single texture multi GPU texture handler and C++ 17.
+    description: MIT-licensed C++ and Lua engine for 2D and 3D games on mobile, desktop and WebAssembly. Continues Cocos2d-x 4.0.
     license: Open Source
     entry_type: software
     url_last_verified: '2026-12-02'
@@ -112,7 +112,7 @@ entries:
   - name: UPBGE (site)
     url: https://upbge.org/
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Open-source 3D game engine forked from old Blender Game Engine, deployed with Blender itself. [![][repo]](https://github.com/UPBGE/upbge)
+    description: Open-source 3D game engine forked from old Blender Game Engine, deployed with Blender itself.
     entry_type: software
     license: Open Source
     url_last_verified: '2026-12-02'
@@ -194,6 +194,9 @@ entries:
         - rendering
       platform:
         - web
+    license: Open Source
+    pricing: Free (zlib license)
+    pricing_last_verified: '2026-12-13'
   - name: Wicked Engine
     url: https://wickedengine.net/
     description: Open-source C++ 3D engine with real-time path tracing, Lua scripting and VRM support.
@@ -421,7 +424,7 @@ entries:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.682Z'
   - name: CNA
-    url: https://github.com/openeggbert/cna
+    url: https://github.com/libcna/cna
     description: C++23 reimplementation of the XNA 4.0 API on SDL3 with SDL_GPU, OpenGL, WebGPU and DX9 backends; work in progress that runs most XNA samples.
     pricing: Free (Ms-PL)
     license: Open Source
@@ -444,7 +447,7 @@ entries:
       - C++
       - XNA
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-08T19:03:24.683Z'
   - name: Sedulous Engine
     url: https://github.com/SedulousWorks/SedulousEngine
@@ -607,6 +610,9 @@ entries:
     added_at: '2026-11-10T11:10:44.335Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    license: Open Source
+    pricing: Free (MIT)
+    pricing_last_verified: '2026-12-13'
   - name: Nu Game Engine
     url: https://github.com/bryanedds/Nu
     description: Functional game engine written in F#. Free for noncommercial use, commercial license $99 per year.
@@ -684,3 +690,16 @@ entries:
     added_at: '2026-11-10T11:10:44.593Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Turbulenz
+    url: https://github.com/turbulenz/turbulenz_engine
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: HTML5 2D and 3D game framework for browsers, desktop and mobile. Last updated in 2023.
+    entry_type: software
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+    license: Open Source

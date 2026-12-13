@@ -1,20 +1,20 @@
 #!/bin/bash
-# Build: data/*.yml → README.md → _site/index.html + _site/data.json
-# Hybrid (c): data/ is source of truth; README.md is derived.
+# Build: data/*.yml → _site/index.html + _site/data.json
+# Hybrid (c): data/ is source of truth. This build writes only _site/; README.md and
+# catalog/ are written by scripts/render.js (npm run render; render-readme.yml on main).
 
 set -e
 
 npm ci
 
+# Stop before anything is rendered or deployed if data/ is invalid.
+node scripts/validate.js
+
 # Start from an empty _site/ so pages for removed sections, subsections or tags
 # never linger in a local build or deploy.
 rm -rf _site
 
-# Step 1: render the FULL catalog into README.md — build-html.js reads it as input
-# to emit the site's index.html (single-page catalog with all entries).
-node scripts/render.js > README.md
-
-# Step 2: build HTML site from README.md (consumes full README.md)
+# Step 2: build index.html (single-page catalog with all entries, rendered by render.js in process)
 node scripts/build-html.js
 
 # Step 2b: generate per-section OG PNGs (1200×630) used by section pages
@@ -36,6 +36,10 @@ node scripts/build-tag-pages.js _site/data.json _site/tags
 # Step 4c: emit the studio directories at /studios/ + /game-studios/ (data/studios/, data/game-studios/, own schemas).
 node scripts/build-studios-page.js
 
+# Step 4d: emit /privacy/ and the Cloudflare Pages response headers.
+node scripts/build-privacy-page.js
+cp _headers _site/_headers
+
 # Step 5: vendor MiniSearch UMD + build serialized search index
 mkdir -p _site/assets/js/vendor
 cp node_modules/minisearch/dist/umd/index.js _site/assets/js/vendor/minisearch.js
@@ -56,5 +60,11 @@ node scripts/build-feed.js
 # subsection (+ tag) pages that exist on disk by this point.
 node scripts/build-sitemap.js
 
+# Step 9b: add ?v=<content hash> to script and stylesheet URLs in every page.
+node scripts/version-assets.js _site
+
 # Step 10: fail the build if any internal link or in-page anchor is broken.
 node scripts/check-built-links.js _site
+
+# Step 11: fail the build if a used icon is missing from the self-hosted icon font.
+node scripts/check-icons.js _site

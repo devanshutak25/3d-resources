@@ -1124,6 +1124,7 @@ studios:
       - aaa
     platforms:
       - pc
+      - mobile
     parent: NCSoft
     notable:
       - Guild Wars 2

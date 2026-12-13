@@ -462,9 +462,9 @@ entries:
   - name: Lygia
     url: https://www.lygia.xyz/
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Multi-language shader library of reusable functions.
+    description: Granular, multi-language shader library of reusable functions.
     entry_type: tool
-    license: Free
+    license: Free NC
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -473,6 +473,8 @@ entries:
         - material-authoring
       platform:
         - web
+    pricing: Free for non-commercial use (Prosperity 3.0); sponsors and contributors get a commercial license
+    pricing_last_verified: '2026-12-13'
   - name: Pyro Shader (Redshift, Arnold, RenderMan)
     url: https://sadjad.gumroad.com/l/PvjRz?recommended_by=search
     added_at: '2026-04-19T17:15:03.000Z'

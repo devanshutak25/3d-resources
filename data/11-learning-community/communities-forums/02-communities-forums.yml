@@ -8,11 +8,12 @@ entries:
     readme_tags:
       - General 3D
       - Discord
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2026-12-13'
+    url_status: broken
     tags:
       platform:
         - web
+    deprecated: true
   - name: 3D Modeling Discord
     url: https://discord.com/invite/Uy9frkU
     added_at: '2026-05-11T17:49:13.000Z'
@@ -225,7 +226,7 @@ entries:
         - web
       tech:
         - blender
-  - name: 🔌 Developer Portal
+  - name: Blender Developer Portal
     url: https://developer.blender.org/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender development hub. Links to the DevTalk forum and the developers blog.
@@ -253,7 +254,7 @@ entries:
         - web
       tech:
         - blender
-  - name: 💬blender.chat
+  - name: blender.chat
     url: https://blender.chat/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Official Blender chat server for artists and developers.

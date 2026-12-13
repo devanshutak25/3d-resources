@@ -4,7 +4,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Free motion-capture dataset from Bandai Namco R&D for research and personal use.
     entry_type: asset-source
-    license: Free
+    license: Free NC
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -14,6 +14,8 @@ entries:
         - web
     stale: true
     last_pushed: '2023-07-04'
+    pricing: Free for non-commercial use (CC BY-NC 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: CMU Graphics Lab Motion Capture Database
     url: http://mocap.cs.cmu.edu/
     added_at: '2026-10-05T12:00:00.000Z'

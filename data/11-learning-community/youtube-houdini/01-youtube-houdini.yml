@@ -177,10 +177,10 @@ entries:
         - houdini
       platform:
         - web
-  - name: Asis FX
+  - name: AxisFX
     url: https://www.youtube.com/@AxisDesignerGFX
     added_at: '2026-04-16T19:59:30.000Z'
-    description: YouTube channel by AxisFX with 3D motion graphics and FX tutorials.
+    description: YouTube channel by AxisFX with Houdini HDAs, Cinema 4D plugins and short tool tutorials.
     entry_type: channel
     license: Free
     readme_tags:
@@ -218,10 +218,10 @@ entries:
         - procedural
       platform:
         - web
-  - name: Auto Cache Out Tool
+  - name: Ron (ron4431)
     url: https://www.youtube.com/@ron4431
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Houdini tool for managing caches and .hip files. Lays down the caching nodes and auto-creates render output directories.
+    description: YouTube channel with Houdini simulation, VEX and Python videos, including the Auto Cache Out tool.
     entry_type: channel
     license: Free
     readme_tags:

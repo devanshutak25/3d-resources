@@ -252,12 +252,12 @@ entries:
     stale: true
     last_pushed: '2019-12-10'
   - name: Unity Editor Helper
-    url: https://github.com/JefferiesTube/UnityEditorHelper
+    url: https://github.com/DerTomDerTwitch/UnityEditorHelper
     added_at: '2026-04-19T17:29:43.000Z'
     description: Scripts that make editor scripting in Unity easier.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -542,9 +542,9 @@ entries:
   - name: Hogwarts
     url: https://github.com/OpenHogwarts/hogwarts
     added_at: '2026-04-19T17:29:43.000Z'
-    description: Open-source Harry Potter sandbox game made in Unity.
+    description: Harry Potter sandbox game made in Unity, with public source code.
     entry_type: reference
-    license: Open Source
+    license: Free NC
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -554,12 +554,10 @@ entries:
         - win
         - mac
         - linux
-      tech:
-        - opensource-alt
-    readme_tags:
-      - opensource-alt
     stale: true
     last_pushed: '2023-11-23'
+    pricing: Free for non-commercial use (CC BY-NC 3.0)
+    pricing_last_verified: '2026-12-13'
   - name: Unitystation
     url: https://github.com/unitystation/unitystation
     added_at: '2026-04-19T17:29:43.000Z'
@@ -580,12 +578,12 @@ entries:
     readme_tags:
       - opensource-alt
   - name: San Andreas Unity
-    url: https://github.com/GTA-ASM/SanAndreasUnity
+    url: https://github.com/in0finite/SanAndreasUnity
     added_at: '2026-04-19T17:29:43.000Z'
     description: Open-source port of GTA San Andreas to Unity.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -601,12 +599,12 @@ entries:
     stale: true
     last_pushed: '2023-06-16'
   - name: MafiaUnity
-    url: https://github.com/OpenMafia/MafiaUnity
+    url: https://github.com/MafiaHub/MafiaUnity
     added_at: '2026-04-19T17:29:43.000Z'
     description: Open-source Mafia game framework for Unity.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -910,12 +908,12 @@ entries:
       workflow:
         - animation
   - name: Game View Maximizer
-    url: https://github.com/tomori-hikage/game-view-maximizer
+    url: https://github.com/right2sky/game-view-maximizer
     added_at: '2026-04-19T17:29:43.000Z'
     description: Maximizes the Unity game view with a keyboard shortcut.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:

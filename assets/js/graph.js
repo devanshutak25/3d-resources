@@ -46,12 +46,19 @@
   const DEFAULT_KINDS = new Set(['section', 'subsection']);
 
   const SPHERE_SEG = isLowEnd ? [8, 6] : [16, 12];
+  const COOLDOWN_TICKS = isLowEnd ? 120 : 200;
 
   const LINK_BASE_RGB       = '180,190,210';
   const LINK_BASE_ALPHA     = 0.5;
   const LINK_HIGHLIGHT_RGB  = '125,211,252';
   const LINK_HIGHLIGHT_ALPHA = 0.85;
-  const LINK_DIM_ALPHA      = 0.12;
+  const LINK_DIM_FACTOR     = 0.25;
+  const LINK_ALPHA_BUDGET   = 750; // total opacity shared by all links, so thousands do not white out the view
+  const ENTRY_RADIUS        = 2;
+
+  // Above this many nodes the blocking pre-render layout is skipped: it
+  // froze the page for seconds.
+  const DENSE_NODES = 1000;
 
   const STORAGE_ONBOARD_KEY = 'graph-onboard-v1';
 
@@ -64,8 +71,10 @@
     expandedSubs: new Set(),
     hoveredNode: null,
     selectedNode: null,
-    highlightLinks: new Set(),
     highlightNodes: new Set(),
+    linkLines: null,
+    entrySpheres: null,
+    refocus: null,
     nodeAdj: new Map(),
     paused: false
   };
@@ -93,7 +102,7 @@
     if (n.kind === 'section') return 10.5;
     if (n.kind === 'subsection') return 0.75 * Math.max(6, 6 + Math.min(10, Math.sqrt(n.entryCount || 0) * 1.2));
     if (n.kind === 'tag') return 3;
-    return 2; // entry
+    return ENTRY_RADIUS;
   }
   function buildVisibleData() {
     const visible = new Set();
@@ -116,26 +125,93 @@
     const links = [];
     for (const e of state.raw.edges) {
       if (!visible.has(e.source) || !visible.has(e.target)) continue;
-      links.push({ source: e.source, target: e.target, kind: e.kind, _id: e.id });
+      links.push({ source: state.nodesById.get(e.source), target: state.nodesById.get(e.target), kind: e.kind });
     }
     return { nodes, links };
   }
 
   function refreshGraph() {
     const data = buildVisibleData();
-    state.Graph.graphData(data);
+    state.Graph
+      .warmupTicks(data.nodes.length > DENSE_NODES ? 0 : isLowEnd ? 30 : 60)
+      .graphData(data);
+    if (state.selectedNode && !data.nodes.includes(state.selectedNode)) clearSelection();
+    else recomputeHighlights();
   }
 
-  function rgba(rgb, a) { return `rgba(${rgb},${a})`; }
-
-  function linkColor(link) {
-    const hasHi = state.highlightLinks.size > 0;
-    const isHi = state.highlightLinks.has(link);
-    if (isHi) return rgba(LINK_HIGHLIGHT_RGB, LINK_HIGHLIGHT_ALPHA);
-    if (hasHi) return rgba(LINK_BASE_RGB, LINK_DIM_ALPHA);
-    return rgba(LINK_BASE_RGB, LINK_BASE_ALPHA);
+  // Links and resource spheres are drawn as two batched objects. As separate
+  // meshes they cost one draw call each: over 34,000 with every layer on.
+  function createBatches() {
+    const T = window.THREE;
+    state.linkLines = new T.LineSegments(
+      new T.BufferGeometry(),
+      new T.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false })
+    );
+    state.entrySpheres = new T.InstancedMesh(getSphereGeom(ENTRY_RADIUS), new T.MeshLambertMaterial(), state.raw.counts.entry || 0);
+    for (const obj of [state.linkLines, state.entrySpheres]) {
+      obj.frustumCulled = false;
+      state.Graph.scene().add(obj);
+    }
   }
-  function linkWidth(link) { return state.highlightLinks.has(link) ? 0.65 : 0.3; }
+
+  // Nodes without a position yet (added this frame) are skipped until the next layout tick.
+  function updateBatchPositions() {
+    const { nodes, links } = state.Graph.graphData();
+    const pos = state.linkLines.geometry.getAttribute('position');
+    links.forEach(({ source: s, target: t }, i) => {
+      if (s.x == null || t.x == null) return;
+      pos.setXYZ(i * 2, s.x, s.y, s.z);
+      pos.setXYZ(i * 2 + 1, t.x, t.y, t.z);
+    });
+    pos.needsUpdate = true;
+    const spheres = state.entrySpheres;
+    const matrix = new window.THREE.Matrix4();
+    let i = 0;
+    for (const n of nodes) {
+      if (n.kind !== 'entry') continue;
+      if (n.x != null) spheres.setMatrixAt(i, matrix.setPosition(n.x, n.y, n.z));
+      i++;
+    }
+    spheres.count = i;
+    spheres.instanceMatrix.needsUpdate = true;
+  }
+
+  // `ids`: hovered/selected node ids. Their links and neighbors stay lit, the rest dims.
+  function updateBatchColors(ids) {
+    const T = window.THREE;
+    const { nodes, links } = state.Graph.graphData();
+    const rgba = (rgb, a) => [...new T.Color(`rgb(${rgb})`).toArray(), a];
+    const hi = rgba(LINK_HIGHLIGHT_RGB, LINK_HIGHLIGHT_ALPHA);
+    const alpha = Math.min(LINK_BASE_ALPHA, LINK_ALPHA_BUDGET / links.length);
+    const base = rgba(LINK_BASE_RGB, ids.size ? alpha * LINK_DIM_FACTOR : alpha);
+    const count = links.length * 2;
+    let geom = state.linkLines.geometry;
+    if (geom.getAttribute('position')?.count !== count) {
+      geom.dispose();
+      geom = state.linkLines.geometry = new T.BufferGeometry();
+      geom.setAttribute('position', new T.BufferAttribute(new Float32Array(count * 3), 3));
+      geom.setAttribute('color', new T.BufferAttribute(new Float32Array(count * 4), 4));
+    }
+    const colors = geom.getAttribute('color');
+    links.forEach((l, i) => {
+      const c = ids.has(l.source.id) || ids.has(l.target.id) ? hi : base;
+      colors.array.set(c, i * 8);
+      colors.array.set(c, i * 8 + 4);
+    });
+    colors.needsUpdate = true;
+
+    const bg = new T.Color('#0b0b0d');
+    let i = 0;
+    for (const n of nodes) {
+      if (n.kind !== 'entry') continue;
+      const color = new T.Color(colorOf(n));
+      // Colors mix in linear light, so 0.9 here looks like the 0.35 opacity of other dimmed nodes.
+      if (ids.size && !state.highlightNodes.has(n.id)) color.lerp(bg, 0.9);
+      state.entrySpheres.setColorAt(i++, color);
+    }
+    if (i) state.entrySpheres.instanceColor.needsUpdate = true;
+    updateBatchPositions();
+  }
 
   function makeLabelSprite(text, opts) {
     if (!window.SpriteText) return null;
@@ -151,11 +227,12 @@
   }
 
   // Shared geometries/materials for the custom kinds. Sections (12) and tags
-  // (~92) are the only kinds with bespoke meshes — entries and subsections fall
-  // back to the library's instanced default sphere (one draw call vs ~3000).
+  // (~92) are the only kinds with bespoke meshes — subsections fall back to the
+  // library's default sphere, and entries are drawn in one batch (createBatches).
   const sharedGeom = {};
-  function getSectionGeom(radius) {
-    const key = 'sec:' + radius;
+  let entryHitMaterial = null;
+  function getSphereGeom(radius) {
+    const key = 'sphere:' + radius;
     if (!sharedGeom[key]) sharedGeom[key] = new window.THREE.SphereGeometry(radius, SPHERE_SEG[0], SPHERE_SEG[1]);
     return sharedGeom[key];
   }
@@ -168,32 +245,36 @@
   function makeNodeObject(n) {
     const T = window.THREE;
     if (!T) return null;
-    // Entry + subsection use the library's default instanced sphere via
-    // nodeVal/nodeColor — vastly cheaper on low-end GPUs.
-    if (n.kind !== 'section' && n.kind !== 'tag') return null;
+    // Subsections use the library's default sphere via nodeVal/nodeColor.
+    if (n.kind === 'subsection') return null;
 
     const radius = radiusOf(n);
+
+    // Never drawn (see createBatches), but the library needs it for hover, click and drag.
+    if (n.kind === 'entry') {
+      const mesh = new T.Mesh(getSphereGeom(radius), entryHitMaterial || (entryHitMaterial = new T.MeshBasicMaterial({ visible: false })));
+      mesh.frustumCulled = false;
+      return mesh;
+    }
 
     if (n.kind === 'tag') {
       const mat = new T.MeshLambertMaterial({ color: TAG_COLOR, transparent: true, opacity: 0.95, flatShading: true });
       const mesh = new T.Mesh(getTagGeom(radius), mat);
-      n.__mat = mat; n.__obj = mesh; n.__radius = radius;
+      n.__mat = mat;
       return mesh;
     }
 
     // section
     const sphereMat = new T.MeshLambertMaterial({ color: colorOf(n), transparent: true, opacity: 0.95 });
-    const sphere = new T.Mesh(getSectionGeom(radius), sphereMat);
-    n.__mat = sphereMat; n.__radius = radius;
+    const sphere = new T.Mesh(getSphereGeom(radius), sphereMat);
+    n.__mat = sphereMat;
     const grp = new T.Group();
     grp.add(sphere);
     const sprite = makeLabelSprite(n.label, { textHeight: isLowEnd ? 8 : 6, weight: '600' });
     if (sprite) {
       sprite.position.set(0, radius + sprite.textHeight + 1, 0);
-      n.__sectionLabel = sprite;
       grp.add(sprite);
     }
-    n.__obj = grp;
     return grp;
   }
 
@@ -209,16 +290,18 @@
       state._selLabel = null;
       state._selLabelHost = null;
     }
-    if (!node || !node.__obj) return;
+    if (!node || !node.__threeObj) return;
     if (node.kind === 'section') return; // section already has a permanent label
-    const sprite = makeLabelSprite(node.label, { textHeight: 4, weight: '500', bg: 'rgba(125,211,252,0.92)' });
+    const sprite = makeLabelSprite(node.label, { textHeight: node.kind === 'subsection' ? 4 : 2, padding: 1, weight: '500', bg: 'rgba(125,211,252,0.92)' });
     if (!sprite) return;
-    const r = node.__radius || 2;
-    sprite.position.set(0, r + sprite.textHeight + 0.8, 0);
+    sprite.position.set(0, radiusOf(node) + sprite.textHeight + 0.8, 0);
     sprite.color = '#0b0b0d';
+    // Stay readable when other spheres are in front of the selected one.
+    sprite.material.depthTest = false;
+    sprite.renderOrder = 1;
     state._selLabel = sprite;
-    state._selLabelHost = node.__obj;
-    node.__obj.add(sprite);
+    state._selLabelHost = node.__threeObj;
+    node.__threeObj.add(sprite);
   }
 
   function nodeColorFn(n) {
@@ -239,42 +322,26 @@
   }
 
   function recomputeHighlights() {
-    state.highlightLinks.clear();
     state.highlightNodes.clear();
     if (!state.Graph) return;
     const data = state.Graph.graphData();
     const targets = [];
     if (state.selectedNode) targets.push(state.selectedNode);
     if (state.hoveredNode && state.hoveredNode !== state.selectedNode) targets.push(state.hoveredNode);
-    if (targets.length) {
-      const ids = new Set(targets.map(t => t.id));
-      for (const id of ids) state.highlightNodes.add(id);
-      for (const l of data.links) {
-        const s = typeof l.source === 'object' ? l.source.id : l.source;
-        const t = typeof l.target === 'object' ? l.target.id : l.target;
-        if (ids.has(s) || ids.has(t)) {
-          state.highlightLinks.add(l);
-          state.highlightNodes.add(s); state.highlightNodes.add(t);
-        }
+    const ids = new Set(targets.map(t => t.id));
+    for (const id of ids) state.highlightNodes.add(id);
+    for (const l of data.links) {
+      if (ids.has(l.source.id) || ids.has(l.target.id)) {
+        state.highlightNodes.add(l.source.id); state.highlightNodes.add(l.target.id);
       }
     }
-    state.Graph
-      .linkColor(state.Graph.linkColor())
-      .linkWidth(state.Graph.linkWidth());
+    updateBatchColors(ids);
+    // Default spheres of one color share a material, so never dim it in place:
+    // re-setting nodeColor makes the library hand out a separate dim material.
+    state.Graph.nodeColor(nodeColorFn);
     const anyHi = state.highlightNodes.size > 0;
-    // Walk only currently rendered nodes. For custom-mesh kinds we have
-    // n.__mat; for default kinds the library exposes n.__threeObj whose
-    // .material we can dim directly. Skip the full raw.nodes scan.
     for (const n of data.nodes) {
-      const isHi = state.highlightNodes.has(n.id);
-      const op = anyHi ? (isHi ? 0.95 : 0.28) : 0.95;
-      if (n.__mat) {
-        n.__mat.opacity = op;
-      } else if (n.__threeObj && n.__threeObj.material) {
-        const m = n.__threeObj.material;
-        if (!m.transparent) m.transparent = true;
-        m.opacity = op;
-      }
+      if (n.__mat) n.__mat.opacity = anyHi && !state.highlightNodes.has(n.id) ? 0.28 : 0.95;
     }
   }
 
@@ -284,6 +351,14 @@
     attachSelectionLabel(node);
     recomputeHighlights();
     renderSelectedList(node);
+  }
+
+  function clearSelection() {
+    state.refocus = null;
+    setSelected(null);
+    showInfo(null);
+    updateBreadcrumb();
+    history.replaceState(null, '', location.pathname);
   }
 
   function tooltipHtml(n) {
@@ -333,8 +408,11 @@
     if (node.kind === 'subsection' || node.kind === 'section') {
       html += `<div style="margin-top:8px"><a href="/#${escapeHtml(encodeURIComponent(node.anchor))}">Open in main page →</a></div>`;
     }
-    const verb = actionVerb(node);
-    if (verb) html += `<div class="action-hint">${verb}</div>`;
+    if (node.page) {
+      html += `<div style="margin-top:8px"><a href="${escapeHtml(node.page)}">Open tag page →</a></div>`;
+    }
+    // "for details" and "to focus" are already done once the card is open.
+    if (node.kind === 'subsection' && !state.enabledKinds.has('entry')) html += `<div class="action-hint">${actionVerb(node)}</div>`;
     info.innerHTML = html;
     info.classList.add('visible');
   }
@@ -383,7 +461,7 @@
       }
       parts.push(`<strong>${escapeHtml(node.label)}</strong>`);
     } else if (node.kind === 'section') {
-      // already added above
+      parts.push(`<strong>${escapeHtml(node.label)}</strong>`);
     } else if (node.kind === 'tag') {
       parts.push(`<em>tag</em>`, `<strong>${escapeHtml(node.label)}</strong>`);
     }
@@ -391,26 +469,56 @@
     crumb.classList.add('visible');
   }
 
-  function focusNode(nodeId, distance) {
-    const node = state.nodesById.get(nodeId);
-    if (!node) return;
-    if (node.x == null) {
-      // not in current layout (filtered out) — re-feed and try after a frame
-      requestAnimationFrame(() => focusNode(nodeId, distance));
-      return;
-    }
-    if (distance == null) distance = 90;
+  function aimCamera(node, distance) {
     const distRatio = 1 + distance / Math.hypot(node.x || 1, node.y || 1, node.z || 1);
     state.Graph.cameraPosition(
       { x: node.x * distRatio, y: node.y * distRatio, z: node.z * distRatio },
       { x: node.x, y: node.y, z: node.z },
       900
     );
+  }
+
+  function focusNode(nodeId, distance, tries = 0) {
+    const node = state.nodesById.get(nodeId);
+    if (!node) return;
+    if (!node.__threeObj) {
+      // just added, not drawn yet — try again after a frame
+      if (tries < 60) requestAnimationFrame(() => focusNode(nodeId, distance, tries + 1));
+      return;
+    }
+    if (distance == null) distance = 90;
+    aimCamera(node, distance);
+    state.refocus = { node, distance };
     setSelected(node);
     showInfo(node);
     updateBreadcrumb();
     history.replaceState(null, '', '#' + encodeURIComponent(nodeId));
     announce(`Focused ${KIND_LABELS_S[node.kind]} ${node.label}`);
+  }
+
+  // Select a node that may be hidden (search result, legend row, shared link):
+  // turn on whatever makes it visible, then fly to it.
+  function revealNode(id) {
+    const node = state.nodesById.get(id);
+    if (!node) return;
+    if (node.kind === 'entry') {
+      const adj = state.nodeAdj.get(id) || new Set();
+      for (const nb of adj) {
+        const nbNode = state.nodesById.get(nb);
+        if (nbNode && nbNode.kind === 'subsection') state.expandedSubs.add(nb);
+      }
+    }
+    // Entries become visible through their expanded subsection (above);
+    // other kinds need their layer on. Sync the legend row in place rather
+    // than rebuilding the panel, which would drop the control listeners.
+    if (node.kind !== 'entry' && !state.enabledKinds.has(node.kind)) {
+      state.enabledKinds.add(node.kind);
+      const row = document.querySelector(`.legend-row[data-kind="${node.kind}"]`);
+      if (row) { row.classList.remove('disabled'); row.setAttribute('aria-pressed', 'true'); }
+      toast(`Enabled ${KIND_LABELS[node.kind].toLowerCase()} so this match is visible`);
+    }
+    refreshGraph();
+    requestAnimationFrame(() => requestAnimationFrame(() => focusNode(id)));
   }
 
   function toggleExpandSub(nodeId) {
@@ -453,10 +561,10 @@
   }
 
   const KIND_GLYPH = {
-    section: 'glyph-hexagon',
-    subsection: 'glyph-square',
-    entry: 'glyph-triangle',
-    tag: 'glyph-pentagon'
+    section: 'glyph-section',
+    subsection: 'glyph-subsection',
+    entry: 'glyph-entry',
+    tag: 'glyph-tag'
   };
 
   function renderLegend() {
@@ -523,7 +631,10 @@
         row.classList.toggle('disabled', !enabled);
         row.setAttribute('aria-pressed', enabled ? 'true' : 'false');
         refreshGraph();
-        toast(`${enabled ? 'Showing' : 'Hiding'} ${KIND_LABELS[kind].toLowerCase()}`);
+        const msg = `${enabled ? 'Showing' : 'Hiding'} ${KIND_LABELS[kind].toLowerCase()}`;
+        const total = state.Graph.graphData().nodes.length;
+        if (enabled && total > DENSE_NODES) toast(`${msg}. Laying out ${total.toLocaleString('en')} nodes...`, 5000);
+        else toast(msg);
       });
       body.appendChild(row);
     }
@@ -555,7 +666,7 @@
       label.textContent = n.label;
       label.style.fontSize = '12px';
       row.append(swatch, label);
-      row.addEventListener('click', () => focusNode(n.id));
+      row.addEventListener('click', () => revealNode(n.id));
       details.appendChild(row);
     }
     body.appendChild(details);
@@ -653,6 +764,7 @@
           <span class="kind">${KIND_LABELS_S[m.kind]}</span>
         </div>`;
       }).join('');
+      html = `<div role="listbox" id="search-listbox" aria-label="Search results">${html}</div>`;
       if (total > matches.length) {
         html += `<div class="g-search-more">Showing ${matches.length} of ${total} matches. Refine the search, or <a href="/?q=${encodeURIComponent(query)}">view all matching resources in the catalog →</a></div>`;
       }
@@ -722,28 +834,9 @@
     });
 
     function selectFromSearch(id) {
-      const node = state.nodesById.get(id);
-      if (!node) return;
-      if (node.kind === 'entry') {
-        const adj = state.nodeAdj.get(id) || new Set();
-        for (const nb of adj) {
-          const nbNode = state.nodesById.get(nb);
-          if (nbNode && nbNode.kind === 'subsection') state.expandedSubs.add(nb);
-        }
-      }
-      // Entries become visible through their expanded subsection (above);
-      // other kinds need their layer on. Sync the legend row in place rather
-      // than rebuilding the panel, which would drop the control listeners.
-      if (node.kind !== 'entry' && !state.enabledKinds.has(node.kind)) {
-        state.enabledKinds.add(node.kind);
-        const row = document.querySelector(`.legend-row[data-kind="${node.kind}"]`);
-        if (row) { row.classList.remove('disabled'); row.setAttribute('aria-pressed', 'true'); }
-        toast(`Enabled ${KIND_LABELS[node.kind].toLowerCase()} so this match is visible`);
-      }
-      refreshGraph();
       closeResults();
       input.value = '';
-      requestAnimationFrame(() => requestAnimationFrame(() => focusNode(id)));
+      revealNode(id);
     }
 
     results.addEventListener('click', (ev) => {
@@ -763,12 +856,8 @@
         input.focus();
         input.select();
       } else if (ev.key === 'Escape' && document.activeElement !== input) {
-        if (state.selectedNode) {
-          setSelected(null);
-          showInfo(null);
-          updateBreadcrumb();
-          history.replaceState(null, '', location.pathname);
-        }
+        // Esc that closes the welcome dialog must not also drop a deep-linked node.
+        if (state.selectedNode && document.getElementById('onboard').classList.contains('hidden')) clearSelection();
       } else if ((ev.key === 'f' || ev.key === 'F') && document.activeElement !== input && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
         const t = ev.target;
         if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
@@ -784,6 +873,7 @@
   function zoomBy(factor) {
     const G = state.Graph;
     if (!G) return;
+    state.refocus = null;
     const pos = G.cameraPosition();
     const target = state.selectedNode && state.selectedNode.x != null
       ? { x: state.selectedNode.x, y: state.selectedNode.y, z: state.selectedNode.z }
@@ -801,12 +891,10 @@
     document.getElementById('btn-zoom-out').addEventListener('click', () => zoomBy(1.4));
     document.getElementById('btn-fit').addEventListener('click', () => {
       state.Graph.zoomToFit(800, 60);
-      setSelected(null);
-      showInfo(null);
-      updateBreadcrumb();
-      history.replaceState(null, '', location.pathname);
+      clearSelection();
     });
     document.getElementById('btn-relayout').addEventListener('click', () => {
+      if (state.paused) { document.getElementById('btn-pause').click(); return; }
       state.Graph.d3ReheatSimulation();
       toast('Re-running physics');
     });
@@ -822,8 +910,9 @@
       state.paused = !state.paused;
       btnPause.setAttribute('aria-pressed', state.paused ? 'true' : 'false');
       btnPause.textContent = state.paused ? 'Resume' : 'Pause';
-      if (state.paused) state.Graph.pauseAnimation();
-      else state.Graph.resumeAnimation();
+      // Stop only the layout ticks; rendering goes on so the camera still works.
+      state.Graph.cooldownTicks(state.paused ? 0 : COOLDOWN_TICKS);
+      if (!state.paused) state.Graph.d3ReheatSimulation();
       toast(state.paused ? 'Physics paused' : 'Physics resumed');
     });
   }
@@ -855,6 +944,8 @@
     try { localStorage.setItem(STORAGE_ONBOARD_KEY, '1'); } catch {}
     const help = document.getElementById('btn-help');
     if (help) help.focus();
+    // On phones the help button is inside the closed panel and cannot take focus.
+    if (document.activeElement !== help) document.getElementById('panel-toggle').focus();
   }
 
   function setupOnboarding() {
@@ -881,16 +972,18 @@
     });
   }
 
-  function maybeFocusFromHash() {
+  // Returns true when the URL names a node, so the caller leaves the camera alone.
+  function focusFromHash() {
     const h = (location.hash || '').slice(1);
-    if (!h) return;
-    try {
-      const id = decodeURIComponent(h);
-      if (state.nodesById.has(id)) {
-        // Wait for layout to settle a bit
-        setTimeout(() => focusNode(id), 1200);
-      }
-    } catch {}
+    if (!h) return false;
+    let id = '';
+    try { id = decodeURIComponent(h); } catch {}
+    if (!state.nodesById.has(id)) {
+      toast('This link points to an item that is not in the graph. Try the search.', 6000);
+      return false;
+    }
+    revealNode(id);
+    return true;
   }
 
   async function init() {
@@ -929,13 +1022,16 @@
       .nodeOpacity(0.95)
       .nodeThreeObject(makeNodeObject)
       .nodeThreeObjectExtend(false)
-      .linkOpacity(0.99)
-      .linkColor(linkColor)
-      .linkWidth(linkWidth)
-      .linkDirectionalParticles(0)
-      .cooldownTicks(isLowEnd ? 120 : 200)
+      .linkVisibility(false) // drawn by createBatches()
+      .onEngineTick(updateBatchPositions)
+      .onEngineStop(() => {
+        updateBatchPositions();
+        // The layout moved the node while the camera was flying to it: aim once more.
+        if (state.refocus) aimCamera(state.refocus.node, state.refocus.distance);
+        state.refocus = null;
+      })
+      .cooldownTicks(COOLDOWN_TICKS)
       .cooldownTime(isLowEnd ? 6000 : 10000)
-      .warmupTicks(isLowEnd ? 30 : 60)
       .enableNodeDrag(true)
       .onNodeHover(node => {
         container.style.cursor = node ? 'pointer' : '';
@@ -962,12 +1058,7 @@
           focusNode(node.id);
         }
       })
-      .onBackgroundClick(() => {
-        setSelected(null);
-        showInfo(null);
-        updateBreadcrumb();
-        history.replaceState(null, '', location.pathname);
-      });
+      .onBackgroundClick(clearSelection);
 
     Graph.d3Force('charge').strength(isLowEnd ? -28 : -40).distanceMax(isLowEnd ? 140 : 180);
     Graph.d3Force('link').distance(l => l.kind === 'tag' ? 40 : 22);
@@ -995,16 +1086,21 @@
       }
     }
 
+    // Once the user takes over the camera or drags a node, do not move the view again.
+    for (const ev of ['pointerdown', 'wheel']) {
+      container.addEventListener(ev, () => { state.refocus = null; }, { capture: true, passive: true });
+    }
+
     state.Graph = Graph;
+    createBatches();
     refreshGraph();
 
     renderLegend();
     setupSearch();
     setupControls();
     setupOnboarding();
-    maybeFocusFromHash();
-
-    setTimeout(() => Graph.zoomToFit(900, 80), 1500);
+    window.addEventListener('hashchange', focusFromHash);
+    if (!focusFromHash()) setTimeout(() => { if (!state.selectedNode) Graph.zoomToFit(900, 80); }, 1500);
 
     loading.classList.add('hidden');
     setTimeout(() => loading.remove(), 600);
@@ -1031,7 +1127,9 @@
     started = true;
     init().catch(err => {
       console.error(err);
-      showFailure('The graph could not be loaded. Check your connection and retry, or browse the same catalog as a list.');
+      showFailure(/webgl/i.test(err && err.message)
+        ? 'This browser could not start WebGL, which the 3D graph needs. Turn on hardware acceleration and retry, or browse the same catalog as a list.'
+        : 'The graph could not be loaded. Check your connection and retry, or browse the same catalog as a list.');
     });
   }
 

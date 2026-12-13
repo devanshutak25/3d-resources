@@ -2,9 +2,9 @@ entries:
   - name: Poliigon
     url: https://www.poliigon.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Paid library of PBR textures, HDRIs and models, with a small free selection.
-    pricing: Subscription
-    license: Paid
+    description: Library of PBR textures, HDRIs and models, with a small free selection.
+    pricing: Free account with limited assets; paid plan for unlimited downloads
+    license: Freemium
     entry_type: asset-source
     tags:
       tech:
@@ -22,6 +22,7 @@ entries:
       - Subscription
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Quixel Megascans + Bridge
     url: https://quixel.com/
     added_at: '2026-04-16T19:59:30.000Z'

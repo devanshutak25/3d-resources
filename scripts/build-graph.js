@@ -5,12 +5,17 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const catalog = require('./lib/catalog');
 const { slugify } = require('./lib/slugify');
 
 function ghAnchor(t) {
   return slugify(t);
 }
+
+// Shared links carry this id, so it must not depend on build order.
+function entryKey(e) { return (e.url ? `u:${e.url}` : `n:${e.name}`).toLowerCase(); }
+function entryId(e) { return `ent:${crypto.createHash('sha1').update(entryKey(e)).digest('hex').slice(0, 10)}`; }
 
 function main() {
   const outPath = process.argv[2] || '_site/graph.json';
@@ -48,10 +53,10 @@ function main() {
   // The same entry can be stored twice (e.g. one URL in two chunks), which
   // would emit the same edge id twice and break the graph's id lookups.
   const edgeIds = new Set();
-  function addEdge(e) {
-    if (edgeIds.has(e.id)) return;
-    edgeIds.add(e.id);
-    edges.push(e);
+  function addEdge({ id, ...edge }) { // the id only dedupes; the page does not need it
+    if (edgeIds.has(id)) return;
+    edgeIds.add(id);
+    edges.push(edge);
   }
 
   // Section + subsection nodes + section→subsection edges
@@ -71,7 +76,6 @@ function main() {
 
   // Entry + tag nodes via catalog (gives us primary location + dual_listed_in)
   const entryIds = new Map(); // key: url||name -> nodeId
-  function entryKey(e) { return (e.url ? `u:${e.url}` : `n:${e.name}`).toLowerCase(); }
 
   for (const { sectionFile, subSlug, entry: e } of catalog.iterEntries()) {
     if (e.deprecated) continue;
@@ -83,7 +87,7 @@ function main() {
     const ek = entryKey(e);
     let nodeId = entryIds.get(ek);
     if (!nodeId) {
-      nodeId = `ent:${nodes.length}`;
+      nodeId = entryId(e);
       entryIds.set(ek, nodeId);
       addNode({
         id: nodeId,
@@ -117,7 +121,7 @@ function main() {
     for (const ns of ['workflow', 'output', 'platform', 'skill', 'tech']) {
       for (const t of tags[ns] || []) {
         const tagId = `tag:${ns}:${t}`;
-        addNode({ id: tagId, label: t, kind: 'tag', namespace: ns });
+        addNode({ id: tagId, label: t, kind: 'tag', namespace: ns, page: `/tags/${ns}/${slugify(t)}/` });
         addEdge({ id: `e:${nodeId}->${tagId}`, source: nodeId, target: tagId, kind: 'tag' });
       }
     }

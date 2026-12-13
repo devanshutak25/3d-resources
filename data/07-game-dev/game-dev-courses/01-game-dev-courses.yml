@@ -106,3 +106,20 @@ entries:
     added_at: '2026-11-10T11:10:44.378Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: 'GameDev.tv: Unreal Blueprints'
+    url: https://gamedev.tv/courses/unreal-blueprints
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Beginner video course on making games with Unreal Engine Blueprints. Marked as an archived course by GameDev.tv.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unreal
+    license: Paid

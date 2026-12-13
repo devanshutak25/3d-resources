@@ -16,7 +16,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
   - name: Godot Asset Store
     url: https://store.godotengine.org/
@@ -35,7 +34,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
   - name: Godot Shaders
     url: https://godotshaders.com/
@@ -51,7 +49,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
     readme_tags:
       - Shaders
@@ -75,7 +72,6 @@ entries:
       platform:
         - web
       tech:
-        - opensource-alt
         - godot
   - name: Godot Git Plugin
     url: https://github.com/godotengine/godot-git-plugin

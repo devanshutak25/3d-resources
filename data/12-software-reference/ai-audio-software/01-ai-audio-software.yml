@@ -1,5 +1,5 @@
 entries:
-  - name: Suno v5
+  - name: Suno
     url: https://suno.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Full song generation, 100M+ users.
@@ -41,6 +41,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/ai-audio-music
+    pricing: Free tier; Standard $10/mo, Pro $30/mo
+    pricing_last_verified: '2026-12-13'
   - name: ElevenLabs
     url: https://elevenlabs.io/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -62,6 +64,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/ai-audio-music
+    pricing: Free tier; Starter $6/mo, Creator $22/mo, Pro $99/mo
+    pricing_last_verified: '2026-12-13'
   - name: Stable Audio 2.0
     url: https://www.stableaudio.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -131,30 +135,31 @@ entries:
   - name: Fish Audio
     url: https://fish.audio/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source TTS with voice cloning, fast and multilingual.
-    license: Open Source
+    description: TTS and voice cloning service with open-weight models, fast and multilingual.
+    license: Freemium
     entry_type: software
-    best_for: Open-source TTS
+    best_for: Multilingual TTS
     tags:
       workflow:
         - audio-design
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - web
     readme_tags:
-      - Open Source
+      - Voice Clone
       - Multilingual
     url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/ai-audio-music
+    pricing: Free tier; commercial use from Plus ($15/mo or $132/yr)
+    pricing_last_verified: '2026-12-13'
   - name: F5 TTS
     url: https://github.com/SWivid/F5-TTS
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source zero-shot voice cloning TTS.
-    license: Open Source
+    description: Zero-shot voice cloning TTS with MIT code and non-commercial weights.
+    license: Free NC
     entry_type: software
     best_for: Zero-shot voice cloning
     tags:
@@ -162,7 +167,6 @@ entries:
         - audio-design
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - win
         - mac
@@ -174,6 +178,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/ai-audio-music
+    pricing: Free (code MIT; weights CC BY-NC 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: DiffRhythm
     url: https://github.com/ASLP-lab/DiffRhythm
     added_at: '2026-04-16T19:59:30.000Z'
@@ -189,6 +195,7 @@ entries:
         - opensource-alt
       platform:
         - win
+        - mac
         - linux
     readme_tags:
       - Open Source
@@ -247,8 +254,8 @@ entries:
     best_for: Video foley generation
   - name: ThinkSound
     url: https://github.com/QwenAudio/ThinkSound
-    description: Open model that generates audio from video, text or audio. Repo also hosts PrismAudio.
-    license: Open Source
+    description: Model that generates audio from video, text or audio, for research and education only. Repo also hosts PrismAudio.
+    license: Free NC
     entry_type: software
     tags:
       workflow:
@@ -267,9 +274,11 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     readme_tags:
-      - Open Source
+      - Open Weights
       - Video to Audio
     best_for: Audio from video
+    pricing: Free for research and education; commercial use not permitted
+    pricing_last_verified: '2026-12-13'
   - name: Mirelo
     url: https://mirelo.ai/
     description: AI sound effects synced to video, with a browser editor, Premiere and Resolve plugins and an API.
@@ -308,3 +317,4 @@ entries:
     added_at: '2026-11-10T11:10:44.158Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    license: Paid

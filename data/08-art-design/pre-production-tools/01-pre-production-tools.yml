@@ -59,6 +59,8 @@ entries:
       - Team
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Solo $39/mo, Pro $75/mo, Team $125/mo
+    pricing_last_verified: '2026-12-13'
   - name: StudioBinder
     url: https://www.studiobinder.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -396,6 +398,8 @@ entries:
       - Cloud
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free tier; $12.50/mo or $9.99/mo billed annually, per person
+    pricing_last_verified: '2026-12-13'
   - name: ArtDeck
     url: https://getartdeck.com/
     added_at: '2026-08-10T09:08:54.000Z'

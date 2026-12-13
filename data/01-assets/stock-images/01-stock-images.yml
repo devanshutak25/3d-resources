@@ -179,24 +179,6 @@ entries:
       - Model Sheets
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: LACartoons
-    url: https://lacartoons.com/
-    added_at: '2026-04-16T19:59:30.000Z'
-    description: Animation cel and model sheet archive.
-    entry_type: asset-source
-    readme_tags:
-      - Cartoons
-      - Reference
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - reference
-        - concept
-      output:
-        - illustration
-      platform:
-        - web
   - name: Story Set
     url: https://storyset.com/
     added_at: '2026-04-19T17:15:03.000Z'
@@ -392,9 +374,9 @@ entries:
   - name: unDraw Illustrations
     url: https://undraw.co/illustrations
     added_at: '2026-04-19T17:15:03.000Z'
-    description: MIT-licensed collection of SVG illustrations.
+    description: Collection of SVG illustrations, free for commercial use without attribution.
     entry_type: asset-source
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -402,8 +384,8 @@ entries:
         - illustration
       platform:
         - web
-      tech:
-        - opensource-alt
+    pricing: Free; no redistribution in packs or AI training
+    pricing_last_verified: '2026-12-13'
   - name: Smash Illustrations
     url: https://usesmash.com
     added_at: '2026-04-19T17:15:03.000Z'
@@ -417,6 +399,8 @@ entries:
         - illustration
       platform:
         - web
+    deprecated: true
+    notes: Domain parked, redirects to a /lander sale page (checked 2026-12-13).
   - name: Mockupz
     url: https://mockupz.design
     added_at: '2026-04-19T17:15:03.000Z'
@@ -430,10 +414,10 @@ entries:
         - product-viz
       platform:
         - web
-  - name: Freepik
+  - name: Magnific (formerly Freepik)
     url: https://www.freepik.com/
     added_at: '2026-06-21T19:32:23.000Z'
-    description: Free vectors, photos, and mockups.
+    description: Stock vectors, photos and mockups, plus AI image and video tools. Renamed from Freepik in April 2026.
     license: Freemium
     entry_type: asset-source
     tags:

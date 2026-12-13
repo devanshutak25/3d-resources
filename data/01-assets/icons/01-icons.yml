@@ -287,22 +287,21 @@ entries:
   - name: Remix Icon
     url: https://remixicon.com/
     added_at: '2026-05-17T08:15:35.000Z'
-    description: 2800+ neutral-style open-source icons on 24x24 grid; line and fill.
-    license: Open Source
+    description: 2800+ neutral-style icons on a 24x24 grid, in line and fill styles.
+    license: Free
     entry_type: asset-source
     readme_tags:
       - Neutral Style
-      - Open Source
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
       output:
         - motion-graphics
         - illustration
-      tech:
-        - opensource-alt
       platform:
         - web
+    pricing: Free (Remix Icon License v1.0); reselling the icons not allowed
+    pricing_last_verified: '2026-12-13'
   - name: SVG Repo
     url: https://www.svgrepo.com/
     added_at: '2026-05-17T08:15:35.000Z'
@@ -503,7 +502,7 @@ entries:
     description: Library of 48,100+ animated icons; 9,700 are free for commercial use and PRO unlocks the full set without attribution.
     license: Freemium
     entry_type: asset-source
-    pricing: Free tier; PRO $6/mo billed annually; Team PRO $39/mo
+    pricing: Free tier; PRO $8/mo, Team PRO $39/mo, billed annually
     tags:
       workflow:
         - animation
@@ -516,6 +515,7 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:50:36.442Z'
+    pricing_last_verified: '2026-12-13'
   - name: Simple Icons
     url: https://simpleicons.org/
     description: CC0 collection of SVG icons for popular brands.

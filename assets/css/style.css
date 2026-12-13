@@ -1,3 +1,55 @@
+/* ---------- Icons ----------
+   Subset of @mdi/font 7.4.47 (Material Design Icons, pictogrammers.com), Apache-2.0:
+   assets/fonts/mdi-LICENSE.txt. scripts/check-icons.js fails the build when a used icon has
+   no rule or no glyph. To add one, copy its rule here from the package's
+   css/materialdesignicons.css, then rebuild the font with every codepoint listed below:
+     pyftsubset materialdesignicons-webfont.ttf --flavor=woff \
+       --output-file=assets/fonts/mdi-subset.woff --unicodes=F0614,F005D,... */
+@font-face {
+  font-family: "Material Design Icons";
+  src: url("/assets/fonts/mdi-subset.woff") format("woff");
+}
+.mdi::before {
+  display: inline-block;
+  font: normal normal normal 24px/1 "Material Design Icons";
+  font-size: inherit;
+  text-rendering: auto;
+  line-height: inherit;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.mdi-application-outline::before { content: "\F0614"; }
+.mdi-arrow-up::before { content: "\F005D"; }
+.mdi-artstation::before { content: "\F0B5B"; }
+.mdi-brain::before { content: "\F09D1"; }
+.mdi-briefcase-outline::before { content: "\F0814"; }
+.mdi-chevron-down::before { content: "\F0140"; }
+.mdi-close::before { content: "\F0156"; }
+.mdi-creation::before { content: "\F0674"; }
+.mdi-cube-outline::before { content: "\F01A7"; }
+.mdi-filter::before { content: "\F0232"; }
+.mdi-filter-menu::before { content: "\F10E5"; }
+.mdi-filter-menu-outline::before { content: "\F10E6"; }
+.mdi-filter-outline::before { content: "\F0233"; }
+.mdi-folder-outline::before { content: "\F0256"; }
+.mdi-gamepad-variant-outline::before { content: "\F0EB7"; }
+.mdi-instagram::before { content: "\F02FE"; }
+.mdi-lightbulb-outline::before { content: "\F0336"; }
+.mdi-linkedin::before { content: "\F033B"; }
+.mdi-magnify::before { content: "\F0349"; }
+.mdi-map-marker-outline::before { content: "\F07D9"; }
+.mdi-package-variant::before { content: "\F03D6"; }
+.mdi-palette-outline::before { content: "\F0E0C"; }
+.mdi-pencil-outline::before { content: "\F0CB6"; }
+.mdi-play-box-outline::before { content: "\F040B"; }
+.mdi-play-circle-outline::before { content: "\F040D"; }
+.mdi-school-outline::before { content: "\F1180"; }
+.mdi-tools::before { content: "\F1064"; }
+.mdi-vector-curve::before { content: "\F0559"; }
+.mdi-vimeo::before { content: "\F0577"; }
+.mdi-web::before { content: "\F059F"; }
+.mdi-youtube::before { content: "\F05C3"; }
+
 /* ---------- Skip link (a11y) ---------- */
 .skip-link {
   position: absolute;
@@ -17,6 +69,7 @@
   outline-offset: 2px;
 }
 main:focus { outline: none; }
+main { overflow-wrap: break-word; } /* long names and slash lists on narrow phones */
 
 /* ---------- License pills (B2) ---------- */
 .lic-pill {
@@ -117,6 +170,15 @@ main:focus { outline: none; }
   cursor: pointer;
 }
 .global-search button:hover { color: var(--text); border-color: var(--accent); }
+@media (max-width: 768px) {
+  .global-search input[type="search"] { font-size: 1rem; } /* iOS zooms in on smaller inputs */
+  .global-search input[type="search"],
+  .global-search button { min-height: 2.5rem; }
+}
+@media (max-width: 480px) {
+  .wrapper > header { flex-wrap: wrap; }
+  .global-search { flex: 1 1 100%; min-width: 0; max-width: none; }
+}
 
 /* ---------- Filter UI ---------- */
 #filter-bar {
@@ -130,6 +192,16 @@ main:focus { outline: none; }
   z-index: 100;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   transition: padding 0.15s ease;
+}
+/* Keyboard focus stops below the pinned bar (at most 17rem tall, on a 320px phone). Not scroll-padding on
+   html: that makes Chrome scroll the page whenever the pinned search box takes focus or text. */
+#filter-bar ~ [tabindex],
+#filter-bar ~ * :is(a, button, summary, [tabindex]) { scroll-margin-top: 17rem; }
+/* Landscape phones and high zoom: a pinned bar would cover most of the screen. */
+@media (max-height: 500px) {
+  #filter-bar { position: static; }
+  #filter-bar ~ [tabindex],
+  #filter-bar ~ * :is(a, button, summary, [tabindex]) { scroll-margin-top: 0; }
 }
 #filter-bar.collapsed {
   padding: 0;
@@ -183,7 +255,7 @@ main:focus { outline: none; }
   line-height: 1.5;
   text-align: center;
   color: #fff;
-  background: var(--accent);
+  background: #1f6feb;
   border-radius: 999px;
 }
 #filter-bar.collapsed #filter-toggle {
@@ -326,6 +398,17 @@ main:focus { outline: none; }
 .filter-groups-toggle .mdi { transition: transform 0.2s ease; }
 .filter-groups-toggle[aria-expanded="true"] .mdi { transform: rotate(180deg); }
 .filter-chip-groups.collapsed { display: none; }
+#filter-bar.collapsed + #filter-panel { display: none; }
+/* Desktop: the open groups are their own box under the pinned bar and scroll with the page. */
+@media (min-width: 769px) {
+  .filter-chip-groups {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.5rem 1rem 0.75rem;
+    margin: -1.5rem 0 2rem;
+  }
+}
 .filter-row {
   display: grid;
   grid-template-columns: 6.5rem 1fr;
@@ -367,7 +450,7 @@ main:focus { outline: none; }
 }
 .filter-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .filter-chip.active {
-  background: var(--accent);
+  background: #1f6feb; /* white on --accent is only 3.3:1 */
   color: #fff;
   border-color: var(--accent);
 }
@@ -441,7 +524,7 @@ main > details > ul > li {
    While a query or facet is active the Contents block is hidden so the first
    matching resource sits directly under the search box. */
 body.results-mode h2#contents,
-body.results-mode h2#contents ~ details,
+body.results-mode .toc-block,
 body.results-mode #mobile-toc-jump { display: none !important; }
 
 /* Dark mode theme for 3D Resources */
@@ -461,20 +544,26 @@ body.results-mode #mobile-toc-jump { display: none !important; }
   --bold: #f0f6fc;
 }
 
+/* System fonts (Android, then Windows and Apple) scaled to Inter's average width so lines rarely re-wrap when Inter arrives. */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Roboto'), local('Arial');
+  size-adjust: 107%;
+}
+
 * { box-sizing: border-box; }
 
 /* Form controls inherit body font (Inter) instead of UA system default */
 button, input, select, textarea { font-family: inherit; }
 
-html {
-  font-size: 16px;
-  scroll-behavior: smooth;
-}
+html { font-size: 16px; }
+/* Class set by page-shell.js SMOOTH_SCROLL_SCRIPT on the first pointer or key press. */
+html.smooth-scroll { scroll-behavior: smooth; }
 
 body {
   margin: 0;
   padding: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Noto Sans, Helvetica, Arial, sans-serif;
+  font-family: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', Noto Sans, Helvetica, Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.6;
   color: var(--text);
@@ -494,6 +583,14 @@ header {
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border);
 }
+
+.wrapper > header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+[data-page-type="catalog"] .wrapper > header { justify-content: flex-end; }
 
 header .view a {
   color: var(--text-muted);
@@ -548,6 +645,13 @@ a {
 
 a:hover { color: var(--link-hover); text-decoration: underline; }
 
+/* Links inside running text. Names that lead a list row or table row stay plain. */
+main p a,
+main > details:not(.toc-block) li a,
+td:not(:first-child) > a,
+.tag-entry-where a,
+.site-footer p a { text-decoration: underline; text-underline-offset: 2px; }
+
 /* Horizontal rules */
 hr {
   border: none;
@@ -562,6 +666,13 @@ ul, ol {
 }
 
 li { margin: 0.25rem 0; }
+/* The home page holds the whole catalog: skip layout of lists and tables that are off screen.
+   Their height is an estimate until then, so filter.js measures scroll targets again as it goes. */
+[data-page-type="catalog"] main > :is(ul, table) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
+  overflow-clip-margin: 4px; /* room for the focus ring */
+}
 li > ul, li > ol { margin: 0; }
 
 /* Tables */
@@ -825,6 +936,7 @@ mark.hl {
 .empty-action:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .empty-count { color: var(--text-subtle); font-size: 0.78rem; white-space: nowrap; }
 .empty-foot { font-size: 0.82rem; color: var(--text-subtle); }
+#filter-studio-hint { margin: 0.6rem 0; font-size: 0.9rem; color: var(--text-muted); }
 
 /* ---------- §8 GitHub repo pill ---------- */
 .repo-pill {
@@ -879,20 +991,20 @@ main > details > ul > li[data-dim]:hover {
 }
 
 @media (max-width: 768px) {
-  #mobile-toc-jump { display: block; }
+  #mobile-toc-jump { display: block; min-height: 2.75rem; font-size: 1rem; }
 
   /* Hide desktop ToC <details> on mobile (replaced by dropdown). */
   h2#contents,
-  h2#contents ~ details {
+  .toc-block {
     display: none;
   }
 
   /* Search stays inline on mobile. The bar is never collapsed here; the
      Filters button opens the drawer below instead. */
-  #filter-bar { padding: 0.6rem 0.75rem 0.7rem; margin-bottom: 1.25rem; }
+  #filter-bar, main #filter-shell { padding: 0.6rem 0.75rem 0.7rem; margin-bottom: 1.25rem; }
   #filter-bar .filter-header { margin-bottom: 0.5rem; }
-  #filter-bar .filter-top { flex-wrap: wrap; gap: 0.5rem; }
-  #filter-bar #filter-search {
+  .filter-top { flex-wrap: wrap; gap: 0.5rem; }
+  #filter-search {
     flex: 1 1 100%;
     font-size: 1rem;
     padding: 0.65rem 0.75rem;
@@ -900,7 +1012,9 @@ main > details > ul > li[data-dim]:hover {
   }
   #filter-bar #filter-search-clear,
   #filter-bar #filter-clear { min-height: 2.5rem; padding: 0.4rem 0.8rem; font-size: 0.9rem; }
-  #filter-bar .active-chip { min-height: 2.25rem; font-size: 0.85rem; }
+  #filter-bar .active-chip { flex: none; min-height: 2.25rem; font-size: 0.85rem; }
+  /* One sideways-scrolling row, so many pills cannot grow the pinned bar. */
+  #filter-active { flex-wrap: nowrap; overflow-x: auto; }
 
   /* Filter drawer: a managed dialog (focus trapped, background inert). */
   #filter-panel { display: none; }
@@ -937,7 +1051,7 @@ main > details > ul > li[data-dim]:hover {
     cursor: pointer;
   }
   #filter-panel-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  #filter-panel.open #filter-groups-toggle { display: none; }
+  #filter-groups-toggle { display: none; }
   #filter-panel.open .filter-chip-groups {
     display: block !important;
     flex: 1 1 auto;
@@ -981,10 +1095,11 @@ main > details > ul > li[data-dim]:hover {
     padding: 0 1rem;
   }
   #filter-panel-reset { background: var(--bg-tertiary); color: var(--text-muted); border: 1px solid var(--border); }
-  #filter-show-results { background: var(--accent); color: #fff; border: 1px solid var(--accent); }
+  #filter-show-results { background: #1f6feb; color: #fff; border: 1px solid var(--accent); }
   #filter-panel-reset:focus-visible,
   #filter-show-results:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
   body.filter-drawer-open { overflow: hidden; }
+  body.filter-drawer-open #scroll-top { display: none; }
 }
 
 /* ---------- A4: heading focus ring (programmatic focus from ToC) ---------- */
@@ -1031,7 +1146,6 @@ main > details > ul > li .toc-desc { margin-left: 0; }
   font-style: italic;
   font-weight: 400;
 }
-.toc-featured::before { content: "— "; }
 
 /* ---------- B5: dual_listed_in "See also" ---------- */
 .see-also {
@@ -1155,6 +1269,8 @@ tr[data-decorated]:hover .row-anchor,
 .row-anchor:focus-visible {
   opacity: 1;
 }
+/* Tables scroll sideways and would clip an icon outside the cell: sit in the cell padding. */
+td > .row-anchor { left: 0; top: 0.5rem; width: 0.75rem; }
 .row-anchor:hover { color: var(--link); }
 @media (max-width: 768px) {
   .row-anchor { display: none; }
@@ -1193,21 +1309,19 @@ body.wireframe main > details {
 /* ---------- Edit-on-GitHub link in section H2s ---------- */
 :is(h1, h2) .edit-on-gh {
   float: right;
-  font-size: 0.7em;
+  font-size: 0.8rem;
   font-weight: 400;
   text-decoration: none;
-  color: var(--muted, #6b7280);
+  color: var(--text-subtle);
   padding: 0.25em 0.6em;
   border: 1px solid currentColor;
   border-radius: 999px;
-  margin-top: 0.4em;
-  opacity: 0.65;
-  transition: opacity 0.15s, color 0.15s;
+  margin-top: 0.1rem;
+  transition: color 0.15s;
   white-space: nowrap;
 }
 :is(h1, h2) .edit-on-gh:hover,
 :is(h1, h2) .edit-on-gh:focus-visible {
-  opacity: 1;
   color: var(--accent, #388bfd);
 }
 :is(h1, h2) .edit-on-gh .mdi {
@@ -1344,6 +1458,7 @@ body.wireframe main > details {
 .d-xr { --dc: hsl(172 60% 55%); }
 .d-interactive { --dc: hsl(180 55% 66%); }
 .d-experiential { --dc: hsl(186 70% 60%); }
+.d-closed { --dc: var(--text-muted); }
 
 .studio-filters {
   margin: 1.25rem 0 1.5rem;
@@ -1353,6 +1468,8 @@ body.wireframe main > details {
   background: var(--bg-secondary);
   color-scheme: dark; /* native select menus + checkbox match the theme */
 }
+.studio-filters fieldset { display: contents; }
+.studio-filters fieldset:disabled :is(input, button, select) { opacity: 0.55; cursor: progress; }
 .studio-search { position: relative; margin-bottom: 0.7rem; }
 .studio-search .mdi {
   position: absolute;
@@ -1378,7 +1495,7 @@ body.wireframe main > details {
 .studio-filters .filter-label { padding-top: 0.42rem; }
 .studio-filters .filter-chips { gap: 0.3rem; }
 .studio-filters .filter-chip { min-height: 1.65rem; padding: 0.1rem 0.6rem; font-size: 0.78rem; }
-.studio-filters .filter-chip small { color: inherit; opacity: 0.6; margin-left: 0.15rem; }
+.studio-filters .filter-chip small { color: inherit; margin-left: 0.15rem; }
 .studio-filters .filter-chip.active {
   background: color-mix(in srgb, var(--accent) 22%, var(--bg-tertiary));
   border-color: var(--accent);
@@ -1386,7 +1503,6 @@ body.wireframe main > details {
 }
 /* Works for + Size share a line when there is room. */
 .studio-filter-pair { display: flex; flex-wrap: wrap; column-gap: 1.75rem; }
-.studio-filter-pair .filter-row + .filter-row { grid-template-columns: auto 1fr; }
 .studio-filters .filter-chip[class*=" d-"]::before {
   content: "";
   display: inline-block;
@@ -1411,8 +1527,9 @@ body.wireframe main > details {
   border-top: 1px solid var(--border);
   font-size: 0.85rem;
 }
-.studio-select { display: inline-flex; align-items: center; gap: 0.45rem; color: var(--text-subtle); }
+.studio-select { max-width: 100%; display: inline-flex; align-items: center; gap: 0.45rem; color: var(--text-subtle); }
 .studio-filters select {
+  min-width: 0;
   max-width: 14rem;
   min-height: 1.9rem;
   padding: 0.25rem 0.5rem;
@@ -1469,6 +1586,7 @@ body.wireframe main > details {
 .studio-card .studio-loc { margin-top: -0.3rem; color: var(--text-subtle); font-size: 0.8rem; }
 .studio-loc .mdi { margin-right: 0.2rem; }
 .studio-discs { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.1rem 0 0; padding: 0; list-style: none; }
+.studio-discs li { margin: 0; }
 .disc-pill {
   padding: 0.05rem 0.5rem;
   border: 1px solid color-mix(in srgb, var(--dc, var(--link)) 30%, transparent);
@@ -1478,6 +1596,7 @@ body.wireframe main > details {
   font-size: 0.72rem;
   font-weight: 600;
 }
+.studio-name .disc-pill { font-family: 'Inter', sans-serif; letter-spacing: normal; vertical-align: 0.1em; white-space: nowrap; }
 .studio-facts { display: flex; flex-wrap: wrap; gap: 0 0.45rem; color: var(--text-muted); font-size: 0.8rem; }
 .studio-facts span + span::before { content: "·"; margin-right: 0.45rem; color: var(--text-subtle); }
 .studio-row { color: var(--text-muted); font-size: 0.8rem; line-height: 1.45; }
@@ -1521,10 +1640,10 @@ body.wireframe main > details {
 .studio-social a .mdi { margin: 0; }
 .studio-links .studio-social a:hover { color: var(--text); background: var(--bg-tertiary); text-decoration: none; }
 .studio-sentinel { height: 1px; }
+.studio-more:not([hidden]) { display: block; margin: 1.5rem auto; padding: 0.5rem 1.25rem; font-size: 0.9rem; }
 .studio-empty, .studio-noscript { color: var(--text-muted); text-align: center; padding: 2rem 0; }
 @media (max-width: 768px) {
-  .studio-filters .filter-row,
-  .studio-filter-pair .filter-row + .filter-row { grid-template-columns: 1fr; gap: 0.3rem; }
+  .studio-filters .filter-row { grid-template-columns: 1fr; gap: 0.3rem; }
   .studio-filters .filter-label { padding-top: 0; }
   .studio-filter-pair { display: block; }
   /* Long chip rows scroll sideways instead of stacking into a wall. */
@@ -1534,27 +1653,29 @@ body.wireframe main > details {
     padding-bottom: 0.25rem;
     mask-image: linear-gradient(to right, #000 88%, transparent); /* hints the row scrolls */
   }
-  .studio-filters .filter-chip { flex: none; }
+  .studio-filters .filter-chip { flex: none; min-height: 2.75rem; padding: 0.4rem 0.9rem; font-size: 0.9rem; }
+  .studio-filters select { min-height: 2.75rem; font-size: 1rem; }
+  .studio-filters .studio-careers,
+  .studio-clear { min-height: 2.5rem; }
+  .studio-links a { display: inline-flex; align-items: center; min-height: 2.5rem; }
+  .studio-social a { min-width: 2.5rem; }
   .studio-count { margin-left: 0; width: 100%; }
 }
 
 /* ---------- SSR filter shell (replaced by filter.js on hydration) ---------- */
+/* Same margin and padding as #filter-bar, which filter.js turns it into: nothing slides at that moment. */
 #filter-shell {
-  margin: 1rem 0 1.25rem;
-  padding: 0.6rem 0.75rem;
+  margin: 0 0 2rem;
+  padding: 0.75rem 1rem 0.85rem;
   border: 1px solid var(--border, #30363d);
   border-radius: 8px;
   background: rgba(33, 38, 45, 0.5);
 }
-#filter-shell input[type="search"] {
-  width: 100%;
-  padding: 0.5rem 0.75rem;
-  background: transparent;
-  border: 1px solid transparent;
-  color: var(--text, #e6edf3);
-  font-size: 0.95rem;
+/* Reserve the height filter.js fills: #filter-bar, plus #mobile-toc-jump on phones. */
+@media (scripting: enabled) {
+  #filter-shell { min-height: 141px; }
+  @media (max-width: 768px) { #filter-shell { min-height: 215px; } }
 }
-#filter-shell input[type="search"]:disabled { cursor: text; opacity: 0.85; }
 .filter-noscript-notice {
   margin: 0.5rem 0 0;
   padding: 0.5rem 0.75rem;
@@ -1574,21 +1695,21 @@ body.wireframe main > details {
 .breadcrumb a { color: var(--muted, #8b949e); }
 .breadcrumb a:hover { color: var(--accent, #58a6ff); }
 .section-nav {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* a missing side is an empty <span>: the other keeps its half */
   gap: 1rem;
   margin: 3rem 0 1rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border, #30363d);
 }
 .section-nav a {
-  flex: 1;
   padding: 0.85rem 1rem;
   border: 1px solid var(--border, #30363d);
   border-radius: 8px;
   text-decoration: none;
   transition: border-color 0.15s, background 0.15s;
 }
+main > hr:last-child { display: none; } /* .section-nav draws its own line */
 .section-nav .section-nav-prev { text-align: left; }
 .section-nav .section-nav-next { text-align: right; }
 .section-nav a:hover,
@@ -1623,12 +1744,23 @@ body.wireframe main > details {
 }
 .not-found-list .mdi { color: var(--accent, #388bfd); }
 
+/* ---------- Windows high-contrast mode ---------- */
+/* !important: the per-group studio chip rules are more specific than these. */
+@media (forced-colors: active) {
+  [aria-pressed="true"] {
+    background: Highlight !important;
+    color: HighlightText !important;
+    border-color: Highlight !important;
+  }
+  input:focus-visible { outline: 2px solid Highlight !important; outline-offset: 1px; }
+}
+
 /* ---------- Reduced-motion override ---------- */
 /* Per project decision: deliberately disregard the OS prefers-reduced-motion
    setting. The site's animations (180ms chevron tween, smooth scroll) are
    essential to the lookup UX and do not cause motion sickness. */
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: smooth !important; }
+  html.smooth-scroll { scroll-behavior: smooth !important; }
   .collapsible-heading::before { transition: transform 0.18s ease !important; }
   .filter-more summary::before { transition: transform 0.18s ease !important; }
   main > details > summary::before { transition: transform 0.18s ease !important; }

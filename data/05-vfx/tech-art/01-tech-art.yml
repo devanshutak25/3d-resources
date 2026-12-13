@@ -241,7 +241,7 @@ entries:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.879Z'
   - name: Open Test Patterns
-    url: https://github.com/jdvandenberg/Open-Test-Patterns
+    url: https://github.com/DigitalProductionExampleLibrary/Open-Test-Patterns
     description: Open-source generator of colour-accurate test patterns (SMPTE bars, ColorChecker, PQ steps, zone plates) exported as EXR, DPX, TIFF or PNG; web app, CLI or Docker.
     pricing: Free (Apache-2.0)
     license: Open Source
@@ -260,8 +260,8 @@ entries:
       - Test Patterns
       - HDR QC
     year: 2026
-    url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-08T19:03:24.889Z'
   - name: Tech-Artists.Org
     url: https://www.tech-artists.org/
@@ -431,3 +431,64 @@ entries:
     added_at: '2026-11-10T11:10:44.429Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Ben Cloward
+    url: https://www.youtube.com/@BenCloward/videos
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel on shader creation in Unity and Unreal, with long episode series such as Unreal Substrate.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Shaders
+      - YouTube
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Ghislain Girardot
+    url: https://www.youtube.com/@ghislaingirardot
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel of an environment artist on Unreal Engine shaders, Niagara, foliage and signed distance fields.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Blender
+      - Environment
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Python 3 for Maya (Vol. 1, Zurbrigg)
+    url: https://zurbrigg.teachable.com/p/python-3-for-maya-vol-1
+    added_at: '2026-04-16T21:37:07.000Z'
+    description: Free video course on Python 3 basics and short scripts for Maya users.
+    entry_type: tutorial
+    license: Free
+    readme_tags:
+      - Maya + Python
+      - Zurbrigg
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - maya
+        - python

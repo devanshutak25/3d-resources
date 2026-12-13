@@ -589,7 +589,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Examples of Unity 2D physics components and features.
     entry_type: plugin
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -601,10 +601,11 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
         - physics
       workflow:
         - simulation
+    pricing: Free (Unity Companion License)
+    pricing_last_verified: '2026-12-13'
   - name: Jitter Physics
     url: https://github.com/mattleibow/jitterphysics
     added_at: '2026-04-19T17:15:03.000Z'
@@ -719,7 +720,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: 2D controller that behaves like Unity's CharacterController component.
     entry_type: plugin
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -731,9 +732,10 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
     stale: true
     last_pushed: '2019-09-21'
+    pricing: Free for any game; resale as an asset not allowed (CC BY-NC-SA 3.0)
+    pricing_last_verified: '2026-12-13'
   - name: Unity 2D Platformer Controller
     url: https://github.com/cjddmut/Unity-2D-Platformer-Controller
     added_at: '2026-04-19T17:15:03.000Z'
@@ -911,7 +913,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Game networking framework for Unity (now Netcode for GameObjects).
     entry_type: tool
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -923,7 +925,8 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
+    pricing: Free (Unity Companion License)
+    pricing_last_verified: '2026-12-13'
   - name: Barebones Master Server
     url: https://github.com/alvyxaz/barebones-masterserver
     added_at: '2026-04-19T17:15:03.000Z'

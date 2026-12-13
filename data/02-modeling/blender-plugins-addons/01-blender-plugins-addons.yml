@@ -116,10 +116,10 @@ entries:
       - Premium
     url_last_verified: '2026-12-02'
     url_status: redirect
-    notes: Product removed from Superhive.
+    notes: Link forwards to the Superhive home page; the graswald storefront lists no products; graswald3d.com is 404; graswald.ai now sells AI fashion images (checked 2026-12-13).
     deprecated: true
   - name: Easy HDRI
-    url: https://codeofart.com/easy-hdri-2-8/
+    url: https://codeofart.gumroad.com/l/EasyHDRI
     added_at: '2026-04-16T19:59:30.000Z'
     description: Blender addon for browsing, loading and adjusting HDRI environment lighting.
     license: Free
@@ -139,16 +139,16 @@ entries:
     readme_tags:
       - HDRI Management
       - Workflow
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
-  - name: F Spy Blender
-    url: https://github.com/stuffmatic/fSpy-Blender
+  - name: fSpy-Blender
+    url: https://github.com/perarnia/fSpy-Blender
     added_at: '2026-04-16T21:13:44.000Z'
     description: Official fSpy Blender importer.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - film-vfx

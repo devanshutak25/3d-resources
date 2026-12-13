@@ -42,6 +42,19 @@ function exportFixture() {
     assert.equal(g.ghAnchor('Assets & Libraries'),'assets--libraries');
     assert.equal(g.ghAnchor('Lighting, Rendering & Shaders'),'lighting-rendering--shaders');
   });
+  await test('graph entry ids do not depend on catalog order',()=>{
+    const ids=entries=>{
+      let out;
+      const cat={loadSections:()=>({sections:[{file:'a.yml'}]}),loadSection:()=>({slug:'a',title:'A',subsections:[{slug:'s',title:'S'}]}),
+        *iterEntries(){for(const entry of entries)yield {sectionFile:'a.yml',subSlug:'s',entry}}};
+      script('scripts/build-graph.js',{'./lib/catalog':cat,fs:{mkdirSync(){},writeFileSync(_,s){out=JSON.parse(s)}}}).main();
+      return Object.fromEntries(out.nodes.filter(n=>n.kind==='entry').map(n=>[n.label,n.id]));
+    };
+    const a={...activeEntry,name:'A'}, b={name:'B',url:'https://example.test/b'};
+    const first=ids([a,b]);
+    assert.deepEqual(ids([b,a]),first);
+    assert.notEqual(first.A,first.B);
+  });
   await test('mirrored rows keep the category of their displayed section',()=>{
     const src=fs.readFileSync(path.join(root,'assets/js/filter.js'),'utf8').replace(/\}\)\(\);\s*$/,'globalThis.probe={decorate,matches,active,setMain(x){mainEl=x},items(){return itemIndex}};})();');
     const ctx={URL,console,document:{readyState:'loading',addEventListener(){},getElementById(){return null},createElement(){return {setAttribute(){},addEventListener(){}}}}};
@@ -80,6 +93,16 @@ function exportFixture() {
     assert.equal(entries[0].deprecated,undefined);
     assert.equal(entries[0].url_status,'broken');
     assert.equal(entries[1].deprecated,true);
+  });
+  await test('link scans skip closed studios',async()=>{
+    const studios=[{name:'Open',url:'https://open.test/'},{name:'Gone',url:'https://gone.test/',careers:'https://gone.test/jobs',closed:2023}];
+    const cat={STUDIO_KINDS:['studios'],loadSections:()=>({sections:[]}),*iterEntries(){},loadStudioChunks:()=>[{file:'01-studios.yml',studios}],saveStudioChunk(){}};
+    const scan=script('scripts/check-links.js',{'./lib/catalog':cat,fs:{mkdirSync(){},writeFileSync(){}}},/main\(\)\.catch[\s\S]*$/);
+    const seen=[];
+    scan.fetch=async url=>{seen.push(url);return {ok:false,status:404,url};};
+    await scan.main();
+    assert.deepEqual([...new Set(seen)],['https://open.test/']);
+    assert.equal(studios[1].url_status,undefined);
   });
   const newer={name:'New assets',url:'https://example.test/new',added_at:'2026-09-15T00:00:00Z'};
   const older={name:'Old software',url:'https://example.test/old',added_at:'2026-01-01T00:00:00Z'};

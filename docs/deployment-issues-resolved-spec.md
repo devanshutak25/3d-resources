@@ -29,6 +29,7 @@ When a search query is active:
 
 ## 3. State Restoration After Clearing ✅
 
+- Superseded 2026-12-13: auto-opened groups now close on clear (audit A1), because thousands of rows stayed open.
 - When search/filters are cleared, **subcategories that auto-expanded during search remain expanded**.
 - User can manually collapse if desired.
 - Fixes ToC-breaks-and-doesn't-recover bug by defining "recovered" state explicitly.

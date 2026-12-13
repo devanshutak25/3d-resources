@@ -143,7 +143,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Spine 2D animation runtimes, including a Unity runtime.
     entry_type: plugin
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -155,12 +155,13 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
       workflow:
         - animation
     readme_tags:
       - 2d-animation
       - spine
+    pricing: Free with a Spine Editor license
+    pricing_last_verified: '2026-12-13'
   - name: MMD for Unity
     url: https://github.com/mmd-for-unity-proj/mmd-for-unity
     added_at: '2026-04-19T17:15:03.000Z'
@@ -719,7 +720,7 @@ entries:
       - animation
     stale: true
     last_pushed: '2022-04-20'
-  - name: Bep In Ex
+  - name: BepInEx
     url: https://github.com/BepInEx/BepInEx
     added_at: '2026-04-19T17:15:03.000Z'
     description: Unity game patcher and plugin framework for modding shipped games.
@@ -764,13 +765,13 @@ entries:
     stale: true
     last_pushed: '2019-07-19'
   - name: My S7 Pro Sim Lib
-    url: https://github.com/kodaman2/myS7ProSimLib
+    url: https://github.com/TheFern2/myS7ProSimLib
     added_at: '2026-04-19T17:15:03.000Z'
     description: Connects Unity to Siemens PLCSim via COM interop (S7PROSimLib).
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -972,13 +973,13 @@ entries:
     last_pushed: '2021-05-24'
     archived: true
   - name: Unity Tools
-    url: https://github.com/TobiahZ/unity-tools
+    url: https://github.com/AvinZarlez/unity-tools
     added_at: '2026-04-19T17:15:03.000Z'
     description: VS Code extension with tools for Unity development.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games

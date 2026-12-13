@@ -1,7 +1,7 @@
-# ADR-0002 — `data/` is source of truth; `README.md` and `_site/` are derived
+# ADR-0002 — `data/` is source of truth; `README.md`, `catalog/` and `_site/` are derived
 
 **Status:** accepted
-**Date:** 2026-04-30
+**Date:** 2026-04-30 (amended 2026-12-13: README split into an index + `catalog/`)
 
 ## Context
 
@@ -11,23 +11,24 @@
 
 `data/` (Section files + Chunk files, governed by ADR-0001) is the only writable source of catalog content. Everything else is generated:
 
-- `README.md` is generated from `data/` by `scripts/render.js`.
-- `_site/index.html` is generated from `README.md` by `scripts/build-html.js`.
+- `README.md` (index) and `catalog/NN-<section-slug>.md` (one file per Section) are generated from `data/` by `scripts/render.js`. One file is too long: GitHub cuts a front-page README off at 512,000 bytes.
+- `_site/index.html` is generated from `data/` by `scripts/build-html.js`, which takes the whole catalog as one document from `render.js` in process. A site build writes no tracked file.
 - `_site/data.json` is generated from `data/` by `scripts/export-data.js`.
 
 Rules:
 
-- **Never** edit `README.md` by hand or by script. Any change starts in `data/` and re-runs `build.sh`.
-- **Never** parse `README.md` to recover catalog state. The catalog lives in `data/`; if a script needs Entries, it goes through `scripts/lib/catalog.js`.
+- **Never** edit `README.md` or `catalog/` by hand or by script. Any change starts in `data/`; `render-readme.yml` re-renders both on `main` (`npm run render` locally).
+- `render.js` empties `catalog/` on every run. Keep nothing else there.
+- **Never** parse `README.md` or `catalog/` to recover catalog state. The catalog lives in `data/`; if a script needs Entries, it goes through `scripts/lib/catalog.js`.
 - `_site/` is fully disposable. `build.sh` regenerates it. Do not commit hand edits.
-- Ingest pipelines (`ingest-*.js`, `mine-awesome.js`, etc.) write to `data/` via the Catalog interface, never to `README.md`.
+- Ingest pipelines (`ingest-*.js`, `mine-awesome.js`, etc.) write to `data/` via the Catalog interface, never to `README.md` or `catalog/`.
 
 ## Consequences
 
-- A failing render or build is always a `data/` or script bug, never a `README.md` content bug.
+- A failing render or build is always a `data/` or script bug, never a `README.md` or `catalog/` content bug.
 - Cleanup migrations of the kind archived under `scripts/_archive/` should not recur. Future fixes target `data/`.
-- Pass subagents are explicitly forbidden from touching `README.md` or `_site/`. Their write surface is Chunk files only.
-- CI may verify the rule by re-running `build.sh` and asserting `README.md` is byte-stable.
+- Pass subagents are explicitly forbidden from touching `README.md`, `catalog/` or `_site/`. Their write surface is Chunk files only.
+- CI may verify the rule by re-running `scripts/render.js` and asserting `README.md` and `catalog/` are byte-stable.
 
 ## Related
 

@@ -8,6 +8,8 @@
 // - isSafeHref + useSafeLinks: only http(s), mailto, fragment and relative links
 //               survive markdown rendering; anything else (javascript:, data:,
 //               vbscript:) becomes "#".
+// - unsafeLinks: the targets useSafeLinks would neutralise, so validate.js can
+//               reject them in a PR instead of shipping a dead link.
 
 function escText(s) {
   return String(s == null ? '' : s)
@@ -44,7 +46,20 @@ function isSafeHref(href) {
   const h = String(href).replace(/[\x00-\x20]/g, '');
   if (!h) return false;
   if (SAFE_SCHEME.test(h)) return true;
+  // The browser decodes "java&#115;cript:" in an attribute. No real link needs an entity there.
+  if (/^[^/?#]*&/.test(h)) return false;
   return !HAS_SCHEME.test(h); // fragment, absolute path or relative path
+}
+
+function unsafeLinks(marked, md) {
+  const bad = new Set();
+  const check = href => { if (!isSafeHref(href)) bad.add(href); };
+  marked.walkTokens(marked.lexer(String(md)), token => {
+    if (['link', 'image', 'def'].includes(token.type)) check(token.href);
+  });
+  // render.js turns repo pills into links itself, also ones marked cannot parse.
+  for (const m of String(md).matchAll(/\[!\[\]\[repo\]\]\(([^)\s]+)/g)) check(m[1]);
+  return [...bad];
 }
 
 // Install a marked walkTokens hook that neutralises unsafe link/image targets.
@@ -63,4 +78,4 @@ function useSafeLinks(marked) {
   return marked;
 }
 
-module.exports = { escText, escAttr, safeJsonLd, isSafeHref, useSafeLinks };
+module.exports = { escText, escAttr, safeJsonLd, isSafeHref, unsafeLinks, useSafeLinks };

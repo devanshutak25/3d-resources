@@ -57,6 +57,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Prison Architect
       - DEFCON
@@ -102,6 +105,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Titan Attacks!
       - Revenge of the Titans
@@ -207,6 +212,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Sayonara Wild Hearts
       - Year Walk
@@ -274,6 +281,7 @@ studios:
       - aa
     platforms:
       - pc
+      - console
     parent: Tencent
     notable:
       - 'Spec Ops: The Line'
@@ -317,6 +325,8 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - Stephen's Sausage Roll
       - Hypnocult
@@ -337,6 +347,8 @@ studios:
       - aa
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Carmageddon
       - 'Carmageddon II: Carpocalypse Now'
@@ -357,6 +369,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - web
     notable:
       - Snipperclips
       - 'Haunt the House: Terrortown'
@@ -418,6 +433,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Tropico 6
       - Might & Magic Heroes VI
@@ -438,6 +454,8 @@ studios:
       - aa
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Humankind
       - Endless Space
@@ -571,6 +589,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Yooka-Laylee
       - Yooka-Laylee and the Impossible Lair
@@ -652,6 +671,9 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
+      - web
     notable:
       - Sunless Sea
       - Fallen London
@@ -690,6 +712,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Book of Unwritten Tales
       - 'The Raven: Legacy of a Master Thief'
@@ -833,6 +856,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Cross of the Dutchman
       - 'Heron: Steam Machine'
@@ -875,8 +900,13 @@ studios:
       country: Estonia
     segments:
       - indie
+      - mobile
+      - vr
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Into the Radius 2
       - Drag Racing
@@ -916,6 +946,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Kings' Crusade
       - 'King Arthur: The Role-Playing Wargame'
@@ -977,6 +1008,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Car Mechanic Simulator 2018
       - Car Mechanic Simulator 2014

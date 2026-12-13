@@ -19,28 +19,42 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # check-links.js names its report with a UTC date (new Date().toISOString()),
-      # so the path must be computed here in a shell step. A `$(date)` inside a
-      # `with:` value is NOT expanded (no shell runs there) and silently points at
-      # a literal filename that never exists.
+      # check-links.js names its report after the UTC date it started; a fresh runner holds exactly one.
       - name: Check all URLs
         id: linkcheck
         run: |
           node scripts/check-links.js
-          echo "report=_maintenance/link-check-$(date -u +%Y-%m-%d).md" >> "$GITHUB_OUTPUT"
-      - name: Regenerate README from updated data
-        run: node scripts/render.js > README.md
-      - name: Commit verification timestamps + link status
-        run: |
-          git config user.name "link-check-bot"
-          git config user.email "link-check-bot@users.noreply.github.com"
-          git add data/ README.md
-          git diff --staged --quiet || git commit -m "chore(maintenance): monthly link check $(date +%Y-%m-%d)"
-          git pull --rebase origin main
-          git push
+          report=$(ls _maintenance/link-check-*-issue.md)
+          printf '\nFull report: artifact `link-check-report` on %s (kept 90 days).\n' "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" >> "$report"
+          echo "report=$report" >> "$GITHUB_OUTPUT"
+      - name: Keep the full report (the issue body is shortened)
+        uses: actions/upload-artifact@v7
+        with:
+          name: link-check-report
+          path: _maintenance/link-check-*.md
+          retention-days: 90
+      # Before the push: the report exists only on this runner, so a push failure must not lose it.
       - name: Open issue with broken/redirect summary
-        uses: peter-evans/create-issue-from-file@v6
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: "Link check report: ${{ github.run_id }}"
           content-filepath: ${{ steps.linkcheck.outputs.report }}
           labels: maintenance,link-check
+      # The scan rewrites nearly every data file, so a push to main meanwhile often conflicts.
+      # In a rebase "ours" is main: -X ours keeps main's edit and drops our stamp in that hunk.
+      # README and catalog/ are rendered after the rebase, from the merged data.
+      - name: Commit verification timestamps + link status
+        run: |
+          git config user.name "link-check-bot"
+          git config user.email "link-check-bot@users.noreply.github.com"
+          git add data/
+          git diff --staged --quiet || git commit -m "chore(maintenance): monthly link check $(date +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            git pull --rebase -X ours origin main
+            node scripts/validate.js
+            node scripts/render.js
+            git add -A README.md catalog
+            git diff --staged --quiet || git commit -m "chore(readme): re-render from data"
+            git push && exit 0
+          done
+          exit 1

@@ -20,27 +20,6 @@ entries:
     url_status: redirect
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
-  - name: Tik Manager (GitHub)
-    url: https://github.com/masqu3rad3/tik_manager4
-    added_at: '2026-04-16T21:13:44.000Z'
-    description: Artist friendly asset and pipeline manager.
-    license: Open Source
-    entry_type: software
-    best_for: Asset/pipeline management for small teams
-    tags:
-      tech:
-        - opensource-alt
-      platform:
-        - win
-        - mac
-        - linux
-    readme_tags:
-      - Pipeline
-      - Open Source
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    dual_listed_in:
-      - tools-pipeline-utilities/scene-pipeline-tools
   - name: Pandora
     url: https://prism-pipeline.com/pandora/
     added_at: '2026-04-16T21:13:44.000Z'
@@ -62,13 +41,13 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
-  - name: Tik Manager (site)
+  - name: Tik Manager
     url: https://tik-manager.com
     added_at: '2026-04-16T21:13:44.000Z'
     description: Artist-friendly asset and pipeline manager.
-    license: Freemium
+    license: Open Source
     entry_type: software
-    best_for: Asset/pipeline management
+    best_for: Asset/pipeline management for small teams
     tags:
       tech:
         - pipeline
@@ -78,11 +57,13 @@ entries:
         - linux
     readme_tags:
       - Pipeline
-      - Asset Mgmt
+      - Open Source
     url_last_verified: '2026-12-02'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
+    pricing: Free (GPL-3.0); optional paid commercial license
+    pricing_last_verified: '2026-12-13'
   - name: CGRU
     url: https://cgru.info/
     added_at: '2026-04-16T21:13:44.000Z'
@@ -213,6 +194,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
+    deprecated: true
+    notes: Domain parked, redirects to a /lander sale page. flamenco.blender.org has its own row (checked 2026-12-13).
   - name: OpenTimelineIO (site)
     url: http://opentimeline.io
     added_at: '2026-04-19T17:15:03.000Z'
@@ -433,8 +416,6 @@ entries:
         - linux
       skill:
         - advanced
-      tech:
-        - opensource-alt
     readme_tags:
       - NAS
       - ZFS

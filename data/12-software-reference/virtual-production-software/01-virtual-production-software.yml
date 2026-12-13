@@ -110,6 +110,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - vfx-compositing-virtual-production/virtual-production
+    pricing: Indie $279/yr; VFX $1,399/yr
+    pricing_last_verified: '2026-12-13'
   - name: grandMA3
     url: https://www.malighting.com/grandma3/
     added_at: '2026-05-04T10:36:50.000Z'
@@ -170,7 +172,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
   - name: Vu Studios
-    url: https://www.vu.app/
+    url: https://www.vu.studio/
     added_at: '2026-05-22T16:39:01.000Z'
     description: Turnkey virtual production stages and tooling.
     license: Paid
@@ -184,8 +186,8 @@ entries:
     readme_tags:
       - VP Stages
       - Service
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
   - name: ARwall
     url: https://www.arwall.co/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -257,7 +259,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
   - name: Lightcraft Previzion / Jetset
-    url: https://lightcrafttech.com/
+    url: https://lightcraft.pro/
     added_at: '2026-05-22T16:39:01.000Z'
     description: On-set camera tracking and previs platform.
     license: Paid
@@ -275,8 +277,8 @@ entries:
     readme_tags:
       - On-Set Previs
       - Lightcraft
-    url_last_verified: '2026-12-02'
-    url_status: unreachable
+    url_last_verified: '2026-12-13'
+    url_status: ok
   - name: Brompton Tessera
     url: https://www.bromptontech.com/
     added_at: '2026-05-22T16:39:01.000Z'

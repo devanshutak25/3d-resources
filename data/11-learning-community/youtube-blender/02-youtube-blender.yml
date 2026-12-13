@@ -73,3 +73,66 @@ entries:
     added_at: '2026-11-10T11:10:44.256Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: CG Cookie (YouTube)
+    url: https://www.youtube.com/@cg_cookie
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel of CG Cookie with free Blender tutorials, quick tips and release overviews.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Blender
+      - YouTube
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - blender
+  - name: InLightVFX
+    url: https://www.youtube.com/@InLightVFX
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel of a filmmaker on adding CGI to live footage with Blender.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - VFX
+      - YouTube
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - blender
+  - name: ShinGidora
+    url: https://www.youtube.com/@ShinGidora
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel with stylized 3D tutorials in Blender, Unreal Engine and Substance Painter.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Blender
+      - Unreal
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - blender
+        - unreal

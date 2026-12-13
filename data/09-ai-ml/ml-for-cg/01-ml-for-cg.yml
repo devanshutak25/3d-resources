@@ -408,6 +408,9 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.875Z'
+    license: Free
+    pricing: Free (NVIDIA RTX SDKs License)
+    pricing_last_verified: '2026-12-13'
   - name: Awesome Generative AI (filipecalegario)
     url: https://github.com/filipecalegario/awesome-generative-ai
     description: CC0 curated list of generative AI tools, works, models and references aimed at artistic use.
@@ -438,3 +441,39 @@ entries:
     added_at: '2026-11-10T11:10:44.191Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Stefan 3D AI
+    url: https://www.youtube.com/@stefan_3d_ai
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel testing AI 3D generators and workflows, including local Hunyuan 3D installs in ComfyUI.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - AI
+      - ComfyUI
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - generalist
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - ai-generative
+  - name: MIT Inverse Rendering Lectures (Module 2)
+    url: https://scenerepresentations.org/courses/2023/fall/inverse-graphics/
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Academic deep dive into inverse rendering.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - MIT
+      - Rendering
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      skill:
+        - advanced
+      platform:
+        - web

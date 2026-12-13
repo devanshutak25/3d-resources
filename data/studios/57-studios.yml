@@ -113,7 +113,7 @@ studios:
     url: https://www.das-alte-lager.com/
     description: Zürich VFX studio creating visual effects, 3D animation and motion graphics for cinema, series and commercials.
     hq:
-      city: Zürich
+      city: Zurich
       country: Switzerland
     disciplines:
       - vfx
@@ -388,7 +388,7 @@ studios:
       city: Stuttgart
       country: Germany
     offices:
-      - city: Zürich
+      - city: Zurich
         country: Switzerland
     disciplines:
       - interactive

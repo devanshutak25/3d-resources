@@ -72,7 +72,7 @@ entries:
     url: https://www.chaos.com/enscape
     added_at: '2026-05-05T11:50:37.000Z'
     description: Chaos real-time rendering plugin for Revit, SketchUp, Rhino, Archicad, Vectorworks. Subscription only since mid-2025.
-    pricing: Solo $574.80/yr; Premium $634.80/yr
+    pricing: Solo $574.80/yr; Premium $670.80/yr
     license: Paid
     entry_type: software
     best_for: Real-time archviz inside CAD/BIM
@@ -91,6 +91,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     notes: Perpetual licenses discontinued mid-2025; subscription only.
+    pricing_last_verified: '2026-12-13'
   - name: Krakatoa
     url: https://aws.amazon.com/thinkbox-krakatoa/
     added_at: '2026-05-05T11:50:37.000Z'
@@ -171,7 +172,7 @@ entries:
     url: https://www.autodesk.com/products/arnold/overview
     added_at: '2026-04-16T19:59:30.000Z'
     description: CPU/GPU hybrid production renderer, bundled with Maya/3ds Max.
-    pricing: With Maya/3ds Max sub
+    pricing: With Maya/3ds Max sub, or $55/mo, $430/yr standalone
     license: Paid
     entry_type: software
     best_for: Film VFX, lighting
@@ -193,11 +194,12 @@ entries:
       - CPU/GPU Hybrid
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: V-Ray (Chaos)
     url: https://www.chaos.com/vray
     added_at: '2026-04-16T19:59:30.000Z'
     description: CPU/GPU hybrid renderer for arch-viz and product viz.
-    pricing: ~$60/mo
+    pricing: Solo $540/yr; Premium $778.80/yr
     license: Paid
     entry_type: software
     best_for: Arch-viz, product viz
@@ -218,11 +220,12 @@ entries:
       - Industry Standard
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Corona (Chaos)
     url: https://www.chaos.com/corona
     added_at: '2026-04-16T19:59:30.000Z'
     description: CPU renderer for arch-viz and interiors.
-    pricing: ~$30/mo
+    pricing: Solo $414/yr; Premium $562.80/yr
     license: Paid
     entry_type: software
     best_for: Arch-viz, interiors
@@ -240,6 +243,7 @@ entries:
       - Interiors
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Cycles
     url: https://www.cycles-renderer.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -317,11 +321,13 @@ entries:
       - Pixar Pipeline
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free non-commercial; commercial $595 per license
+    pricing_last_verified: '2026-12-13'
   - name: KeyShot (Luxion)
     url: https://www.keyshot.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: CPU real-time ray tracing for product visualization.
-    pricing: $995+ perpetual
+    pricing: $1,299/yr Professional, $1,599/yr Business
     license: Paid
     entry_type: software
     best_for: Product viz, industrial design
@@ -336,12 +342,13 @@ entries:
       tech:
         - real-time
         - ray-tracing
-        - perpetual
+        - subscription
     readme_tags:
       - Product Viz
       - Real-time
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: LuxCore
     url: https://luxcorerender.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -394,7 +401,7 @@ entries:
     url: https://www.d5render.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Real-time GPU renderer for arch-viz.
-    pricing: Free version available
+    pricing: Free Community tier; Basic $6/mo, Pro $30/mo (annual)
     license: Freemium
     entry_type: software
     best_for: Arch-viz
@@ -413,11 +420,12 @@ entries:
       - Arch-Viz
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Twinmotion (Epic)
     url: https://www.twinmotion.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Real-time GPU renderer from Epic for arch-viz.
-    pricing: Free version available
+    pricing: Free under $1M revenue; $445/seat/yr above
     license: Freemium
     entry_type: software
     best_for: Arch-viz
@@ -437,6 +445,7 @@ entries:
       - Epic Games
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Radeon ProRender (AMD)
     url: https://www.amd.com/en/products/graphics/software/radeon-prorender.html
     added_at: '2026-04-16T19:59:30.000Z'
@@ -474,9 +483,9 @@ entries:
       platform:
         - web
   - name: MoonRay
-    url: https://openmoonray.org/index
+    url: https://openmoonray.org/
     added_at: '2026-04-16T21:37:07.000Z'
-    description: DreamWorks' open-source MCRT production renderer used on feature films.
+    description: DreamWorks' open-source MCRT production renderer used on feature films, with a USD Hydra delegate and Arras distributed rendering.
     license: Open Source
     entry_type: software
     best_for: Open-source film production renderer
@@ -487,6 +496,7 @@ entries:
         - film-vfx
       tech:
         - path-tracing
+        - usd
         - opensource-alt
       platform:
         - linux
@@ -494,7 +504,7 @@ entries:
     readme_tags:
       - DreamWorks
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
   - name: Falcor
     url: https://github.com/NVIDIAGameWorks/Falcor
@@ -599,12 +609,12 @@ entries:
     stale: true
     last_pushed: '2024-01-28'
   - name: Horde3D
-    url: http://www.horde3d.org/
+    url: https://github.com/horde3d/Horde3D
     added_at: '2026-04-16T21:13:44.000Z'
     description: Small open source 3D rendering engine.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:
@@ -699,18 +709,6 @@ entries:
     url_status: redirect
     notes: AMD removed the ProRender page; redirects to amd.com home.
     deprecated: true
-  - name: DreamWork's MoonRay
-    url: https://openmoonray.org/
-    added_at: '2026-04-19T17:15:03.000Z'
-    description: Physically based path-tracing renderer with a USD Hydra delegate and Arras distributed/cloud rendering.
-    entry_type: software
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - rendering
-      platform:
-        - web
   - name: Malt
     url: https://malt3d.com/
     added_at: '2026-04-19T17:15:03.000Z'

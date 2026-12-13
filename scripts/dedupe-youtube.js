@@ -2,6 +2,7 @@
 // Normalize every YouTube URL in catalog to its canonical channel URL.
 // Groups entries by channel_id, keeps the best-quality one per channel,
 // deletes the rest. Routes non-youtube-* DCC subsections to youtube-* channels.
+// Dry run by default; pass "apply" to write.
 
 const fs = require('fs');
 const path = require('path');
@@ -48,7 +49,7 @@ function isChannelUrl(u) {
 }
 
 function loadCache() { return fs.existsSync(CACHE) ? JSON.parse(fs.readFileSync(CACHE, 'utf8')) : {}; }
-function saveCache(c) { fs.writeFileSync(CACHE, JSON.stringify(c, null, 2)); }
+function saveCache(c) { fs.mkdirSync(path.dirname(CACHE), { recursive: true }); fs.writeFileSync(CACHE, JSON.stringify(c, null, 2)); }
 
 async function resolveToChannel(url, cache) {
   if (cache[url]) return cache[url];
@@ -166,6 +167,14 @@ async function main() {
       if (needsRewrite) rewritten++;
       if (needsRoute) routed++;
     }
+  }
+
+  if (process.argv[2] !== 'apply') {
+    for (const key of toDelete) console.log(`  delete ${key}`);
+    for (const r of rewrites) console.log(`  ${r.oldFile}::${r.oldSub} ${r.oldUrl} → ${r.newFile}::${r.newSub} ${r.newUrl}`);
+    console.log(`\nWould delete ${deletedAsDup}, rewrite ${rewritten}, route ${routed}, then drop every repeated URL in the whole catalog.`);
+    console.log('(dry run — pass "apply" to write changes)');
+    return;
   }
 
   // Apply deletions across all chunks

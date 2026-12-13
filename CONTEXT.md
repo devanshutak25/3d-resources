@@ -6,7 +6,7 @@ Source-of-truth glossary for `3d_resources`. Code, ADRs, scripts, and PRs must u
 
 ## Nouns
 
-- **Section** — top-level category. One per file in `data/NN-<slug>.yml`. Listed and ordered in `data/sections.yml`. Renders as an `H2` in `README.md` (e.g. `Assets & Libraries`).
+- **Section** — top-level category. One per file in `data/NN-<slug>.yml`. Listed and ordered in `data/sections.yml`. Renders as an `H2` in `README.md` (the index) and as its own file `catalog/NN-<slug>.md` (e.g. `Assets & Libraries`).
 - **Subsection** — a grouping inside a Section. Each Section has 1..N Subsections. Renders as an `H3`. Carries its own `slug`, `title`, `description`.
 - **Entry** — a single resource: a tool, asset source, tutorial, channel, etc. Conforms to `schema/entry.schema.json`. Has `name`, `url`, `description`, `entry_type`, `tags`, optional `license`, `notes`, verification timestamps.
 - **Chunk** — a file holding ≤50 Entries belonging to one Subsection. Path: `data/<section>/<sub-slug>/<NN>-<sub-slug>.yml`. Storage unit, not a render unit.
@@ -30,8 +30,9 @@ Controlled vocabularies live in `schema/vocab.yml` and are enforced by `schema/e
 - `deprecated` — boolean. Entry kept for historical/SEO reasons but no longer recommended. Render layer may down-rank or hide.
 - `added_at` — required ISO 8601 addition time. Preserved through edits and moves; determines Atom feed order across all sections. The Catalog stamps new entries automatically.
 - Link health and editorial deprecation are separate. The link checker updates verification fields without changing `deprecated`.
-- `quarantine` — Entry flagged by a quality/freshness scan as below threshold. Held out of `README.md` until reviewed. Set by `quarantine-low.js`; cleared by manual review or repair.
-- `url_status`, `url_last_verified`, `pricing_last_verified` — verification timestamps written by link/pricing/repo scans.
+- Quarantine is not an Entry field. `quarantine-low.js` moves Entries that miss two or more quality signals out of `data/` into `_maintenance/quarantine.yml`; restore or discard them by hand.
+- `url_status`, `url_last_verified` — link health, written by `check-links.js`.
+- `pricing_last_verified` — date someone last read the vendor's price. Set by hand; `check-pricing-freshness.js` only lists missing or old dates.
 
 ## Data flow
 
@@ -41,14 +42,14 @@ data/NN-<section>.yml      ─┤  Catalog (scripts/lib/catalog.js)
 data/<section>/<sub>/*.yml ─┘
                               │
                               ▼
-                          render.js  ──►  README.md
-                                              │
-                                              ▼
-                                       build-html.js  ──►  _site/index.html
-                                       export-data.js ──►  _site/data.json
+                          render.js  ──►  README.md (index) + catalog/NN-<slug>.md
+                              │
+                              ▼
+                       build-html.js  ──►  _site/index.html
+                       export-data.js ──►  _site/data.json
 ```
 
-- `data/` is the **source of truth**. `README.md` and `_site/` are derived. See ADR-0002.
+- `data/` is the **source of truth**. `README.md`, `catalog/` and `_site/` are derived. See ADR-0002.
 - Entries are **stored** in Chunks in insertion order (append-friendly diffs).
 - Entries are **rendered** alphabetically within each Subsection. Storage order ≠ render order.
 - Subsection metadata (`slug`, `title`, `description`) lives only in the Section file. Chunks contain `{ entries: [...] }` and nothing else.

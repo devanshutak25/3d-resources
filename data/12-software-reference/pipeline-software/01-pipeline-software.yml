@@ -20,6 +20,7 @@ entries:
       - Cloud Review
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: SyncSketch
     url: https://syncsketch.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -58,6 +59,8 @@ entries:
       - Synced Review
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Essential $19/mo, Pro $50/mo per user, billed annually
+    pricing_last_verified: '2026-12-13'
   - name: Filestage
     url: https://filestage.io/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -341,6 +344,8 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     notes: Formerly ShotGrid (renamed 2024-03-26).
+    pricing: $50/mo or $390/yr per user
+    pricing_last_verified: '2026-12-13'
   - name: AYON (Ynput)
     url: https://ayon.app/
     added_at: '2026-05-05T11:50:37.000Z'
@@ -409,6 +414,8 @@ entries:
       - Render Farm
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: $100 per license, or included with RenderMan ($595)
+    pricing_last_verified: '2026-12-13'
   - name: Fox Renderfarm
     url: https://www.foxrenderfarm.com/
     added_at: '2026-05-20T14:47:05.000Z'
@@ -808,7 +815,7 @@ entries:
     url: https://www.autodesk.com/solutions/golaem
     added_at: '2026-05-05T11:50:37.000Z'
     description: Crowd simulation for Maya. Now bundled into Autodesk Media & Entertainment Collection; built into Maya 2026.
-    pricing: Bundled in Autodesk M&E Collection ($335/mo or $2,700/yr)
+    pricing: Bundled in Autodesk M&E Collection ($345/mo or $2,790/yr)
     license: Paid
     entry_type: software
     best_for: Maya crowd simulation
@@ -827,6 +834,7 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     notes: Standalone purchase removed; only via Autodesk M&E Collection.
+    pricing_last_verified: '2026-12-13'
   - name: Houdini Engine (SideFX product)
     url: https://www.sidefx.com/products/houdini-engine/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -850,6 +858,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-ai-procedural
+    pricing: $525/yr per workstation
+    pricing_last_verified: '2026-12-13'
   - name: Articy:draft
     url: https://www.articy.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -973,6 +983,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-version-control
+    pricing: Free for up to 5 users; Cloud $39/mo per user
+    pricing_last_verified: '2026-12-13'
   - name: Plastic SCM / Unity Version Control
     url: https://unity.com/features/version-control
     added_at: '2026-04-16T19:59:30.000Z'
@@ -1038,10 +1050,10 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
-  - name: OpenCue (docs)
+  - name: OpenCue
     url: https://docs.opencue.io/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source render management.
+    description: Open-source render farm management system, an Academy Software Foundation project.
     license: Open Source
     entry_type: software
     best_for: Render farm management
@@ -1054,6 +1066,8 @@ entries:
         - win
         - mac
         - linux
+      output:
+        - film-vfx
     readme_tags:
       - Render Farm
       - Open Source
@@ -1061,6 +1075,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
+      - tools-pipeline-utilities/pipeline-standards
   - name: ftrack
     url: https://www.ftrack.com/en/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -1080,3 +1095,5 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
+    pricing: Review $15/mo, Studio $30/mo per user
+    pricing_last_verified: '2026-12-13'

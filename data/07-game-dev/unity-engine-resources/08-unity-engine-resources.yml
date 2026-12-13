@@ -177,14 +177,14 @@ entries:
       - procedural
     stale: true
     last_pushed: '2019-04-12'
-  - name: Procedural Level Generator Unity
-    url: https://github.com/OndrejNepozitek/ProceduralLevelGenerator-Unity
+  - name: Edgar for Unity
+    url: https://github.com/OndrejNepozitek/Edgar-Unity
     added_at: '2026-04-19T17:15:03.000Z'
-    description: Unity plugin for procedural dungeon generation.
+    description: Unity plugin for procedural dungeon and level generation. Formerly ProceduralLevelGenerator-Unity.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -201,7 +201,7 @@ entries:
     readme_tags:
       - unity-plugin
       - procedural
-  - name: L Systems In Unity
+  - name: L-Systems in Unity
     url: https://github.com/pboechat/LSystemsInUnity
     added_at: '2026-04-19T17:15:03.000Z'
     description: L-system rewriting for modeling plants, letting you generate plants in Unity games.
@@ -232,7 +232,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Official Unity terrain tools and brush asset samples.
     entry_type: plugin
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -244,15 +244,15 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
       workflow:
         - modeling
     readme_tags:
       - unity-plugin
-      - opensource-alt
     archived: true
     stale: true
     last_pushed: '2020-10-12'
+    pricing: Free (Unity Companion License)
+    pricing_last_verified: '2026-12-13'
   - name: Unity PSD Importer
     url: https://github.com/ChemiKhazi/UnityPsdImporter
     added_at: '2026-04-19T17:15:03.000Z'
@@ -300,13 +300,13 @@ entries:
     stale: true
     last_pushed: '2016-06-14'
   - name: Reorderable Inspector
-    url: https://github.com/ChemiKhazi/ReorderableInspector
+    url: https://github.com/SubjectNerd-Unity/ReorderableInspector
     added_at: '2026-04-19T17:15:03.000Z'
     description: Automatic reorderable lists for Unity component inspectors.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -488,13 +488,13 @@ entries:
       - unity-plugin
       - opensource-alt
   - name: Unity Timelord Blender
-    url: https://github.com/imxzjv/UnityTimelordBlender
+    url: https://github.com/jeffvella/UnityTimelordBlender
     added_at: '2026-04-19T17:15:03.000Z'
     description: Demo of custom blending for Unity Timelines.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -513,13 +513,13 @@ entries:
     stale: true
     last_pushed: '2018-07-21'
   - name: Unity Timeline Conditions
-    url: https://github.com/imxzjv/UnityTimelineConditions
+    url: https://github.com/jeffvella/UnityTimelineConditions
     added_at: '2026-04-19T17:15:03.000Z'
     description: Experimental port of Animator conditions to Timeline events.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -832,7 +832,7 @@ entries:
       - unity-plugin
       - node-based
     notes: Bolt was acquired by Unity and shipped as the built-in Visual Scripting package.
-  - name: Strange Io C
+  - name: StrangeIoC
     url: https://strangeioc.github.io/strangeioc/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Lightweight extensible inversion-of-control (IoC) framework for C# and Unity.
@@ -871,13 +871,13 @@ entries:
     readme_tags:
       - unity-plugin
   - name: OpenEd
-    url: https://github.com/mrzapp/opened
+    url: https://github.com/unity3d-open-tools/opened
     added_at: '2026-04-19T17:29:43.000Z'
     description: Open-source runtime editor for Unity.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -894,13 +894,13 @@ entries:
     stale: true
     last_pushed: '2020-11-30'
   - name: Charon Unity3D
-    url: https://github.com/deniszykov/charon-unity3d
+    url: https://github.com/gamedevware/charon-unity3d
     added_at: '2026-04-19T17:29:43.000Z'
     description: Charon game data editor plugin for Unity to define data structures, edit data, and access it from code.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games

@@ -1,5 +1,5 @@
 // Parity: heading ids injected by build-html.js must equal render.githubAnchor,
-// which every ToC / See-also / README link uses. Run: node scripts/lib/heading-id.test.js
+// which every ToC / See-also / catalog link uses. Run: node scripts/lib/heading-id.test.js
 
 const assert = require('assert');
 const { marked } = require('marked');

@@ -1,10 +1,11 @@
 // Smoke test for catalog. Run: node scripts/lib/catalog.test.js
-// Read-only against real data/ + isolated write test in tmp dir.
+// Read-only against real data/ + isolated write tests in a tmp dir.
 
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const Module = require('module');
 const yaml = require('js-yaml');
 const catalog = require('./catalog');
 
@@ -17,6 +18,13 @@ function t(name, fn) {
 t('loadSections returns array', () => {
   const s = catalog.loadSections();
   assert(Array.isArray(s.sections) && s.sections.length > 0);
+});
+
+t('every featured name in sections.yml is the exact name of a live entry', () => {
+  for (const meta of catalog.loadSections().sections) {
+    const found = catalog.featuredEntries(meta).map(e => e.name.toLowerCase());
+    assert.deepStrictEqual(found, (meta.featured || []).map(n => n.toLowerCase()), meta.slug);
+  }
 });
 
 t('loadSection by file and by slug agree', () => {
@@ -52,42 +60,59 @@ t('iterEntries count > 0 and yields entry shape', () => {
   assert(n > 0);
 });
 
-t('saveChunk + appendEntry against tmp fixture (cap rollover)', () => {
+// catalog.js bound to a throwaway data/ dir: its DATA_DIR comes from __dirname, i.e. the module filename.
+function withFixture(fn) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'catalog-test-'));
-  // Build minimal fixture mirroring real layout under tmp/data
-  const dataDir = path.join(tmp, 'data');
-  fs.mkdirSync(path.join(dataDir, '01-test', 'sub-x'), { recursive: true });
-  fs.writeFileSync(path.join(dataDir, 'sections.yml'), yaml.dump({
-    sections: [{ slug: 'test', title: 'T', file: '01-test.yml', description: 'd' }]
-  }));
-  fs.writeFileSync(path.join(dataDir, '01-test.yml'), yaml.dump({
-    slug: 'test', title: 'T', description: 'd',
-    subsections: [{ slug: 'sub-x', title: 'X', description: 'x', chunks: 1 }]
-  }));
-  // Pre-fill chunk to cap-1 and verify append fits
-  const cap = catalog.CHUNK_CAP;
-  const seed = { entries: Array.from({ length: cap - 1 }, (_, i) => ({
-    name: `e${i}`, url: `https://x/${i}`
-  })) };
-  fs.writeFileSync(
-    path.join(dataDir, '01-test', 'sub-x', '01-sub-x.yml'),
-    yaml.dump(seed)
-  );
+  try {
+    const m = new Module(path.join(tmp, 'scripts', 'lib', 'catalog.js'));
+    m.filename = m.id;
+    m.paths = module.paths;
+    m._compile(fs.readFileSync(path.join(__dirname, 'catalog.js'), 'utf8'), m.id);
+    const write = (rel, doc) => {
+      const p = path.join(tmp, 'data', rel);
+      fs.mkdirSync(path.dirname(p), { recursive: true });
+      fs.writeFileSync(p, yaml.dump(doc));
+    };
+    const read = rel => yaml.load(fs.readFileSync(path.join(tmp, 'data', rel), 'utf8'));
+    write('sections.yml', { sections: [{ slug: 'test', file: '01-test.yml' }] });
+    write('01-test.yml', { slug: 'test', subsections: [{ slug: 'sub-x', chunks: 2 }] });
+    write('01-test/sub-x/01-sub-x.yml', { entries: rows(1) });
+    write('01-test/sub-x/03-sub-x.yml', { entries: rows(catalog.CHUNK_CAP) });
+    fn(m.exports, write, read);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+}
+const rows = n => Array.from({ length: n }, (_, i) => ({ name: `e${i}`, url: `https://x.test/${i}` }));
 
-  // Reload catalog with overridden DATA_DIR via require cache trick:
-  // simpler — clone the module by re-requiring with patched __dirname is messy.
-  // Verify cap math directly via parseChunkId-driven save path:
-  const filename = '01-sub-x.yml';
-  const chunkPath = path.join(dataDir, '01-test', 'sub-x', filename);
-  const loaded = yaml.load(fs.readFileSync(chunkPath, 'utf8'));
-  assert.strictEqual(loaded.entries.length, cap - 1);
+t('appendEntry and appendStudio roll over past a numbering gap without overwriting a full file', () => {
+  withFixture((cat, write, read) => {
+    assert.strictEqual(cat.appendEntry('test', 'sub-x', rows(1)[0]).filename, '04-sub-x.yml');
+    assert.strictEqual(read('01-test/sub-x/03-sub-x.yml').entries.length, cat.CHUNK_CAP);
+    assert.strictEqual(cat.appendEntry('test', 'sub-x', rows(1)[0]).entries.length, 2);
 
-  // Manually push one — fits.
-  loaded.entries.push({ name: 'last', url: 'https://x/last' });
-  fs.writeFileSync(chunkPath, yaml.dump(loaded));
-  assert.strictEqual(yaml.load(fs.readFileSync(chunkPath, 'utf8')).entries.length, cap);
+    write('studios/02-studios.yml', { studios: rows(cat.CHUNK_CAP) });
+    assert.strictEqual(cat.appendStudio(rows(1)[0]), '03-studios.yml');
+    assert.strictEqual(read('studios/02-studios.yml').studios.length, cat.CHUNK_CAP);
+  });
+});
 
-  fs.rmSync(tmp, { recursive: true, force: true });
+t('layoutErrors reports every file or folder the iterators would skip', () => {
+  withFixture((cat, write) => {
+    assert.deepStrictEqual([...cat.layoutErrors()], []);
+    write('01-test/undeclared/01-undeclared.yml', { entries: rows(1) });
+    write('01-test/sub-x/04-sub-x.yaml', { entries: rows(1) });
+    write('01-test/sub-x/05-sub-x.yml', { entry: rows(1) });
+    write('01-test/sub-x/06-sub-x.yml', { entries: rows(cat.CHUNK_CAP + 1) });
+    write('02-extra.yml', { slug: 'extra' });
+    write('studios/studios.yml', { studios: rows(1) });
+    const errors = cat.layoutErrors().join('\n');
+    for (const want of ['01-test/undeclared: never read', '04-sub-x.yaml: never read', '05-sub-x.yml: must hold one "entries:"',
+      '06-sub-x.yml: 51 entries', '02-extra.yml: never read', 'studios/studios.yml: never read']) {
+      assert(errors.includes(want), `missing "${want}" in:\n${errors}`);
+    }
+    assert.strictEqual(errors.split('\n').length, 6);
+  });
 });
 
 console.log(`\n${pass} passed, ${fail} failed`);

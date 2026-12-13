@@ -44,8 +44,8 @@ entries:
     readme_tags:
       - Discord
       - Procedural
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2026-12-13'
+    url_status: broken
     tags:
       output:
         - film-vfx
@@ -54,6 +54,7 @@ entries:
       tech:
         - houdini
         - procedural
+    deprecated: true
   - name: r/Houdini
     url: https://reddit.com/r/Houdini
     added_at: '2026-04-16T19:59:30.000Z'

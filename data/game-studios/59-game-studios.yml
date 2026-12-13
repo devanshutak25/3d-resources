@@ -6,7 +6,7 @@ studios:
       city: Lyon
       country: France
     offices:
-      - city: Montréal
+      - city: Montreal
         country: Canada
     segments:
       - mobile

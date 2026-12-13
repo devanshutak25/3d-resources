@@ -432,27 +432,6 @@ entries:
     notes: CC0-1.0.
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Keeper of the Lighthouse (3ds Max)
-    url: https://www.miloscerny.com/download-keeper
-    added_at: '2026-10-05T12:00:00.000Z'
-    description: Free stylized old sailor character for 3ds Max rigged from scratch with CAT, ready to animate.
-    license: Free NC
-    entry_type: asset-source
-    tags:
-      workflow:
-        - animation
-      output:
-        - generalist
-      platform:
-        - win
-      skill:
-        - beginner
-        - intermediate
-    readme_tags:
-      - Character Rigs
-    notes: CC-BY-NC; credit Milos Cerny and Oleg Knyazev.
-    url_last_verified: '2026-12-02'
-    url_status: ok
   - name: Shalabology Free Rigs (3ds Max)
     url: https://shalabology.wordpress.com/free-stuffs/free-rigs/3dsmax/
     added_at: '2026-10-05T12:00:00.000Z'
@@ -1103,3 +1082,24 @@ entries:
         - linux
       tech:
         - blender
+  - name: Universal Human Body Rig (Chris Jones)
+    url: https://gumroad.com/l/EqNTn
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Rigged universal human base mesh sold on Gumroad as a starting point for character modeling and posing.
+    entry_type: asset-source
+    license: Paid
+    readme_tags:
+      - Base Mesh
+      - Rigged
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - modeling
+        - rigging
+      output:
+        - generalist
+      platform:
+        - web
+    pricing: From $79
+    pricing_last_verified: '2026-12-13'

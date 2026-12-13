@@ -23,6 +23,8 @@ entries:
       - Retargeting
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: $50 one-time; Lite $25
+    pricing_last_verified: '2026-12-13'
   - name: APEX (Houdini)
     url: https://www.sidefx.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -51,8 +53,8 @@ entries:
   - name: EasyMocap
     url: https://github.com/zju3dv/EasyMocap?tab=readme-ov-file
     added_at: '2026-04-16T21:13:44.000Z'
-    description: Open-source toolbox for markerless human motion capture and novel view synthesis from RGB videos.
-    license: Open Source
+    description: Toolbox for markerless human motion capture and novel view synthesis from RGB videos.
+    license: Free
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -65,11 +67,10 @@ entries:
       platform:
         - win
         - linux
-      tech:
-        - opensource-alt
     readme_tags:
       - Markerless Mocap
-      - Open Source
+    pricing: Free; organizations must register each project first
+    pricing_last_verified: '2026-12-13'
   - name: trigger
     url: https://github.com/masqu3rad3/trigger
     added_at: '2026-04-16T21:13:44.000Z'

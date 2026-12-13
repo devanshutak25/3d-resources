@@ -1,6 +1,6 @@
 # Security Policy
 
-This is a curated content repository. There is no application runtime, no auth and no user data. The main "security" surface is the data files and CI workflows.
+This is a curated content repository. There is no application runtime and no auth. The live site records visits with Mixpanel and Cloudflare analytics: see https://3d.devanshutak.xyz/privacy/. The main "security" surface is the data files and CI workflows.
 
 ## Reporting an issue
 

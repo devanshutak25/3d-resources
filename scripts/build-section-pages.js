@@ -103,17 +103,17 @@ function stripLeadHeading(html, hasDescription) {
   return { id: m[1], html: rest };
 }
 
-function pageHeaderHtml({ id, h1, icon, editFile, updated, introSentences, links }) {
+function pageHeaderHtml({ id, h1, icon, editFile, updated, checked, introSentences, links }) {
   const iconHtml = icon ? `<i class="mdi mdi-${icon} section-icon" aria-hidden="true"></i>` : '';
   const editHtml = editFile
     ? `<a class="edit-on-gh" href="${REPO_URL}/blob/main/data/${editFile}" target="_blank" rel="noopener noreferrer" aria-label="Edit this section on GitHub"><i class="mdi mdi-pencil-outline" aria-hidden="true"></i><span>Edit</span></a>`
     : '';
   const idAttr = id ? ` id="${escHtml(id)}"` : '';
   const updatedHtml = updated
-    ? `\n      <p class="page-updated"><small>Updated <time datetime="${updated}">${updated}</time></small></p>`
+    ? `\n      <p class="page-updated"><small>Updated <time datetime="${updated}">${updated}</time>${checked ? ` · Links checked <time datetime="${checked}">${checked}</time>` : ''}</small></p>`
     : '';
   const linksHtml = links.length
-    ? `\n      <nav class="narrow-links" aria-label="Narrow it down"><span>Narrow it down:</span> ${links.map(l =>
+    ? `\n      <nav class="narrow-links" aria-label="Browse related tags"><span>Browse related tags:</span> ${links.map(l =>
       `<a href="${escHtml(l.href)}">${escHtml(l.label)}</a> <small>(${l.count})</small>`).join(' · ')}</nav>`
     : '';
   return `<h1${idAttr} tabindex="-1">${iconHtml}${escHtml(h1)}${editHtml}</h1>${updatedHtml}
@@ -374,7 +374,7 @@ function main() {
     subsBySection.get(s.sectionSlug).push(s);
   }
 
-  // Catalog-wide tag counts so "Narrow it down" only links indexable tag pages.
+  // Catalog-wide tag counts so "Browse related tags" only links indexable tag pages.
   const tagCounts = copy.tagCounts(allSubs.flatMap(s => s.entries));
 
   let sectionCount = 0, subCount = 0, subNoindex = 0;
@@ -407,7 +407,7 @@ function main() {
       { name: secH1, description: secDesc, dateModified: secModified });
     const secHeader = pageHeaderHtml({
       id: stripped.id || anchor, h1: secH1, icon: SECTION_ICONS[anchor], editFile: meta.file,
-      updated: secModified, introSentences: secIntro,
+      updated: secModified, checked: copy.linksChecked(entries), introSentences: secIntro,
       links: copy.narrowLinks(entries, tagCounts, seo.THIN_THRESHOLD)
     });
 
@@ -455,8 +455,8 @@ function main() {
       const subJsonLd = buildSubsectionJsonLd(sub, sectionCanonical, subCanonical,
         { name: subH1, description: subDesc, dateModified: subModified });
       const subHeader = pageHeaderHtml({
-        id: subStripped.id || sub.anchor, h1: subH1, updated: subModified, introSentences: subIntro,
-        links: copy.narrowLinks(sub.entries, tagCounts, seo.THIN_THRESHOLD)
+        id: subStripped.id || sub.anchor, h1: subH1, updated: subModified, checked: copy.linksChecked(sub.entries),
+        introSentences: subIntro, links: copy.narrowLinks(sub.entries, tagCounts, seo.THIN_THRESHOLD)
       });
 
       const prevSub = j > 0 ? subs[j - 1] : null;

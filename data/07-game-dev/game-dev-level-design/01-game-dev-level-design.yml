@@ -88,7 +88,7 @@ entries:
     url: https://github.com/Unity-Technologies/giles
     added_at: '2026-04-19T17:15:03.000Z'
     description: A runtime level editor for Unity3D.
-    license: Open Source
+    license: Free
     entry_type: plugin
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -102,10 +102,11 @@ entries:
         - mac
         - linux
       tech:
-        - opensource-alt
         - unity-plugin
     stale: true
     last_pushed: '2021-12-22'
+    pricing: Free (Unity Companion License)
+    pricing_last_verified: '2026-12-13'
   - name: Editor2D
     url: https://github.com/stillwwater/editor2d
     added_at: '2026-04-19T17:29:43.000Z'
@@ -262,3 +263,32 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.731Z'
+  - name: World of Level Design
+    url: https://worldofleveldesign.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tutorials dedicated to level and environment design.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+    license: Freemium
+  - name: 'Game Development Essentials: Game Level Design'
+    url: https://www.goodreads.com/book/show/1633392.Game_Development_Essentials
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Book on game level design fundamentals.
+    entry_type: book
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web

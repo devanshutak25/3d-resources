@@ -489,7 +489,9 @@ entries:
       - HDAs
     tags:
       platform:
-        - web
+        - win
+        - mac
+        - linux
       tech:
         - houdini
         - houdini-addon
@@ -506,7 +508,9 @@ entries:
       - Python
     tags:
       platform:
-        - web
+        - win
+        - mac
+        - linux
       tech:
         - houdini
     url_last_verified: '2026-12-02'
@@ -925,3 +929,70 @@ entries:
     added_at: '2026-11-10T11:10:44.287Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Point Based Growth HDA
+    url: https://itj.gumroad.com/l/pbg
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Houdini point based growth Asset.
+    entry_type: plugin
+    readme_tags:
+      - Houdini
+      - HDA
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini
+    license: Free
+  - name: Path Solver HDA
+    url: https://lavrenovlad.gumroad.com/l/fkQSl
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Houdini HDA that distributes points/objects along a path without intersections.
+    entry_type: plugin
+    readme_tags:
+      - Houdini
+      - HDA
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini
+    license: Free
+  - name: Wrap Deformer
+    url: https://momme.gumroad.com/l/cfxwrap?recommended_by=search
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Houdini wrap deformer. Surface-proximity alternative to point deform.
+    entry_type: plugin
+    readme_tags:
+      - Houdini
+      - Deformer
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - film-vfx
+      workflow:
+        - rigging
+        - fx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - houdini
+    license: Free

@@ -149,6 +149,7 @@ studios:
       - aa
     platforms:
       - pc
+      - console
     notable:
       - Heavy Metal Machines
       - Taikodom
@@ -296,6 +297,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Box Align X
     founded: 2017
@@ -436,6 +438,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Soul Gambler
       - Inner Mazes - Souls Guides
@@ -557,6 +560,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Cassiodora
     founded: 2015
@@ -612,6 +616,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - The Bounty Huntress
     url_status: ok
@@ -767,6 +773,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - One Step After Fall
     social:

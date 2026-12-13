@@ -37,6 +37,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
+    pricing: Free tier; Standard $15/mo, Pro $35/mo, Max $95/mo
+    pricing_last_verified: '2026-12-13'
   - name: Sora (OpenAI)
     url: https://sora.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -55,7 +57,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
-  - name: Kling 3.0
+  - name: Kling
     url: https://kling.ai/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Up to 5min clips, strong human motion. Motion Brush control.
@@ -74,7 +76,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
-  - name: Pika 2.0
+  - name: Pika
     url: https://pika.art/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Extended video gen with improved consistency.
@@ -131,27 +133,30 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
+    pricing: Plus $30/mo, Pro $90/mo, Ultra $300/mo
+    pricing_last_verified: '2026-12-13'
   - name: HunyuanVideo 1.5
-    url: https://github.com/Tencent-Hunyuan/HunyuanVideo
+    url: https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Open-source 8.3B params, runs on 14GB VRAM.
-    license: Open Source
+    description: Open-weight video generation model with 8.3B parameters that runs on 14GB VRAM.
+    license: Free
     entry_type: software
     best_for: Self-hosted video gen
     tags:
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - win
         - linux
     readme_tags:
-      - Open Source
+      - Open Weights
       - 14GB VRAM
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
+    pricing: Free weights (Tencent community license; excludes EU, UK, South Korea)
+    pricing_last_verified: '2026-12-13'
   - name: Wan 2.2 (Alibaba)
     url: https://huggingface.co/ali-vilab/Wan
     added_at: '2026-04-16T19:59:30.000Z'
@@ -184,7 +189,6 @@ entries:
       tech:
         - ai-generative
         - real-time
-        - opensource-alt
       platform:
         - win
         - linux
@@ -273,7 +277,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
-  - name: Cog Video X
+  - name: CogVideoX
     url: https://github.com/zai-org/CogVideo
     added_at: '2026-04-16T19:59:30.000Z'
     description: Tsinghua/Zhipu open-source, multiple sizes.
@@ -357,6 +361,8 @@ entries:
     url_status: unreachable
     dual_listed_in:
       - ai-ml-for-cg/video-generation
+    pricing: Free tier; Lite $15/mo, Standard $35/mo, Pro $125/mo
+    pricing_last_verified: '2026-12-13'
   - name: Frameo
     url: https://frameo.ai/
     added_at: '2026-06-14T22:09:48.000Z'

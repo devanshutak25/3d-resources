@@ -59,7 +59,7 @@ studios:
     url: https://plotkids.com/
     description: Florianopolis studio making children's games, apps and animation since 2014, including Truth and Tales and Play Friends.
     hq:
-      city: Florianopolis
+      city: Florianópolis
       country: Brazil
     segments:
       - mobile
@@ -80,7 +80,7 @@ studios:
     url: https://www.duaik.com/
     description: Sao Paulo developer founded in 2009, maker of Aritana e a Pena da Harpia, the first Brazilian game on Xbox One.
     hq:
-      city: Sao Paulo
+      city: São Paulo
       country: Brazil
     segments:
       - indie
@@ -221,7 +221,7 @@ studios:
     platforms:
       - mobile
     offices:
-      - city: Sao Paulo
+      - city: São Paulo
         country: Brazil
     notable:
       - Spades Masters
@@ -454,7 +454,7 @@ studios:
     platforms:
       - pc
       - mobile
-    parent: Stillfront Group
+    parent: Stillfront
     notable:
       - GemStone IV
       - DragonRealms

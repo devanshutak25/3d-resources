@@ -125,9 +125,17 @@ function decadeOf(founded) {
   return founded < 1980 ? 'pre-1980' : `${Math.floor(founded / 10) * 10}s`;
 }
 
+// Problem with a studio's closed year, or '' when it is fine (validate.js).
+function closedYearError(s, thisYear = new Date().getFullYear()) {
+  if (!s.closed) return '';
+  if (s.closed > thisYear) return `closed ${s.closed} is in the future`;
+  if (s.founded && s.closed < s.founded) return `closed ${s.closed} is before founded ${s.founded}`;
+  return '';
+}
+
 function placeLabel(p) {
   if (!p) return '';
   return p.city ? `${p.city}, ${p.country}` : p.country;
 }
 
-module.exports = { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, decadeOf, REGIONS, COUNTRY_REGION, regionOf, studioSlugs, placeLabel };
+module.exports = { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, decadeOf, REGIONS, COUNTRY_REGION, regionOf, studioSlugs, closedYearError, placeLabel };

@@ -141,19 +141,6 @@ entries:
         - beginner
       platform:
         - web
-  - name: Whitestorm.js (site)
-    url: https://whs.io/
-    added_at: '2026-04-19T17:29:43.000Z'
-    description: Framework for developing 3D web apps with physics.
-    entry_type: reference
-    license: Free
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - rendering
-      platform:
-        - web
   - name: 'Instanced Line Rendering Part II: Alpha blending'
     url: https://wwwtyro.net/2021/10/01/instanced-lines-part-2.html
     added_at: '2026-04-19T17:29:43.000Z'
@@ -576,6 +563,7 @@ entries:
     added_at: '2026-11-10T11:10:44.381Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    license: Free
   - name: TU Wien Rendering Course
     url: https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/
     description: Recorded MSc-level lecture series from TU Wien on ray tracing, photorealistic rendering and global illumination.
@@ -764,3 +752,116 @@ entries:
     added_at: '2026-11-10T11:10:44.619Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Rendering Engine Architecture Conference
+    url: https://www.youtube.com/@renderingenginearchitectur3543
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel with recorded REAC talks on the rendering architecture of games and engines.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Rendering
+      - SIGGRAPH
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rendering
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Next-Generation 3D Graphics on the Web (Google I/O 2019)
+    url: https://www.youtube.com/watch?v=K2JzIUIHIhc
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: Google I/O 2019 talk on adding 3D to websites with model-viewer and three.js, with an overview of WebGPU.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - WebGL
+      - Talk
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: Inigo Quilez (YouTube)
+    url: https://www.youtube.com/@InigoQuilez
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: 'YouTube channel on painting with maths: signed distance fields, procedural scenes and shader coding.'
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Shaders
+      - Math
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: The Pixel Factory (Steven Wittens)
+    url: https://www.youtube.com/watch?v=4NkjLWAkYZ8
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: Full Stack Fest 2015 talk on how GPUs turn geometry and maths into pixels, shown from a web browser.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Fundamentals
+      - Talk
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - generalist
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Keenan Crane
+    url: https://www.youtube.com/@keenancrane
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: YouTube channel of a CMU professor with computer graphics lectures (15-462/662) and geometry processing research.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - CMU
+      - Rendering
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      skill:
+        - advanced
+      platform:
+        - web
+  - name: tinyrenderer
+    url: https://github.com/ssloy/tinyrenderer
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Computer graphics course that builds a simplified OpenGL-style software renderer from scratch.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - opensource-alt
+    license: Open Source

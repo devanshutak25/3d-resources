@@ -90,12 +90,12 @@ entries:
         - physics
         - opensource-alt
   - name: Lockstep Framework
-    url: https://github.com/SnpM/LockstepFramework
+    url: https://github.com/nibsbin/LockstepFramework
     added_at: '2026-04-19T17:15:03.000Z'
     description: A framework designed for games that need lockstep simulations. It includes a deterministic 2D physics engine, pathfinding, behavior system. LSF is integrated with Unity.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:

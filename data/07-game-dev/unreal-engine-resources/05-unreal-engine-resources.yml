@@ -1,0 +1,238 @@
+entries:
+  - name: React UMG
+    url: https://github.com/ncsoft/React-UMG
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: A React renderer for Unreal Motion Graphics with Unreal.js.
+    entry_type: reference
+    license: Open Source
+    readme_tags:
+      - Unreal UMG
+      - React
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - opensource-alt
+        - unreal-plugin
+    stale: true
+    last_pushed: '2022-12-20'
+  - name: Aziel Arts
+    url: https://www.youtube.com/@azielarts
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Unreal Engine 5 tutorials on landscapes, foliage and open-world environments.
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+    license: Free
+  - name: Unreal Sensei
+    url: https://www.youtube.com/@UnrealSensei
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel with Unreal Engine beginner courses, environment tutorials and release news.
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unreal
+    license: Free
+  - name: Upside Tutorials
+    url: https://www.youtube.com/@UpsideTutorials
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: YouTube channel by game artist Stefan Ivanov on Unreal Engine lighting, materials, cameras and props.
+    entry_type: channel
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - lighting
+        - material-authoring
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+    license: Free
+  - name: Rive and Noesis in Unreal Engine
+    url: https://www.youtube.com/watch?v=WuMHGPOINSo
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Noesis video tutorial on running Rive graphics in Unreal Engine with NoesisGUI.
+    license: Free
+    entry_type: tutorial
+    readme_tags:
+      - Unreal
+      - Rive
+    url_last_verified: '2026-12-13'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: William Faucher
+    url: https://www.youtube.com/@WilliamFaucher
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel on Unreal Engine lighting, materials and rendering by an artist with film and TV credits.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unreal
+      - Materials
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - look-dev
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Kibibyte
+    url: https://www.youtube.com/@kibibytecompany
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel with Unreal Engine Blueprint tutorials on multiplayer replication, minimaps and voice chat.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unreal
+      - Color
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Unreal University
+    url: https://www.youtube.com/@UnrealUniversity
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel of an authorized Unreal Engine instructor with beginner tutorials and engine news.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unreal
+      - Tips
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - beginner
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Tony Munoz
+    url: https://www.youtube.com/@TonyMunozDev
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel on learning Unreal Engine game development alongside a day job.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Unreal
+      - Gamedev
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Charlie Driscoll
+    url: https://www.youtube.com/@CharlieDriscollFilm
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel on Unreal Engine filmmaking, with MetaHuman and budget motion capture workflows.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - MoCap
+      - Metahuman
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - animation
+        - mocap
+      output:
+        - film-vfx
+      skill:
+        - intermediate
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Unreal C++
+    url: https://unrealcpp.com/
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: Tutorials covering common Unreal Engine features implemented in C++.
+    entry_type: tutorial
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unreal
+    license: Free
+  - name: Epic Games
+    url: https://github.com/epicgames
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Epic Games on GitHub. Official Unreal Engine and related repos.
+    entry_type: reference
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - unreal-plugin

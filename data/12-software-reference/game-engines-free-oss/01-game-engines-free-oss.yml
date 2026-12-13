@@ -372,7 +372,7 @@ entries:
       - Haxe
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: A Frame
+  - name: A-Frame
     url: https://aframe.io/
     added_at: '2026-04-16T21:13:44.000Z'
     description: An easy web framework for building 3D/AR/VR experiences.
@@ -408,8 +408,6 @@ entries:
         - mac
       skill:
         - beginner
-      tech:
-        - opensource-alt
     readme_tags:
       - No-Code
       - All-in-One
@@ -474,35 +472,9 @@ entries:
         - mac
         - linux
         - android
-      tech:
-        - opensource-alt
     readme_tags:
       - Java
       - Android
-    url_last_verified: '2026-12-02'
-    url_status: ok
-  - name: Leadwerks
-    url: https://www.leadwerks.com/
-    added_at: '2026-04-16T21:13:44.000Z'
-    description: Easy-to-learn game engine for 3D and VR.
-    license: Free
-    entry_type: software
-    best_for: Beginner 3D/VR
-    tags:
-      output:
-        - games
-        - xr
-      platform:
-        - win
-        - linux
-      skill:
-        - beginner
-      tech:
-        - real-time
-        - opensource-alt
-    readme_tags:
-      - Beginner-Friendly
-      - VR
     url_last_verified: '2026-12-02'
     url_status: ok
   - name: Magnum (site)
@@ -804,11 +776,11 @@ entries:
     url_status: ok
     stale: true
     last_pushed: '2023-09-08'
-  - name: Neo Axis Engine
+  - name: NeoAxis Engine
     url: https://github.com/NeoAxis/NeoAxisEngine
     added_at: '2026-04-16T21:13:44.000Z'
     description: Integrated development environment with built-in 3D and 2D game engine.
-    license: Open Source
+    license: Freemium
     entry_type: software
     best_for: Integrated 2D/3D IDE
     tags:
@@ -818,12 +790,13 @@ entries:
         - win
       tech:
         - real-time
-        - opensource-alt
     readme_tags:
       - IDE-Integrated
       - C#
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Free; 5% royalty above $200K revenue per game; $1,000/seat/yr for larger non-game companies
+    pricing_last_verified: '2026-12-13'
   - name: Overload
     url: https://github.com/Overload-Technologies/Overload
     added_at: '2026-04-16T21:13:44.000Z'

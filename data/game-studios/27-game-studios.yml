@@ -119,6 +119,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Pale Beyond
     social:
@@ -191,6 +192,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - The Tartarus Key
       - Yuso
@@ -379,7 +381,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Hello There Games
-    url: https://hellotheregames.com/
+    url: https://store.steampowered.com/developer/hellotheregames
     description: 'Developer of AVICII Invector and Invector: Rhythm Galaxy.'
     hq:
       city: Gothenburg
@@ -397,7 +399,7 @@ studios:
     social:
       x: https://x.com/hellotheregames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: beyondthosehills
     url: https://beyondthosehills.com/
@@ -426,6 +428,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Monster Prom
     social:
@@ -463,6 +466,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - J.U.L.I.A. Among the Stars
       - Someday You'll Return
@@ -720,6 +724,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Hellboy Web of Wyrd
     founded: 2020
@@ -851,6 +856,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Lakeburg Legacies
       - The Last Spell
@@ -891,6 +897,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Voltaire: The Vegan Vampire'
     social:
@@ -907,6 +914,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - They Came From The Sky 2
       - Vermitron
@@ -925,6 +933,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Varion
     founded: 2018

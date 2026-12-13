@@ -96,7 +96,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:51.088Z'
   - name: Maze Theory
-    url: https://www.mazetheory.com/
+    url: https://www.maze-theory.com/
     description: 'Studio making licensed VR games such as Peaky Blinders: The King''s Ransom.'
     hq:
       city: London
@@ -109,7 +109,7 @@ studios:
       - 'Peaky Blinders: The King''s Ransom'
       - 'Doctor Who: The Edge of Time'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:25:51.098Z'
   - name: Funktronic Labs
     url: https://www.funktroniclabs.com/
@@ -185,6 +185,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:51.141Z'
+    closed: 2026
+    notes: 'Closed: shut down by Meta 2026-01-13. https://www.uploadvr.com/meta-closes-twisted-pixel-armature-sanzaru-games/'
   - name: Beat Games
     url: https://www.beatsaber.com/
     description: Meta-owned studio behind the VR rhythm game Beat Saber.
@@ -303,12 +305,14 @@ studios:
       - 'Batman: Arkham Origins Blackgate'
       - 'Borderlands: The Handsome Collection'
     founded: 2008
+    closed: 2026
     social:
       x: https://x.com/ArmatureStudio
       instagram: https://www.instagram.com/armature_studio
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:51.208Z'
+    notes: 'Closed: shut down by Meta 2026-01-13. https://www.uploadvr.com/meta-closes-twisted-pixel-armature-sanzaru-games/'
   - name: Code Mystics
     url: https://www.codemystics.com/
     description: Emulation and porting studio behind retro collections like Atari Vault.
@@ -970,7 +974,7 @@ studios:
     added_at: '2026-11-02T20:32:36.667Z'
   - name: Double Fine
     url: https://www.doublefine.com/
-    description: Developer of Psychonauts, Broken Age and Keeper, owned by Xbox.
+    description: Developer of Psychonauts, Broken Age and Keeper. Independent again since leaving Xbox in July 2026.
     hq:
       city: San Francisco
       country: United States
@@ -979,7 +983,6 @@ studios:
     platforms:
       - pc
       - console
-    parent: Xbox Game Studios
     notable:
       - Psychonauts 2
       - Keeper
@@ -996,7 +999,7 @@ studios:
     added_at: '2026-11-02T20:32:36.678Z'
   - name: Undead Labs
     url: https://www.undeadlabs.com/
-    description: Xbox studio making the State of Decay zombie survival series.
+    description: Employee-owned studio making the State of Decay zombie survival series. Left Xbox in September 2026.
     hq:
       city: Seattle
       country: United States
@@ -1005,7 +1008,6 @@ studios:
     platforms:
       - console
       - pc
-    parent: Xbox Game Studios
     notable:
       - State of Decay 2
       - State of Decay

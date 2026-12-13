@@ -6,13 +6,36 @@
 (function () {
   'use strict';
 
+  // Letters that NFD leaves whole, plus the curly apostrophe phone keyboards type.
+  const FOLD = { 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ð': 'd', 'þ': 'th', 'ß': 'ss', 'æ': 'ae', 'œ': 'oe', 'ı': 'i', '’': "'" };
+  const COUNTRY_ALIAS = new Map([['uk', 'united kingdom'], ['us', 'united states'], ['usa', 'united states']]);
+
+  // Lower case without accents, for both the stored text and the query ("krakow" finds "Kraków").
+  function fold(s) {
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[łøđðþßæœı’]/g, c => FOLD[c]);
+  }
+
+  // One test per query word. Country short forms match whole words only, so "uk" skips "Ukraine".
+  function queryTests(q) {
+    return fold(q).split(/\s+/).filter(Boolean).map(t => {
+      const country = COUNTRY_ALIAS.get(t);
+      if (!country) return text => text.includes(t);
+      const re = new RegExp(`\\b${t}\\b|${country}`);
+      return text => re.test(text);
+    });
+  }
+
   const form = document.getElementById('studio-filters');
   const grid = document.getElementById('studio-grid');
   const sentinel = document.getElementById('studio-sentinel');
   // Without fetch/IntersectionObserver the server-rendered first cards stay as the fallback.
-  if (!form || !grid || !sentinel || !window.fetch || !window.IntersectionObserver) return;
+  if (!form || !grid || !sentinel || !window.fetch || !window.IntersectionObserver) {
+    if (form) form.hidden = true;
+    return;
+  }
 
   const BATCH = 48;
+  const AUTO = BATCH * 5; // cards loaded by scrolling before "Show more studios", so the footer stays reachable
   const qInput = document.getElementById('studio-q');
   const locSel = document.getElementById('studio-loc');
   const groupSel = document.getElementById('studio-group');
@@ -20,6 +43,9 @@
   const countEl = document.getElementById('studio-count');
   const emptyEl = document.getElementById('studio-empty');
   const clearBtn = document.getElementById('studio-clear');
+  const errorEl = document.getElementById('studio-error');
+  const moreBtn = document.getElementById('studio-more');
+  const loadingText = countEl.textContent;
   const allHeading = document.getElementById('studio-all-h');
   const chips = Array.from(form.querySelectorAll('.filter-chip'));
 
@@ -29,6 +55,8 @@
   let keys = [];       // group key per list item (when grouped)
   let counts = null;   // group key -> count
   let rendered = 0;
+  let autoLimit = AUTO;
+  let unsized = 0;     // studios that match everything but have no recorded size (size filter on)
 
   function track(event, props) {
     if (typeof window.track3d === 'function') window.track3d(event, props);
@@ -74,6 +102,10 @@
     syncSelect(locSel, 'loc');
     syncSelect(groupSel, 'g');
     careersBox.checked = state.careers;
+    for (const group of ['d', 'm', 'size']) {
+      const known = chips.filter(c => c.dataset.group === group).map(c => c.dataset.value);
+      state[group] = new Set(known.filter(v => state[group].has(v)));
+    }
     for (const c of chips) {
       const on = state[c.dataset.group].has(c.dataset.value);
       c.classList.toggle('active', on);
@@ -85,17 +117,17 @@
     return !!(state.q || state.d.size || state.m.size || state.size.size || state.loc || state.careers);
   }
 
-  function matches(s, terms) {
+  // Everything except size, which apply() handles to count the studios without one.
+  function matches(s, tests) {
     if (state.d.size && !s.d.some(x => state.d.has(x))) return false;
     if (state.m.size && !s.m.some(x => state.m.has(x))) return false;
-    if (state.size.size && !state.size.has(s.s)) return false;
     if (state.careers && !s.j) return false;
     if (state.loc) {
       const kind = state.loc.slice(0, 1), val = state.loc.slice(2);
       if (kind === 'c' && !s.c.includes(val)) return false;
       if (kind === 'r' && !s.r.includes(val)) return false;
     }
-    return terms.every(t => s.t.includes(t));
+    return tests.every(test => test(s.t));
   }
 
   // Grouping is by HQ (or parent company on /game-studios/), so each studio appears once.
@@ -131,12 +163,13 @@
     }
     grid.insertAdjacentHTML('beforeend', html);
     rendered = end;
+    moreBtn.hidden = rendered < autoLimit || rendered >= list.length;
   }
 
   // observe() always delivers one entry with the current state, so re-observing after a render
   // keeps filling while the sentinel is still on screen.
   const io = new IntersectionObserver(entries => {
-    if (entries[entries.length - 1].isIntersecting && rendered < list.length) {
+    if (entries[entries.length - 1].isIntersecting && rendered < Math.min(autoLimit, list.length)) {
       renderMore();
       io.unobserve(sentinel);
       io.observe(sentinel);
@@ -146,7 +179,7 @@
   function updateMeta() {
     const total = data.studios.length.toLocaleString();
     countEl.textContent = filtersActive()
-      ? `Showing ${list.length.toLocaleString()} of ${total} studios`
+      ? `Showing ${list.length.toLocaleString()} of ${total} studios${unsized ? ` (${unsized.toLocaleString()} more ${unsized === 1 ? 'has' : 'have'} no recorded size)` : ''}`
       : `${total} studios`;
     emptyEl.hidden = list.length !== 0;
     clearBtn.hidden = !filtersActive();
@@ -154,8 +187,13 @@
   }
 
   function apply() {
-    const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    list = data.studios.filter(s => matches(s, terms));
+    const tests = queryTests(state.q);
+    list = data.studios.filter(s => matches(s, tests));
+    unsized = 0;
+    if (state.size.size) {
+      unsized = list.filter(s => !s.s).length;
+      list = list.filter(s => state.size.has(s.s));
+    }
     keys = [];
     if (state.g) {
       const ranked = list.map(s => { const k = groupKey(s); return { s, k, rank: groupRank(k) }; });
@@ -167,6 +205,7 @@
     }
     grid.textContent = '';
     rendered = 0;
+    autoLimit = AUTO;
     renderMore();
     updateMeta();
     writeUrl();
@@ -227,10 +266,22 @@
     clearBtn.addEventListener('click', clearAll);
     document.querySelectorAll('[data-clear]').forEach(b => b.addEventListener('click', clearAll));
     form.addEventListener('submit', e => e.preventDefault());
+    moreBtn.addEventListener('click', () => {
+      const next = grid.childElementCount;
+      autoLimit = rendered + AUTO;
+      renderMore();
+      // Keyboard users continue at the new cards. Group headings and closed studios have no link, so take the next one.
+      let el = grid.children[next];
+      while (el && !el.querySelector('a')) el = el.nextElementSibling;
+      el?.querySelector('a').focus({ preventScroll: true });
+      io.unobserve(sentinel);
+      io.observe(sentinel);
+    });
   }
 
   function start(json) {
     data = json;
+    for (const s of data.studios) s.t = fold(s.t);
     readUrl();
     syncControls();
     if (filtersActive() || state.g) {
@@ -242,22 +293,42 @@
       updateMeta();
       io.observe(sentinel);
     }
-    // Deep link to a card (#s-framestore) that is not rendered yet.
-    const id = decodeURIComponent(location.hash.slice(1));
+    // Deep link to a card (#s-framestore), which may not be rendered yet.
+    const id = location.hash.slice(1); // card ids are plain ASCII, so no decoding
     const i = id ? list.findIndex(s => s.id === id) : -1;
-    if (i >= rendered) {
-      while (rendered <= i) renderMore();
-      const el = document.getElementById(id);
-      if (el) el.scrollIntoView();
+    if (i >= 0) {
+      // One batch past the card, or the page is too short to bring it to the top.
+      while (rendered < Math.min(i + BATCH, list.length)) renderMore();
+      const show = () => { if (!moved) document.getElementById(id).scrollIntoView({ behavior: 'instant' }); };
+      // Stylesheets and fonts that finish later change card heights, so land again after each.
+      const settle = () => { show(); document.fonts.ready.then(show); };
+      settle();
+      if (document.readyState !== 'complete') window.addEventListener('load', settle);
     }
     bind();
-    form.hidden = false;
+    form.querySelector('fieldset').disabled = false;
   }
 
-  fetch(grid.dataset.src)
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(start)
-    .catch(() => {
-      grid.insertAdjacentHTML('afterend', '<p class="studio-empty">Could not load the full list. Reload to try again.</p>');
-    });
+  // A visitor who already scrolled away from a deep link is not pulled back.
+  let moved = false;
+  for (const type of ['wheel', 'touchmove', 'keydown', 'mousedown']) {
+    window.addEventListener(type, () => { moved = true; }, { once: true, passive: true });
+  }
+
+  // The browser's own smooth jump to the hash would fight the instant one in start().
+  if (location.hash) document.documentElement.style.scrollBehavior = 'auto';
+
+  function load() {
+    errorEl.hidden = true;
+    countEl.textContent = loadingText;
+    fetch(grid.dataset.src)
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(start)
+      .catch(() => {
+        countEl.textContent = '';
+        errorEl.hidden = false;
+      });
+  }
+  document.getElementById('studio-retry').addEventListener('click', load);
+  load();
 })();

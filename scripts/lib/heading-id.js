@@ -1,6 +1,6 @@
 // Heading id for marked-rendered <h1>-<h6> text in build-html.js.
 // Must equal render.githubAnchor(title) for the raw title, since the ToC,
-// README and See-also links are built with githubAnchor. marked hands us
+// catalog/ and See-also links are built with githubAnchor. marked hands us
 // HTML-escaped text (&amp;, &#39;, &lt;), so entities are decoded first.
 
 function decodeEntities(text) {

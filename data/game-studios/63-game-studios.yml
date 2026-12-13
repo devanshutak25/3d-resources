@@ -160,6 +160,7 @@ studios:
     added_at: '2026-11-08T20:25:13.945Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    parent: Coffee Stain Group
   - name: Easy Trigger Games
     url: https://easytrigger.com/
     description: Indie studio founded in 2016, developer of the pixel-art arcade shooter Huntdown.
@@ -178,6 +179,7 @@ studios:
     added_at: '2026-11-08T20:25:13.946Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    parent: Coffee Stain Group
   - name: Pathos Interactive
     url: https://www.pathosinteractive.net/
     description: Game studio founded in 2015, developer of the hotel management sim Hotel Architect.
@@ -535,7 +537,7 @@ studios:
       - pc
       - console
       - mobile
-    parent: Coffee Stain
+    parent: Coffee Stain Group
     notable:
       - Songs of Conquest
       - Wielders of the Essence
@@ -691,7 +693,7 @@ studios:
     url: https://www.rockyroad.io/
     description: Mobile game studio founded by QuizUp creators, building a social gaming network and casual open-world mobile game.
     hq:
-      city: Reykjavík
+      city: Reykjavik
       country: Iceland
     segments:
       - mobile

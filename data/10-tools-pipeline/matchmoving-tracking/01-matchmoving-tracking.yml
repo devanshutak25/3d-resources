@@ -40,6 +40,8 @@ entries:
     readme_tags:
       - Keyer
       - Chroma Key
+    pricing: $48/mo; perpetual $1,095
+    pricing_last_verified: '2026-12-13'
   - name: VFX Camera Database
     url: https://vfxcamdb.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -61,7 +63,7 @@ entries:
       - Reference
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: F Spy Maya
+  - name: fSpy-Maya
     url: https://github.com/Nathanieljla/fSpy-Maya
     added_at: '2026-04-16T21:13:44.000Z'
     description: Unofficial fSpy Maya importer (one of several).

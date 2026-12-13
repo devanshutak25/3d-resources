@@ -40,10 +40,12 @@ studios:
       - Rocksmith 2014
       - 'South Park: The Fractured but Whole'
     founded: 2009
+    closed: 2024
     careers: https://www.ubisoft.com/en-us/company/careers/
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.901Z'
+    notes: 'Closed: development studio closed late 2024. https://insider-gaming.com/ubisoft-san-francisco-layoffs/'
   - name: Imangi Studios
     url: https://imangistudios.com/
     description: Mobile studio behind the endless runner Temple Run.
@@ -678,6 +680,7 @@ studios:
       - 'Star Wars: Knights of the Old Republic'
       - 'Baldur''s Gate II: Shadows of Amn'
     founded: 1995
+    closed: 2026
     careers: https://www.bioware.com/careers/
     social:
       x: https://x.com/BioWare
@@ -685,6 +688,7 @@ studios:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.309Z'
+    notes: 'Closed: EA announced it 2026-10-21 (https://www.ea.com/news/bioware-update), last working day 2026-11-20 (https://vgtimes.com/gaming-news/175328-bioware-has-closed-after-31-years-with-november-20-as-its-final-working-day.html).'
   - name: Motive Studio
     url: https://www.ea.com/ea-studios/motive
     description: 'EA studio behind the Dead Space remake and Star Wars: Squadrons.'
@@ -936,7 +940,7 @@ studios:
     added_at: '2026-11-02T20:32:38.467Z'
   - name: Compulsion Games
     url: https://compulsiongames.com/
-    description: Xbox studio behind South of Midnight and We Happy Few.
+    description: Independent studio behind South of Midnight and We Happy Few. Left Xbox in July 2026.
     hq:
       city: Montreal
       country: Canada
@@ -945,7 +949,6 @@ studios:
     platforms:
       - console
       - pc
-    parent: Xbox Game Studios
     notable:
       - South of Midnight
       - We Happy Few

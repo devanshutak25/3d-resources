@@ -112,6 +112,8 @@ entries:
         - web
       tech:
         - pbr
+    deprecated: true
+    notes: Domain parked, redirects to a /lander sale page (checked 2026-12-13).
   - name: Physically Based
     url: https://physicallybased.info/
     added_at: '2026-06-17T07:16:34.000Z'
@@ -243,3 +245,23 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-18T00:00:00.000Z'
+  - name: 30 Free PBR materials by Artem Lebedev
+    url: https://gumroad.com/l/ekRhc
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: 30 free PBR material set for Blender.
+    entry_type: asset-source
+    license: Free
+    readme_tags:
+      - PBR
+      - Materials
+    url_last_verified: '2026-12-02'
+    url_status: redirect
+    tags:
+      workflow:
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - web
+      tech:
+        - pbr

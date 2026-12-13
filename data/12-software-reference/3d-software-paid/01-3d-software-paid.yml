@@ -3,7 +3,7 @@ entries:
     url: https://www.autodesk.com/products/maya/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Film-industry animation and VFX DCC.
-    pricing: $255/mo (Indie $330/yr)
+    pricing: $255/mo or $2,010/yr; Indie license for revenue under $100k
     license: Paid
     entry_type: software
     best_for: Film VFX, CG animation
@@ -30,11 +30,12 @@ entries:
       - Film Animation
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Houdini
     url: https://www.sidefx.com/products/houdini/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Procedural node-based DCC for VFX, simulation, and FX.
-    pricing: Indie $269/yr, Core $1995, FX $4495
+    pricing: Indie $299/yr, Core $1,475/yr, FX $3,505/yr
     license: Paid
     entry_type: software
     best_for: Procedural FX, simulation, VFX
@@ -63,6 +64,7 @@ entries:
       - Procedural FX
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: ZBrush
     url: https://www.maxon.net/en/zbrush
     added_at: '2026-04-16T19:59:30.000Z'
@@ -93,7 +95,7 @@ entries:
     url: https://www.marvelousdesigner.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Cloth simulation and garment design software.
-    pricing: Subscription
+    pricing: $39/mo or $280/yr
     license: Paid
     entry_type: software
     best_for: Cloth simulation, garment design
@@ -115,6 +117,7 @@ entries:
       - Cloth
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Style3D
     url: https://atelier.style3d.com/en/home
     added_at: '2026-05-20T20:06:27.000Z'
@@ -188,11 +191,12 @@ entries:
       - Perpetual License
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Nomad Sculpt
     url: https://nomadsculpt.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Mobile digital sculpting for iPad and Android.
-    pricing: $19.99 one-time (mobile)
+    description: Digital sculpting and painting app for iPad, iPhone, Android, Windows and macOS.
+    pricing: $19.99 one-time (iOS), about $35 desktop license
     license: Paid
     entry_type: software
     best_for: Mobile sculpting
@@ -207,6 +211,9 @@ entries:
         - ios
         - ipad
         - android
+        - win
+        - mac
+        - web
       tech:
         - perpetual
         - stylus-support
@@ -216,11 +223,12 @@ entries:
       - One-time Purchase
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: SketchUp
     url: https://sketchup.trimble.com/en
     added_at: '2026-04-16T19:59:30.000Z'
     description: Architectural and interior-design-oriented 3D modeler.
-    pricing: Go $10.75/mo, Pro $33.25/mo, Studio $68.25/mo (annual)
+    pricing: Go $10.75/mo, Pro $33.25/mo, Studio $71.58/mo (annual)
     license: Paid
     entry_type: software
     best_for: Architecture, interior design
@@ -241,6 +249,7 @@ entries:
     notes: SketchUp for Schools free for K-12 students/educators. No general free tier as of 2026.
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Modo
     url: https://www.foundry.com/products/modo
     added_at: '2026-04-16T21:37:07.000Z'
@@ -271,7 +280,7 @@ entries:
     url: https://www.daz3d.com/
     added_at: '2026-04-16T21:37:07.000Z'
     description: Character-focused 3D software w/ large marketplace of figures and morphs. Free core app.
-    license: Paid
+    license: Freemium
     entry_type: software
     best_for: Character-centric scenes
     tags:
@@ -289,6 +298,8 @@ entries:
       - Huge Marketplace
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Daz Studio free; paid content and memberships
+    pricing_last_verified: '2026-12-13'
   - name: Crocotile 3D
     url: https://prominent.itch.io/crocotile3d
     added_at: '2026-05-01T15:46:53.000Z'
@@ -308,6 +319,8 @@ entries:
       - Indie
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: $30 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Cinema 4D
     url: https://www.maxon.net/en/cinema-4d
     added_at: '2026-04-16T19:59:30.000Z'
@@ -339,7 +352,7 @@ entries:
     url: https://www.autodesk.com/products/3ds-max
     added_at: '2026-04-16T19:59:30.000Z'
     description: Autodesk polygonal DCC widely used in archviz, games, and broadcast VFX.
-    pricing: $255/mo or $2,010/yr (Indie $330/yr)
+    pricing: $255/mo or $2,010/yr; Indie license for revenue under $100k
     license: Paid
     entry_type: software
     best_for: Archviz, games, broadcast VFX
@@ -363,11 +376,12 @@ entries:
       - Archviz/Games
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: MotionBuilder
     url: https://www.autodesk.com/products/motionbuilder
     added_at: '2026-05-05T11:50:37.000Z'
     description: Autodesk real-time character animation and mocap editing platform.
-    pricing: $2,225/yr
+    pricing: $2,300/yr
     license: Paid
     entry_type: software
     best_for: Mocap cleanup, real-time character animation
@@ -389,6 +403,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - software-reference/virtual-production-software
+    pricing_last_verified: '2026-12-13'
   - name: Reallusion iClone
     url: https://www.reallusion.com/iclone/
     added_at: '2026-05-05T11:50:37.000Z'
@@ -417,7 +432,7 @@ entries:
     url: https://www.reallusion.com/character-creator/
     added_at: '2026-05-05T11:50:37.000Z'
     description: Character creation and auto-rigging pipeline feeding iClone, Unreal, Unity, Blender, Omniverse.
-    pricing: From $8.30/mo (3D Suite 365 $49.92/mo with iClone)
+    pricing: From $8.25/mo billed annually or $299 perpetual (3D Suite 365 $49.92/mo with iClone)
     license: Paid
     entry_type: software
     best_for: Production-ready character pipelines
@@ -436,11 +451,12 @@ entries:
       - Auto-Rig
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing_last_verified: '2026-12-13'
   - name: Plasticity
     url: https://www.plasticity.xyz/
     added_at: '2026-04-16T19:59:30.000Z'
     description: NURBS/CAD-style modeler tuned for artists and concept work; perpetual license w/ 12-month maintenance.
-    pricing: Indie/Studio perpetual; Indie→Studio upgrade $125
+    pricing: Indie $175, Studio $299 perpetual
     license: Paid
     entry_type: software
     best_for: Hard-surface concept, product design
@@ -462,6 +478,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - software-reference/misc-3d-utilities-software
+    pricing_last_verified: '2026-12-13'
   - name: LightWave 3D
     url: https://lightwave3d.com/
     added_at: '2026-05-05T11:50:37.000Z'
@@ -487,6 +504,8 @@ entries:
       - Broadcast/VFX
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: £995 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Autodesk VRED
     url: https://www.autodesk.com/products/vred
     added_at: '2026-05-22T16:39:01.000Z'
@@ -510,6 +529,8 @@ entries:
       - OEM
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Design $465/mo or $3,730/yr; Professional $1,915/mo or $15,315/yr
+    pricing_last_verified: '2026-12-13'
   - name: Autodesk Alias
     url: https://www.autodesk.com/products/alias
     added_at: '2026-05-22T16:39:01.000Z'
@@ -530,6 +551,8 @@ entries:
       - Auto Std
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: From $690/mo or $5,510/yr
+    pricing_last_verified: '2026-12-13'
   - name: ICEM Surf
     url: https://www.3ds.com/products/catia/icem-surf
     added_at: '2026-05-22T16:39:01.000Z'
@@ -680,6 +703,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - software-reference/render-engines
+    pricing: $18.99/mo or $399 perpetual
+    pricing_last_verified: '2026-12-13'
   - name: CLO 3D
     url: https://www.clo3d.com/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -701,6 +726,8 @@ entries:
       - Garment Sim
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Individual $50/mo
+    pricing_last_verified: '2026-12-13'
   - name: Browzwear VStitcher
     url: https://browzwear.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -841,6 +868,8 @@ entries:
       - Real-time
     url_last_verified: '2026-12-02'
     url_status: ok
+    pricing: Indie $239/yr; Studio $2,340/yr
+    pricing_last_verified: '2026-12-13'
   - name: SpeedTree
     url: https://unity.com/products/speedtree
     description: Procedural tree and vegetation modeler with a runtime SDK, used for game and film foliage.

@@ -389,7 +389,7 @@ entries:
     readme_tags:
       - voice-chat
       - p2p
-  - name: U Net Voice
+  - name: uNetVoice
     url: https://github.com/hecomi/uNetVoice
     added_at: '2026-04-19T17:15:03.000Z'
     description: Tiny voice chat implementation for Unity.
@@ -942,7 +942,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Free Unity framework adding common game systems and features.
     entry_type: plugin
-    license: Open Source
+    license: Free
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -952,13 +952,13 @@ entries:
         - win
         - mac
         - linux
-      tech:
-        - opensource-alt
     readme_tags:
       - framework
       - architecture
     stale: true
     last_pushed: '2020-03-19'
+    pricing: Free to use in games; no redistribution of the source
+    pricing_last_verified: '2026-12-13'
   - name: UnityGameFramework Template
     url: https://github.com/HolicXXX/UnityGameFramework-Template
     added_at: '2026-04-19T17:15:03.000Z'

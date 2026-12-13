@@ -1,5 +1,5 @@
 // Page copy for the generated SEO pages: <title>/<h1> text, the answer-first intro
-// above each table, meta descriptions, "Narrow it down" tag links and per-page
+// above each table, meta descriptions, "Browse related tags" links and per-page
 // modified dates. Pure: takes entries + metadata, returns plain strings (callers escape).
 // Writing rules (CLAUDE.md "Writing style") apply to every string built here;
 // seo-copy.test.js checks them against the real catalog.
@@ -51,11 +51,14 @@ function heading(page, entries) {
 }
 
 function tagHeading(group, value, entries) {
-  return `${tagLabel(group, value)} resources: ${countNoun(entries.length, entries)}`;
+  const count = countNoun(entries.length, entries);
+  const noun = / resources?$/.test(count) ? '' : ' resources';
+  return `${tagLabel(group, value)}${noun}: ${count}`;
 }
 
-// <title>: heading + site suffix, suffix dropped first when over 60 chars.
+// <title>: heading + site suffix. Over 60 chars the suffix goes first, then the ": N noun" part.
 function titleTag(h) {
+  if (h.length > TITLE_MAX) h = h.replace(/: \d+ [^:]*$/, '');
   if (h.length + SITE_SUFFIX.length <= TITLE_MAX) return h + SITE_SUFFIX;
   if (h.length <= TITLE_MAX) return h;
   return h.slice(0, TITLE_MAX).replace(/\s+\S*$/, '');
@@ -88,6 +91,10 @@ function namesSentence(label, list) {
   return `${label}: ${list.slice(0, NAMES_PER_BUCKET).map(e => e.name).join(', ')}.`;
 }
 
+// Types that can "run" in a browser. A web-tagged tutorial or dataset is just a web page,
+// and nearly every web-tagged plugin is a Blender or Houdini add-on.
+const RUNNABLE = new Set(['software', 'tool', 'service']);
+
 // Answer-first intro sentences. `page` = { title, description, intro?, picks? }.
 // Lead sentence and the count sentence always stay; name lists drop from the end
 // until the whole intro fits INTRO_MAX.
@@ -109,7 +116,7 @@ function intro(page, entries) {
   const extras = [
     namesSentence('Open source', inOrder(e => e.license === 'Open Source')),
     namesSentence('Free', inOrder(e => e.license === 'Free')),
-    namesSentence('Runs in the browser', inOrder(e => ((e.tags && e.tags.platform) || []).includes('web')))
+    namesSentence('Runs in the browser', inOrder(e => RUNNABLE.has(e.entry_type) && ((e.tags && e.tags.platform) || []).includes('web')))
   ].filter(Boolean);
 
   const out = [lead, count, ...extras];
@@ -130,7 +137,8 @@ function metaDescription(sentences) {
 }
 
 // Top tag links for a page's entries. `tagCounts` = Map("<group>::<value>" -> catalog-wide count)
-// so only tags whose /tags/ page is indexable are linked.
+// so only tags whose /tags/ page is indexable are linked; `count` is that page's total.
+// A platform shared by every entry says nothing about the topic, so it is skipped.
 const LINK_GROUPS = ['workflow', 'output', 'platform', 'tech'];
 function narrowLinks(entries, tagCounts, threshold, limit = 5) {
   const local = new Map();
@@ -143,12 +151,13 @@ function narrowLinks(entries, tagCounts, threshold, limit = 5) {
     }
   }
   return [...local.entries()]
-    .filter(([k, c]) => c >= 2 && (tagCounts.get(k) || 0) >= threshold)
+    .filter(([k, c]) => c >= 2 && (tagCounts.get(k) || 0) >= threshold
+      && !(k.startsWith('platform::') && c === entries.length))
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .slice(0, limit)
-    .map(([k, c]) => {
+    .map(([k]) => {
       const [group, value] = k.split('::');
-      return { href: `/tags/${group}/${slugify(value)}/`, label: tagLabel(group, value), count: c };
+      return { href: `/tags/${group}/${slugify(value)}/`, label: tagLabel(group, value), count: tagCounts.get(k) };
     });
 }
 
@@ -167,11 +176,13 @@ function tagCounts(entries) {
   return new Map([...seen].map(([k, s]) => [k, s.size]));
 }
 
-// Newest of added_at / url_last_verified / pricing_last_verified over a page's entries (YYYY-MM-DD).
-function lastModified(entries) {
+// Newest date (YYYY-MM-DD) over a page's entries. The link check is not a content change.
+const lastModified = entries => newestDate(entries, ['added_at', 'pricing_last_verified']);
+const linksChecked = entries => newestDate(entries, ['url_last_verified']);
+function newestDate(entries, fields) {
   let max = '';
   for (const e of entries) {
-    for (const f of ['added_at', 'url_last_verified', 'pricing_last_verified']) {
+    for (const f of fields) {
       const d = String(e[f] || '').slice(0, 10);
       if (/^\d{4}-\d{2}-\d{2}$/.test(d) && d > max) max = d;
     }
@@ -181,5 +192,5 @@ function lastModified(entries) {
 
 module.exports = {
   TITLE_MAX, DESC_MAX, INTRO_MAX,
-  nounFor, heading, tagHeading, titleTag, intro, metaDescription, narrowLinks, tagCounts, lastModified
+  nounFor, heading, tagHeading, titleTag, intro, metaDescription, narrowLinks, tagCounts, lastModified, linksChecked
 };

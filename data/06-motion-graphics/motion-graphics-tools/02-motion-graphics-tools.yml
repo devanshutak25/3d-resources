@@ -405,3 +405,25 @@ entries:
     added_at: '2026-11-10T11:10:44.524Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Rubberhose
+    url: https://battleaxe.co/rubberhose
+    added_at: '2026-04-19T17:15:03.000Z'
+    description: After Effects plugin that rigs and animates characters with bendy shape-layer limbs.
+    entry_type: plugin
+    license: Paid
+    readme_tags:
+      - AE Rigging
+      - Character
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - rigging
+        - animation
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+    pricing: $65
+    pricing_last_verified: '2026-12-13'

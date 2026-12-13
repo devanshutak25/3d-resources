@@ -691,7 +691,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Lasengle
-    url: https://lasengle.co.jp/
+    url: https://www.lasengle.co.jp/
     description: Aniplex studio that develops and runs Fate/Grand Order.
     hq:
       city: Tokyo
@@ -704,9 +704,8 @@ studios:
     notable:
       - Fate/Grand Order
     founded: 2021
-    notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
-    url_status: unreachable
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: NHN PlayArt
     url: https://www.nhn-playart.com/
@@ -849,7 +848,7 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: WFS
-    url: https://wfs.games/
+    url: https://www.wfs.games/
     description: GREE-owned mobile studio behind Another Eden.
     hq:
       city: Tokyo
@@ -863,7 +862,6 @@ studios:
       - 'Another Eden: The Cat Beyond Time and Space'
       - Echoes of Mana
     founded: 2014
-    notes: Site did not load from outside the region during the 2026-11-03 check (geo-block, DNS or TLS); verified via a recent Wayback snapshot.
-    url_status: unreachable
-    url_last_verified: '2026-12-02'
+    url_status: ok
+    url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:35:19.369Z'

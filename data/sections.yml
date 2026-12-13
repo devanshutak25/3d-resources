@@ -1,5 +1,5 @@
 # Top-level section order and metadata.
-# Generator reads this to emit README.md and _site/index.html in this order.
+# Generator reads this to emit README.md, catalog/*.md and _site/index.html in this order.
 # See TOC_FRAMEWORK.md for full subsection details per section.
 
 sections:
@@ -19,13 +19,13 @@ sections:
     title: "Animation & Rigging"
     file: "03-animation.yml"
     description: "Technical animation, rigging, motion capture."
-    featured: ["Mixamo", "Rokoko", "Cascadeur"]
+    featured: ["Mixamo", "Rokoko Vision", "Cascadeur"]
 
   - slug: lighting-rendering-shaders
     title: "Lighting, Rendering & Shaders"
     file: "04-lighting.yml"
     description: "3D lighting tutorials, rendering theory, shader theory, renderer-specific learning."
-    featured: ["Redshift", "Arnold", "V-Ray"]
+    featured: ["Redshift (Maxon)", "Arnold (Autodesk)", "V-Ray (Chaos)"]
 
   - slug: vfx-compositing-virtual-production
     title: "VFX, Compositing & Virtual Production"
@@ -43,33 +43,34 @@ sections:
     title: "Game Development"
     file: "07-game-dev.yml"
     description: "Engines, game assets, game design theory, jams, communities."
-    featured: ["Unity", "Unreal Engine", "Godot"]
+    featured: ["Unity", "Unreal Engine 5", "Godot 4"]
 
   - slug: art-design-visual-storytelling
     title: "Art, Design & Visual Storytelling"
     file: "08-art-design.yml"
     description: "Concept art, composition, color, typography, photography, cinematography, fundamentals."
-    featured: ["Photoshop", "Procreate", "Krita"]
+    featured: ["Adobe Photoshop", "Procreate", "Krita"]
 
   - slug: ai-ml-for-cg
     title: "AI & Machine Learning for CG"
     file: "09-ai-ml.yml"
     description: "Generative AI and ML tools across image, video, 3D, texture, audio."
-    featured: ["ComfyUI", "Stable Diffusion", "Runway"]
+    featured: ["ComfyUI", "Stable Diffusion 3.5", "Runway Gen-4.5"]
 
   - slug: tools-pipeline-utilities
     title: "Tools, Pipeline & Utilities"
     file: "10-tools-pipeline.yml"
     description: "Viewers, converters, USD, plugin marketplaces, pipeline standards."
-    featured: ["USD", "RealityCapture", "RizomUV"]
+    featured: ["OpenUSD", "RealityScan (formerly RealityCapture)", "RizomUV"]
 
   - slug: learning-community-industry
     title: "Learning, Community & Industry"
     file: "11-learning-community.yml"
     description: "Cross-cutting learning, communities, inspiration, industry trends and career."
-    featured: ["ArtStation", "80 Level", "fxguide"]
+    featured: ["ArtStation", "80 Level", "Polycount"]
 
   - slug: software-reference
     title: "Software Reference"
     file: "12-software-reference.yml"
-    description: "All software tables. Full license, pricing, tagging."
+    description: "Every application in one place with license, pricing, platform and tags. Topic sections show the same tables next to their tutorials."
+    featured: ["Maya", "3ds Max", "ZBrush"]

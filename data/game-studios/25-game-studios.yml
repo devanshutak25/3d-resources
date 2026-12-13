@@ -60,8 +60,12 @@ studios:
       country: Germany
     segments:
       - indie
+      - vr
     platforms:
       - pc
+      - console
+      - mobile
+      - vr
     notable:
       - Tentacular
     founded: 2015
@@ -80,6 +84,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Agatha Christie - Hercule Poirot: The London Case'
       - 'Agatha Christie - Hercule Poirot: The First Cases'
@@ -102,6 +107,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Faeria
       - Roguebook
@@ -120,6 +126,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Letters - a written adventure
     url_status: ok
@@ -259,6 +266,8 @@ studios:
       - co-dev
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - 'Anime vs Evil: Apocalypse'
       - Neko Hacker Plus
@@ -385,6 +394,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - 'Kapital: Sparks of Revolution'
       - 'State of Anarchy: Master of Mayhem'
@@ -454,6 +464,7 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
     notable:
       - Road Maintenance Simulator
       - 'My Life: Pet Vet'
@@ -506,8 +517,11 @@ studios:
       country: Czech Republic
     segments:
       - indie
+      - kids-edu
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Little Mouse's Encyclopedia
       - Under Leaves
@@ -545,6 +559,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Bus Simulator 21
       - Bus Simulator 16
@@ -645,6 +661,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - Pro Darts 2022
     founded: 2010
@@ -724,6 +741,7 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
     notable:
       - 'Project Amalthea: Battlegrounds'
       - Liquid Pinball
@@ -760,6 +778,8 @@ studios:
       - indie
     platforms:
       - pc
+      - mobile
+      - web
     notable:
       - Path Out
     founded: 2014
@@ -778,6 +798,8 @@ studios:
       - indie
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - 1001 Jigsaw. Cute Cats 3
       - '1001 Jigsaw: Wild Animals'
@@ -799,6 +821,7 @@ studios:
       - indie
     platforms:
       - pc
+      - console
     notable:
       - Helvetii
     url_status: ok
@@ -858,6 +881,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - mobile
     notable:
       - Autobahn Police Simulator
       - Autobahn Police Simulator 3
@@ -881,6 +906,8 @@ studios:
       - simulation
     platforms:
       - pc
+      - console
+      - vr
     notable:
       - Snow Plowing Simulator
       - Farmer's Life

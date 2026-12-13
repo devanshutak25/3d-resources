@@ -441,7 +441,7 @@ studios:
     url: https://www.artisangamestudios.com/
     description: Québec City developer specializing in 2D RPGs such as Astria Ascending and Lost Hellden.
     hq:
-      city: Québec City
+      city: Quebec City
       country: Canada
     segments:
       - indie
@@ -594,7 +594,7 @@ studios:
     url: https://tapetotapegame.com/
     description: Québec City indie studio behind the roguelite hockey game Tape to Tape.
     hq:
-      city: Québec City
+      city: Quebec City
       country: Canada
     segments:
       - indie
@@ -728,7 +728,7 @@ studios:
     url: https://yellowbrickgames.ca/
     description: Québec City studio founded in 2020, developer of the action adventure Eternal Strands.
     hq:
-      city: Québec City
+      city: Quebec City
       country: Canada
     segments:
       - aa
@@ -866,6 +866,7 @@ studios:
       country: Canada
     segments:
       - mobile
+      - kids-edu
     platforms:
       - mobile
     notable:

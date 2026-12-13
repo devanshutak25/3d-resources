@@ -105,9 +105,10 @@
   let totalUnique = 0;
   let mainEl = null;
   let miniSearch = null;          // loaded MiniSearch instance (null until ready)
-  let searchState = 'loading';    // 'loading' | 'ready' | 'unavailable'
+  let searchState = 'idle';       // 'idle' (nobody searched yet) | 'loading' | 'ready' | 'unavailable'
+  let indexPromise = null;        // download of the search index, once wanted
   let lastSearching = false;      // tracks searching↔idle transitions for reorder
-  const autoExpanded = new Set();           // headings auto-opened during search (§3)
+  const autoExpanded = new Set();           // headings auto-opened by a search or filter (§3)
   const headingOrigOrder = new WeakMap();   // h2/h3 -> int
   let tocHr = null;                         // the rule that closes the Contents block
 
@@ -264,22 +265,58 @@
   // ---------- §4 Search via MiniSearch ----------
   //
   // Index is built server-side (scripts/build-search-index.js) and loaded
-  // once at start. Search options here MUST mirror the build options.
+  // when someone first searches. SEARCH_FIELDS MUST mirror the build (search-index.test.js checks).
 
+  const SEARCH_FIELDS = ['name', 'nameSquashed', 'aliases', 'tags', 'subsection', 'facets', 'description'];
   const SEARCH_OPTS = {
-    boost: { name: 4, nameSquashed: 4, aliases: 4, tags: 2, subsection: 1.5, description: 1 },
+    boost: { name: 4, nameSquashed: 4, aliases: 4, tags: 2, subsection: 1.5, facets: 1, description: 1 },
     prefix: true,
-    fuzzy: 0.2,
+    // One edit on a short term matches unrelated words (fur: for, lut: gut).
+    fuzzy: t => t.length > 4 ? 0.2 : false,
     combineWith: 'AND'
   };
 
+  // Dropped from a query, because every remaining word must match.
+  const QUERY_FILLER = new Set(('a an and the for to of in on with is are how what where which do i my ' +
+    'find get make like best good alternative alternatives').split(' '));
+
+  function searchWords(query) {
+    // Same split as MiniSearch: a lone "-" or "/" left in would match nothing.
+    const words = String(query).toLowerCase().split(/[\s\p{Z}\p{P}]+/u).filter(Boolean);
+    const kept = words.filter(w => !QUERY_FILLER.has(w));
+    return kept.length ? kept : words;
+  }
+
+  const nameKey = s => String(s || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  // "Unreal Engine 5" and "Gaea (Godot)" also answer to the name without the suffix.
+  const bareName = s => String(s || '').replace(/\s*\([^()]*\)\s*$/, '').replace(/\s+v?\d[\d.]*$/i, '');
+
   function runSearch(query) {
     if (!miniSearch || !query) return null;
-    const q = String(query).trim();
-    if (!q) return null;
-    const results = miniSearch.search(q, SEARCH_OPTS);
+    const words = searchWords(query);
+    if (!words.length) return null;
+    // Short terms get no fuzzy match, so "luts" has to ask for "lut" itself.
+    const queries = words.map(w => /^(uv|[a-z0-9]{3})s$/.test(w)
+      ? { combineWith: 'OR', queries: [w, { queries: [w.slice(0, -1)], prefix: false, boostTerm: () => 0.25 }] } : w);
+    const results = miniSearch.search({ combineWith: 'AND', queries }, SEARCH_OPTS);
     const map = new Map();
     for (const r of results) map.set(r.id, r.score);
+    const top = results.length ? results[0].score : 0;
+    // "photoshop alternative": entries that call themselves one go first.
+    if (/\balternatives?\b/i.test(query)) {
+      for (const r of miniSearch.search('alternative', SEARCH_OPTS)) {
+        if (map.has(r.id)) map.set(r.id, map.get(r.id) + top);
+      }
+    }
+    // A resource named exactly like the query goes first, above every other score.
+    const key = nameKey(query);
+    if (!key) return map;
+    for (const r of results) if (r.aka && r.aka.includes(key)) map.set(r.id, top + 1);
+    for (const { urlKey, entry } of itemIndex) {
+      if (!map.has(urlKey)) continue;
+      if (nameKey(entry.name) === key) map.set(urlKey, top + 3);
+      else if (nameKey(bareName(entry.name)) === key) map.set(urlKey, top + 2);
+    }
     return map;
   }
 
@@ -288,8 +325,8 @@
   function highlightTokens(query) {
     if (!query) return [];
     const set = new Set();
-    for (const t of String(query).toLowerCase().split(/[^a-z0-9]+/)) {
-      if (t && t.length >= 2) set.add(t);
+    for (const t of searchWords(query)) {
+      if (t.length >= 2) set.add(t);
     }
     return [...set];
   }
@@ -402,6 +439,20 @@
       hideRange(h2, rangeFromHeading(h2, 'H2'));
     }
 
+    // A subsection can hold several tables or lists: hide the ones with no match,
+    // plus the "Related" / "Also in" line above them (the one after the H3 is its description).
+    const blocks = new Map();
+    for (const item of itemIndex) {
+      const block = item.h3 && item.el.closest('table, ul');
+      if (block) blocks.set(block, blocks.get(block) || item.el.style.display !== 'none');
+    }
+    for (const [block, visible] of blocks) {
+      if (visible) continue;
+      const label = block.previousElementSibling;
+      const hasLabel = label.tagName === 'P' && label.previousElementSibling.tagName !== 'H3';
+      hideRange(block, hasLabel ? [label] : []);
+    }
+
     syncToC();
   }
 
@@ -454,8 +505,9 @@
   function clearHighlights() {
     const marks = mainEl.querySelectorAll('mark.hl');
     for (const m of marks) {
-      const t = document.createTextNode(m.textContent);
-      m.parentNode.replaceChild(t, m);
+      const p = m.parentNode;
+      p.replaceChild(document.createTextNode(m.textContent), m);
+      p.normalize(); // rejoin split text, or the next longer query matches no node
     }
   }
 
@@ -517,11 +569,16 @@
       if (!groups.has(p)) groups.set(p, []);
       groups.get(p).push(item);
     }
+    blockMax = new Map();
     for (const [parent, items] of groups) {
+      const visible = items.filter(it => it.el.style.display !== 'none').map(it => it.score);
+      blockMax.set(parent.closest('table, ul'), Math.max(0, ...visible));
+      if (searching && !visible.length) continue; // hidden rows go back in order when the search clears
       items.sort((a, b) => {
         if (searching && b.score !== a.score) return b.score - a.score;
         return a.origIndex - b.origIndex;
       });
+      if (items.every((it, i) => !i || items[i - 1].el.nextElementSibling === it.el)) continue;
       const frag = document.createDocumentFragment();
       for (const it of items) frag.appendChild(it.el);
       parent.appendChild(frag);
@@ -529,6 +586,27 @@
     reorderSubcats(searching);
     reorderSections(searching);
     lastSearching = searching;
+  }
+
+  let blockMax = new Map(); // table or list -> best visible score
+
+  // A mixed subsection renders as intro, table, "Related:" label, list. The list
+  // and its label go above the table while the best match is in the list.
+  function orderBlocks(range, searching) {
+    const table = range.find(el => el.tagName === 'TABLE');
+    const list = range.find(el => el.tagName === 'UL');
+    if (!table || !list) return range;
+    const label = list.previousElementSibling;
+    const rest = range.filter(el => el !== table && el !== list && el !== label);
+    return searching && blockMax.get(list) > blockMax.get(table)
+      ? [...rest, label, list, table]
+      : [...rest, table, label, list];
+  }
+
+  // Moving a node, even to where it already is, makes the browser lay it out again.
+  function placeAfter(anchor, el) {
+    if (anchor.nextElementSibling !== el) anchor.after(el);
+    return el;
   }
 
   function reorderSubcats(searching) {
@@ -545,7 +623,7 @@
           while (m && m.tagName !== 'H3' && m.tagName !== 'H2') {
             range.push(m); m = m.nextElementSibling;
           }
-          blocks.push({ h3: n, range, max: statsFor(n).max, orig: headingOrigOrder.get(n) ?? 0 });
+          blocks.push({ h3: n, range: orderBlocks(range, searching), max: statsFor(n).max, orig: headingOrigOrder.get(n) ?? 0 });
           n = m;
         } else {
           if (!blocks.length) preH3.push(n);
@@ -559,12 +637,8 @@
       });
       let anchor = preH3.length ? preH3[preH3.length - 1] : h2;
       for (const block of sorted) {
-        anchor.parentElement.insertBefore(block.h3, anchor.nextSibling);
-        anchor = block.h3;
-        for (const r of block.range) {
-          anchor.parentElement.insertBefore(r, anchor.nextSibling);
-          anchor = r;
-        }
+        anchor = placeAfter(anchor, block.h3);
+        for (const r of block.range) anchor = placeAfter(anchor, r);
       }
     }
   }
@@ -587,12 +661,8 @@
     });
     let cur = anchor;
     for (const block of sorted) {
-      cur.parentElement.insertBefore(block.h2, cur.nextSibling);
-      cur = block.h2;
-      for (const r of block.range) {
-        cur.parentElement.insertBefore(r, cur.nextSibling);
-        cur = r;
-      }
+      cur = placeAfter(cur, block.h2);
+      for (const r of block.range) cur = placeAfter(cur, r);
     }
   }
 
@@ -600,7 +670,7 @@
 
   function addOrUpdateHitBadges() {
     for (const b of mainEl.querySelectorAll('.hit-count')) b.remove();
-    if (!active.search) return;
+    if (!anyFilterActive()) return;
     for (const h3 of mainEl.querySelectorAll('h3')) {
       const count = statsFor(h3).visible;
       if (count > 0) {
@@ -616,13 +686,23 @@
 
   // ---------- Auto-expand subcats on hit (§2) ----------
 
+  const AUTO_OPEN_ROWS = 100; // filters alone can match thousands of rows
+
   function autoExpandMatchingSubcats() {
-    if (!active.search) return;
+    // Start from the visitor's own open/closed state, so clearing restores it.
+    for (const h of [...autoExpanded]) setCollapsed(h, true);
+    if (!anyFilterActive()) return;
+    const open = (h) => {
+      if (!statsFor(h).visible || !h.hasAttribute('data-collapsed')) return;
+      setCollapsed(h, false);
+      autoExpanded.add(h);
+    };
+    for (const h2 of mainEl.querySelectorAll('h2')) open(h2);
+    let rows = 0;
     for (const h3 of mainEl.querySelectorAll('h3')) {
-      if (statsFor(h3).visible && h3.hasAttribute('data-collapsed')) {
-        setCollapsed(h3, false);
-        autoExpanded.add(h3);
-      }
+      if (!active.search && rows >= AUTO_OPEN_ROWS) break;
+      open(h3);
+      rows += statsFor(h3).visible;
     }
   }
 
@@ -636,21 +716,46 @@
     };
     for (const g of FACET_GROUPS) snapshot[g] = new Set(active[g]);
     mutate();
-    let count = 0;
-    for (const item of itemIndex) if (matches(item)) count++;
+    const unique = new Set();
+    for (const item of itemIndex) if (matches(item)) unique.add(item.urlKey);
     active.search = snapshot.search;
     active.includeUnspecified = snapshot.includeUnspecified;
     for (const g of FACET_GROUPS) active[g] = snapshot[g];
-    return count;
+    return unique.size;
   }
 
   function groupSummary(g) {
     return GROUP_LABELS[g] + ': ' + [...active[g]].map(v => labelFor(g, v)).join(', ');
   }
 
+  // A search with no results, minus one word, or word by word if that finds
+  // nothing either. Most specific first.
+  function shorterQueries(query) {
+    const words = searchWords(query);
+    if (words.length < 2) return [];
+    const withCounts = qs => [...new Set(qs)].map(q => ({ q, count: runSearch(q)?.size || 0 })).filter(x => x.count);
+    const oneLess = withCounts(words.map((_, i) => words.filter((w, j) => j !== i).join(' ')));
+    return (oneLess.length ? oneLess : withCounts(words)).sort((a, b) => a.count - b.count).slice(0, 3);
+  }
+
+  // Studios live in their own directories, not in this index.
+  function updateStudioHint(visibleCount) {
+    document.getElementById('filter-studio-hint')?.remove();
+    // Singular "studio" is mostly product names, so it only counts without results.
+    if (!(visibleCount ? /\bstudios\b/ : /\bstudios?\b/).test(active.search)) return;
+    const games = /\bgames?\b/.test(active.search);
+    const rest = searchWords(active.search).filter(w => !/^(studios?|games?)$/.test(w)).join(' ');
+    const hint = document.createElement('p');
+    hint.id = 'filter-studio-hint';
+    hint.innerHTML = `Looking for companies? <a href="${games ? '/game-studios/' : '/studios/'}${rest ? '?q=' + encodeURIComponent(rest) : ''}">` +
+      `Search the ${games ? 'game ' : ''}studio directory${rest ? ` for "${escHtml(rest)}"` : ''}</a>.`;
+    document.getElementById('filter-panel')?.after(hint);
+  }
+
   // Deterministic recovery: every suggestion is a button that performs exactly
   // the change it names, and the count shown is the count that change yields.
   function updateEmptyState(visibleCount) {
+    updateStudioHint(visibleCount);
     let node = document.getElementById('filter-empty-state');
     if (visibleCount > 0 || !anyFilterActive() || searchPending) {
       if (node) node.remove();
@@ -661,8 +766,8 @@
       node.id = 'filter-empty-state';
       node.setAttribute('role', 'region');
       node.setAttribute('aria-label', 'No results');
-      const bar = document.getElementById('filter-bar');
-      if (bar && bar.parentElement) bar.parentElement.insertBefore(node, bar.nextSibling);
+      const panel = document.getElementById('filter-panel');
+      if (panel) panel.after(node);
       else mainEl.insertBefore(node, mainEl.firstChild);
     }
     node.innerHTML = '';
@@ -701,6 +806,11 @@
         addSuggestion('Include entries with unspecified metadata', countWith(() => { active.includeUnspecified = true; }), () => {
           setIncludeUnspecified(true);
         });
+      }
+    }
+    if (active.search && !fc) {
+      for (const { q, count } of shorterQueries(active.search)) {
+        addSuggestion('Search "' + q + '"', count, () => setSearch(q));
       }
     }
     suggestions.sort((a, b) => b.count - a.count);
@@ -749,6 +859,9 @@
   // both a filtered view and the row it points at.
 
   let urlWriteSuspended = false;
+  // Set on every history entry this script has handled. A null state therefore means
+  // the browser just followed a link, not Back/Forward (which restores its own scroll).
+  const SEEN = { seen: true };
 
   function serializeStateToUrl(replace) {
     if (urlWriteSuspended) return;
@@ -762,8 +875,8 @@
     const qs = params.toString();
     const url = location.pathname + (qs ? '?' + qs : '') + location.hash;
     try {
-      if (replace) history.replaceState(null, '', url);
-      else history.pushState(null, '', url);
+      if (replace) history.replaceState(SEEN, '', url);
+      else history.pushState(SEEN, '', url);
     } catch (e) { /* noop */ }
   }
 
@@ -792,7 +905,8 @@
       const legacy = applyParams(new URLSearchParams(h.slice(1)));
       if (legacy) {
         any = true;
-        try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* noop */ }
+        try { history.replaceState(SEEN, '', location.pathname); } catch (e) { /* noop */ }
+        serializeStateToUrl(true);
       }
     }
     return any;
@@ -801,9 +915,9 @@
   function reflectStateInUI() {
     const search = document.getElementById('filter-search');
     if (search) search.value = active.search || '';
-    const bar = document.getElementById('filter-bar');
-    if (!bar) return;
-    for (const chip of bar.querySelectorAll('.filter-chip')) {
+    const panel = document.getElementById('filter-panel');
+    if (!panel) return;
+    for (const chip of panel.querySelectorAll('.filter-chip')) {
       const g = chip.dataset.group;
       const v = chip.dataset.value;
       const on = active[g] && active[g].has(v);
@@ -847,6 +961,7 @@
   // keystroke on the way there. The input debounce (80-180ms) is tuned for
   // responsive filtering and is far too short to mean "done"; this settles
   // separately and only reports queries that stopped changing.
+  let searchDebounce = 0; // pending keystrokes; every other way to change the query cancels it
   const SEARCH_SETTLE_MS = 1000;
   let searchSettleTimer = 0;
   let lastTrackedQuery = '';
@@ -874,9 +989,9 @@
   function setFacet(group, value, on) {
     const set = active[group];
     if (on) set.add(value); else set.delete(value);
-    const bar = document.getElementById('filter-bar');
-    if (bar) {
-      for (const chip of bar.querySelectorAll('.filter-chip')) {
+    const panel = document.getElementById('filter-panel');
+    if (panel) {
+      for (const chip of panel.querySelectorAll('.filter-chip')) {
         if (chip.dataset.group === group && chip.dataset.value === value) {
           chip.classList.toggle('active', on);
           chip.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -903,6 +1018,7 @@
   }
 
   function setSearch(value) {
+    clearTimeout(searchDebounce);
     active.search = String(value || '').trim().toLowerCase();
     const search = document.getElementById('filter-search');
     if (search) search.value = active.search;
@@ -929,6 +1045,7 @@
     active.search = '';
     for (const g of FACET_GROUPS) active[g].clear();
     active.includeUnspecified = false;
+    clearTimeout(searchDebounce);
     clearTimeout(searchSettleTimer);
     lastTrackedQuery = '';
     reflectStateInUI();
@@ -942,8 +1059,16 @@
   let searchPending = false; // query typed but no engine (loading / unavailable)
 
   function applyFilters() {
+    // Scroll anchoring would follow a row that moves down the list. Off only while
+    // rows move: content-visibility needs it the rest of the time.
+    const root = document.documentElement;
+    root.style.overflowAnchor = 'none';
+    requestAnimationFrame(() => requestAnimationFrame(() => { root.style.overflowAnchor = ''; }));
+    const used = document.activeElement;
+    const usedPill = [...document.querySelectorAll('.active-chip')].indexOf(used);
     clearHighlights();
     const wantSearch = !!active.search;
+    if (wantSearch) needSearchIndex();
     const searching = wantSearch && !!miniSearch;
     searchPending = wantSearch && !searching;
     const scoreMap = searching ? runSearch(active.search) : null;
@@ -987,6 +1112,13 @@
     scheduleStatusAnnouncement();
     serializeStateToUrl(applyFilters._replaceUrl !== false);
     applyFilters._replaceUrl = true;
+    // The control just used may be gone (pill, Reset all, empty-state button).
+    if (used && (!used.isConnected || used.hidden)) {
+      const pills = document.querySelectorAll('.active-chip');
+      const next = pills[Math.min(usedPill, pills.length - 1)]
+        || (isMobile() ? toggle : document.getElementById('filter-search')); // no surprise keyboard on phones
+      if (next) next.focus({ preventScroll: true });
+    }
   }
 
   function resourceWord(n) { return n === 1 ? 'resource' : 'resources'; }
@@ -1020,6 +1152,7 @@
       let text = '';
       if (searchPending) text = searchState === 'unavailable' ? 'Search is unavailable. Filters and browsing still work.' : 'Search is loading.';
       else if (anyFilterActive()) text = lastVisibleCount === 0 ? 'No results.' : `${lastVisibleCount} ${resourceWord(lastVisibleCount)} found.`;
+      else if (status.textContent) text = `Showing all ${totalUnique} ${resourceWord(totalUnique)}.`;
       if (status.textContent !== text) status.textContent = text;
     }, 500);
   }
@@ -1156,6 +1289,8 @@
     panel.setAttribute('aria-modal', 'true');
     panel.setAttribute('aria-labelledby', 'filter-panel-title');
     document.body.classList.add('filter-drawer-open');
+    const status = document.getElementById('filter-status');
+    if (status) panel.appendChild(status); // an inert live region is never announced
     setInertOutside(panel);
     if (toggle) toggle.setAttribute('aria-expanded', 'true');
     const close = document.getElementById('filter-panel-close');
@@ -1173,6 +1308,8 @@
     panel.removeAttribute('aria-labelledby');
     document.body.classList.remove('filter-drawer-open');
     clearInert();
+    const status = document.getElementById('filter-status');
+    if (status) document.getElementById('filter-bar').appendChild(status);
     if (toggle) toggle.setAttribute('aria-expanded', 'false');
     if (restoreFocus !== false) {
       const target = toggle || drawer.lastFocus;
@@ -1181,15 +1318,13 @@
   }
 
   function buildUI() {
-    // Drop the SSR shell (rendered by build-html.js for SEO + no-JS) before
-    // building the live filter bar. The shell only exists to give crawlers
-    // a <search> landmark and a fallback notice in <noscript>.
-    const ssrShell = document.getElementById('filter-shell');
-    if (ssrShell) ssrShell.remove();
-
-    const bar = document.createElement('div');
+    // The SSR shell (build-html.js) becomes the live bar. Its search box never
+    // leaves the page, so typed text, caret and the phone keyboard stay.
+    const bar = document.getElementById('filter-shell');
+    const search = document.getElementById('filter-search');
+    const top = search.parentElement;
+    for (const el of [...bar.children]) if (el !== top) el.remove(); // no-JS and failure notices
     bar.id = 'filter-bar';
-    bar.setAttribute('role', 'search');
     bar.setAttribute('aria-label', 'Search and filter the catalog');
 
     const header = document.createElement('div');
@@ -1242,29 +1377,27 @@
     });
 
     header.appendChild(toggle);
-    bar.appendChild(header);
+    bar.prepend(header);
 
-    const top = document.createElement('div');
-    top.className = 'filter-top';
-
-    const search = document.createElement('input');
-    search.type = 'search';
-    search.placeholder = 'Search resources, e.g. HDRIs or Houdini tutorials';
-    search.id = 'filter-search';
-    search.setAttribute('aria-label', 'Search resources');
-    search.setAttribute('autocomplete', 'off');
-    let searchDebounce = 0;
-    search.addEventListener('input', () => {
-      const v = search.value.trim().toLowerCase();
+    const runTypedSearch = () => {
       clearTimeout(searchDebounce);
-      const delay = v.length >= 4 ? 180 : 80;
-      searchDebounce = setTimeout(() => {
-        active.search = v;
-        applyFilters();
-        trackSearchSettled();
-      }, delay);
+      const v = search.value.trim().toLowerCase();
+      if (v === active.search) return;
+      active.search = v;
+      applyFilters();
+      trackSearchSettled();
+    };
+    search.addEventListener('input', () => {
+      clearTimeout(searchDebounce);
+      searchDebounce = setTimeout(runTypedSearch, search.value.trim().length >= 4 ? 180 : 80);
     });
-    top.appendChild(search);
+    // On a phone the keyboard and page header cover the first results.
+    search.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'Enter' || ev.isComposing || !isMobile()) return;
+      runTypedSearch();
+      search.blur();
+      scrollToResults();
+    });
 
     // §2 Clear-search button
     const searchClear = document.createElement('button');
@@ -1273,16 +1406,12 @@
     searchClear.textContent = 'Clear search';
     searchClear.style.display = 'none';
     searchClear.addEventListener('click', () => {
-      // §3: do NOT recollapse autoExpanded subcats.
       setSearch('');
       search.focus();
     });
-    top.appendChild(searchClear);
+    search.after(searchClear);
 
-    const counter = document.createElement('span');
-    counter.id = 'filter-count';
-    counter.textContent = `${totalUnique} ${resourceWord(totalUnique)}`;
-    top.appendChild(counter);
+    document.getElementById('filter-count').textContent = `${totalUnique} ${resourceWord(totalUnique)}`;
 
     const clear = document.createElement('button');
     clear.id = 'filter-clear';
@@ -1291,8 +1420,6 @@
     clear.hidden = true;
     clear.addEventListener('click', resetAll);
     top.appendChild(clear);
-
-    bar.appendChild(top);
 
     // Search engine availability notice (loading / unavailable + retry).
     const notice = document.createElement('div');
@@ -1306,7 +1433,8 @@
     activeRow.hidden = true;
     bar.appendChild(activeRow);
 
-    // The panel holds the chip groups. On mobile it becomes a managed dialog.
+    // The panel holds the chip groups. It sits after the pinned bar, not in it, so
+    // open groups scroll away with the page. On mobile it becomes a managed dialog.
     const panel = document.createElement('div');
     panel.id = 'filter-panel';
 
@@ -1333,7 +1461,7 @@
     groupsToggle.type = 'button';
     groupsToggle.setAttribute('aria-expanded', 'false');
     groupsToggle.innerHTML = '<span>Filter by type, category, license, level…</span><i class="mdi mdi-chevron-down" aria-hidden="true"></i>';
-    panel.appendChild(groupsToggle);
+    bar.appendChild(groupsToggle);
 
     const groups = document.createElement('div');
     groups.className = 'filter-chip-groups collapsed';
@@ -1373,7 +1501,7 @@
     showResults.id = 'filter-show-results';
     showResults.type = 'button';
     showResults.textContent = `Show ${totalUnique} ${resourceWord(totalUnique)}`;
-    showResults.addEventListener('click', () => closeDrawer());
+    showResults.addEventListener('click', () => { closeDrawer(); scrollToResults(); });
     const resetBtn = document.createElement('button');
     resetBtn.id = 'filter-panel-reset';
     resetBtn.type = 'button';
@@ -1394,8 +1522,6 @@
       else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
     });
 
-    bar.appendChild(panel);
-
     const status = document.createElement('div');
     status.id = 'filter-status';
     status.className = 'sr-only';
@@ -1410,12 +1536,14 @@
     };
     bar._setGroupsOpen = setGroupsOpen;
     groupsToggle.addEventListener('click', () => {
-      setGroupsOpen(groups.classList.contains('collapsed'));
+      // Scrolled past the groups: bring them into view instead of toggling them unseen.
+      const passed = panel.getBoundingClientRect().bottom <= bar.getBoundingClientRect().bottom;
+      setGroupsOpen(passed || groups.classList.contains('collapsed'));
+      if (passed) scrollToTarget(panel);
     });
 
+    bar.after(panel);
     const contents = document.getElementById('contents');
-    if (contents) contents.parentElement.insertBefore(bar, contents);
-    else mainEl.insertBefore(bar, mainEl.firstChild);
 
     // Locate the rule that closes the Contents block so results mode can hide it.
     if (contents) {
@@ -1473,9 +1601,8 @@
       const target = document.getElementById(id);
       if (target) {
         expandHeading(target);
-        history.pushState(null, '', v);
-        const top = target.getBoundingClientRect().top + window.pageYOffset - stickyTopOffset();
-        smoothScrollTo(top);
+        history.pushState(SEEN, '', v);
+        scrollToTarget(target);
         focusHeading(target);
       }
     });
@@ -1491,6 +1618,7 @@
     el.style.overflow = '';
     el.style.transition = '';
     el.style.willChange = '';
+    el.style.contentVisibility = '';
   }
 
   function animateClose(range) {
@@ -1524,6 +1652,7 @@
     for (const el of targets) {
       el.style.display = '';
       el.style.maxHeight = 'none';
+      el.style.contentVisibility = 'visible'; // real height, not the estimate in style.css
       heights.push(el.scrollHeight);
     }
     for (let i = 0; i < targets.length; i++) {
@@ -1549,8 +1678,16 @@
   }
 
   function setCollapsed(heading, collapsed, animate) {
-    const level = heading.tagName;
-    const range = rangeFromHeading(heading, level);
+    autoExpanded.delete(heading); // whoever calls this now owns the state
+    let range = rangeFromHeading(heading, heading.tagName);
+    if (!collapsed) {
+      // Reopening a section leaves its closed subsections closed.
+      let inClosed = false;
+      range = range.filter(el => {
+        if (el.tagName === 'H3') inClosed = el.hasAttribute('data-collapsed');
+        return el.tagName === 'H3' || !inClosed;
+      });
+    }
     if (collapsed) {
       heading.setAttribute('data-collapsed', 'true');
       for (const el of range) el.setAttribute('data-user-collapsed', '1');
@@ -1620,7 +1757,6 @@
         if (ev.target && ev.target.closest && ev.target.closest('a')) return;
         const nowCollapsed = !h.hasAttribute('data-collapsed');
         setCollapsed(h, nowCollapsed, true);
-        autoExpanded.delete(h);
       });
     }
   }
@@ -1644,6 +1780,7 @@
     if (!h) return;
     if (h.tagName === 'H3') expandHeading(findPrevH2(h));
     if (h.hasAttribute('data-collapsed')) setCollapsed(h, false);
+    autoExpanded.delete(h); // asked for by name: stays open when the filter clears
   }
 
   // Height of the sticky filter panel as it sits pinned at the top of the
@@ -1657,16 +1794,10 @@
     return bar.getBoundingClientRect().height + 12;
   }
 
-  function smoothScrollTo(targetY, duration, onDone) {
-    if (typeof duration === 'function') { onDone = duration; duration = undefined; }
+  // getY is read on every frame: lists that come into view get their real height and move the target.
+  function smoothScrollTo(getY, onDone) {
     const startY = window.pageYOffset;
-    const delta = targetY - startY;
-    if (Math.abs(delta) < 2) {
-      window.scrollTo(0, targetY);
-      if (onDone) onDone(false);
-      return;
-    }
-    const d = duration || Math.min(800, 250 + Math.abs(delta) * 0.4);
+    const d = Math.min(800, 250 + Math.abs(getY() - startY) * 0.4);
     const t0 = performance.now();
     const ease = (t) => 1 - Math.pow(1 - t, 3);
     let cancelled = false;
@@ -1681,8 +1812,9 @@
         return;
       }
       const t = Math.min(1, (now - t0) / d);
-      window.scrollTo(0, startY + delta * ease(t));
-      if (t < 1) requestAnimationFrame(step);
+      // 'instant': the CSS smooth scrolling would animate every step again and lag.
+      window.scrollTo({ top: startY + (getY() - startY) * ease(t), behavior: 'instant' });
+      if (now - t0 < d + 100) requestAnimationFrame(step); // a few more frames for the last lists to settle
       else {
         window.removeEventListener('wheel', onWheel);
         window.removeEventListener('touchstart', onWheel);
@@ -1690,6 +1822,19 @@
       }
     }
     requestAnimationFrame(step);
+  }
+
+  function scrollToTarget(el, onDone) {
+    if (!el.getClientRects().length) return; // hidden by the current filter
+    smoothScrollTo(() => el.getBoundingClientRect().top + window.pageYOffset - stickyTopOffset(), onDone);
+  }
+
+  // First matching section, or the empty state, just below the pinned bar.
+  function scrollToResults() {
+    if (!anyFilterActive() || searchPending) return;
+    const first = document.getElementById('filter-empty-state')
+      || [...mainEl.querySelectorAll('h2')].find(h => statsFor(h).visible && !EXCLUDED_H2_IDS.has(h.id));
+    if (first) scrollToTarget(first);
   }
 
   function flashElement(el) {
@@ -1761,11 +1906,10 @@
         if (bar && bar._setGroupsOpen) bar._setGroupsOpen(false);
 
         expandHeading(target);
-        history.pushState(null, '', '#' + id);
+        history.pushState(SEEN, '', '#' + id);
         requestAnimationFrame(() => {
           requestAnimationFrame(() => {
-            const top = target.getBoundingClientRect().top + window.pageYOffset - stickyTopOffset();
-            smoothScrollTo(top);
+            scrollToTarget(target);
             focusHeading(target);
           });
         });
@@ -1833,13 +1977,9 @@
   }
 
   function openRow(row) {
-    const url = row.dataset && row.dataset.url;
-    let href = url;
-    if (!href) {
-      const a = row.querySelector('a[href^="http"]:not(.repo-pill):not(.row-report)');
-      if (a) href = a.getAttribute('href');
-    }
-    if (href) window.open(href, '_blank', 'noopener,noreferrer');
+    // Click the real link, so analytics.js counts the visit too.
+    const a = row.querySelector('a[href^="http"]:not(.repo-pill):not(.row-report)');
+    if (a) a.click();
   }
 
   function setupKeyboardNav() {
@@ -1921,7 +2061,7 @@
     btn.setAttribute('title', 'Scroll to top');
     btn.innerHTML = '<i class="mdi mdi-arrow-up" aria-hidden="true"></i>';
     btn.addEventListener('click', () => {
-      smoothScrollTo(0);
+      smoothScrollTo(() => 0);
       const skip = document.querySelector('.skip-link');
       if (skip) try { skip.focus({ preventScroll: true }); } catch (e) { skip.focus(); }
     });
@@ -1952,11 +2092,10 @@
       if (!target) return;
       ev.preventDefault();
       expandHeading(target);
-      history.pushState(null, '', '#' + id);
+      history.pushState(SEEN, '', '#' + id);
       requestAnimationFrame(() => {
         requestAnimationFrame(() => {
-          const top = target.getBoundingClientRect().top + window.pageYOffset - 8;
-          smoothScrollTo(top, undefined, () => flashElement(target));
+          scrollToTarget(target, () => flashElement(target));
           focusHeading(target);
         });
       });
@@ -1965,21 +2104,28 @@
 
   // ---------- Init ----------
 
-  // B6: flash a row when it matches the page hash on load or hashchange.
-  function flashHashRow() {
+  let hashWaitsForSearch = false; // a restored query moves the target once the index loads
+
+  // Open and scroll to the section, subsection or row (flashed, B6) named by the page hash.
+  function goToHash() {
     const h = (location.hash || '').slice(1);
     if (!h || h.indexOf('=') !== -1) return;
     const id = safeDecode(h);
     const el = document.getElementById(id);
-    if (!el || !el.dataset || !el.dataset.decorated) return;
-    const owners = owningHeadings(el);
-    if (owners.h3) expandHeading(owners.h3);
-    if (owners.h2) expandHeading(owners.h2);
+    if (!el) return;
+    const isRow = !!el.dataset.decorated;
+    if (!isRow && !el.classList.contains('collapsible-heading')) return;
+    history.replaceState(SEEN, '');
+    if (isRow) {
+      const owners = owningHeadings(el);
+      expandHeading(owners.h3 || owners.h2);
+    } else {
+      expandHeading(el);
+    }
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
-        const top = el.getBoundingClientRect().top + window.pageYOffset - 80;
-        smoothScrollTo(top);
-        flashElement(el);
+        scrollToTarget(el);
+        if (isRow) flashElement(el);
       });
     });
   }
@@ -2008,6 +2154,9 @@
     setupKeyboardNav();
     setupWireframeEgg();
 
+    const search = document.getElementById('filter-search');
+    const typed = search.value; // entered while the data was loading
+
     // Restore filter/search state from the URL.
     const restored = restoreStateFromUrl();
     if (restored) {
@@ -2017,13 +2166,17 @@
       urlWriteSuspended = false;
       const bar = document.getElementById('filter-bar');
       if (bar && !isMobile()) bar.classList.remove('collapsed');
-      // Open the chip-groups sub-section if any chip filter was restored.
-      if (bar && anyFacetActive() && bar._setGroupsOpen) bar._setGroupsOpen(true);
       const toggle = document.getElementById('filter-toggle');
       if (toggle && toggle._sync) toggle._sync();
     }
+    if (typed.trim()) {
+      if (search.value !== typed) search.value = typed;
+      search.dispatchEvent(new Event('input'));
+    }
+    if (indexPromise) needSearchIndex(); // asked for before the rows were ready
 
     window.addEventListener('popstate', () => {
+      clearTimeout(searchDebounce);
       active.search = '';
       for (const g of FACET_GROUPS) active[g].clear();
       active.includeUnspecified = false;
@@ -2034,9 +2187,11 @@
       urlWriteSuspended = false;
     });
 
-    // B6: flash row matching hash on load + hashchange.
-    flashHashRow();
-    window.addEventListener('hashchange', flashHashRow);
+    // Until load the browser may still scroll to the hash itself, and the bar may be unstyled.
+    hashWaitsForSearch = !!active.search;
+    if (document.readyState === 'complete') goToHash();
+    else window.addEventListener('load', goToHash, { once: true });
+    window.addEventListener('hashchange', () => { if (!history.state) goToHash(); });
   }
 
   if (document.readyState === 'loading') {
@@ -2051,16 +2206,21 @@
     console.error('Filter init failed:', err);
     const shell = document.getElementById('filter-shell');
     if (!shell) return;
-    shell.innerHTML = '';
+    for (const el of shell.querySelectorAll('.filter-noscript-notice')) el.remove();
+    document.getElementById('filter-count').textContent = '';
     const p = document.createElement('p');
     p.className = 'filter-noscript-notice';
     p.setAttribute('role', 'alert');
-    p.textContent = 'Search and filters could not load. The table of contents below still works. ';
+    p.innerHTML = 'Search and filters could not load. You can still <a href="/sections/">browse all sections</a>. ';
     const retry = document.createElement('button');
     retry.type = 'button';
     retry.className = 'filter-retry';
     retry.textContent = 'Retry';
-    retry.addEventListener('click', () => { retry.disabled = true; start(); });
+    retry.addEventListener('click', () => {
+      retry.disabled = true;
+      document.getElementById('filter-count').textContent = 'Search loading…';
+      loadData();
+    });
     p.appendChild(retry);
     shell.appendChild(p);
   }
@@ -2072,11 +2232,24 @@
     });
   }
 
+  // The index is over 500 KB compressed, so only visitors who search download it.
+  function needSearchIndex() {
+    if (searchState !== 'idle') return;
+    if (!indexPromise) {
+      indexPromise = fetchIndex();
+      indexPromise.catch(() => { indexPromise = null; }); // reported by loadSearchIndex
+    }
+    if (itemIndex.length) loadSearchIndex();
+  }
+
   function start() {
-    // Entries and the search index load in parallel. The page is usable as
-    // soon as entries arrive; search becomes available when the index finishes.
-    const indexPromise = fetchIndex();
-    indexPromise.catch(() => { /* handled in loadSearchIndex */ });
+    const search = document.getElementById('filter-search');
+    search.addEventListener('focus', needSearchIndex);
+    if (search.value || document.activeElement === search || /[?&#]q=/.test(location.search + location.hash)) needSearchIndex();
+    loadData();
+  }
+
+  function loadData() {
     fetch(DATA_URL)
       .then(r => {
         if (!r.ok) throw new Error('data.json HTTP ' + r.status);
@@ -2084,7 +2257,6 @@
       })
       .then(data => {
         init(data);
-        loadSearchIndex(indexPromise);
       })
       .catch(showDataFailure);
   }
@@ -2093,13 +2265,7 @@
     searchState = state;
     const search = document.getElementById('filter-search');
     const notice = document.getElementById('filter-search-notice');
-    if (search) {
-      search.disabled = false;
-      search.placeholder = state === 'loading'
-        ? 'Search loading… you can type now'
-        : 'Search resources, e.g. HDRIs or Houdini tutorials';
-      search.setAttribute('aria-busy', state === 'loading' ? 'true' : 'false');
-    }
+    if (search) search.setAttribute('aria-busy', state === 'loading' ? 'true' : 'false');
     if (notice) {
       notice.innerHTML = '';
       notice.hidden = state !== 'unavailable';
@@ -2111,33 +2277,37 @@
         retry.type = 'button';
         retry.className = 'filter-retry';
         retry.textContent = 'Retry search';
-        retry.addEventListener('click', () => loadSearchIndex(fetchIndex()));
+        retry.addEventListener('click', () => { searchState = 'idle'; needSearchIndex(); });
         notice.appendChild(span);
         notice.appendChild(retry);
       }
     }
     // Re-run so the counter and rows reflect the new engine state.
-    if (itemIndex.length) { urlWriteSuspended = true; applyFilters(); urlWriteSuspended = false; }
+    if (state === 'loading') { if (searchPending) updateCounter(); }
+    else if (active.search) { urlWriteSuspended = true; applyFilters(); urlWriteSuspended = false; }
+    if (state !== 'loading' && hashWaitsForSearch) { hashWaitsForSearch = false; goToHash(); }
   }
 
-  function loadSearchIndex(indexPromise) {
+  function loadSearchIndex() {
     if (typeof MiniSearch === 'undefined') {
       setSearchState('unavailable', 'The search library did not load.');
       return;
     }
     setSearchState('loading');
-    (indexPromise || fetchIndex())
-      .then(json => {
-        miniSearch = MiniSearch.loadJSON(json, {
-          fields: ['name', 'nameSquashed', 'aliases', 'tags', 'subsection', 'description'],
-          storeFields: ['id'],
-          searchOptions: SEARCH_OPTS
-        });
+    indexPromise
+      .then(json => MiniSearch.loadJSONAsync(json, {
+        fields: SEARCH_FIELDS,
+        storeFields: ['id', 'aka'],
+        searchOptions: SEARCH_OPTS
+      }))
+      .then(engine => {
+        miniSearch = engine;
         setSearchState('ready');
       })
       .catch(err => {
         console.error('Search index load failed:', err);
         miniSearch = null;
+        indexPromise = null; // a bad body must not be parsed again on Retry
         setSearchState('unavailable', 'The search index could not be loaded.');
       });
   }

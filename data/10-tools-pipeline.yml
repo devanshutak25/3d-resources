@@ -13,11 +13,11 @@ subsections:
   - slug: gaussian-splatting-nerf
     title: Gaussian Splatting & NeRF
     description: Neural and splatting reconstruction.
-    chunks: 1
+    chunks: 3
   - slug: photogrammetry-scanning
     title: Photogrammetry & 3D Scanning
     description: Photogrammetry, LiDAR, and Gaussian splat capture.
-    chunks: 3
+    chunks: 2
   - slug: retopology-mesh-tools
     title: Retopology & Mesh Tools
     description: Retopology and mesh processing.

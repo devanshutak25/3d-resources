@@ -92,7 +92,7 @@ entries:
     url: https://github.com/UE4-OceanProject/Environment-Project
     added_at: '2026-04-16T21:13:44.000Z'
     description: Open environment simulation project (day/night, weather) for Unreal Engine 4.
-    license: Open Source
+    license: Free
     entry_type: reference
     readme_tags:
       - Environment
@@ -108,11 +108,12 @@ entries:
         - linux
       tech:
         - unreal-plugin
-        - opensource-alt
       workflow:
         - lighting
     stale: true
     last_pushed: '2024-12-16'
+    pricing: Free for any Unreal Engine 4 project; resale not allowed
+    pricing_last_verified: '2026-12-13'
   - name: Working with Data (Unreal Engine Learning)
     url: https://dev.epicgames.com/community/learning/tutorials/Gp9j/working-with-data-in-unreal-engine-data-tables-data-assets-uproperty-specifiers-and-more#howtomakeinstanceobjects
     added_at: '2026-04-19T17:15:03.000Z'
@@ -527,7 +528,7 @@ entries:
         - games
       platform:
         - web
-  - name: 📄 Recommended Asset Naming Conventions ~ epicgames
+  - name: Unreal Engine Asset Naming Conventions
     url: https://dev.epicgames.com/documentation/en-us/unreal-engine/recommended-asset-naming-conventions-in-unreal-engine-projects
     added_at: '2026-04-19T17:15:03.000Z'
     description: Official naming conventions for folders and asset files.
@@ -630,7 +631,7 @@ entries:
     stale: true
     last_pushed: '2024-11-01'
   - name: ObjectDeliverer
-    url: https://github.com/ayumax/ObjectDeliverer
+    url: https://github.com/AyumaxSoft/ObjectDeliverer
     added_at: '2026-04-19T17:29:43.000Z'
     description: Data transmission and reception library for Unreal Engine.
     license: Open Source
@@ -638,7 +639,7 @@ entries:
     readme_tags:
       - Networking
       - Data Transfer
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -875,7 +876,7 @@ entries:
   - name: Ultraleap SDK
     url: https://github.com/ultraleap/UnrealPlugin
     added_at: '2026-04-19T17:29:43.000Z'
-    description: Brings Ultraleap hand-tracking data into Unreal projects.
+    description: Brings Ultraleap (formerly Leap Motion) hand-tracking data into Unreal projects.
     license: Open Source
     entry_type: plugin
     readme_tags:
@@ -897,7 +898,7 @@ entries:
     stale: true
     last_pushed: '2024-06-26'
   - name: Street Map
-    url: https://github.com/ue4plugins/StreetMap
+    url: https://github.com/MikeFricker/StreetMap
     added_at: '2026-04-19T17:29:43.000Z'
     description: Import OpenStreetMap XML data into your Unreal Engine project.
     license: Open Source
@@ -905,7 +906,7 @@ entries:
     readme_tags:
       - OpenStreetMap
       - GIS
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:
@@ -943,7 +944,7 @@ entries:
       workflow:
         - modeling
   - name: Voxel Plugin
-    url: https://github.com/Phyronnaz/VoxelPlugin
+    url: https://github.com/VoxelPlugin/VoxelPluginFreeLegacy
     added_at: '2026-04-19T17:29:43.000Z'
     description: Volumetric, destructible, infinite voxel worlds in Unreal Engine.
     license: Open Source
@@ -951,7 +952,7 @@ entries:
     readme_tags:
       - Voxel
       - Volumetric
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       output:

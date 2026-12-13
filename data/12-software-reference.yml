@@ -30,7 +30,7 @@ subsections:
   - slug: vfx-compositing-software
     title: VFX & Compositing Software
     description: VFX, compositing, and real-time simulation tools.
-    chunks: 1
+    chunks: 2
     mirror_into: vfx-compositing-virtual-production
   - slug: render-engines
     title: Render Engines

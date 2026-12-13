@@ -129,6 +129,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/misc-3d-utilities
+    pricing: Free Community edition; Indie $99, Professional $199 perpetual
+    pricing_last_verified: '2026-12-13'
   - name: Dust3D
     url: https://dust3d.org/
     added_at: '2026-04-16T19:59:30.000Z'
@@ -256,7 +258,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/misc-3d-utilities
-  - name: Gl Ch Ao S.P
+  - name: glChAoS.P
     url: https://github.com/BrutPitt/glChAoS.P
     added_at: '2026-04-16T21:13:44.000Z'
     description: RealTime 3D Strange Attractors scout on GPU.
@@ -353,6 +355,9 @@ entries:
         - win
         - mac
         - linux
+    license: Paid
+    pricing: One-time license; unrestricted trial download
+    pricing_last_verified: '2026-12-13'
   - name: NAP
     url: https://nap-framework.tech/
     added_at: '2026-04-19T17:29:43.000Z'

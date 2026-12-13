@@ -29,7 +29,7 @@ subsections:
   - slug: ai-assisted-cg-tools
     title: AI-Assisted CG Tools
     description: AI tools that augment traditional CG workflows.
-    chunks: 1
+    chunks: 2
   - slug: ai-audio-music
     title: AI Audio & Music
     description: AI music generation, voice, TTS, and SFX.
@@ -40,5 +40,5 @@ subsections:
     chunks: 1
   - slug: papers
     title: Research Papers
-    description: 'Research papers on ML for CG, generative 3D, neural rendering, and related topics. Each entry: title (the plain-English summary), year, and venue/links in the description.'
+    description: 'Research papers on ML for CG, generative 3D, neural rendering, and related topics.'
     chunks: 4

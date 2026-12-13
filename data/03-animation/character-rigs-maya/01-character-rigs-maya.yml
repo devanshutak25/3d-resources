@@ -269,9 +269,10 @@ entries:
         - maya
     readme_tags:
       - Facial Rig
-    notes: Download at /download/ (http). Credit meryproject.com, no commercial use.
+    notes: Download at /download/ (http). Credit meryproject.com, no commercial use. Title on every page is injected slot gambling spam. Real rig pages still behind it, restore when cleaned (checked 2026-12-13).
     url_last_verified: '2026-12-02'
     url_status: ok
+    deprecated: true
   - name: Eleven Rig
     url: https://elevenrig.blogspot.com/
     added_at: '2026-10-05T12:00:00.000Z'

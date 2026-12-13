@@ -301,6 +301,9 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.498Z'
+    license: Paid
+    pricing: $19.99 on the App Store
+    pricing_last_verified: '2026-12-13'
   - name: Cinematography Mailing List (CML)
     url: https://cinematography.net/
     description: Long-running cinematographer community with topic lists on lenses, lighting and grip, raw/log workflows, plus reference pages and camera tests.

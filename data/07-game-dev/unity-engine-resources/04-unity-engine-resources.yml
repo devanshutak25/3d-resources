@@ -119,7 +119,7 @@ entries:
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
-    license: Open Source
+    license: Free NC
     readme_tags:
       - unity-plugin
       - framework
@@ -132,9 +132,10 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
     stale: true
     last_pushed: '2024-07-09'
+    pricing: Free for non-commercial use (CC BY-NC 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: Universal Unity Hooks
     url: https://github.com/UserR00T/UniversalUnityHooks
     added_at: '2026-04-19T17:15:03.000Z'
@@ -481,11 +482,11 @@ entries:
         - unity-plugin
         - opensource-alt
   - name: MessagePack CSharp
-    url: https://github.com/MessagePack-CSharp/MessagePack-CSharp
+    url: https://github.com/Cysharp/MessagePack-CSharp
     added_at: '2026-04-19T17:15:03.000Z'
     description: Fast MessagePack serializer for C# (.NET, Unity, Xamarin).
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     license: Open Source
     readme_tags:

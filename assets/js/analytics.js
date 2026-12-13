@@ -5,7 +5,10 @@
 // Page context comes from data-* attributes on <body>, set by the generators.
 // Events fired before the lib lands are queued and flushed on load.
 //
-// Public API: window.track3d(event, props) — always safe to call.
+// Public API: window.track3d(event, props). Absent when Global Privacy Control is
+// on, so callers check for it first.
+// What this file collects is described on /privacy/ (scripts/build-privacy-page.js):
+// change both together.
 
 (function () {
   'use strict';
@@ -13,6 +16,17 @@
   var TOKEN = '3ec8187264dce16657f7d211c7926159';
   var API_HOST = 'https://mp.devanshutak.xyz';
   var LIB_URL = API_HOST + '/lib/mixpanel-2-latest.min.js';
+
+  // Global Privacy Control: load nothing, queue nothing, and drop a cookie from an
+  // earlier visit. Mixpanel sets it on the parent domain, so expire it at every level.
+  if (navigator.globalPrivacyControl) {
+    var expired = 'mp_' + TOKEN + '_mixpanel=; path=/; max-age=0';
+    document.cookie = expired;
+    for (var host = location.hostname; host.indexOf('.') > 0; host = host.slice(host.indexOf('.') + 1)) {
+      document.cookie = expired + '; domain=' + host;
+    }
+    return;
+  }
 
   var pending = [];
   var loaded = false;
@@ -62,8 +76,12 @@
 
   // Chrome links (header/footer/nav) are outbound too — the GitHub repo,
   // the author site — but they are not catalog resources. Tag them so the
-  // entry funnel stays clean.
+  // entry funnel stays clean. Same for links to this repo and the author site
+  // inside <main> (report, Edit, Suggest, intro).
+  var OWN_LINK = /^https:\/\/(github\.com\/devanshutak25\/3d-resources|devanshutak\.xyz)([\/?#]|$)/;
+
   function linkKind(a) {
+    if (OWN_LINK.test(a.href)) return 'chrome';
     if (a.closest('header, footer, nav, .site-footer, .breadcrumb')) return 'chrome';
     if (a.closest('main, #main-content')) return 'entry';
     return 'chrome';
@@ -89,7 +107,10 @@
       if (d.section) props.entry_section = d.section;
       if (d.subsection) props.entry_subsection = d.subsection;
     } else if (props.link_kind === 'entry') {
-      props.entry_name = props.link_text;
+      // A row or studio card can hold several links (repo, Site, Careers); the first one is the name.
+      var box = a.closest('.studio-card, li, tr');
+      var named = (box && box.querySelector('a[href^="http"]')) || a;
+      props.entry_name = named.textContent.trim().slice(0, 120);
     }
     return props;
   }

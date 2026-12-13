@@ -328,7 +328,7 @@ entries:
         - games
       skill:
         - advanced
-  - name: 📺 Learning All IN ORDER ~ Game Dev Cave
+  - name: The Game Dev Cave
     url: https://www.youtube.com/@thegamedevcave
     added_at: '2026-04-19T17:15:03.000Z'
     description: 'Unreal game-dev tutorial channel: blueprints, C++, quests, and GAS, ordered for beginners (160+ videos).'
@@ -431,3 +431,62 @@ entries:
     added_at: '2026-11-10T11:10:44.452Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: SILKROAD Project
+    url: https://www.youtube.com/@SilkroadProjectGame
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube devlog of a solo developer making an anime-style beat 'em up in Unreal Engine.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Houdini
+      - Stylized
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web
+      tech:
+        - unreal
+  - name: Stylized Station
+    url: https://www.youtube.com/@StylizedStation
+    added_at: '2026-04-19T19:05:38.000Z'
+    description: YouTube channel on 3D environment art for games, plus video essays on the game industry.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Blender
+      - Environment
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      output:
+        - games
+      skill:
+        - intermediate
+      platform:
+        - web
+  - name: Bobby Anguelov
+    url: https://www.youtube.com/@BobbyAnguelov
+    added_at: '2026-04-19T17:29:43.000Z'
+    description: YouTube channel on game animation programming, animation graphs and gameplay systems.
+    license: Free
+    entry_type: channel
+    readme_tags:
+      - Animation
+      - Programming
+    url_last_verified: '2026-12-02'
+    url_status: ok
+    tags:
+      workflow:
+        - creative-coding
+        - animation
+      output:
+        - games
+      skill:
+        - advanced
+      platform:
+        - web

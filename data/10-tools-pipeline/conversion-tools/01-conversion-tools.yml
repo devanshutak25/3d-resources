@@ -394,7 +394,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/pipeline-standards
-  - name: F Spy USD
+  - name: fspy-USD
     url: https://github.com/Vochsel/fspy-USD
     added_at: '2026-04-16T21:13:44.000Z'
     description: Unofficial fSpy to USD converter.
@@ -419,7 +419,7 @@ entries:
     added_at: '2026-04-16T21:13:44.000Z'
     description: Image-to-Pixel Art converter.
     entry_type: tool
-    license: Free
+    license: Freemium
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -427,6 +427,8 @@ entries:
         - illustration
       platform:
         - web
+    pricing: 50 free daily credits; paid plans from $15/mo
+    pricing_last_verified: '2026-12-13'
   - name: Packyderm
     url: https://isometric8.itch.io/packyderm-unitypackage-extractor
     added_at: '2026-04-16T21:13:44.000Z'
@@ -495,7 +497,8 @@ entries:
       - Web
     url_last_verified: '2026-12-02'
     url_status: unreachable
-    notes: TLS certificate expired as of 2026-10-05; recheck next run.
+    notes: TLS certificate expired 2022-11-16 and was never renewed (checked 2026-12-13).
+    deprecated: true
   - name: GLTF Report
     url: https://gltf.report
     added_at: '2026-04-19T17:29:43.000Z'

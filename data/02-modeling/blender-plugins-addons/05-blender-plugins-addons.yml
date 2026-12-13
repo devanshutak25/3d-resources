@@ -1205,22 +1205,3 @@ entries:
     added_at: '2026-11-10T11:10:44.198Z'
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Node Pie
-    url: https://github.com/strike-digital/node_pie
-    description: Blender add-on that adds a pie menu for quickly adding nodes in the node editor.
-    license: Free
-    entry_type: plugin
-    pricing: Free
-    tags:
-      workflow:
-        - material-authoring
-      platform:
-        - win
-        - mac
-        - linux
-      tech:
-        - blender-addon
-        - node-based
-    added_at: '2026-11-10T11:10:44.201Z'
-    url_last_verified: '2026-12-02'
-    url_status: ok

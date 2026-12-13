@@ -2,7 +2,7 @@
 
 Thanks for helping keep this list sharp.
 
-**Source of truth lives in `data/`.** The README and the [live site](https://3d.devanshutak.xyz) are generated from it by `scripts/render.js` and the build scripts. Do not edit `README.md`: it is re-rendered automatically after every merge to `main`, so manual changes are overwritten.
+**Source of truth lives in `data/`.** The README, the section files in `catalog/` and the [live site](https://3d.devanshutak.xyz) are generated from it by `scripts/render.js` and the build scripts. Do not edit `README.md` or `catalog/`: they are re-rendered automatically after every merge to `main`, so manual changes are overwritten.
 
 ## Two paths to contribute
 
@@ -14,7 +14,7 @@ Entries live in **chunk files**, one folder per subsection:
 data/<NN-section>/<subsection>/<NN>-<subsection>.yml    # e.g. data/01-assets/hdris/01-hdris.yml
 ```
 
-Each chunk holds at most 50 entries under an `entries:` list. Add your entry to the **last** chunk of the right subsection; if it already has 50, create the next file (`02-...yml`) and bump that subsection's `chunks:` count in `data/NN-<section>.yml`. The section files (`data/NN-<section>.yml`) list subsections with their titles and descriptions; they never hold entries.
+Each chunk holds at most 50 entries under an `entries:` list. Add your entry to the **last** chunk of the right subsection; if it already has 50, create the next file (`02-...yml`). The section files (`data/NN-<section>.yml`) list subsections with their titles and descriptions; they never hold entries.
 
 ```yaml
 entries:
@@ -76,7 +76,7 @@ Studios have their own directory at [/studios/](https://3d.devanshutak.xyz/studi
   added_at: '2026-10-31T00:00:00.000Z'
 ```
 
-Active studios only. Country names come from the list in `scripts/lib/studios.js` (add one there if needed). Or use the [Suggest a studio](https://github.com/devanshutak25/3d-resources/issues/new?template=suggest-studio.yml) form.
+Add active studios only. When a listed studio closes, keep the row and add `closed: 2026` (the year it closed) with a source in `notes`. An announced closure counts only once it has happened. Country names come from the list in `scripts/lib/studios.js` (add one there if needed). Or use the [Suggest a studio](https://github.com/devanshutak25/3d-resources/issues/new?template=suggest-studio.yml) form.
 
 ### Game studios
 
@@ -96,6 +96,7 @@ Studios that mainly make art, animation or cinematics for games (Virtuos, Room 8
 - Genuinely useful to a 3D artist, animator, VFX professional or game dev.
 - Paid resources welcome if clearly marked (`license: Paid` + `pricing`).
 - Prefer actively maintained resources.
+- New tools need a track record before they are listed. This covers all new tools, not only paid or AI ones. Independent reviews, user ratings or published work made with the tool all count. If yours has just launched, please submit it once it has some.
 - No affiliate links.
 - One resource per PR if possible. If you made the resource, say so in the PR.
 - Search existing entries first to avoid duplicates. To show one entry in several subsections, keep it in one place and add `dual_listed_in: [section-slug/subsection-slug]`.
@@ -114,6 +115,7 @@ Requires Node.js 20+.
 npm ci                            # install pinned dependencies
 npm run validate                  # schema + vocab + duplicate check
 npm test                          # unit + regression tests
-npm run build                     # README.md + full site in _site/, ends with an internal link check
+npm run build                     # full site in _site/, ends with an internal link check
+npm run render                    # README.md + catalog/ (optional: a bot does this on main)
 node scripts/check-links.js       # external link check (slow; writes link status into data/)
 ```

@@ -51,19 +51,21 @@ function main() {
 
   // Aggregate counts
   const counts = {
-    new_uploads_youtube: (youtube?.new_uploads?.length) || 0,
-    stale_channels:      (youtube?.stale_channels?.length) || 0,
+    ...(youtube && { // YouTube and Gumroad run by hand only (they need a local --seed), so no zero row in CI
+      new_uploads_youtube: (youtube.new_uploads?.length) || 0,
+      stale_channels:      (youtube.stale_channels?.length) || 0
+    }),
     itch:                (itch?.candidates?.length) || 0,
     '80lvl':             (lvl80?.candidates?.length) || 0,
-    gumroad:             (gumroad?.candidates?.length) || 0,
+    ...(gumroad && { gumroad: (gumroad.candidates?.length) || 0 }),
     stale_github:        (staleness?.stale?.length) || 0,
     archived_github:     (staleness?.archived?.length) || 0,
     missing_github:      (staleness?.missing?.length) || 0,
     pricing_stale:       (pricing?.stale?.length) || 0,
     pricing_missing:     (pricing?.missing?.length) || 0
   };
-  const total_candidates = counts.new_uploads_youtube + counts.itch + counts['80lvl'] + counts.gumroad;
-  const total_flags = counts.stale_github + counts.archived_github + counts.missing_github + counts.pricing_stale + counts.stale_channels;
+  const total_candidates = (counts.new_uploads_youtube || 0) + counts.itch + counts['80lvl'] + (counts.gumroad || 0);
+  const total_flags = counts.stale_github + counts.archived_github + counts.missing_github + counts.pricing_stale + (counts.stale_channels || 0);
 
   let md = `# Freshness digest — ${MONTH}\n\n`;
   md += `_Generated ${TODAY}_\n\n`;
@@ -76,10 +78,10 @@ function main() {
   md += `\n`;
 
   // Ingestion candidates
-  md += section('New candidates — YouTube uploads', listCandidates(youtube?.new_uploads, 30));
+  md += section('New candidates — YouTube uploads', youtube && listCandidates(youtube.new_uploads, 30));
   md += section('New candidates — itch.io',        listCandidates(itch?.candidates, 30));
   md += section('New candidates — 80 Level',       listCandidates(lvl80?.candidates, 30));
-  md += section('New candidates — Gumroad',        listCandidates(gumroad?.candidates, 30));
+  md += section('New candidates — Gumroad',        gumroad && listCandidates(gumroad.candidates, 30));
 
   // Stale
   if (staleness?.stale?.length) {

@@ -107,6 +107,8 @@ studios:
       - aa
     platforms:
       - mobile
+      - pc
+      - web
     founded: 2009
     notable:
       - Super City

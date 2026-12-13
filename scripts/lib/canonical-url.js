@@ -16,6 +16,7 @@ function canonicalUrl(input) {
   for (const key of [...url.searchParams.keys()]) {
     if (TRACKING_PARAMS.has(key.toLowerCase())) url.searchParams.delete(key);
   }
+  url.pathname = url.pathname.replace(/\/index\.html?$/i, '/');
   if (url.pathname !== '/' && url.pathname.endsWith('/')) {
     url.pathname = url.pathname.replace(/\/+$/, '');
   }

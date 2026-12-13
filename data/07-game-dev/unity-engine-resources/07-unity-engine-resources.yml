@@ -125,13 +125,13 @@ entries:
     stale: true
     last_pushed: '2018-11-25'
   - name: Dual Quaternion Skinning for Unity
-    url: https://github.com/ConstantineRudenko/DQ-skinning-for-Unity
+    url: https://github.com/KosRud/DQ-skinning-for-Unity
     added_at: '2026-04-19T17:15:03.000Z'
     description: Dual quaternion skinning implementation for Unity.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -154,7 +154,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Real-time rendering of 3D scenes as 2D pixel art in Unity.
     entry_type: plugin
-    license: Open Source
+    license: Free NC
     url_last_verified: '2026-12-02'
     url_status: ok
     tags:
@@ -166,7 +166,6 @@ entries:
         - linux
       tech:
         - unity-plugin
-        - opensource-alt
       workflow:
         - rendering
     readme_tags:
@@ -174,6 +173,8 @@ entries:
       - rendering
     stale: true
     last_pushed: '2016-06-12'
+    pricing: Free for non-commercial use; commercial license sold separately
+    pricing_last_verified: '2026-12-13'
   - name: QuadWarp
     url: https://github.com/fuqunaga/QuadWarp
     added_at: '2026-04-19T17:15:03.000Z'
@@ -575,13 +576,13 @@ entries:
     stale: true
     last_pushed: '2019-01-08'
   - name: Light Probes Placement
-    url: https://github.com/laurenth-unity/LightProbesPlacement
+    url: https://github.com/laurenth-personal/LightProbesPlacement
     added_at: '2026-04-19T17:15:03.000Z'
     description: Unity project showing automatic light probe placement via the LightProbesVolumes package.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -1008,13 +1009,13 @@ entries:
     stale: true
     last_pushed: '2015-02-20'
   - name: Variable Infinite Scroll
-    url: https://github.com/ToshikiImagawa/Variable-infinite-scroll
+    url: https://github.com/ToshikiImagawa/Scrmizu
     added_at: '2026-04-19T17:15:03.000Z'
     description: Variable-size infinite scroll for Unity UI.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -1052,13 +1053,13 @@ entries:
       - ui
       - file-browser
   - name: Unity VariableTileLayout
-    url: https://github.com/kiepng/Unity-VariableTileLayout
+    url: https://github.com/mtakada16/Unity-VariableTileLayout
     added_at: '2026-04-19T17:15:03.000Z'
     description: Pinterest-style variable tile layout for Unity UI.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games
@@ -1121,13 +1122,13 @@ entries:
     stale: true
     last_pushed: '2016-08-17'
   - name: OpenGUI
-    url: https://github.com/mrzapp/opengui
+    url: https://github.com/unity3d-open-tools/opengui
     added_at: '2026-04-19T17:15:03.000Z'
     description: Open-source GUI framework for Unity.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
-    url_status: redirect
+    url_last_verified: '2026-12-13'
+    url_status: ok
     tags:
       output:
         - games

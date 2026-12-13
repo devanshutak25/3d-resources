@@ -207,7 +207,7 @@ entries:
         - opensource-alt
         - unreal-plugin
   - name: Mirror (GitHub)
-    url: https://github.com/vis2k/Mirror
+    url: https://github.com/MirrorNetworking/Mirror
     added_at: '2026-04-19T17:15:03.000Z'
     description: A community replacement for Unity's abandoned UNET Networking System.
     entry_type: tool
@@ -215,7 +215,7 @@ entries:
     readme_tags:
       - Unity
       - Networking
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2026-12-13'
     url_status: ok
     tags:
       workflow:

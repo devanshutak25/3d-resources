@@ -428,20 +428,17 @@ studios:
     notes: Owned by TransPerfect since 2025, HQ Paris; relaunched London October 2025 (Wikipedia, checked 2026-10-31).
   - name: The Operators Creative
     url: https://www.theoperators.net/
-    description: London studio mixing film, photography, CGI and animation for product films and title sequences.
+    description: London creative production company led by director Ben Le Tourneau, building a team per project across film, animation and CGI.
     hq:
       city: London
       country: United Kingdom
     disciplines:
-      - cg
       - live-action
+      - cg
       - 3d-animation
-      - title-design
-      - product-viz
     markets:
       - advertising
       - brand
-    size: small
     founded: 2010
     notable:
       - Roli

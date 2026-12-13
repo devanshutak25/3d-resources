@@ -237,6 +237,7 @@ studios:
     added_at: '2026-11-06T14:26:05.924Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    parent: Coffee Stain Group
   - name: Complex Games
     url: https://www.complexgames.com/
     description: 'Tactical RPG developer owned by Frontier Developments, maker of Warhammer 40,000: Chaos Gate - Daemonhunters.'
@@ -670,7 +671,7 @@ studios:
     url: https://indoorastronaut.ch/
     description: 'ETH Zurich spin-off studio making the co-op train-building games Unrailed! and Unrailed 2: Back on Track.'
     hq:
-      city: Zürich
+      city: Zurich
       country: Switzerland
     segments:
       - indie
@@ -925,7 +926,7 @@ studios:
     url: https://www.flawberrystudio.com/
     description: Five-person indie studio formed by university friends, maker of the puzzle game Projected Dreams.
     hq:
-      city: Zürich
+      city: Zurich
       country: Switzerland
     segments:
       - indie

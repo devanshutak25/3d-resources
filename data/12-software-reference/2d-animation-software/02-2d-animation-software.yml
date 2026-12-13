@@ -80,27 +80,6 @@ entries:
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
-  - name: Pixen (GitHub)
-    url: https://github.com/Pixen/Pixen
-    added_at: '2026-04-16T21:13:44.000Z'
-    description: Open-source pixel art and animation editor for macOS.
-    license: Open Source
-    entry_type: software
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      output:
-        - games
-      workflow:
-        - fx
-      tech:
-        - opensource-alt
-      platform:
-        - mac
-    stale: true
-    last_pushed: '2016-09-18'
-    dual_listed_in:
-      - game-development/game-dev-sprite-vfx
   - name: Pro Motion
     url: https://www.cosmigo.com/pixel_animation_software
     added_at: '2026-04-19T17:15:03.000Z'
@@ -140,10 +119,10 @@ entries:
     url_status: ok
     dual_listed_in:
       - art-design-visual-storytelling/drawing-painting-3d
-  - name: Pixen (site)
+  - name: Pixen
     url: https://pixenapp.com/
-    added_at: '2026-04-19T17:15:03.000Z'
-    description: Paid, works on macOS and iOS. Superb OS integration, create pixel art on a tablet using pressure-sensitive drawing.
+    added_at: '2026-04-16T21:13:44.000Z'
+    description: Native pixel art and animation editor for macOS, iPhone and iPad, with iCloud sync and Apple Pencil support.
     license: Paid
     entry_type: software
     url_last_verified: '2026-12-02'
@@ -152,10 +131,14 @@ entries:
       platform:
         - mac
         - ios
+        - ipad
       tech:
         - stylus-support
+      output:
+        - games
     dual_listed_in:
       - art-design-visual-storytelling/drawing-painting-3d
+      - game-development/game-dev-sprite-vfx
   - name: DoAnimation
     url: https://doanimation.kindreddo.com/
     added_at: '2026-06-22T15:30:53.000Z'
@@ -261,6 +244,8 @@ entries:
       platform:
         - win
         - mac
+    pricing: $19 one-time
+    pricing_last_verified: '2026-12-13'
   - name: Live2D Cubism
     url: https://www.live2d.com/en/
     description: 2D modeling software that animates original layered drawings directly, with free and pro editions of Cubism Editor.
@@ -288,7 +273,7 @@ entries:
     description: Reallusion 2D animation app for building animated video from PSD and vector graphics and animation drawings.
     license: Paid
     entry_type: software
-    pricing: Paid, free trial
+    pricing: From $4.92/mo billed annually or $149 perpetual
     tags:
       workflow:
         - animation
@@ -305,6 +290,7 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T18:36:11.493Z'
+    pricing_last_verified: '2026-12-13'
   - name: Inochi2D
     url: https://inochi2d.com/
     description: Open-source framework and rigging app for real-time 2D puppet animation using layered meshes, physics and compositing.
@@ -401,6 +387,9 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.477Z'
+    license: Paid
+    pricing: $9.99 on the App Store
+    pricing_last_verified: '2026-12-13'
   - name: Adobe Animate
     url: https://www.adobe.com/products/animate.html
     description: Adobe's 2D vector and frame-by-frame animation app for cartoons, banners, games and web interactives; exports HTML5 Canvas and SVG; maintenance mode (fixes only) since Feb 2026.

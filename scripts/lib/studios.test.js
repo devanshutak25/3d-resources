@@ -3,8 +3,10 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 const studios = require('./studios');
 const catalog = require('./catalog');
+const { record, itemListLd } = require('../build-studios-page');
 
 let pass = 0, fail = 0;
 function t(name, fn) {
@@ -70,6 +72,55 @@ t('real studio data gives unique card ids', () => {
 t('placeLabel handles missing city', () => {
   assert.strictEqual(studios.placeLabel({ country: 'Turkey' }), 'Turkey');
   assert.strictEqual(studios.placeLabel({ city: 'Paris', country: 'France' }), 'Paris, France');
+});
+
+t('closed year: not before founded, not in the future', () => {
+  const bad = (closed, founded) => !!studios.closedYearError({ closed, founded }, 2026);
+  assert(!bad(undefined, 2007) && !bad(2023, 2007) && !bad(2026, 2026) && !bad(2023, undefined));
+  assert(bad(2006, 2007) && bad(2027, 2007) && bad(2027, undefined));
+  for (const s of [schema, gameSchema]) assert.strictEqual(s.properties.closed.type, 'integer');
+});
+
+const open = {
+  name: 'Dead & Co', url: 'https://dead.example/', hq: { country: 'France' }, disciplines: ['vfx'], description: 'Makes VFX.', founded: 2007,
+  careers: 'https://dead.example/jobs', reel: 'https://dead.example/reel', social: { x: 'https://x.com/dead' }
+};
+const closed = { ...open, closed: 2023 };
+
+t('closed studio card: pill, age stops, no links, not in the careers filter', () => {
+  const r = record(closed, 's-dead', false);
+  assert(r.h.includes('>Dead &amp; Co <span class="disc-pill d-closed">Closed 2023</span></h3>'));
+  assert(r.h.includes('Est. 2007 (16 yrs)'));
+  assert(!/<a |href|dead\.example|x\.com|studio-links/.test(JSON.stringify(r)));
+  assert.strictEqual(r.j, 0);
+  const live = record(open, 's-dead', false);
+  assert(live.j === 1 && live.h.includes('href="https://dead.example/jobs"') && !live.h.includes('Closed'));
+});
+
+t('closed studio in structured data: dissolution year, no url', () => {
+  const [a, b] = itemListLd([closed, open], { crumb: 'Studios' }).itemListElement.map(x => x.item);
+  assert(a.dissolutionDate === '2023' && !('url' in a));
+  assert(b.url === open.url && !('dissolutionDate' in b));
+});
+
+// studios.js runs in the browser; its search helpers sit above the first DOM lookup, so probe them there.
+const src = fs.readFileSync(path.join(__dirname, '..', '..', 'assets', 'js', 'studios.js'), 'utf8');
+const probe = {};
+vm.runInNewContext(src.replace('const form =', 'window.fold = fold; window.queryTests = queryTests; const form ='), { window: probe, document: { getElementById: () => null } });
+
+t('search folds accents, including letters NFD keeps whole', () => {
+  const pairs = {
+    'Kraków': 'krakow', 'Malmö': 'malmo', 'Łódź': 'lodz', 'Ærø': 'aero', 'Großenhain': 'grossenhain', 'Diyarbakır': 'diyarbakir',
+    'İstanbul': 'istanbul', 'Đà Nẵng': 'da nang', 'Hafnarfjörður': 'hafnarfjordur', 'Þórshöfn': 'thorshofn', 'Cœur': 'coeur', 'Côte d’Ivoire': "cote d'ivoire"
+  };
+  for (const [raw, plain] of Object.entries(pairs)) assert.strictEqual(probe.fold(raw), plain);
+});
+
+t('search: uk, us and usa mean the country; other words match anywhere', () => {
+  const hit = (q, text) => probe.queryTests(q).every(test => test(probe.fold(text)));
+  assert(hit('uk', 'London, United Kingdom') && hit('UK', 'Framestore UK') && !hit('uk', 'Kyiv, Ukraine') && !hit('uk', 'Fukuoka, Japan'));
+  assert(hit('usa', 'Austin, United States') && hit('us', 'Austin, United States') && !hit('us', 'Sydney, Australia') && !hit('usa', 'Jerusalem, Israel'));
+  assert(hit('ukr', 'Kyiv, Ukraine') && hit('são pau', 'Sao Paulo') && !hit('constructor', 'x') && hit('', 'x'));
 });
 
 console.log(`\n${pass} passed, ${fail} failed`);

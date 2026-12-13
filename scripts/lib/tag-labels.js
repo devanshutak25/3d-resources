@@ -1,4 +1,4 @@
-// Display labels for tag values on server-built pages (tag titles, "Narrow it down" links).
+// Display labels for tag values on server-built pages (tag titles, "Browse related tags" links).
 // The client keeps its own copy in assets/js/filter.js (*_LABELS); tag-labels.test.js fails if
 // the two disagree on a value both define. Values without an entry here are humanised.
 
@@ -24,12 +24,14 @@ const LABELS = {
   },
   tech: {
     'cc0': 'CC0', 'pbr': 'PBR', 'usd': 'USD', 'gpu': 'GPU', 'nerf': 'NeRF', 'mcp': 'MCP',
-    'glb': 'GLB', 'webgpu': 'WebGPU', 'ai-generative': 'Generative AI'
+    'glb': 'GLB', 'webgpu': 'WebGPU', 'ai-generative': 'Generative AI',
+    'ai-ml': 'AI/ML', 'opensource-alt': 'Open Source', '3dsmax-plugin': '3ds Max Plugin',
+    'davinci-resolve': 'DaVinci Resolve', 'embergen': 'EmberGen', 'opencl': 'OpenCL', 'zbrush': 'ZBrush'
   }
 };
 
 // Word-level fixes for the humanised fallback ("blender-addon" -> "Blender Addon").
-const WORDS = { ai: 'AI', xr: 'XR', vr: 'VR', ar: 'AR', ui: 'UI', ux: 'UX', vfx: 'VFX', '2d': '2D', '3d': '3D', api: 'API', cg: 'CG' };
+const WORDS = { ai: 'AI', xr: 'XR', vr: 'VR', ar: 'AR', ui: 'UI', ux: 'UX', vfx: 'VFX', '2d': '2D', '3d': '3D', api: 'API', cg: 'CG', '4d': '4D', c4d: 'C4D', '3mf': '3MF', cli: 'CLI', ipad: 'iPad', udim: 'UDIM', vdb: 'VDB', vex: 'VEX' };
 
 function tagLabel(group, value) {
   const v = String(value);

@@ -7,7 +7,9 @@ const fs = require('fs');
 const path = require('path');
 const Ajv = require('ajv/dist/2020');
 const addFormats = require('ajv-formats');
+const { marked } = require('marked');
 const catalog = require('./lib/catalog');
+const { unsafeLinks } = require('./lib/html-safe');
 
 const SCHEMA_PATH = path.join(__dirname, '..', 'schema', 'entry.schema.json');
 const VOCAB_PATH = path.join(__dirname, '..', 'schema', 'vocab.yml');
@@ -89,10 +91,28 @@ function validatePricing() {
   }
 }
 
+// Any entry text can reach markdown, so a script link is an error in every field.
+function validateTextLinks() {
+  for (const { sectionFile, subSlug, entry } of catalog.iterEntries()) {
+    for (const text of Object.values(entry).flat()) {
+      if (typeof text !== 'string') continue;
+      for (const href of unsafeLinks(marked, text)) {
+        errors.push(`${sectionFile} :: ${subSlug} :: ${entry.name || entry.url}: unsafe link target "${href}"`);
+      }
+    }
+  }
+}
+
 // Optional editorial SEO fields on subsection objects in data/NN-<section>.yml (project.md §4).
 function validateSeoFields() {
   for (const meta of catalog.loadSections().sections) {
     const sec = catalog.loadSection(meta.file);
+    // Both reach headings, the contents list and links: no markup, and the build needs the description.
+    for (const [loc, row] of [[meta.file, sec], ...(sec.subsections || []).map(s => [`${meta.file} :: ${s.slug}`, s])]) {
+      for (const k of ['title', 'description']) {
+        if (typeof row[k] !== 'string' || !row[k].trim() || row[k].includes('<')) errors.push(`${loc}: ${k} must be non-empty text without "<"`);
+      }
+    }
     for (const sub of sec.subsections || []) {
       const loc = `${meta.file} :: ${sub.slug}`;
       for (const k of ['seo_title', 'intro']) {
@@ -149,6 +169,10 @@ function validateDuplicates() {
   }
   for (const [url, places] of urlMap) {
     if (places.length < 2) continue;
+    // The renderer keeps one row per URL in a subsection, so a repeat never shows up.
+    const subs = places.map(p => `${p.section}/${p.subsection}`);
+    const repeated = subs.find((s, i) => subs.indexOf(s) !== i);
+    if (repeated) errors.push(`${url}: listed more than once in ${repeated}`);
     const sectionSlugs = new Set(places.map(p => p.section));
     if (sectionSlugs.size < 2) continue; // same-section dupes are intentional
     warnings.push(`${url}: stored in ${places.length} chunks across sections [${[...sectionSlugs].join(', ')}] — consolidate to one canonical + dual_listed_in mirrors`);
@@ -166,7 +190,7 @@ const BANNED = /—|\b(comprehensive|robust|powerful|seamless(ly)?|leverag(e|es|
 const STUDIO_SCHEMAS = { 'studios': 'studio.schema.json', 'game-studios': 'game-studio.schema.json' };
 
 function validateStudios() {
-  const { COUNTRY_REGION } = require('./lib/studios');
+  const { COUNTRY_REGION, closedYearError } = require('./lib/studios');
   const ajv = new Ajv({ allErrors: true, strict: false });
   addFormats(ajv);
   const urls = new Map();
@@ -174,7 +198,6 @@ function validateStudios() {
     const validate = ajv.compile(JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'schema', STUDIO_SCHEMAS[kind]), 'utf8')));
     const names = new Map();
     for (const { file, studios } of catalog.loadStudioChunks(kind)) {
-      if (studios.length > catalog.CHUNK_CAP) errors.push(`${kind}/${file}: ${studios.length} studios (cap ${catalog.CHUNK_CAP})`);
       for (const s of studios) {
         const loc = `${kind}/${file} :: ${s.name || s.url}`;
         if (!validate(s)) {
@@ -184,6 +207,8 @@ function validateStudios() {
           if (p && p.country && !COUNTRY_REGION[p.country]) errors.push(`${loc}: unknown country "${p.country}" (add it to scripts/lib/studios.js)`);
         }
         if (BANNED.test(s.description || '')) errors.push(`${loc}: description breaks writing rules (em-dash or banned phrase)`);
+        const closedError = closedYearError(s);
+        if (closedError) errors.push(`${loc}: ${closedError}`);
         const u = normalizeUrl(s.url);
         if (urls.has(u)) errors.push(`${loc}: duplicate url (also ${urls.get(u)})`);
         urls.set(u, loc);
@@ -196,10 +221,12 @@ function validateStudios() {
 }
 
 function main() {
+  errors.push(...catalog.layoutErrors());
   validateSchema();
   validateVocab();
   validateDuplicates();
   validatePricing();
+  validateTextLinks();
   validateSeoFields();
   validateStudios();
 

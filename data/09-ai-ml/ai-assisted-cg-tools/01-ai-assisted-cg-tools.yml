@@ -42,7 +42,7 @@ entries:
       - Local SD
     url_last_verified: '2026-12-02'
     url_status: ok
-  - name: Comfy UI Blender AI
+  - name: ComfyUI-BlenderAI-node
     url: https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node
     added_at: '2026-04-16T19:59:30.000Z'
     description: Run ComfyUI workflows inside Blender.
@@ -106,7 +106,7 @@ entries:
   - name: AI Game Developer
     url: https://github.com/IvanMurzak/Unity-MCP
     added_at: '2026-04-16T21:13:44.000Z'
-    description: '`Unity Editor` and `Unity Runtime` AI integration. Unit Test, Coding, C# Roslyn, Reflection, Assets. Helps to create games with AI. And helps to run AI logic during gameplay.'
+    description: MCP server and CLI that lets AI assistants control the Unity Editor and call C# methods, in the editor or at runtime.
     license: Open Source
     entry_type: plugin
     url_last_verified: '2026-12-02'
@@ -177,7 +177,6 @@ entries:
         - film-vfx
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - win
         - mac
@@ -261,7 +260,7 @@ entries:
     url: https://github.com/hkchengrex/Tracking-Anything-with-DEVA
     added_at: '2026-05-21T18:41:53.000Z'
     description: Decoupled video segmentation. Long-form, multi-object roto with text or click prompts.
-    license: Open Source
+    license: Free NC
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -272,7 +271,6 @@ entries:
         - film-vfx
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - win
         - mac
@@ -280,27 +278,8 @@ entries:
     readme_tags:
       - Video Segmentation
       - Long-Form
-  - name: Wonder Studio (Autodesk Flow Studio)
-    url: https://wonderdynamics.com/
-    added_at: '2026-04-16T19:59:30.000Z'
-    description: AI character replacement with auto roto, body tracking, and re-lighting from a single video. Now part of Autodesk Flow Studio.
-    license: Freemium
-    entry_type: tool
-    url_last_verified: '2026-12-02'
-    url_status: ok
-    tags:
-      workflow:
-        - compositing
-        - animation
-      output:
-        - film-vfx
-      tech:
-        - ai-generative
-      platform:
-        - web
-    readme_tags:
-      - Auto Roto
-      - Char Replace
+    pricing: Free for non-commercial use (CC BY-NC-SA 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: Rotobot
     url: https://www.kognat.com/
     added_at: '2026-05-21T18:41:53.000Z'
@@ -327,7 +306,7 @@ entries:
     url: https://co-tracker.github.io/
     added_at: '2026-05-21T18:41:53.000Z'
     description: Meta FAIR point tracker for video. Tracks arbitrary points jointly across frames. Useful for matchmove and roto prep.
-    license: Open Source
+    license: Free NC
     entry_type: tool
     url_last_verified: '2026-12-02'
     url_status: ok
@@ -338,7 +317,6 @@ entries:
         - film-vfx
       tech:
         - ai-generative
-        - opensource-alt
       platform:
         - win
         - mac
@@ -346,6 +324,8 @@ entries:
     readme_tags:
       - Point Tracking
       - Video
+    pricing: Free for non-commercial use (CC BY-NC 4.0)
+    pricing_last_verified: '2026-12-13'
   - name: SolidUI
     url: https://github.com/CloudOrc/SolidUI
     added_at: '2026-04-19T17:29:43.000Z'
@@ -478,7 +458,6 @@ entries:
       tech:
         - ai-generative
         - gpu
-        - opensource-alt
     readme_tags:
       - Keying
       - Matting
