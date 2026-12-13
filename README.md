@@ -184,7 +184,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [UV Tools](#uv-tools) <span class="toc-count">(12 items)</span><br><small class="toc-desc">UV unwrapping, packing, and UDIM tools.</small>
 - [Rigging & Animation Tools](#rigging--animation-tools) <span class="toc-count">(34 items)</span><br><small class="toc-desc">Auto-rig, retargeting, and animation middleware.</small>
 - [Matchmoving & Camera Tracking](#matchmoving--camera-tracking) <span class="toc-count">(15 items)</span><br><small class="toc-desc">Camera tracking, object tracking, and camera matching tools.</small>
-- [Miscellaneous 3D Tools & Utilities](#miscellaneous-3d-tools--utilities) <span class="toc-count">(67 items)</span><br><small class="toc-desc">Assorted CG utilities and specialty tools.</small>
+- [Miscellaneous 3D Tools & Utilities](#miscellaneous-3d-tools--utilities) <span class="toc-count">(68 items)</span><br><small class="toc-desc">Assorted CG utilities and specialty tools.</small>
 - [Plugin & Addon Marketplaces](#plugin--addon-marketplaces) <span class="toc-count">(53 items)</span><br><small class="toc-desc">Per-software plugin marketplaces.</small>
 - [Conversion Tools](#conversion-tools) <span class="toc-count">(55 items)</span><br><small class="toc-desc">Format conversion across image, video, audio, and 3D.</small>
 - [Pipeline Standards](#pipeline-standards) <span class="toc-count">(18 items)</span><br><small class="toc-desc">Interchange formats and standards.</small>
@@ -5542,6 +5542,7 @@ Assorted CG utilities and specialty tools.
 - [emojillate](https://github.com/notwaldorf/emojillate). Pixellate an image into emoji.
 - [EZGIF](https://ezgif.com/). Online GIF and video editing and conversion tools.<br><small class="see-also">See also: <a href="#design-tools">Art, Design & Visual Storytelling → Design Tools</a></small>
 - [Fake Bpy Module](https://github.com/nutti/fake-bpy-module). Fake Blender Python API modules for IDE code completion.
+- [FilamentQuote](https://filamentquote.com/). Estimates FDM printing costs from slicer data and prepares quotes for single pieces or batches with partial build plates.
 - [Graphtoy](https://graphtoy.com/). Mathematical function grapher by Inigo Quilez.
 - [HDRI To Cube Map](https://matheowis.github.io/HDRI-to-CubeMap/). A tool to convert your HDRI file into a Cube map.
 - [hillsha.de](https://hillsha.de/). Browser tool that builds hillshade and relief maps from open LiDAR and elevation data, rasterizes point clouds to DTM or DSM, and saves GeoTIFF or PNG.
