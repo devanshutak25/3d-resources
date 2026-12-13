@@ -373,6 +373,27 @@ entries:
         - web
       tech:
         - blender
+  - name: Broadside Free Avatar Packs
+    url: https://broadside2037.com/free-avatar-packs
+    description: Ten themed packs of rigged anime characters with face expressions in VRM, GLB and FBX, plus one pack of visual novel sprites, all CC0.
+    license: Free
+    entry_type: asset-source
+    best_for: VTuber and VRChat avatars, anime game characters
+    tags:
+      workflow:
+        - modeling
+        - rigging
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - CC0
+      - Characters
+    notes: Maker-submitted (issue #109). The packs are CC0; most other characters on the site carry a holder-only commercial licence. No animations included.
+    url_status: ok
+    url_last_verified: '2026-12-13'
+    added_at: '2026-12-13T00:00:00.000Z'
   - name: Handz
     url: https://handz.design
     added_at: '2026-04-19T17:15:03.000Z'

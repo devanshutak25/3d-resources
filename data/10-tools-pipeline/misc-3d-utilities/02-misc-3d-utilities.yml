@@ -1,0 +1,14 @@
+entries:
+  - name: FilamentQuote
+    url: https://filamentquote.com/
+    added_at: '2026-12-13T06:41:23Z'
+    description: Estimates FDM printing costs from slicer data and prepares quotes for single pieces or batches with partial build plates.
+    license: Free
+    entry_type: tool
+    tags:
+      platform: [web]
+      output: [generalist]
+      skill: [beginner]
+    readme_tags: [3D Printing]
+    url_status: ok
+    url_last_verified: '2026-12-13'

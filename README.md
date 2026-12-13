@@ -28,7 +28,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <summary><a href="#assets--libraries">Assets & Libraries</a> <span class="toc-featured">Poly Haven · Quixel Megascans · Sketchfab</span></summary>
 
 - [Model Libraries: Free & General](#model-libraries-free--general) <span class="toc-count">(38 items)</span><br><small class="toc-desc">General-purpose 3D model libraries with free downloads.</small>
-- [Model Libraries: Specialized](#model-libraries-specialized) <span class="toc-count">(38 items)</span><br><small class="toc-desc">Specialty model sources: characters, scans, anatomy, museums.</small>
+- [Model Libraries: Specialized](#model-libraries-specialized) <span class="toc-count">(39 items)</span><br><small class="toc-desc">Specialty model sources: characters, scans, anatomy, museums.</small>
 - [Model Libraries: Architecture & Furniture](#model-libraries-architecture--furniture) <span class="toc-count">(19 items)</span><br><small class="toc-desc">Arch-viz, furniture, and BIM asset libraries.</small>
 - [Asset Marketplaces](#asset-marketplaces) <span class="toc-count">(13 items)</span><br><small class="toc-desc">General asset marketplaces across multiple engines and tools.</small>
 - [Free Asset Giveaways](#free-asset-giveaways) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Recurring free asset drops. Bookmark these.</small>
@@ -184,7 +184,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 - [UV Tools](#uv-tools) <span class="toc-count">(12 items)</span><br><small class="toc-desc">UV unwrapping, packing, and UDIM tools.</small>
 - [Rigging & Animation Tools](#rigging--animation-tools) <span class="toc-count">(34 items)</span><br><small class="toc-desc">Auto-rig, retargeting, and animation middleware.</small>
 - [Matchmoving & Camera Tracking](#matchmoving--camera-tracking) <span class="toc-count">(15 items)</span><br><small class="toc-desc">Camera tracking, object tracking, and camera matching tools.</small>
-- [Miscellaneous 3D Tools & Utilities](#miscellaneous-3d-tools--utilities) <span class="toc-count">(67 items)</span><br><small class="toc-desc">Assorted CG utilities and specialty tools.</small>
+- [Miscellaneous 3D Tools & Utilities](#miscellaneous-3d-tools--utilities) <span class="toc-count">(68 items)</span><br><small class="toc-desc">Assorted CG utilities and specialty tools.</small>
 - [Plugin & Addon Marketplaces](#plugin--addon-marketplaces) <span class="toc-count">(53 items)</span><br><small class="toc-desc">Per-software plugin marketplaces.</small>
 - [Conversion Tools](#conversion-tools) <span class="toc-count">(55 items)</span><br><small class="toc-desc">Format conversion across image, video, audio, and 3D.</small>
 - [Pipeline Standards](#pipeline-standards) <span class="toc-count">(18 items)</span><br><small class="toc-desc">Interchange formats and standards.</small>
@@ -309,6 +309,7 @@ Specialty model sources: characters, scans, anatomy, museums.
 - [AXYZ design](https://axyz-design.com/) <span class="lic-pill lic-paid">Paid</span>. Library of 3,000+ render-ready scanned 3D and 4D people, paired with the anima crowd animation software for archviz.
 - [Big Medium Small](https://www.bigmediumsmall.com/) <span class="lic-pill lic-paid">Paid</span>. Kitbash 3D asset packs for concept artists and game designers, with themed sets like Wild West, Mech Squad, Chiba City and Paranormal.
 - [British Museum (Sketchfab)](https://sketchfab.com/britishmuseum). British Museum Sketchfab account with 3D scans of objects from its collection.
+- [Broadside Free Avatar Packs](https://broadside2037.com/free-avatar-packs). Ten themed packs of rigged anime characters with face expressions in VRM, GLB and FBX, plus one pack of visual novel sprites, all CC0.
 - [Characterz](https://characterz.design) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 9,000+ customizable diverse 3D character illustrations with Blender source files.
 - [Cleveland Museum of Art (Sketchfab)](https://sketchfab.com/clevelandart). Cleveland Museum of Art Sketchfab account with 3D scans of artworks from its collection.
 - [Digital Production Example Library](https://dpel.aswf.io/). ASWF-hosted set of free production assets for testing pipelines, including Netflix ALab USD scene, Intel 4004 Moore Lane and an OpenPBR playground.
@@ -5542,6 +5543,7 @@ Assorted CG utilities and specialty tools.
 - [emojillate](https://github.com/notwaldorf/emojillate). Pixellate an image into emoji.
 - [EZGIF](https://ezgif.com/). Online GIF and video editing and conversion tools.<br><small class="see-also">See also: <a href="#design-tools">Art, Design & Visual Storytelling → Design Tools</a></small>
 - [Fake Bpy Module](https://github.com/nutti/fake-bpy-module). Fake Blender Python API modules for IDE code completion.
+- [FilamentQuote](https://filamentquote.com/). Estimates FDM printing costs from slicer data and prepares quotes for single pieces or batches with partial build plates.
 - [Graphtoy](https://graphtoy.com/). Mathematical function grapher by Inigo Quilez.
 - [HDRI To Cube Map](https://matheowis.github.io/HDRI-to-CubeMap/). A tool to convert your HDRI file into a Cube map.
 - [hillsha.de](https://hillsha.de/). Browser tool that builds hillshade and relief maps from open LiDAR and elevation data, rasterizes point clouds to DTM or DSM, and saves GeoTIFF or PNG.
@@ -6543,7 +6545,7 @@ Computer-aided design tools.
 - [BoxesModel](https://boxesmodel.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Browser-based parametric generators and a library of about 800 3D-printable boxes, drawer organizers, pegboards and Gridfinity bins, exported as STL and STEP.
 - [build123d](https://build123d.readthedocs.io/). Python parametric CAD library on OpenCascade that exports STEP and STL.
 - [CadQuery](https://cadquery.github.io/). Python library for parametric CAD models on the OpenCascade kernel.
-- [Gridfinity Gen](https://gridfinitygen.com/). Browser-based parametric generator for Gridfinity storage bins and baseplates with STL and 3MF export.
+- [Gridfinity Gen](https://gridfinitygen.com/). Browser-based parametric generator for Gridfinity storage bins and baseplates with STL, 3MF and STEP export.
 
 ### 2D & Animation Software
 

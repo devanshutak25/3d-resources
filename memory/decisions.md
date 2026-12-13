@@ -293,4 +293,4 @@ Architectural / structural decisions w/ rationale + date.
 - Declined + closed #108 Mapgrain: same submitter as #110, domain registered 2026-12-12, slot covered by NormalMap.io, NormalMap-Online, Normal Map Bench. Submitter files the same products across many awesome lists.
 - Declined + closed #111 Popto3D: domain registered 2026-12-04, paid AI generator (#96/#106 rule).
 - Data commits were made in a temporary worktree from origin/main because the audit fixes were staged and unpushed. Merging origin/main into the audit work conflicts only in misc-3d-utilities/01 (both sides append at the end: keep both).
-- Added Polydex (user request) to §10 scene-pipeline-tools next to the other folder-indexing asset library. Separate desktop product, so the one-entry-per-vendor showcase rule (#83) does not apply to Poliigon. Local only, goes out with the audit commit.
+- Added Polydex (user request) to §10 scene-pipeline-tools next to the other folder-indexing asset library. Separate desktop product, so the one-entry-per-vendor showcase rule (#83) does not apply to Poliigon.
