@@ -557,3 +557,18 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > 3. Mark closed
 
 **Answered:** Recording unchanged. README split into index + `catalog/` (12 files). 16 closed studios restored and marked, 3 restored unflagged (announced only). Push not confirmed yet.
+
+**Prompt:** (2026-12-13)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** Merged #110 FilamentQuote, added #109 Broadside Free Avatar Packs, pushed (86043cf). Declined + closed #108 Mapgrain, #111 Popto3D. 0 open issues/PRs. Audit fixes still staged, not pushed.
+
+**Prompt:** (2026-12-13)
+> add https://www.poliigon.com/polydex
+
+**Answered:** Added Polydex to §10 scene-pipeline-tools (catalog 4,987 local). Validated. Not committed.
+
+**Prompt:** (2026-12-13)
+> [pasted Polydex Pro pricing card: ₹205/mo paid yearly, ₹410 monthly, 30-day trial, Pro feature list]
+
+**Answered:** Added INR Pro price and Pro features to the Polydex entry. Validated. Not committed.

@@ -286,3 +286,11 @@ Architectural / structural decisions w/ rationale + date.
 - Code under MIT with non-commercial weights is Free NC (F5-TTS, MoGe).
 - Auto-opened groups close on clear (reverses the 2026-05-04 rule).
 - Session recording stays at 100%, no consent prompt (user). No CSP yet.
+
+## 2026-12-13: PR #110 + issues #108/#109/#111 triage
+- Merged #110 FilamentQuote (submitter on behalf of project, disclosed). Free, no account, client-side; calculator exercised in Chrome. Domain registered 2026-12-12 (1 day old): accepted on the #61/#65 free-tool precedent because no other print-cost calculator is listed. Recheck if the site dies.
+- Accepted #109 Broadside Free Avatar Packs (maker-disclosed) into §01 model-libraries-specialized. CC0, no sign-up, domain 2023. Soldier FBX zip downloaded and intact, its characters marked CC0 on their own pages. Site is a wallet-gated character collection: 1,754 characters CC0, 5,448 holder-only. "No AI" is the maker's claim, not verified.
+- Declined + closed #108 Mapgrain: same submitter as #110, domain registered 2026-12-12, slot covered by NormalMap.io, NormalMap-Online, Normal Map Bench. Submitter files the same products across many awesome lists.
+- Declined + closed #111 Popto3D: domain registered 2026-12-04, paid AI generator (#96/#106 rule).
+- Data commits were made in a temporary worktree from origin/main because the audit fixes were staged and unpushed. Merging origin/main into the audit work conflicts only in misc-3d-utilities/01 (both sides append at the end: keep both).
+- Added Polydex (user request) to §10 scene-pipeline-tools next to the other folder-indexing asset library. Separate desktop product, so the one-entry-per-vendor showcase rule (#83) does not apply to Poliigon. Local only, goes out with the audit commit.

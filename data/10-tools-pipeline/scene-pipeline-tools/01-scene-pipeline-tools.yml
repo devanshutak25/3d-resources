@@ -529,6 +529,33 @@ entries:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.658Z'
+  - name: Polydex
+    url: https://www.poliigon.com/polydex
+    description: Poliigon's desktop asset browser that scans local folders, groups PBR maps, models and HDRIs into single assets and imports them into Blender with materials built.
+    license: Freemium
+    entry_type: software
+    pricing: Core free; Pro INR 205/mo paid yearly or INR 410/mo (India price), 30-day trial, included with Poliigon Unlimited
+    best_for: Browsing downloaded assets from any source
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+      tech:
+        - pbr
+        - blender
+    readme_tags:
+      - Asset Browser
+      - Freemium
+    notes: Import works with Blender only; SketchUp, Cinema 4D and 3ds Max are listed as coming soon (v1.1.0, 2026-12-13). Pro adds thumbnail generation, a real-time 3D viewer and folder management; automatic tagging, cloud syncing and asset generation are listed as soon. Price is regional, USD not checked.
+    url_status: ok
+    url_last_verified: '2026-12-13'
+    pricing_last_verified: '2026-12-13'
+    added_at: '2026-12-13T00:00:00.000Z'
   - name: dwencode
     url: https://github.com/DreamWall-Animation/dwencode
     description: Python wrapper around FFmpeg that encodes image sequences to movies with overlay text, from DreamWall Animation.
