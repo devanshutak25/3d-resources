@@ -28,7 +28,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 <summary><a href="#assets--libraries">Assets & Libraries</a> <span class="toc-featured">Poly Haven · Quixel Megascans · Sketchfab</span></summary>
 
 - [Model Libraries: Free & General](#model-libraries-free--general) <span class="toc-count">(38 items)</span><br><small class="toc-desc">General-purpose 3D model libraries with free downloads.</small>
-- [Model Libraries: Specialized](#model-libraries-specialized) <span class="toc-count">(38 items)</span><br><small class="toc-desc">Specialty model sources: characters, scans, anatomy, museums.</small>
+- [Model Libraries: Specialized](#model-libraries-specialized) <span class="toc-count">(39 items)</span><br><small class="toc-desc">Specialty model sources: characters, scans, anatomy, museums.</small>
 - [Model Libraries: Architecture & Furniture](#model-libraries-architecture--furniture) <span class="toc-count">(19 items)</span><br><small class="toc-desc">Arch-viz, furniture, and BIM asset libraries.</small>
 - [Asset Marketplaces](#asset-marketplaces) <span class="toc-count">(13 items)</span><br><small class="toc-desc">General asset marketplaces across multiple engines and tools.</small>
 - [Free Asset Giveaways](#free-asset-giveaways) <span class="toc-count">(6 items)</span><br><small class="toc-desc">Recurring free asset drops. Bookmark these.</small>
@@ -309,6 +309,7 @@ Specialty model sources: characters, scans, anatomy, museums.
 - [AXYZ design](https://axyz-design.com/) <span class="lic-pill lic-paid">Paid</span>. Library of 3,000+ render-ready scanned 3D and 4D people, paired with the anima crowd animation software for archviz.
 - [Big Medium Small](https://www.bigmediumsmall.com/) <span class="lic-pill lic-paid">Paid</span>. Kitbash 3D asset packs for concept artists and game designers, with themed sets like Wild West, Mech Squad, Chiba City and Paranormal.
 - [British Museum (Sketchfab)](https://sketchfab.com/britishmuseum). British Museum Sketchfab account with 3D scans of objects from its collection.
+- [Broadside Free Avatar Packs](https://broadside2037.com/free-avatar-packs). Ten themed packs of rigged anime characters with face expressions in VRM, GLB and FBX, plus one pack of visual novel sprites, all CC0.
 - [Characterz](https://characterz.design) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 9,000+ customizable diverse 3D character illustrations with Blender source files.
 - [Cleveland Museum of Art (Sketchfab)](https://sketchfab.com/clevelandart). Cleveland Museum of Art Sketchfab account with 3D scans of artworks from its collection.
 - [Digital Production Example Library](https://dpel.aswf.io/). ASWF-hosted set of free production assets for testing pipelines, including Netflix ALab USD scene, Intel 4004 Moore Lane and an OpenPBR playground.
