@@ -265,3 +265,29 @@ entries:
         - web
       tech:
         - pbr
+  - name: LivePBR
+    url: https://livepbr.com/
+    added_at: '2026-12-16T01:47:00Z'
+    description: CC0 library of 770+ procedural 4K/16-bit PBR and OpenPBR materials with 151 browser WebGPU .sbsar generators, an interactive Lookdev moodboard, and multi-engine exports with no account required.
+    license: Free
+    entry_type: asset-source
+    best_for: Real-time browser PBR parameter tweaking and multi-engine 4K exports
+    tags:
+      workflow:
+        - texturing
+        - material-authoring
+        - look-dev
+      output:
+        - games
+        - archviz
+        - film-vfx
+      platform:
+        - web
+      tech:
+        - pbr
+        - cc0
+        - procedural
+        - webgpu
+    readme_tags:
+      - CC0
+      - WebGPU PBR
