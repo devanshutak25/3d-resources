@@ -158,11 +158,11 @@ Fundamentals. Concept art, composition, color, typography, photography, cinemato
 
 Generative AI and ML tools across image, video, 3D, texture, audio. AI motion capture is also under Animation &amp; Rigging.
 
-**[Open all 530 entries](catalog/09-ai-ml-for-cg.md)**
+**[Open all 531 entries](catalog/09-ai-ml-for-cg.md)**
 
 - [Machine Learning for CG](catalog/09-ai-ml-for-cg.md#machine-learning-for-cg) (26)
 - [Image Generation](catalog/09-ai-ml-for-cg.md#image-generation) (37)
-- [Video Generation](catalog/09-ai-ml-for-cg.md#video-generation) (56)
+- [Video Generation](catalog/09-ai-ml-for-cg.md#video-generation) (57)
 - [3D Generation](catalog/09-ai-ml-for-cg.md#3d-generation) (55)
 - [Texture &amp; Material Generation](catalog/09-ai-ml-for-cg.md#texture--material-generation) (15)
 - [ComfyUI Ecosystem](catalog/09-ai-ml-for-cg.md#comfyui-ecosystem) (31)
