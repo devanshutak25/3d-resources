@@ -460,3 +460,28 @@ entries:
       - ai-ml-for-cg/image-generation
       - ai-ml-for-cg/3d-generation
     added_at: '2026-12-11T03:06:47.000Z'
+  - name: Magic Hour
+    url: https://magichour.ai/
+    description: Browser-based AI video, image, and audio creation platform for text-to-video, image-to-video, video-to-video, lip sync, and face swap, with a REST API and SDKs for developers.
+    pricing: Free daily credits; paid plans and API credits available
+    license: Freemium
+    entry_type: service
+    tags:
+      workflow:
+        - previs
+        - editing
+      output:
+        - film-vfx
+        - motion-graphics
+      platform:
+        - web
+        - cloud
+      skill:
+        - beginner
+        - intermediate
+      tech:
+        - ai-generative
+    readme_tags:
+      - Video
+      - API
+    added_at: '2026-12-16T20:03:01Z'
