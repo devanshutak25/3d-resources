@@ -1007,3 +1007,25 @@ entries:
     url_status: ok
     pricing: Essential $99 to Studio $849 one-time
     pricing_last_verified: '2026-12-13'
+  - name: Chroma Audio Suite
+    url: https://haidood.github.io/chroma-release/
+    added_at: '2026-12-18T04:05:00Z'
+    description: Native C++ Windows VST3/VST2 audio plugin suite of 24 synthesizers and mixing effects with two free-forever plugins.
+    license: Freemium
+    entry_type: software
+    best_for: Game audio synthesis and mixing
+    tags:
+      workflow:
+        - audio-design
+      output:
+        - games
+        - film-vfx
+      platform:
+        - win
+      tech:
+        - real-time
+        - perpetual
+    readme_tags:
+      - VST3 Plugins
+      - Free Tier
+    pricing: 2 plugins free forever; $99 one-time full suite
