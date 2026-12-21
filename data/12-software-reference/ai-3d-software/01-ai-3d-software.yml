@@ -870,3 +870,19 @@ entries:
     added_at: '2026-11-10T11:10:44.134Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Seele AI
+    url: https://www.seeles.ai/3d-generator
+    added_at: '2026-12-21T09:31:00.000Z'
+    description: Generate a 3D model from text or reference art, adjust the polygon budget and edit materials before export.
+    license: Freemium
+    pricing: Free starter credits, paid plans
+    entry_type: software
+    best_for: Game props and characters
+    tags:
+      tech:
+        - ai-generative
+        - pbr
+      workflow:
+        - modeling
+      platform:
+        - web
