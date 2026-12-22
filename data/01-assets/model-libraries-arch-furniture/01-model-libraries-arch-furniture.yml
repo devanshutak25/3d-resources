@@ -320,3 +320,23 @@ entries:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.603Z'
+  - name: Horrd
+    url: https://horrd.com/models/
+    added_at: '2026-12-22T15:07:06.700Z'
+    description: CC0 furniture, lighting and interior props with dimensions, GLB downloads and editable Blender files.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - archviz
+      platform:
+        - web
+      tech:
+        - cc0
+        - glb
+        - blender
+      workflow:
+        - modeling
+    readme_tags:
+      - CC0
+      - Blender
