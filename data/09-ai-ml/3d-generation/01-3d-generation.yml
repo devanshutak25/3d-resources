@@ -525,3 +525,21 @@ entries:
     added_at: '2026-11-10T11:10:44.580Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: StarterLoot
+    url: https://starterloot.com/
+    added_at: '2026-12-22T14:30:00Z'
+    description: Free directory of AI game dev tools rated for beginners, with dated guides on free AI 3D model generators, downloads and commercial use.
+    license: Free
+    entry_type: reference
+    readme_tags:
+      - Directory
+      - AI 3D
+    tags:
+      workflow:
+        - modeling
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - ai-generative
