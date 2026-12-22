@@ -427,3 +427,23 @@ entries:
         - mac
     pricing: $65
     pricing_last_verified: '2026-12-13'
+  - name: Marly Studio
+    url: https://marly.studio/
+    description: Browser-based video editor that finds the strongest moments in long recordings and exports captioned vertical clips up to 1080x1920 at the source frame rate.
+    license: Freemium
+    entry_type: tool
+    pricing: Free 1 hour per week without login, 3 hours per week with Google sign-in; paid plans available
+    tags:
+      workflow:
+        - editing
+      output:
+        - motion-graphics
+      platform:
+        - web
+      tech:
+        - ai-generative
+    readme_tags:
+      - AI-assisted
+      - Free tier
+    best_for: Turning long recordings into short vertical clips
+    added_at: '2026-12-22T02:49:16.000Z'
