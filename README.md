@@ -212,7 +212,7 @@ Cross-cutting learning hubs, communities, inspiration showcases, industry contex
 
 Every application in one place with license, pricing, platform and tags. Topic sections show the same tables next to their tutorials.
 
-**[Open all 1021 entries](catalog/12-software-reference.md)**
+**[Open all 1022 entries](catalog/12-software-reference.md)**
 
 - [3D Software: Free](catalog/12-software-reference.md#3d-software-free) (29)
 - [3D Software: Free Tier](catalog/12-software-reference.md#3d-software-free-tier) (10)
@@ -239,7 +239,7 @@ Every application in one place with license, pricing, platform and tags. Topic s
 - [Software Reference: Legacy &amp; Defunct](catalog/12-software-reference.md#software-reference-legacy--defunct) (4)
 - [AI Image &amp; Texture Generation Software](catalog/12-software-reference.md#ai-image--texture-generation-software) (32)
 - [AI Video Generation Software](catalog/12-software-reference.md#ai-video-generation-software) (36)
-- [AI 3D Generation Software](catalog/12-software-reference.md#ai-3d-generation-software) (36)
+- [AI 3D Generation Software](catalog/12-software-reference.md#ai-3d-generation-software) (37)
 - [AI Audio &amp; Music Generation Software](catalog/12-software-reference.md#ai-audio--music-generation-software) (18)
 - [AI Motion Capture Software](catalog/12-software-reference.md#ai-motion-capture-software) (27)
 - [AI-Assisted CG Software](catalog/12-software-reference.md#ai-assisted-cg-software) (17)
