@@ -873,9 +873,9 @@ entries:
   - name: Seele AI
     url: https://www.seeles.ai/3d-generator
     added_at: '2026-12-21T09:31:00.000Z'
-    description: Generate a 3D model from text or reference art, adjust the polygon budget and edit materials before export.
-    license: Freemium
-    pricing: Free starter credits, paid plans
+    description: Browser tool that turns a reference image into a 3D model, with an adjustable polygon budget and editable materials.
+    license: Paid
+    pricing: Paid plans; free sign-up credits, but model downloads need a paid plan
     entry_type: software
     best_for: Game props and characters
     tags:
@@ -886,3 +886,6 @@ entries:
         - modeling
       platform:
         - web
+    pricing_last_verified: '2026-12-23'
+    url_last_verified: '2026-12-23'
+    url_status: ok
