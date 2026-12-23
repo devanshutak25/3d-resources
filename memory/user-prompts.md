@@ -577,3 +577,52 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > commit and push
 
 **Answered:** Committed audit fixes and Polydex, merged origin/main (catalog 4,989), moved FilamentQuote to a new misc-3d-utilities 02 chunk (50-entry cap). Validate, tests and build pass. Pushed.
+
+**Prompt:** (2026-12-16)
+> check issues & PRs and merge & close. If ok
+
+**Answered:** 0 issues, 1 PR. Declined + closed #112 LivePBR (10-day-old domain, no track record). 0 open. No data change. Memory edits not committed.
+
+**Prompt:** (2026-12-17)
+> check pull requests, merge if ok, reject if not, and close
+
+**Answered:** Merged #114 Magic Hour (squash c20f28b). Declined + closed #113 TrueDraft CAD (domain/repo/account 3 weeks old, track-record rule). 0 open.
+
+**Prompt:** (2026-12-18)
+> new PR, please check
+
+**Answered:** #115 Chroma Audio Suite: recommend decline (track-record rule). Not closed yet, waiting for user OK.
+
+**Prompt:** (2026-12-18)
+> Close with comment
+
+**Answered:** Closed #115 Chroma Audio Suite with track-record comment, resubmit invited.
+
+**Prompt:** (2026-12-23)
+> Are these worth adding?
+> https://lepoly.com/
+> https://vs-goods.store/
+> https://pixelmania.se/products/nncleanup/?v=13b5bfe96f3e
+> https://google.github.io/GNM/prediction/index.html
+
+**Answered:** Recommend add GNM and NNCleanup, lepoly borderline add, skip VS/Goods. None in catalog yet. No data change, waiting for user OK.
+
+**Prompt:** (2026-12-23)
+> Skip lepoly
+
+**Answered:** Added GNM and NNCleanup to §09 (catalog 4,992). lepoly and VS/Goods skipped. Validated. Not committed.
+
+**Prompt:** (2026-12-23)
+> check open issues and PRs
+
+**Answered:** 2 issues, 4 PRs open. Recommend: apply #121 Cosindra correction (verified on site), add #117 Seele AI with licence changed to Paid (free tier has no model downloads), decline #116, #118, #119, #120. Nothing changed on GitHub, waiting for user OK.
+
+**Prompt:** (2026-12-23)
+> Apply all
+
+**Answered:** Merged #117 (Paid fix), applied #121, pushed 9f2114d. Closed #116, #118, #119, #120 with comments. 0 open. Memory edits, GNM and NNCleanup still uncommitted.
+
+**Prompt:** (2026-12-23)
+> Commit the working tree changes with a sensible message.
+
+**Answered:** Committed GNM, NNCleanup, docs and memory logs on main. Not pushed.

@@ -525,3 +525,31 @@ entries:
     added_at: '2026-11-10T11:10:44.580Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: GNM (Google)
+    url: https://github.com/google/GNM
+    description: Google's parametric 3D human head model, with a pipeline that fits head meshes to images or monocular video and maps expressions to 68 OpenXR blendshapes.
+    license: Open Source
+    entry_type: tool
+    pricing: Free (Apache-2.0)
+    best_for: Head meshes and face tracking from video
+    tags:
+      workflow:
+        - modeling
+        - face-capture
+      output:
+        - games
+        - film-vfx
+        - xr
+      platform:
+        - win
+        - mac
+        - linux
+      skill:
+        - advanced
+    readme_tags:
+      - Face
+      - Parametric Model
+    notes: Project page for the image and video pipeline (first released 2026-12-17) is https://google.github.io/GNM/prediction/index.html. GNM, GLR and GMR v4 weights are Apache-2.0 on Hugging Face. Body model is a preview (2026-12-21). Not run by hand.
+    url_status: ok
+    url_last_verified: '2026-12-23'
+    added_at: '2026-12-23T00:00:00.000Z'

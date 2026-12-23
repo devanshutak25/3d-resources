@@ -15,6 +15,8 @@ Project-level goals and intent for 3d_resources.
 - 2026-10-31: /studios/ directory: every animation/VFX/motion/CG/archviz/game/VP/XR/outsourcing studio in the world. v10 at 4,043 + 4,202 game studios (2026-11-09, round 9 North America + Europe second pass). Next: same country-agent method (docs/playbooks/studio-discovery.md): Middle East, US/Canada long tail from the gamedevmap CSV split by state, Egypt production retry, studios.json split decision (both >3,000), size pass on new rows (LinkedIn), mainland China, Maghreb/Levant/Gulf, previs (23), JS-only award sites (CICLOPE, AICP, Clio, Promax) with a headless browser.
 
 ## Done
+- 2026-12-23: Issue/PR triage #116-#121 (1 merged, 1 correction, 4 declined). 0 open.
+- 2026-12-16: PR #112 LivePBR declined + closed. 0 open.
 - 2026-12-13: Issue/PR triage #108-#111 (2 added, 2 declined).
 - 2026-12-13: Site audit 2026-12-13: 14 of 16 High and most Medium items fixed (see CHANGELOG). Not committed. Owner decisions listed in project.md section 11.
 - 2026-12-12: #102 PixelRope + #105 Gridfinity Gen merged; #103/#104/#106 declined + closed. #107 TextureForSale declined + closed (user call). 0 open.

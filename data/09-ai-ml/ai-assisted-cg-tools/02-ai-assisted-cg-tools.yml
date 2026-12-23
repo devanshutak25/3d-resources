@@ -383,3 +383,29 @@ entries:
     url_last_verified: '2026-12-02'
     url_status: ok
     pricing_last_verified: '2026-12-13'
+  - name: NNCleanup (Pixelmania)
+    url: https://pixelmania.se/products/nncleanup/
+    description: Nuke plugin that removes objects by filling a matted area with neural network inpainting. Works on stills, HDR images and overscan.
+    license: Paid
+    entry_type: plugin
+    pricing: Annual license, INR 11,047 node-locked or INR 14,760 floating (India price), trial on request
+    best_for: Clean plates and object removal in Nuke
+    tags:
+      workflow:
+        - compositing
+      output:
+        - film-vfx
+      platform:
+        - win
+        - mac
+        - linux
+      tech:
+        - ai-generative
+    readme_tags:
+      - Nuke Plugin
+      - Inpainting
+    notes: v1.6.0 (May 2026) added Nuke 16.1 and 17.0. Price is regional, USD not checked.
+    url_status: ok
+    url_last_verified: '2026-12-23'
+    pricing_last_verified: '2026-12-23'
+    added_at: '2026-12-23T00:00:00.000Z'

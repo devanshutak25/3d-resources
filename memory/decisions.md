@@ -294,3 +294,25 @@ Architectural / structural decisions w/ rationale + date.
 - Declined + closed #111 Popto3D: domain registered 2026-12-04, paid AI generator (#96/#106 rule).
 - Data commits were made in a temporary worktree from origin/main because the audit fixes were staged and unpushed. Merging origin/main into the audit work conflicts only in misc-3d-utilities/01 (both sides append at the end: keep both).
 - Added Polydex (user request) to §10 scene-pipeline-tools next to the other folder-indexing asset library. Separate desktop product, so the one-entry-per-vendor showcase rule (#83) does not apply to Poliigon.
+
+## 2026-12-16: PR #112 triage
+- Declined + closed #112 LivePBR (maker-submitted, affiliation not stated in PR). Domain registered 2026-12-06, Blender add-on 0 stars / 3 downloads and still in the extensions.blender.org queue, no outside reviews found. Assets themselves are fine: 3 sample 2K ZIPs intact, CC0 file included, no account. WebGPU studio not tested.
+- Rule applied: CONTRIBUTING.md "New tools need a track record" (added 2026-12-13, ad76926) covers free tools and asset libraries. It replaces the #61/#65/#110 free-tool precedent. Resubmit invited.
+
+## 2026-12-17: PRs #113/#114 triage
+- Merged #114 Magic Hour (vendor-disclosed) into §09 video-generation, squash c20f28b. Live since 2023 (Wayback 2023-06), real free tier (300 signup credits + 100 daily, 7 claims) -> Freemium OK. Validated locally (40 warnings = baseline). Has face swap; not treated as a blocker.
+- Declined + closed #113 TrueDraft CAD (maker-disclosed, AGPL-3.0). Domain, repo and GitHub account all created 2026-11-26; account has 57 repos in 3 weeks. Track-record rule (#112). Resubmit invited.
+
+## 2026-12-18: PR #115 triage
+- Declined + closed (user OK 2026-12-18) #115 Chroma Audio Suite (maker-disclosed). Repo created 2026-10-10, 1 star, free-pack zip 4 downloads on the current release, two web searches found no independent reviews. About 25 list/directory PRs since 2026-12-15. Track-record rule (#112/#113).
+
+## 2026-12-23: Four user-supplied links
+- Added GNM (Google, Apache-2.0 code and v4 weights) as one entry on the GitHub repo, covering the head model and the prediction pipeline. Added NNCleanup (Paid, annual license, on sale since 2023).
+- Skipped lepoly (user call): 3D asset manager with a free plan, no evidence of a user base found.
+- Skipped VS/Goods: paid social, pitch deck and web mockup templates, no 3D assets seen, domain from 2025-11.
+
+## 2026-12-23: Issue/PR triage #116-#121
+- Merged #117 Seele AI (maker-disclosed), squash 8de7085, then 9f2114d: Freemium -> Paid because the free plan has no model downloads (same as Image3D). Description cut to image input, the only input the linked page shows. Site archived since 2024-01, third-party listings, thin independent reviews.
+- Applied #121 Cosindra correction: 1,224 animations, 5 different motions a day on a free account (both on the vendor site).
+- Declined + closed on the track-record rule: #116 CAD directory + WebGL kit (repos from 2026-12, 0 stars), #119 StarterLoot (domain 2026-10-15, general AI game dev directory), #120 Horrd (domain 2026-12-18, CC0 library, resubmit invited).
+- Declined + closed #118 Marly Studio: stream clipping tool, out of scope for motion graphics, no independent reviews.
