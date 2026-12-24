@@ -119,3 +119,28 @@ entries:
         - houdini
       platform:
         - web
+  - name: Lumio Lighting
+    url: https://github.com/LumioGames/lumio-lighting
+    added_at: '2026-12-24T12:25:00.000Z'
+    description: Interactive Three.js lighting study comparing 10 real-time moods on one procedural street scene with live WebGL 2 tuning and MIT JSON presets.
+    license: Open Source
+    entry_type: reference
+    best_for: Real-time 3D game lighting and look-dev
+    readme_tags:
+      - Three.js
+      - Lighting
+    tags:
+      workflow:
+        - lighting
+        - look-dev
+      output:
+        - games
+      platform:
+        - web
+      skill:
+        - beginner
+        - intermediate
+      tech:
+        - pbr
+        - real-time
+        - procedural
