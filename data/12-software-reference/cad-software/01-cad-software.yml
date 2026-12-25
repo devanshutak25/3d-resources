@@ -626,3 +626,37 @@ entries:
     added_at: '2026-12-12T04:39:13.697Z'
     url_last_verified: '2026-12-12'
     url_status: ok
+  - name: Camwright
+    url: https://github.com/nazeeh111/Camwright
+    added_at: '2026-12-25T19:20:00Z'
+    description: Local tool that sizes an in-line roller cam, checks every motion segment and exports a profile.
+    license: Open Source
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+        - linux
+        - mac
+      output:
+        - generalist
+    readme_tags:
+      - CAD
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
