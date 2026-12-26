@@ -99,12 +99,12 @@ VFX tools learning, compositing, virtual production stacks, and tech art channel
 
 Motion graphics tools, inspiration, AE / Fusion learning, and video editing. Stock footage is under Assets &amp; Libraries.
 
-**[Open all 131 entries](catalog/06-motion-graphics-video.md)**
+**[Open all 132 entries](catalog/06-motion-graphics-video.md)**
 
 - [Motion Graphics: YouTube Channels](catalog/06-motion-graphics-video.md#motion-graphics-youtube-channels) (2)
 - [After Effects: Learning &amp; Templates](catalog/06-motion-graphics-video.md#after-effects-learning--templates) (10)
 - [Fusion (DaVinci Resolve): Learning](catalog/06-motion-graphics-video.md#fusion-davinci-resolve-learning) (15)
-- [Motion Graphics: Inspiration](catalog/06-motion-graphics-video.md#motion-graphics-inspiration) (28)
+- [Motion Graphics: Inspiration](catalog/06-motion-graphics-video.md#motion-graphics-inspiration) (29)
 - [Motion Graphics: Tools &amp; Utilities](catalog/06-motion-graphics-video.md#motion-graphics-tools--utilities) (80)
 
 ## Game Development
@@ -212,10 +212,10 @@ Cross-cutting learning hubs, communities, inspiration showcases, industry contex
 
 Every application in one place with license, pricing, platform and tags. Topic sections show the same tables next to their tutorials.
 
-**[Open all 1022 entries](catalog/12-software-reference.md)**
+**[Open all 1023 entries](catalog/12-software-reference.md)**
 
 - [3D Software: Free](catalog/12-software-reference.md#3d-software-free) (29)
-- [3D Software: Free Tier](catalog/12-software-reference.md#3d-software-free-tier) (10)
+- [3D Software: Free Tier](catalog/12-software-reference.md#3d-software-free-tier) (11)
 - [3D Software: Paid](catalog/12-software-reference.md#3d-software-paid) (42)
 - [CAD Software](catalog/12-software-reference.md#cad-software) (28)
 - [2D &amp; Animation Software](catalog/12-software-reference.md#2d--animation-software) (60)

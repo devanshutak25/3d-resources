@@ -75,6 +75,7 @@ Showcases, style frames, title sequences, ad references.
 - [Hall of Frame](https://hallofframe.in/). Community-submitted archive of motion design, typography, 3D, and VFX references, filterable by category and format.
 - [Houdini 2 AE](https://vimeo.com/186204479). Tool for exporting camera and locators from Houdini to After Effects.
 - [John Berube](https://johnberube.com/). Motion design portfolio and resources.
+- [Kisto](https://kisto.app/). Gallery of motion design, animation, VFX, 3D and stop motion work from 200+ sources, with clips that play in the grid.
 - [Mobox Graphics](https://www.moboxgraphics.com/). In-depth After Effects tutorials focused on motion design.
 - [Motionographer](https://motionographer.com/). Site that showcases motion design work and covers the industry.
 - [nexrender](https://www.nexrender.com). Data-driven render automation for After Effects.
