@@ -316,3 +316,9 @@ Architectural / structural decisions w/ rationale + date.
 - Applied #121 Cosindra correction: 1,224 animations, 5 different motions a day on a free account (both on the vendor site).
 - Declined + closed on the track-record rule: #116 CAD directory + WebGL kit (repos from 2026-12, 0 stars), #119 StarterLoot (domain 2026-10-15, general AI game dev directory), #120 Horrd (domain 2026-12-18, CC0 library, resubmit invited).
 - Declined + closed #118 Marly Studio: stream clipping tool, out of scope for motion graphics, no independent reviews.
+
+## 2026-12-26: Teya Conceptor + issue/PR triage #122-#126
+- Added Teya Conceptor (user request) to §12 3d-software-free-tier as Freemium: session time limits in the free version. Standard Pro prices recorded, not the current store discount.
+- Added #124 Kisto (maker-disclosed) to §06 motion-graphics-inspiration. Only outside mention found is the toools.design listing; accepted as a free inspiration gallery (user OK). Per-piece credits not checked.
+- Declined + closed on the track-record rule: #123 Lumio Lighting (repo 2026-12-16, 5 stars), #126 Camwright (0 stars, 2 downloads per release file), #125 aivd.ai (also edited generated `catalog/`).
+- Declined + closed #122 Card Tilt: web UI hover effect, out of scope.

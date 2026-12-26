@@ -626,3 +626,20 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > Commit the working tree changes with a sensible message.
 
 **Answered:** Committed GNM, NNCleanup, docs and memory logs on main. Not pushed.
+
+**Prompt:** (2026-12-23)
+> Push it
+
+**Answered:** Pushed 7532d63 to origin/main.
+
+**Prompt:** (2026-12-26)
+> Add https://teyaconceptor.com/
+>
+> And check PRs and Issues on Github
+
+**Answered:** Added Teya Conceptor to §12 3d-software-free-tier (catalog 4,994). 3 PRs, 2 issues open. Recommend: add #124 Kisto, decline #122, #123, #125, #126. Nothing changed on GitHub, waiting for user OK. Not committed.
+
+**Prompt:** (2026-12-26)
+> add Kisto, chuck the rest
+
+**Answered:** Added Kisto to §06 motion-graphics-inspiration (catalog 4,995), closed #124. Declined + closed #122, #123, #125, #126 with comments. Committed + pushed.

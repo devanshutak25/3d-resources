@@ -247,3 +247,28 @@ entries:
       - GPU
     best_for: Animated mesh corrective fixes
     pricing_last_verified: '2026-10-05'
+  - name: Teya Conceptor
+    url: https://teyaconceptor.com/
+    description: Kitbashing app for drawing 3D shapes with mesh brushes, plus procedural plant and building generators. Imports and exports OBJ.
+    pricing: Free with session time limits, Pro $15/mo or $250 perpetual
+    license: Freemium
+    entry_type: software
+    best_for: Fast concept base meshes
+    tags:
+      workflow:
+        - modeling
+        - concept
+      output:
+        - generalist
+      platform:
+        - win
+        - mac
+      tech:
+        - procedural
+    readme_tags:
+      - Kitbash
+      - Concept
+    url_last_verified: '2026-12-26'
+    url_status: ok
+    pricing_last_verified: '2026-12-26'
+    added_at: '2026-12-26T06:49:08.320Z'

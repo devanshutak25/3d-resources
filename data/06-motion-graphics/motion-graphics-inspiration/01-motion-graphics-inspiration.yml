@@ -408,3 +408,19 @@ entries:
         - web
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Kisto
+    url: https://kisto.app/
+    description: Gallery of motion design, animation, VFX, 3D and stop motion work from 200+ sources, with clips that play in the grid.
+    license: Free
+    entry_type: inspiration
+    readme_tags:
+      - Showcase
+      - Curated
+    tags:
+      output:
+        - motion-graphics
+      platform:
+        - web
+    url_last_verified: '2026-12-26'
+    url_status: ok
+    added_at: '2026-12-26T06:50:29.909Z'
