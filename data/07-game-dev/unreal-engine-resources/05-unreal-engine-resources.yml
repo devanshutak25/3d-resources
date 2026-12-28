@@ -236,3 +236,22 @@ entries:
         - web
       tech:
         - unreal-plugin
+  - name: Unreal Essential Suite
+    url: https://github.com/1SHAMAY1/Unreal-Essential-Suite
+    added_at: '2026-12-28T13:33:00Z'
+    description: Collection of eight standalone MIT-licensed UE 5.8+ C++ plugins covering locomotion, camera, interaction, inventory, quests, UI, asset validation, and Blueprint JSON export.
+    license: Open Source
+    entry_type: plugin
+    tags:
+      workflow:
+        - creative-coding
+      platform:
+        - win
+      output:
+        - games
+      tech:
+        - unreal
+        - unreal-plugin
+        - opensource-alt
+    readme_tags: [UE 5.8+, MIT]
+    best_for: Unreal Engine 5.8+ C++ gameplay and editor workflows
