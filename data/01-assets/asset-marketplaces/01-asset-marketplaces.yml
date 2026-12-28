@@ -268,3 +268,16 @@ entries:
     added_at: '2026-11-10T11:10:44.469Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Gumroad
+    url: https://gumroad.com/sell/3d
+    description: Sell 3D models, assets and tools directly to buyers.
+    license: Mixed
+    entry_type: marketplace
+    tags:
+      output:
+        - generalist
+      platform:
+        - web
+    readme_tags:
+      - Creator-Direct
+    added_at: '2026-12-28T21:54:57Z'
