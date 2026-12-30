@@ -5,7 +5,7 @@
 [![Validate](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml/badge.svg)](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml)
 [![Live site](https://img.shields.io/badge/live%20site-3d.devanshutak.xyz-7c3aed)](https://3d.devanshutak.xyz)
 
-> **5,000 catalog entries** for 3D artists, animators, VFX teams and game developers. Find free and paid software, models, textures, HDRIs, plugins and tutorials for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine.
+> **5,001 catalog entries** for 3D artists, animators, VFX teams and game developers. Find free and paid software, models, textures, HDRIs, plugins and tutorials for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine.
 
 > The catalog keeps 132 deprecated entries for reference. Browse active resources below or explore [interactive studios](https://3d.devanshutak.xyz/studios/?d=interactive), [audiovisual studios](https://3d.devanshutak.xyz/studios/?q=audiovisual) and [projection mapping teams](https://3d.devanshutak.xyz/studios/?q=projection%20mapping).
 
@@ -19,7 +19,7 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 
 Models, textures, HDRIs, audio, stock. Everything downloadable.
 
-**[Open all 388 entries](catalog/01-assets-libraries.md)**
+**[Open all 389 entries](catalog/01-assets-libraries.md)**
 
 - [Model Libraries: Free &amp; General](catalog/01-assets-libraries.md#model-libraries-free--general) (38)
 - [Model Libraries: Specialized](catalog/01-assets-libraries.md#model-libraries-specialized) (40)
@@ -36,7 +36,7 @@ Models, textures, HDRIs, audio, stock. Everything downloadable.
 - [Audio: SFX &amp; Music Libraries](catalog/01-assets-libraries.md#audio-sfx--music-libraries) (36)
 - [Fonts](catalog/01-assets-libraries.md#fonts) (30)
 - [Icons](catalog/01-assets-libraries.md#icons) (32)
-- [Game Assets](catalog/01-assets-libraries.md#game-assets) (52)
+- [Game Assets](catalog/01-assets-libraries.md#game-assets) (53)
 
 ## Modeling, Sculpting &amp; Texturing
 

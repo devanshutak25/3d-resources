@@ -466,6 +466,7 @@ Free and paid game-ready asset sources. Also listed under Game Development.
 - [Pixel Art Top Down - Basic](https://cainos.itch.io/pixel-art-top-down-basic). 32x32 sprites and tilesets for top-down games.
 - [Pixel Frog](https://pixelfrog-assets.itch.io/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. itch.io page of Pixel Frog with free and paid pixel art game asset packs.
 - [Pixel Planet Generator](https://deep-fold.itch.io/pixel-planet-generator). Procedural pixel planet generator with Godot shader source.
+- [Polyfork](https://polyfork.dev/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Low-poly models and themed kits, built by AI agents, with color and shape settings and GLB, FBX, USDZ and Three.js module downloads.
 - [polyperfect](https://www.polyperfect.com/) <span class="lic-pill lic-paid">Paid</span>. Indie studio selling low-poly Unity asset packs such as Low Poly Ultimate Pack, animated animals and animated people.
 - [Reiner's Tilesets](https://www.reinerstilesets.de/). Free 2D and 3D graphics, classic game assets blog.
 - [Sprout Lands - Asset Pack](https://cupnooble.itch.io/sprout-lands-asset-pack). Cute pixel pastel farming asset pack.
