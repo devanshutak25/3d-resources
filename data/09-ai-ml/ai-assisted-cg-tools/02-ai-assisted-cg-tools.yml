@@ -409,3 +409,29 @@ entries:
     url_last_verified: '2026-12-23'
     pricing_last_verified: '2026-12-23'
     added_at: '2026-12-23T00:00:00.000Z'
+  - name: claymation
+    url: https://github.com/fournarin/claymation
+    description: Agent skill that has Claude Code, Codex or Cursor sculpt and animate stop-motion style clay scenes in Three.js, with a browser page that turns a drawing into clay.
+    license: Open Source
+    entry_type: tool
+    pricing: Free
+    best_for: Short clay-style loops and web scenes
+    tags:
+      workflow:
+        - sculpting
+        - animation
+        - creative-coding
+      output:
+        - motion-graphics
+      platform:
+        - win
+        - mac
+        - linux
+        - web
+      tech:
+        - real-time
+        - procedural
+    readme_tags:
+      - Agent Skill
+      - Stop-Motion Look
+    added_at: '2026-12-29T02:45:00.000Z'
