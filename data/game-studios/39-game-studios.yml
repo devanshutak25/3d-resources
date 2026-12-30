@@ -335,6 +335,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.139Z'
+    social:
+      youtube: https://www.youtube.com/@skonecent
   - name: Super Creative
     url: https://www.supercreative.kr/
     description: Smilegate development studio in Seongnam, founded in 2015, behind the mobile RPG Epic Seven and Chaos Zero Nightmare.
@@ -917,3 +919,5 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.139Z'
+    social:
+      instagram: https://www.instagram.com/aimtomitestudio

@@ -135,6 +135,8 @@ studios:
     added_at: '2026-11-08T20:25:13.694Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/vrkiwi
   - name: Seven Stars
     url: https://www.sevenstars.games/
     description: Mobile startup behind the merge puzzle game Merge Castaways.

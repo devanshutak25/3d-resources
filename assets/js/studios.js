@@ -12,12 +12,15 @@
 
   // Lower case without accents, for both the stored text and the query ("krakow" finds "Kraków").
   function fold(s) {
-    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[łøđðþßæœı’]/g, c => FOLD[c]);
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[łøđðþßæœı’]/g, c => FOLD[c])
+      .replace(/\baudio[- /]?visual\b/g, 'audiovisual')
+      .replace(/\b(?:video[- ]?mapping|projection-mapping)\b/g, 'projection mapping');
   }
 
   // One test per query word. Country short forms match whole words only, so "uk" skips "Ukraine".
   function queryTests(q) {
     return fold(q).split(/\s+/).filter(Boolean).map(t => {
+      if (t === 'av' || t === 'a/v') return text => /\b(?:audiovisual|a\/?v)\b/.test(text);
       const country = COUNTRY_ALIAS.get(t);
       if (!country) return text => text.includes(t);
       const re = new RegExp(`\\b${t}\\b|${country}`);

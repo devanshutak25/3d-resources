@@ -498,6 +498,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.071Z'
+    social:
+      instagram: https://www.instagram.com/treatment_studio
+    careers: https://www.treatmentstudio.com/jobs/
   - name: Silent Partners Studio
     url: https://www.silentpartnersstudio.com/
     description: Video content and stage visuals studio for concert tours, built in Notch and Unreal.
@@ -535,6 +538,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:01:59.165Z'
+    social:
+      instagram: https://www.instagram.com/strangeloop.tv
   - name: Secret Level
     url: https://www.secretlevel.co/
     description: AI-native production studio founded by Jason Zada, mixing generative models with After Effects and Nuke.
@@ -883,6 +888,8 @@ studios:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:02:00.088Z'
+    social:
+      instagram: https://www.instagram.com/ultra_combos
   - name: Maxin10sity
     url: https://www.maxin10sity.net/
     description: Budapest visual studio making projection mapping shows on buildings and stages.

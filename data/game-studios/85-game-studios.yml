@@ -121,3 +121,251 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:55:47.768Z'
+  - name: BattleKart
+    url: https://www.battlekart.com/
+    description: Develops games that turn electric kart tracks into interactive arenas with projected courses, virtual items and team challenges.
+    hq:
+      city: Dottignies
+      country: Belgium
+    segments:
+      - indie
+    notable:
+      - BattleRace
+      - BattleSnake
+    added_at: '2026-12-30T05:38:43.676Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DIVR Labs
+    url: https://www.divrlabs.com/
+    description: Develops free-roaming VR adventures and cooperative shooters for arenas, including dinosaur expeditions and zombie survival games.
+    hq:
+      city: Prague
+      country: Czech Republic
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Meet the Dinosaurs
+      - Last Stand
+    added_at: '2026-12-30T05:38:43.677Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Enhance
+    url: https://enhance-experience.com/
+    description: Co-developed Lumines Arise with Monstars, synchronizing falling blocks, music and shifting visual effects in a rhythm puzzle game.
+    hq:
+      country: United States
+    offices:
+      - city: Tokyo
+        country: Japan
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+      - vr
+    notable:
+      - Lumines Arise
+    added_at: '2026-12-30T05:38:43.678Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/enhance_experience
+    careers: https://enhance-experience.com/jobs
+  - name: EVA
+    url: https://www.eva.gg/
+    description: Develops competitive VR shooters for esports arenas where teams move on foot across full-scale virtual maps.
+    hq:
+      city: Montreuil
+      country: France
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - 'After-H: Battle Arena'
+    added_at: '2026-12-30T05:38:43.679Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/evagg_en
+  - name: Fennec Labs
+    url: https://spawnpoint.io/
+    description: Develops the Spawnpoint platform and its own multiplayer VR games for arenas, including the competitive shooter RE:COIL.
+    hq:
+      city: Stafford
+      country: United Kingdom
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - RE:COIL
+    added_at: '2026-12-30T05:38:43.680Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hero Zone VR
+    url: https://www.herozonevr.com/
+    description: Develops free-roaming multiplayer games for VR arcades, including the cooperative zombie shooter Dead Ahead.
+    hq:
+      city: Genk
+      country: Belgium
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Dead Ahead
+    added_at: '2026-12-30T05:38:43.681Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: HOLOGATE
+    url: https://www.hologate.com/
+    description: Creates multiplayer VR arena games, including the Zombyte series in which teams defend against waves of infected enemies.
+    hq:
+      city: Munich
+      country: Germany
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Zombyte
+      - Zombyte 2.0
+    added_at: '2026-12-30T05:38:43.682Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Immersive Gamebox
+    url: https://www.immersivegamebox.com/
+    description: Develops group games for interactive rooms where players use body movements and touch-sensitive walls to solve challenges.
+    hq:
+      city: London
+      country: United Kingdom
+    segments:
+      - indie
+    notable:
+      - Alien Aptitude Test
+    added_at: '2026-12-30T05:38:43.683Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Inowize
+    url: https://inowize.com/
+    description: Creates multiplayer games for the Arkadia VR Arena and interactive rooms, including the zombie escape game Mutagen.
+    hq:
+      city: Iași
+      country: Romania
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Mutagen
+    added_at: '2026-12-30T05:38:43.684Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/inowizetech
+      linkedin: https://www.linkedin.com/company/inowize
+      youtube: https://www.youtube.com/@Inowize
+  - name: Sandbox VR
+    url: https://sandboxvr.com/
+    description: Creates full-body VR games for groups, including cooperative zombie survival missions in the Deadwood series.
+    hq:
+      city: San Francisco
+      country: United States
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Deadwood Mansion
+      - Deadwood Valley
+    added_at: '2026-12-30T05:38:43.685Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Valo Motion
+    url: https://www.valomotion.com/
+    description: Creates motion-tracked games for climbing walls, trampolines and mixed-reality arenas. Groundfall challenges players to stay on a shrinking floor.
+    hq:
+      city: Helsinki
+      country: Finland
+    segments:
+      - indie
+    notable:
+      - Groundfall
+    added_at: '2026-12-30T05:38:43.686Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: VEX Solutions
+    url: https://www.vex-solutions.com/
+    description: Builds multiplayer VR games for entertainment centers, including a cooperative kitchen game where players prepare orders together.
+    hq:
+      city: Brussels
+      country: Belgium
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Kitchen Panic!
+    added_at: '2026-12-30T05:38:43.687Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Virtuix
+    url: https://virtuix.com/
+    description: Develops multiplayer shooters for its Omni VR treadmills, letting players walk and run in any direction during team battles.
+    hq:
+      city: Austin
+      country: United States
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Elite Force
+      - Dead Zone
+    added_at: '2026-12-30T05:38:43.688Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/virtuixomni
+    careers: https://virtuix.com/careers
+  - name: vrCAVE
+    url: https://vrcave.com/
+    description: Builds multiplayer VR escape rooms where groups solve puzzles together in a shared physical space.
+    hq:
+      city: Edmonton
+      country: Canada
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Cyberscape
+      - Alien Infection
+    added_at: '2026-12-30T05:38:43.689Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/vrcave
+      instagram: https://www.instagram.com/vrcave
+    careers: https://vrcave.com/careers/
+  - name: VRilliant Studios
+    url: https://vrilliant-studios.com/
+    description: Develops multiplayer VR adventures for arcades. Its underwater game Atlantis combines action with escape-room puzzles.
+    hq:
+      city: Zurich
+      country: Switzerland
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Atlantis
+    added_at: '2026-12-30T05:38:43.690Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/vrilliant_studios
+      linkedin: https://www.linkedin.com/company/vrilliantswitzerland

@@ -1,0 +1,752 @@
+studios:
+  - name: Trimex
+    url: https://trimex.cl/
+    description: Combines laser shows, projection mapping and animation for public art, museum exhibits and live performances.
+    hq:
+      city: Santiago
+      country: Chile
+    disciplines:
+      - experiential
+      - motion-design
+    founded: 2011
+    notable:
+      - Ascensión
+      - Arca Lucis
+      - Abrir Fronteras
+    added_at: '2026-12-30T05:38:43.786Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/trimex.cl
+  - name: LIV84
+    url: https://www.liv84.com/
+    description: Designs projection mapping and motion graphics for concerts, theatre productions and corporate events.
+    hq:
+      city: Santiago
+      country: Chile
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.787Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/liv.84_
+  - name: Cimi Uack
+    url: https://www.cimiuack.com/
+    description: Produces architectural projection mapping, generative LED visuals and video loops for live performance.
+    hq:
+      city: Santiago
+      country: Chile
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.788Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: OCULAB
+    url: https://www.oculab.art/
+    description: Uses Unreal Engine to map real-time visuals onto geometric structures and builds interactive installations and VR works.
+    hq:
+      city: Santiago
+      country: Chile
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    notable:
+      - Sólidos Platónicos
+    added_at: '2026-12-30T05:38:43.789Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/oculab.art
+  - name: Delight Lab
+    url: https://delightlab.com/
+    description: Projects light, text and images onto buildings and landscapes for site-specific performances and public art.
+    hq:
+      country: Chile
+    disciplines:
+      - experiential
+    notable:
+      - Espíritu del Agua
+      - Zona de sacrificio
+      - Piedra Clavada
+    added_at: '2026-12-30T05:38:43.790Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/delight_lab_oficial
+  - name: Lima Transmedia
+    url: https://limatransmedia.com/
+    description: Develops projection mapping and interactive installations for cultural institutions, events and brands.
+    hq:
+      city: Lima
+      country: Peru
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.791Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: EquinoxioLab
+    url: https://equinoxiolab.com/
+    description: Synchronizes projection mapping, lasers and 3D stage visuals for festivals and builds interactive displays for events.
+    hq:
+      country: Colombia
+    disciplines:
+      - experiential
+      - interactive
+      - cg
+    notable:
+      - Caribe Light Fest
+      - La montaña que arde
+      - KAIA Fest
+    added_at: '2026-12-30T05:38:43.792Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/equinoxio-lab
+      instagram: https://www.instagram.com/equinoxiolab
+  - name: Sübmerce
+    url: https://www.submerce.co/
+    description: Produces architectural projection mapping for town squares and historic buildings and tours a mobile planetarium.
+    hq:
+      city: Duitama
+      country: Colombia
+    disciplines:
+      - experiential
+    notable:
+      - El Palacio Cobra Vida
+      - UPTC 70 Años
+    added_at: '2026-12-30T05:38:43.793Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Crisalida Studios
+    url: https://www.crisalidastudios.com/
+    description: Produces digital stage sets, 3D projection mapping and visual effects for live events.
+    hq:
+      city: Bogotá
+      country: Colombia
+    disciplines:
+      - experiential
+      - vfx
+      - cg
+    added_at: '2026-12-30T05:38:43.794Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/crisalida_studios
+  - name: Experimenta Estudio
+    url: https://www.experimentaestudio.com/
+    description: Creates fulldome films, animated projections and interactive museum exhibits using 2D and 3D animation.
+    hq:
+      city: Rosario
+      country: Argentina
+    disciplines:
+      - experiential
+      - interactive
+      - 3d-animation
+      - 2d-animation
+      - motion-design
+    notable:
+      - Ensoñaciones híbridas
+      - El círculo de los días
+      - 300 años bajo las estrellas
+    added_at: '2026-12-30T05:38:43.795Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/experimentaestudio
+      vimeo: https://vimeo.com/experimentaestudio
+  - name: Hernán Roperto Studio
+    url: https://www.hernanroperto.com/
+    description: Designs and operates live visual systems, projection mapping and audiovisual installations for concerts and festivals.
+    hq:
+      city: Rosario
+      country: Argentina
+    disciplines:
+      - experiential
+      - motion-design
+    notable:
+      - Festival Rico
+      - Signal to Noise
+      - Urdimbres Orgánicas
+    added_at: '2026-12-30T05:38:43.796Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/hernanroperto
+      youtube: https://www.youtube.com/@hernanroperto
+  - name: Auralab
+    url: https://auralab.mx/
+    description: Combines 3D animation with architectural projection mapping, augmented reality and interactive museum exhibits.
+    hq:
+      city: Guadalajara
+      country: Mexico
+    disciplines:
+      - experiential
+      - interactive
+      - 3d-animation
+      - xr
+    notable:
+      - Catedral Metropolitana de Guadalajara
+    added_at: '2026-12-30T05:38:43.797Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Medusa Lab
+    url: https://medusalab.mx/
+    description: Creates architectural projection mapping synchronized with sound and lighting alongside motion graphics, visual effects and XR productions.
+    hq:
+      city: Mexico City
+      country: Mexico
+    disciplines:
+      - experiential
+      - motion-design
+      - vfx
+      - xr
+    notable:
+      - Anahuacalli
+    added_at: '2026-12-30T05:38:43.798Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: '[ctrl_v] art'
+    url: https://ctrlv-art.com/
+    description: Diego Esquivel creates projection mapping, generative visuals and interactive performances for festivals, dance and theatre.
+    hq:
+      country: Costa Rica
+    disciplines:
+      - experiential
+      - interactive
+      - motion-design
+    added_at: '2026-12-30T05:38:43.799Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: VIVID Studios
+    url: https://www.vividstudio.me/
+    description: Builds projection-mapped environments, interactive installations and digital humans for venues and live shows.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.800Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: IDA GCC
+    url: https://www.idagcc.com/
+    description: Combines spatial sound, mapped projections and interactive lighting in installations for exhibitions and public events.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.801Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Vantage Studio (VJDXB)
+    url: https://www.vjdxb.com/
+    description: Creates motion graphics for live VJ sets, architectural projections, awards ceremonies and anamorphic LED displays.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.802Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Skyron
+    url: https://skyron.me/
+    description: Designs exhibition spaces and produces projection mapping, holograms and AR and VR experiences for them.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    added_at: '2026-12-30T05:38:43.803Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    careers: https://skyron.me/careers
+  - name: Power Interactive
+    url: https://powerdxb.com/
+    description: Builds kinetic and robotic installations, interactive exhibits and projection shows for events and permanent venues.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.804Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 3AM
+    url: https://3am.digital/
+    description: Designs visitor journeys for Expo pavilions and produces panoramic LED visuals, projection mapping and animated films.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.805Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/3am-digital
+  - name: Segal AV
+    url: https://www.segalav.com/
+    description: Creates interactive installations, architectural projections and 3D visuals for LED screens at exhibitions and brand events.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.806Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/segal-av
+      instagram: https://www.instagram.com/segal.av
+      youtube: https://www.youtube.com/@SEGAL_AV
+  - name: Nexerium
+    url: https://nexerium.com/
+    description: Builds Unreal Engine digital twins, interactive exhibition displays and walk-through light and projection installations.
+    hq:
+      city: Riyadh
+      country: Saudi Arabia
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    added_at: '2026-12-30T05:38:43.807Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/nexerium-com
+  - name: Spectrum Dimensions
+    url: https://spectrum-dimensions.com/
+    description: Designs holographic displays, 3D projection mapping, animation and interactive installations.
+    hq:
+      city: Riyadh
+      country: Saudi Arabia
+    disciplines:
+      - experiential
+      - interactive
+      - 3d-animation
+    founded: 2020
+    added_at: '2026-12-30T05:38:43.808Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bloom Labs
+    url: https://bloomlabs.qa/
+    description: Creates interactive brand activations with augmented reality, virtual reality and multimedia storytelling.
+    hq:
+      city: Doha
+      country: Qatar
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    markets:
+      - brand
+    added_at: '2026-12-30T05:38:43.809Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/bloomlabstech
+  - name: ViRDOME
+    url: https://virdome.com/
+    description: Produces 360-degree projection shows, interactive touchscreens and holographic displays for attractions and events.
+    hq:
+      city: Doha
+      country: Qatar
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    added_at: '2026-12-30T05:38:43.810Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/virdome
+      instagram: https://www.instagram.com/virdome
+  - name: FUTAD
+    url: https://futad.qa/
+    description: Builds rooms where sensors trigger changes in projected images, spatial audio and lighting as visitors move.
+    hq:
+      city: Doha
+      country: Qatar
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    founded: 2018
+    added_at: '2026-12-30T05:38:43.811Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Flying Submarine
+    url: https://www.fly-sub.com/
+    description: Prototypes custom hardware for motion-controlled installations, projection mapping and virtual reality experiences.
+    hq:
+      city: Beirut
+      country: Lebanon
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    founded: 2019
+    added_at: '2026-12-30T05:38:43.812Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Cre8mania
+    url: https://cre8mania.com/
+    description: Produces architectural projection mapping, interactive installations and animated shows for public spaces.
+    hq:
+      city: Mtayleb
+      country: Lebanon
+    offices:
+      - city: Geneva
+        country: Switzerland
+      - city: Riyadh
+        country: Saudi Arabia
+      - city: Dubai
+        country: United Arab Emirates
+    disciplines:
+      - experiential
+      - interactive
+    founded: 2001
+    added_at: '2026-12-30T05:38:43.813Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/cre8mania
+  - name: Illusionist Digital Arts Studio
+    url: https://www.illusionist.com.tr/
+    description: Produces multimedia performances, projection mapping on sculptures and digital stage visuals for ceremonies.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.814Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      vimeo: https://vimeo.com/illusionistdigital
+      instagram: https://www.instagram.com/illusionistdigitalartstudio
+  - name: Rainmaker
+    url: https://rainpro.net/
+    description: Combines film, 3D visuals and projection mapping for live events and product launches.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - experiential
+      - live-action
+      - cg
+    added_at: '2026-12-30T05:38:43.815Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/rainmakerproduction
+  - name: BİŞEYLER
+    url: https://www.biseyler.com.tr/
+    description: Designs mapped stage shows, real-time graphics and interactive installations for concerts, museums and product reveals.
+    hq:
+      city: Istanbul
+      country: Turkey
+    offices:
+      - city: Vancouver
+        country: Canada
+    disciplines:
+      - experiential
+      - interactive
+      - cg
+      - xr
+    founded: 2014
+    added_at: '2026-12-30T05:38:43.816Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Display Team
+    url: https://www.displayteam.com.tr/
+    description: Produces digital installations and video mapping for stages and museum exhibits using projections, holograms and LED screens.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.817Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: whiteholeLab
+    url: https://www.whiteholelab.jp/
+    description: Builds hands-on science exhibits that combine physical controls, video and digital signage.
+    hq:
+      city: Nagoya
+      country: Japan
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.818Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: studioL Interactive Lab
+    url: https://www.studio-net.co.jp/lab/
+    description: Creates interactive floors, gesture-controlled walls and projection mapping for museums and play spaces.
+    hq:
+      city: Tokyo
+      country: Japan
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.819Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: ASKA
+    url: https://www.aska-ltd.jp/
+    description: Develops touch-controlled product demonstrations and interactive exhibits for kiosks, digital signs and the web.
+    hq:
+      city: Osaka
+      country: Japan
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.820Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/aska-coltd
+    careers: https://www.aska-ltd.jp/careers
+  - name: SHIKUMI DESIGN
+    url: https://www.shikumi.co.jp/
+    description: Creates museum games that turn body movements and drawings into interactive animations and music.
+    hq:
+      city: Fukuoka
+      country: Japan
+    disciplines:
+      - experiential
+      - interactive
+    founded: 2005
+    notable:
+      - Space Travelium TeNQ
+      - KAGURA Music
+    added_at: '2026-12-30T05:38:43.821Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LUCENT
+    url: https://www.lucent-design.co.jp/en/
+    description: Combines moving images, light and sound in interactive artworks for public spaces and exhibitions.
+    hq:
+      city: Tokyo
+      country: Japan
+    disciplines:
+      - experiential
+      - interactive
+    founded: 2012
+    added_at: '2026-12-30T05:38:43.822Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/lucent_by_takahiromatsuo
+  - name: ntlab / yucolab
+    url: https://www.yucolab.com/
+    description: Designs interactive museum exhibits, public art installations and multimedia galleries.
+    hq:
+      city: Hong Kong
+      country: Hong Kong
+    disciplines:
+      - experiential
+      - interactive
+    founded: 2006
+    added_at: '2026-12-30T05:38:43.823Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/yucolab
+      vimeo: https://vimeo.com/yucolab
+  - name: The Collective
+    url: https://thecollective.hk/
+    description: Uses creative coding, projection mapping and mixed reality to build generative artworks and interactive dance performances.
+    hq:
+      city: Hong Kong
+      country: Hong Kong
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    added_at: '2026-12-30T05:38:43.824Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/thecollectivehk
+    careers: https://thecollective.hk/jobs/
+  - name: WARE
+    url: https://ware.hk/
+    description: Designs digital exhibits and multimedia installations for museums, arts festivals and brands.
+    hq:
+      city: Hong Kong
+      country: Hong Kong
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - M+ Cabinet
+      - Fading in Bloom
+    added_at: '2026-12-30T05:38:43.825Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Light Art
+    url: https://www.light-art.net/
+    description: Produces architectural projection mapping and interactive digital installations for cultural venues.
+    hq:
+      city: Hong Kong
+      country: Hong Kong
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - Hong Kong Space Museum projection mapping
+    added_at: '2026-12-30T05:38:43.826Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DONT BELIEVE IN STYLE
+    url: https://www.dontbelieveinstyle.com/
+    description: Develops interactive museum walls, real-time performance visuals and location-based virtual reality experiences.
+    hq:
+      city: Hong Kong
+      country: Hong Kong
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    notable:
+      - Nina Park Immersive Experience
+      - Storm Clouds
+    added_at: '2026-12-30T05:38:43.827Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/dontbelieveinstyle
+      linkedin: https://www.linkedin.com/company/dontbelieveinstyle-com
+      vimeo: https://vimeo.com/dontbelieveinstyle
+  - name: Studio Cassells
+    url: https://www.studiocassells.com/
+    description: Designs science museum galleries, interactive displays and educational play spaces.
+    hq:
+      city: Hong Kong
+      country: Hong Kong
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - InnoTech Gallery at Hong Kong Science Museum
+    added_at: '2026-12-30T05:38:43.828Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/studiocassells
+    careers: https://www.studiocassells.com/careers
+  - name: Semicolon C
+    url: https://semicolonc.art/en
+    description: Uses creative coding to make generative audiovisual art, interactive installations and stage lighting systems.
+    hq:
+      city: Shanghai
+      country: China
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.829Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SpecialAND
+    url: https://specialand.net/
+    description: Builds motion-controlled exhibits, kinetic sculptures and mixed reality installations for exhibitions and events.
+    hq:
+      city: Shanghai
+      country: China
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    added_at: '2026-12-30T05:38:43.830Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SHOWLAB
+    url: https://showlab.art/
+    description: Connects sensors to real-time graphics, sound and multiple projectors so visitors can control digital artworks.
+    hq:
+      city: Shanghai
+      country: China
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.831Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MLABART
+    url: https://mlabart.com/
+    description: Designs and fabricates kinetic sculptures, interactive museum exhibits and immersive projection rooms.
+    hq:
+      city: Shanghai
+      country: China
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - The Ways in Patterns at Hong Kong Palace Museum
+    added_at: '2026-12-30T05:38:43.832Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: YURI Studio
+    url: https://expectstudio.com/en/
+    description: Develops augmented and virtual reality exhibits with motion controls for visitors.
+    hq:
+      city: Taipei
+      country: Taiwan
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    founded: 2020
+    added_at: '2026-12-30T05:38:43.833Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/yuristudio_taiwan
+  - name: Luxmin
+    url: https://luxmin.art/
+    description: Builds and operates interactive museum exhibits and game spaces using custom sensing and control systems.
+    hq:
+      city: Taipei
+      country: Taiwan
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.834Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      youtube: https://www.youtube.com/@luxminart
+    careers: https://luxmin.art/careers/
+  - name: Mosquito
+    url: https://www.mosquito.fr/
+    description: Builds interactive tables, games and projection mapping installations for museums and cultural venues.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - interactive
+      - experiential
+    founded: 1996
+    notable:
+      - A Board Game Adventure
+      - Le secret des étoiles du dôme
+    added_at: '2026-12-30T05:38:43.835Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

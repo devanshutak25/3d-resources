@@ -219,14 +219,19 @@ function loadOptional(file, key, fallback) {
   return (doc && doc[key]) || fallback;
 }
 
-// Public catalog size for user-facing copy, e.g. "3,500+": unique URLs of
-// non-deprecated entries, rounded down to the hundred. Never hardcode counts.
-function publicCountLabel() {
-  const urls = new Set();
+// Count each source row once, including deprecated entries. Cross-listings
+// and the two studio directories do not add to the catalog total.
+function catalogCounts() {
+  let total = 0, deprecated = 0;
   for (const { entry } of iterEntries()) {
-    if (!entry.deprecated && entry.url) urls.add(String(entry.url).toLowerCase());
+    total++;
+    if (entry.deprecated) deprecated++;
   }
-  return `${(Math.floor(urls.size / 100) * 100).toLocaleString('en-US')}+`;
+  return { total, deprecated };
+}
+
+function publicCountLabel() {
+  return catalogCounts().total.toLocaleString('en-US');
 }
 
 // { alias: canonicalName } for search (data/aliases.yml).
@@ -325,5 +330,5 @@ module.exports = {
   layoutErrors,
   loadAliases,
   loadAwesomeSources,
-  publicCountLabel
+  catalogCounts, publicCountLabel
 };

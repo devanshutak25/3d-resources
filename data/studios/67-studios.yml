@@ -61,9 +61,11 @@ studios:
       - brand
     social:
       instagram: https://www.instagram.com/motioncurvestudio
+      linkedin: https://www.linkedin.com/company/motion-curve
     added_at: '2026-11-08T22:14:00.433Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://motioncurve.com.au/careers/
   - name: Vidico
     url: https://vidico.com/
     description: Video production company making animated and live-action explainer videos for SaaS and tech brands.
@@ -805,6 +807,8 @@ studios:
     added_at: '2026-11-08T22:14:00.472Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/thunder_game_studio
   - name: Blue Creazione
     url: https://www.bluecreazione.com/
     description: Small Pune team making games, 3D animation and VR/AR training and simulation experiences for learning and entertainment.
@@ -821,6 +825,9 @@ studios:
     added_at: '2026-11-08T22:14:00.473Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/blue_creazione
+      linkedin: https://www.linkedin.com/company/blue-creazione-a-gaming-animation-company
   - name: Shivaansh ArtVision
     url: https://shivaanshartvision.com/
     description: 'Studio doing game development, 3D production, animation and VFX for other studios, while building its own game Durga: The Lionhearted.'
@@ -933,6 +940,7 @@ studios:
     added_at: '2026-11-08T22:14:00.478Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://fractalpicture.studio/careers
   - name: Nube Studio
     url: https://nubestudio.in/
     description: Mumbai post-production house for colour grading and CG/VFX on commercials, feature films, TV series and music videos.

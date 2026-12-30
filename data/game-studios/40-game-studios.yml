@@ -164,6 +164,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      youtube: https://www.youtube.com/@CortopiaStudios
   - name: Psytec Games
     url: https://www.psytecgames.com/
     description: Welsh VR studio in Blaenavon, developer of the Windlands series, Crystal Rift and Titan Isles.
@@ -184,6 +186,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      instagram: https://www.instagram.com/psytecgames
   - name: Ivanovich Games
     url: https://www.ivanovichgames.com/
     description: 'Barcelona developer and publisher focused on VR games, including Touring Karts, Beat Blaster and 1976: Back to Midway.'
@@ -204,6 +208,8 @@ studios:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      linkedin: https://www.linkedin.com/company/ivanovich-games-sl
   - name: Holonautic
     url: https://www.holonautic.com/
     description: Swiss VR studio in St. Niklausen near Lucerne, developer of Hand Physics Lab, Surgineer and Rail Estate.
@@ -225,6 +231,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      linkedin: https://www.linkedin.com/company/holonautic
+      instagram: https://www.instagram.com/holonautic
   - name: Odders Lab
     url: https://odderslab.com/
     description: Seville XR studio making VR fitness and rhythm games, including OhShape and Les Mills XR Bodycombat.
@@ -284,6 +293,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      youtube: https://www.youtube.com/@MixedRealms
   - name: Toast Interactive
     url: https://toastinteractive.com/
     description: Gold Coast VR studio, developer of Richie's Plank Experience and the VR platformer Max Mustard.
@@ -303,6 +314,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      youtube: https://www.youtube.com/@ToastInteractive
+      instagram: https://www.instagram.com/toast_interactive
   - name: Impulse Gear
     url: https://www.impulsegear.com/
     description: San Francisco studio founded in 2013 that develops VR games, including the PlayStation VR shooter Farpoint.
@@ -321,6 +335,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    careers: https://www.impulsegear.com/careers
   - name: Realities.io
     url: https://www.realities.io/
     description: Berlin VR studio, developer of Puzzling Places, a 3D jigsaw game built from photogrammetry scans.
@@ -342,6 +357,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      linkedin: https://www.linkedin.com/company/realities-io
   - name: I-Illusions
     url: https://i-illusions.com/
     description: Belgian independent studio behind the VR wave shooter Space Pirate Trainer, plus Element4l and Shredders.
@@ -402,6 +419,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      instagram: https://www.instagram.com/aldin_realities
   - name: One Hamsa
     url: https://www.onehamsa.com/
     description: Tel Aviv VR game design studio founded in 2015.
@@ -459,6 +478,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    careers: https://www.anotheraxiom.com/careers
   - name: Vankrupt Games
     url: https://www.vankrupt.com/
     description: Vancouver studio founded in 2019 after the success of the VR shooter Pavlov, now developing Pavlov and Pavlov Shack.

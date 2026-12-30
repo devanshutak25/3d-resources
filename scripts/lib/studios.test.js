@@ -116,6 +116,17 @@ t('search folds accents, including letters NFD keeps whole', () => {
   for (const [raw, plain] of Object.entries(pairs)) assert.strictEqual(probe.fold(raw), plain);
 });
 
+t('studio specialty searches match common spellings', () => {
+  const hit = (q, text) => probe.queryTests(q).every(test => test(probe.fold(text)));
+  assert(hit('audiovisual', 'Audio-visual installations'));
+  assert(hit('AV', 'Audio/visual design') && !hit('AV', 'Creative Avenue'));
+  assert(hit('projection mapping', 'Video mapping for museums'));
+  assert(hit('video mapping', 'Projection-mapping studio'));
+  const studio = record({ ...open, description: 'Creates stage visuals and architectural projections.' }, 's-live', false);
+  assert(hit('audiovisual', studio.t) && hit('projection mapping', studio.t));
+  assert(!hit('audiovisual', record(open, 's-vfx', false).t));
+});
+
 t('search: uk, us and usa mean the country; other words match anywhere', () => {
   const hit = (q, text) => probe.queryTests(q).every(test => test(probe.fold(text)));
   assert(hit('uk', 'London, United Kingdom') && hit('UK', 'Framestore UK') && !hit('uk', 'Kyiv, Ukraine') && !hit('uk', 'Fukuoka, Japan'));

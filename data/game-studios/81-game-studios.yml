@@ -700,6 +700,9 @@ studios:
     added_at: '2026-11-09T02:47:52.645Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/koffeecup
+      instagram: https://www.instagram.com/koffeecup.studio
   - name: LAVABIRD
     url: https://lavabird.games/
     description: London game studio behind Warside.

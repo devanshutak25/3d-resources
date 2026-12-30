@@ -327,3 +327,8 @@ Architectural / structural decisions w/ rationale + date.
 - Merged #127 Horrd Garden after Rare Works tested 20 plants in Blender, #132 claymation with an independent published animation and #134 DSH Explore with a browsable gallery of interactive scenes. Normalized the DSH title.
 - Added #128 SoundTin with per-sound licensing and AI disclosure, and #131 Link in Seconds under pipeline software with its 5 MB free storage limit and G2 user reviews.
 - Cross-listed the existing Gumroad entry in Asset Marketplaces for #130. Declined #129 Unreal Essential Suite and #133 NENE Video pending evidence of independent use.
+
+## 2026-12-30 catalog count and studio discovery
+- Public copy uses all 5,000 primary entries, including 132 deprecated. The README discloses both figures. Filters and exports still count only their own active records. Updated GitHub About as well.
+- Studio discovery round 10 added 199 production studios and 15 game developers in 47 countries. All 214 homepages returned HTTP 200. Excluded Triotech after timeouts. Expo Tech and Studio Play described client projects, and Sübmerce named Rama Judicial, clearing keyword flags.
+- Added 55 career links and 100 social links to 118 existing listings from studio websites. Search recognizes common audiovisual and projection mapping terms.

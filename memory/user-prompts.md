@@ -648,3 +648,10 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > check open PR's and issues, close, merge & add items if ok
 
 **Answered:** Reviewed five PRs and three issues. Merged three PRs, added two issue suggestions, cross-listed Gumroad and declined two submissions. Catalog reached 5,000 entries.
+
+**Prompt:** (2026-12-30)
+> update the readme and copy text everywhere.  we have 5000 entries now
+>
+> Also, do an enrichment pass on the studios lists, find more studios, interactive and audio/visual dev studios and projection mapping folks as well. Run a big fleer of subagents and find more please
+
+**Answered:** Updated public copy, added specialty search links and imported 214 verified studios across both directories. Enriched 118 existing listings.

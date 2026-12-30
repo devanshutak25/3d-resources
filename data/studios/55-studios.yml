@@ -798,6 +798,7 @@ studios:
     added_at: '2026-11-06T14:26:06.098Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.frameboy.com/jobs
   - name: Kevin
     url: https://www.yourstrulykevin.com/
     description: Los Angeles VFX and CG studio, working on commercials and Super Bowl spots.
@@ -1002,6 +1003,8 @@ studios:
     added_at: '2026-11-06T14:26:06.107Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/creaturepostnz
   - name: The Rig
     url: https://therig.co.nz/
     description: Auckland content studio doing design, 2D/3D animation, VFX and grading for brands and agencies.

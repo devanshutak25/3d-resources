@@ -84,7 +84,7 @@ function buildHeader() {
   return [
     '# 3D Resources',
     '',
-    `> Curated index of ${catalog.publicCountLabel()} free and paid 3D resources: textures, HDRIs, models, tutorials, render engines, USD, VFX, motion graphics, game development, and AI/ML for CG. Maintained by Devanshu Tak.`,
+    `> 3D Resources has ${catalog.publicCountLabel()} catalog entries covering textures, HDRIs, models, tutorials, render engines, USD, VFX, motion graphics, game development and AI/ML for CG. Devanshu Tak maintains the catalog.`,
     ''
   ];
 }
@@ -97,7 +97,7 @@ function buildIntro(opts) {
     'License: CC0-1.0 (data and curation are public domain)',
     `Last updated: ${lastUpdated}`,
     '',
-    `This catalog indexes ${totalEntries.toLocaleString()} hand-curated resources across ${sectionCount} sections covering the full 3D, VFX, motion graphics, game development, and AI-for-CG pipeline. Each section is split into subsections (asset type, DCC, discipline). Entries are deduped by URL and tagged with license, platform, and workflow stage. Source data lives in YAML on GitHub; the site, this feed, and an Atom feed are all generated from it.`,
+    `This export covers ${totalEntries.toLocaleString('en-US')} distinct active URLs across ${sectionCount} sections. It omits deprecated entries. Each section is split into subsections (asset type, DCC, discipline). Entries are deduped by URL and tagged with license, platform, and workflow stage. Source data lives in YAML on GitHub; the site, this feed, and an Atom feed are all generated from it.`,
     '',
     `Topics covered: ${TOPICS.join(', ')}.`,
     '',
@@ -114,16 +114,16 @@ function buildThin(sectionsFile, bySection, lastUpdated) {
     ...buildHeader(),
     ...buildIntro({
       lastUpdated, totalEntries, sectionCount,
-      format: 'Format: links are `[name](url): description`. Each section lists its pages on this site, then a few featured resources. llms-full.txt lists every entry.'
+      format: 'Format: links are `[name](url): description`. Each section lists its pages on this site, then a few featured resources. llms-full.txt lists every active entry.'
     }),
     '## Site pages',
     '',
-    `- [Full index](${SITE_URL}/llms-full.txt): every entry and studio as text`,
+    `- [Full index](${SITE_URL}/llms-full.txt): every active entry and studio as text`,
     `- [All sections](${SITE_URL}/sections/): the catalog by section`,
     `- [All tags](${SITE_URL}/tags/): the catalog by workflow, output, platform, skill level and tech`,
-    `- [Studios directory](${SITE_URL}/studios/): ${catalog.loadStudios('studios').length.toLocaleString()} animation, VFX, motion design, CG and arch viz studios`,
+    `- [Studios directory](${SITE_URL}/studios/): ${catalog.loadStudios('studios').length.toLocaleString()} animation, VFX, motion design, CG, arch viz, interactive, audiovisual and projection mapping studios`,
     `- [Game studios directory](${SITE_URL}/game-studios/): ${catalog.loadStudios('game-studios').length.toLocaleString()} game developers`,
-    `- [Catalog data](${SITE_URL}/data.json): JSON with license, platform and workflow tags for every entry`,
+    `- [Catalog data](${SITE_URL}/data.json): JSON with license, platform and workflow tags for every active entry`,
     `- [Atom feed](${SITE_URL}/feed.xml): latest additions`,
     ''
   ];
@@ -158,7 +158,7 @@ function buildFull(sectionsFile, bySection, lastUpdated) {
     ...buildHeader(),
     ...buildIntro({
       lastUpdated, totalEntries, sectionCount,
-      format: `Format: every entry, grouped by subsection, as \`[name](url): one-line description\`. License, platform and workflow tags are in ${SITE_URL}/data.json.`
+      format: `Format: every active entry, grouped by subsection, as \`[name](url): one-line description\`. License, platform and workflow tags are in ${SITE_URL}/data.json.`
     })
   ];
 
@@ -199,7 +199,7 @@ function buildFull(sectionsFile, bySection, lastUpdated) {
 function buildStudios() {
   const { DISCIPLINES, SEGMENTS, placeLabel } = require('./lib/studios');
   const dirs = [
-    ['studios', 'Studios directory', 'animation, VFX, motion design, CG and arch viz studios with location, disciplines and careers pages.', s => s.disciplines.map(d => DISCIPLINES[d] || d)],
+    ['studios', 'Studios directory', 'animation, VFX, motion design, CG, arch viz, interactive, audiovisual and projection mapping studios with location, disciplines and careers pages.', s => s.disciplines.map(d => DISCIPLINES[d] || d)],
     ['game-studios', 'Game studios directory', 'game developers (AAA, indie, mobile, co-dev, VR) with location, platforms, parent company and notable games.', s => s.segments.map(d => SEGMENTS[d] || d)]
   ];
   const lines = [];

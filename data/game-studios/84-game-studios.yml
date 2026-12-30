@@ -403,6 +403,7 @@ studios:
     added_at: '2026-11-09T02:47:52.776Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.whitelotusinteractive.com/jobs/
   - name: Pocketwatch Games
     url: https://pocketwatchgames.com/
     description: Indie studio behind the co-op heist games Monaco and Monaco 2 and the strategy game Tooth and Tail.
@@ -705,6 +706,7 @@ studios:
       - Escape Bloody Mary
     social:
       linkedin: https://www.linkedin.com/company/welltoldent
+      youtube: https://www.youtube.com/@welltoldent
     added_at: '2026-11-09T02:47:52.795Z'
     url_status: ok
     url_last_verified: '2026-12-02'
@@ -764,6 +766,10 @@ studios:
     added_at: '2026-11-09T02:47:52.798Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/mysticint
+      linkedin: https://www.linkedin.com/company/mysticinteractive
+    careers: https://www.mysticinteractive.com/join-us
   - name: Windup Minds
     url: https://windupminds.com/
     description: 'Studio behind the Quest titles Bogo and First Steps; makes the virtual pet game Stay: Your Forever Pet!'
@@ -783,6 +789,9 @@ studios:
     added_at: '2026-11-09T02:47:52.799Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      youtube: https://www.youtube.com/@WindupMinds
+      instagram: https://www.instagram.com/windupminds
   - name: Studio Pixanoh
     url: https://www.studiopixanoh.com/
     description: Remote indie studio of about 20 developers making anime-inspired games such as Town of Zoz.

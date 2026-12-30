@@ -227,9 +227,11 @@ studios:
     social:
       instagram: https://www.instagram.com/focus360inc/
       vimeo: https://vimeo.com/focus360
+      linkedin: https://www.linkedin.com/company/focus-360_3
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:30:25.738Z'
+    careers: https://www.focus360.com/careers/
   - name: Third Aesthetic
     url: https://thirdaesthetic.com/
     description: Architectural visualisation studio making luxury property CGI and marketing films for developers.
@@ -297,6 +299,7 @@ studios:
     social:
       instagram: https://www.instagram.com/tzs.lab/
       linkedin: https://www.linkedin.com/company/tzs-lab/
+      youtube: https://www.youtube.com/@tzslab
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:30:25.901Z'
@@ -886,6 +889,7 @@ studios:
     social:
       instagram: https://www.instagram.com/bcnvisuals.official/
       linkedin: https://www.linkedin.com/company/bcnvisuals/
+      vimeo: https://vimeo.com/bcnvisuals
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:33:17.995Z'

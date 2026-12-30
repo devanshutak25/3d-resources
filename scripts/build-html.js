@@ -28,7 +28,7 @@ function lastUpdatedDate() {
   }
 }
 const TITLE = '3D Resources: Software, Assets & Tutorials for 3D Artists';
-const DESCRIPTION = `Curated hub of ${catalog.publicCountLabel()} free and paid 3D resources: textures, HDRIs, models, tutorials, render engines, USD, VFX, and AI/ML. Filter by license and workflow.`;
+const DESCRIPTION = `A catalog of ${catalog.publicCountLabel()} entries for 3D, VFX and game development. Find software, models, textures, HDRIs and tutorials by license and workflow.`;
 
 // GitHub-flavored anchor slugify. Differs from a naive slug in two ways:
 //   1. `&amp;` (and bare `&`) is removed without inserting a dash, but the

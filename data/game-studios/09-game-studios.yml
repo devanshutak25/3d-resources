@@ -14,9 +14,11 @@ studios:
       x: https://x.com/xrgamesvr
       instagram: https://www.instagram.com/xrgamesvr
       linkedin: https://www.linkedin.com/company/xrgames
+      youtube: https://www.youtube.com/@xrgames
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:51.045Z'
+    careers: https://www.xrgames.io/careers
   - name: Archiact
     url: https://www.archiact.com/
     description: Independent VR studio behind Freediver and the DOOM 3 VR port.
@@ -111,6 +113,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:25:51.098Z'
+    social:
+      instagram: https://www.instagram.com/maze_theory
+    careers: https://www.maze-theory.com/careers
   - name: Funktronic Labs
     url: https://www.funktroniclabs.com/
     description: Creative tech studio behind the VR games The Light Brigade and Cosmic Trip.
@@ -166,6 +171,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:51.130Z'
+    social:
+      instagram: https://www.instagram.com/camouflaj
+      linkedin: https://www.linkedin.com/company/camouflaj-game-studio
   - name: Twisted Pixel Games
     url: https://www.twistedpixelgames.com/
     description: Meta-owned studio that moved to VR with Wilson's Heart and Path of the Warrior.

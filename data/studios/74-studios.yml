@@ -396,6 +396,7 @@ studios:
       - Sala Inmersiva Bicentenario 1825 (Museo del Gaucho)
     social:
       instagram: https://www.instagram.com/pixeloidestudios/
+      youtube: https://www.youtube.com/@pixeloidestudios
     added_at: '2026-11-09T00:44:05.381Z'
     url_status: ok
     url_last_verified: '2026-12-02'
@@ -566,6 +567,8 @@ studios:
     added_at: '2026-11-09T00:44:05.390Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/estudio.guarda
   - name: Gizmo Animation Studio
     url: https://gizmosite.tv/
     description: Animation and VFX studio making 3D and 2D cinematics, mocap-driven trailers and ads for game publishers and brands.
@@ -768,6 +771,7 @@ studios:
       - Tetragon
     social:
       instagram: https://www.instagram.com/cafundoestudio
+      vimeo: https://vimeo.com/cafundoestudio
     added_at: '2026-11-09T00:44:05.401Z'
     url_status: ok
     url_last_verified: '2026-12-02'

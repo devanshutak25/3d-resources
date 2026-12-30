@@ -28,7 +28,7 @@ const PAGES = [
   {
     kind: 'studios', games: false, crumb: 'Studios', h1: 'Studios directory',
     pageTitle: 'Studios directory: animation, VFX, arch viz · 3D Resources',
-    what: 'animation, VFX, motion design, CG and arch viz studios',
+    what: 'animation, VFX, motion design, CG, arch viz, interactive, audiovisual and projection mapping studios',
     credit: `Missing one? <a href="${SUGGEST_URL}">Suggest a studio</a>. Game developers have their own <a href="/game-studios/">game studios directory</a>.`,
     next: ['/game-studios/', 'Game studios']
   },
@@ -36,7 +36,7 @@ const PAGES = [
     kind: 'game-studios', games: true, crumb: 'Game studios', h1: 'Game studios directory',
     pageTitle: 'Game studios directory: AAA, indie, mobile · 3D Resources',
     what: 'game developers (AAA, indie, mobile, co-dev, VR)',
-    credit: `Missing one? <a href="${SUGGEST_URL}">Suggest a studio</a>. Animation, VFX, motion and viz studios are in the <a href="/studios/">studios directory</a>.`,
+    credit: `Missing one? <a href="${SUGGEST_URL}">Suggest a studio</a>. Animation, VFX, interactive and audiovisual studios are in the <a href="/studios/">studios directory</a>.`,
     next: ['/studios/', 'Studios directory']
   }
 ];
@@ -113,10 +113,15 @@ function record(s, id, games) {
   const countries = [...new Set(places.map(p => p.country))];
   const d = games ? s.segments : s.disciplines;
   const m = (games ? s.platforms : s.markets) || [];
-  const text = [
+  let text = [
     s.name, ...places.map(placeLabel), ...d.map(k => (games ? SEGMENTS : DISCIPLINES)[k]),
     ...m.map(k => (games ? PLATFORMS : MARKETS)[k]), s.parent || '', ...(s.notable || []), s.description
   ].join(' ').toLowerCase().replace(/\s+/g, ' ');
+  // Give visitors the same search terms for equivalent portfolio descriptions.
+  if (!games) {
+    if (/\b(?:stage|concert|touring|live) visuals\b|\blive cinema\b/i.test(s.description)) text += ' audiovisual';
+    if (/\barchitectural projections?\b|\bmaps .+ onto (?:buildings|facades)\b/i.test(s.description)) text += ' projection mapping';
+  }
   return {
     id, h: cardHtml(s, id, games), t: text,
     d, m, p: s.parent || '', c: countries,
@@ -239,8 +244,10 @@ function buildPage(cfg) {
   const canonicalUrl = `${SITE_URL}/${cfg.kind}/`;
   const desc = `${n} ${cfg.what} in ${countries.size} countries, with careers pages and notable work.`;
 
+  const intro = cfg.games ? cfg.what :
+    'animation, VFX, motion design, CG, arch viz, <a href="/studios/?d=interactive">interactive</a>, <a href="/studios/?q=audiovisual">audiovisual</a> and <a href="/studios/?q=projection%20mapping">projection mapping</a> studios';
   const htmlBody = `<h1>${cfg.h1}</h1>
-      <p class="studio-intro">${n} ${cfg.what} in ${countries.size} countries.</p>
+      <p class="studio-intro">${n} ${intro} in ${countries.size} countries.</p>
       <p class="studio-credit">${cfg.credit}</p>
       ${filterFormHtml(studios, cfg.games)}
       <h2 class="sr-only" id="studio-all-h">All studios</h2>

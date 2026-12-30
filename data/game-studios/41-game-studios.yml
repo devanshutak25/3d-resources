@@ -152,6 +152,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.140Z'
+    social:
+      instagram: https://www.instagram.com/neatcorporation
   - name: Sheba Joy
     url: https://www.shebajoy.com/
     description: Riyadh mobile game company founded in 2021 with an office in Dubai Silicon Oasis, maker of Ludo Chat and Town Stars.
@@ -647,6 +649,10 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.141Z'
+    social:
+      instagram: https://www.instagram.com/drifterentertainment
+      linkedin: https://www.linkedin.com/company/drifter-entertainment
+    careers: https://drifter.games/careers/
   - name: Stray Kite Studios
     url: https://www.straykitestudios.com/
     description: Studio north of Dallas, Texas, founded by industry veterans, making Wartorn and doing development for other publishers.

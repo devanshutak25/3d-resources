@@ -672,3 +672,146 @@ studios:
     added_at: '2026-11-09T02:47:52.730Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+  - name: MSquared Creative Studios
+    url: https://m2creative.agency/
+    description: Produces projection mapping, hologram sequences and LED visuals for vehicle reveals, brand launches and immersive rooms.
+    hq:
+      city: Cairo
+      country: Egypt
+    disciplines:
+      - experiential
+    markets:
+      - brand
+    added_at: '2026-12-30T05:38:43.676Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/m2creativestudios
+      youtube: https://www.youtube.com/@m2squared915
+  - name: Z99 Creative Studio
+    url: https://www.z99creativestudio.com/
+    description: Designs projection shows for weddings and live events, mapping animation onto domes, building facades and water screens.
+    hq:
+      city: Cairo
+      country: Egypt
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.677Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Intervision X
+    url: https://www.intervisionx.com/
+    description: Creates interactive projection walls, holographic product displays and 3D animation for retail and events.
+    hq:
+      city: Cairo
+      country: Egypt
+    disciplines:
+      - interactive
+      - experiential
+      - 3d-animation
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T05:38:43.678Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      vimeo: https://vimeo.com/intervisionx
+      linkedin: https://www.linkedin.com/company/intervisionx
+  - name: 5dVR
+    url: https://5d-vr.com/
+    description: Develops virtual, augmented and mixed reality experiences, including VR presentations for film festivals.
+    hq:
+      city: Cairo
+      country: Egypt
+    disciplines:
+      - xr
+      - interactive
+    added_at: '2026-12-30T05:38:43.679Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Relu Interactives
+    url: https://www.reluinteractives.com/
+    description: Develops interactive training simulations for industrial teams and software for virtual events.
+    hq:
+      city: Accra
+      country: Ghana
+    disciplines:
+      - interactive
+      - xr
+    added_at: '2026-12-30T05:38:43.680Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kameleon
+    url: https://kameleon.co.ke/
+    description: Combines laser shows, 3D projection mapping and interactive systems for live events and builds virtual sets in Unreal Engine.
+    hq:
+      city: Nairobi
+      country: Kenya
+    disciplines:
+      - experiential
+      - interactive
+      - virtual-production
+    added_at: '2026-12-30T05:38:43.681Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      youtube: https://www.youtube.com/@kameleonkenya7701
+  - name: Maison Interactive
+    url: https://maisoninteractive.agency/
+    description: Develops AR and VR experiences, apps and experiential campaigns as part of its brand design practice.
+    hq:
+      city: Nairobi
+      country: Kenya
+    disciplines:
+      - xr
+      - experiential
+    markets:
+      - brand
+    added_at: '2026-12-30T05:38:43.682Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Limen State Interactive
+    url: https://limenstate.com/
+    description: Creates projection mapping, holographic installations and interactive scale models alongside 3D animation for stage shows.
+    hq:
+      city: Casablanca
+      country: Morocco
+    disciplines:
+      - experiential
+      - interactive
+      - 3d-animation
+    added_at: '2026-12-30T05:38:43.683Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Exodus Experiential
+    url: https://exodusexperiential.com/
+    description: Designs concert stages and brand installations using 3D projection mapping, lighting and interactive displays.
+    hq:
+      city: Lagos
+      country: Nigeria
+    disciplines:
+      - experiential
+      - interactive
+    markets:
+      - brand
+    added_at: '2026-12-30T05:38:43.684Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/exodusexperiential
+  - name: Expo Tech
+    url: https://expotech.co.za/
+    description: Builds interactive exhibition stands and digital installations for mall campaigns and festival audiences.
+    hq:
+      city: Boksburg
+      country: South Africa
+    disciplines:
+      - interactive
+      - experiential
+    markets:
+      - brand
+    added_at: '2026-12-30T05:38:43.685Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

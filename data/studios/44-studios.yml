@@ -142,6 +142,7 @@ studios:
     added_at: '2026-11-05T18:39:02.486Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.nsynk.de/en/jobs
   - name: INVR.SPACE
     url: https://invr.space/
     description: Berlin virtual reality studio producing VR films and experiences, plus XR platform development and distribution.
@@ -305,6 +306,8 @@ studios:
     added_at: '2026-11-05T18:39:02.494Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      vimeo: https://vimeo.com/shanghaicrystalcg
   - name: Foton Render Studio
     url: https://fotonrenderstudio.com/
     description: Architectural visualization studio making interior and exterior renders for architects and developers.

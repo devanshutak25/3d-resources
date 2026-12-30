@@ -183,6 +183,8 @@ studios:
     added_at: '2026-11-09T02:47:52.514Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/avw.cr
   - name: Hongoneon
     url: https://hongoneon.com/
     description: 'Costa Rican indie game studio behind the light-based platformer Oscuro: Blossom''s Glow and the cozy builder The Birdsong Tree.'

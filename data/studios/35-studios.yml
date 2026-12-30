@@ -99,6 +99,7 @@ studios:
       instagram: https://www.instagram.com/axis0_studio/
       linkedin: https://www.linkedin.com/company/axis0
       behance: https://www.behance.net/axis-0
+      youtube: https://www.youtube.com/@axis-0_MY
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:33:17.995Z'
@@ -603,6 +604,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://iart.ch/jobs
   - name: WHITEvoid
     url: https://www.whitevoid.com/
     description: Interactive art and design studio building kinetic light and media installations for museums, brands and concerts.
@@ -618,6 +620,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://www.whitevoid.com/jobs/
   - name: Cinimod Studio
     url: https://www.cinimodstudio.com/
     description: Innovation design studio making interactive light, kinetic and immersive installations for brands and public spaces.
@@ -750,6 +753,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://mirage3d.nl/careers/
   - name: NSC Creative
     url: https://nsccreative.com/
     description: Immersive storytelling studio producing fulldome planetarium shows and themed attraction media.
@@ -779,9 +783,11 @@ studios:
       instagram: https://www.instagram.com/falconscg/
       linkedin: https://www.linkedin.com/company/falconscreativegroup/
       x: https://x.com/falconscg
+      youtube: https://www.youtube.com/@FalconsCreativeGroup
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://falconscreativegroup.com/careers/
   - name: Super 78
     url: https://www.super78.com/
     description: Theme park media studio making flying theater films, interactive animation and 4D dark ride content.
@@ -796,6 +802,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://www.super78.com/careers
   - name: Holovis
     url: https://www.holovis.com/
     description: Immersive attraction company designing ride media, real-time content and AV systems for theme parks and visitor venues.
@@ -817,6 +824,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://www.holovis.com/careers
   - name: Mack Animation
     url: https://mackanimation.com/
     description: Animation studio making feature films plus flying theater and 4D ride films for theme parks.
@@ -831,6 +839,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://mackanimation.com/career/
   - name: BRC Imagination Arts
     url: https://www.brcweb.com/
     description: Experience design agency creating brand homes, museum exhibits and visitor attractions with media and film.
@@ -854,6 +863,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://www.brcweb.com/careers/
   - name: Cortina Productions
     url: https://cortinaproductions.com/
     description: Museum media company producing films, CGI historical recreations, interactives and immersive exhibits.
@@ -903,6 +913,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:41:09.969Z'
+    careers: https://artprocessors.net/careers
   - name: Mondo Media
     url: https://mondomedia.com/
     description: San Francisco animation studio and network making adult comedy web series such as Happy Tree Friends.

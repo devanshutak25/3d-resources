@@ -840,6 +840,10 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.141Z'
+    social:
+      linkedin: https://www.linkedin.com/company/trebuchet-inc
+      instagram: https://www.instagram.com/trebuchetvr
+      youtube: https://www.youtube.com/@trebuchetstudio
   - name: Breaking Walls
     url: https://www.breakingwalls.co/
     description: 'Independent Montreal studio founded in 2015 by industry veterans, developing Venus: The Last Ascent.'

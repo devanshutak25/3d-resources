@@ -825,6 +825,10 @@ studios:
     url_status: unreachable
     url_last_verified: '2026-12-02'
     notes: 'Site responds but serves a self-signed certificate, so content could not be read. ko.wikipedia: 164 employees; predecessor EON Digital Film founded 1996.'
+    social:
+      instagram: https://www.instagram.com/4thcreativeparty
+      vimeo: https://vimeo.com/4thparty
+      linkedin: https://www.linkedin.com/company/4th-creative-party
   - name: Fantawild Animation
     url: https://www.hqftdm.com/
     description: CG animation arm of Fantawild in Shenzhen producing the Boonie Bears films and TV series plus other kids' titles.

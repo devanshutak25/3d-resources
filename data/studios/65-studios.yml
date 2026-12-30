@@ -68,6 +68,7 @@ studios:
       - games
     social:
       linkedin: https://www.linkedin.com/company/breachvr/
+      youtube: https://www.youtube.com/@breach1838
     added_at: '2026-11-08T20:25:13.833Z'
     url_status: ok
     url_last_verified: '2026-12-02'
@@ -234,6 +235,7 @@ studios:
     added_at: '2026-11-08T20:25:13.841Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.arloopa.com/careers
   - name: Leopati
     url: https://www.leopati.com/
     description: AI video production studio making AI films, music videos, animation and visual effects for artists and brands.
@@ -501,6 +503,7 @@ studios:
     added_at: '2026-11-08T20:25:13.855Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.redstar3d.com/jobs/
   - name: Salamandra
     url: https://www.salamandra.uk/
     description: Animation and design studio making commercial animation and motion graphics for deep tech brands.
@@ -794,6 +797,9 @@ studios:
     added_at: '2026-11-08T20:25:13.872Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/noghoststudio
+    careers: https://www.noghost.co.uk/careers
   - name: plai
     url: https://pl.ai/
     description: London emerging-tech studio building AR and VR experiences for brands such as Nike and Christie's.
@@ -808,6 +814,9 @@ studios:
     added_at: '2026-11-08T20:25:13.873Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/plai-london
+      instagram: https://www.instagram.com/plai_studio
   - name: Helix
     url: https://helixcreate.com/
     description: Salford immersive content studio making 360 film, VR, projection mapping and LED content for museums and brands.

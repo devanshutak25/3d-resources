@@ -510,6 +510,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.148Z'
+    careers: https://ideum.com/jobs
   - name: Thinc Design
     url: https://thincdesign.com/
     description: New York exhibit design firm creating immersive experiences for museums, aquariums, zoos and cultural organizations.
@@ -524,6 +525,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.148Z'
+    careers: https://thincdesign.com/join-us
   - name: motion504
     url: https://motion504.com/
     description: Minneapolis broadcast design, effects and animation studio making title packages and graphics for TV and film.
@@ -592,6 +594,7 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.148Z'
+    careers: https://www.deeplocal.com/careers
   - name: Armada
     url: https://armada.company/
     description: Nashville media production company delivering video, 2D and 3D animation, motion graphics and VFX for business and entertainment.
@@ -782,6 +785,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:25:15.106Z'
+    social:
+      instagram: https://www.instagram.com/hakuten__
+      youtube: https://www.youtube.com/@hakuten1389
   - name: KASSEN
     url: https://kassen.tokyo/
     description: Tokyo VFX production house offering direction, editing, CG, VFX and color grading.

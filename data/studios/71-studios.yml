@@ -440,6 +440,8 @@ studios:
     added_at: '2026-11-08T22:14:00.658Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/mirai_jigyoubu
   - name: Monster Studio
     url: https://www.monsterstudio.tv/
     description: 3D animation studio behind the comedy series Bread Barbershop, plus Cherrytoon and Coco & Siro.

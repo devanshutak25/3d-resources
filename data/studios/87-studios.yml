@@ -1,0 +1,731 @@
+studios:
+  - name: MSS World
+    url: https://mssworld.com/
+    description: Designs projection mapping shows and audiovisual installations for live events and visitor centres.
+    hq:
+      city: New Delhi
+      country: India
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.736Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Empax Studio
+    url: https://empaxstudio.com/
+    description: Designs visitor spaces with spatial audio, sensor-driven media, projection mapping and synchronized lighting.
+    hq:
+      city: Mumbai
+      country: India
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.737Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Visual GAP
+    url: https://visualgap.in/
+    description: Creates projection mapping shows for monuments, interactive museum installations, dome theatre films and virtual reality experiences.
+    hq:
+      city: New Delhi
+      country: India
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    added_at: '2026-12-30T05:38:43.738Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      youtube: https://www.youtube.com/@Visual-GAP
+      instagram: https://www.instagram.com/visualgap.in
+      linkedin: https://www.linkedin.com/company/visualgapllp
+  - name: Blob Collective
+    url: https://www.blobcollective.co.nz/
+    description: Builds interactive artworks that turn audience responses into projected animations and live performance cues.
+    hq:
+      country: New Zealand
+    disciplines:
+      - experiential
+      - interactive
+      - motion-design
+    notable:
+      - Answerfull
+      - TECHnique
+      - Aotea Symphony
+    added_at: '2026-12-30T05:38:43.739Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Voidworks
+    url: https://www.voidworks.co/
+    description: Uses creative coding and particle systems to make generative light installations and interactive digital art.
+    hq:
+      city: Singapore
+      country: Singapore
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - 'W Hotel Singapore: Spectrum'
+    added_at: '2026-12-30T05:38:43.740Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/voidworks
+      vimeo: https://vimeo.com/voidworkspteltd
+  - name: T-STONE
+    url: https://en.t-stone.co.th/
+    description: Engineers interactive museum exhibits with motion tracking, projected floors and synchronized light and sound.
+    hq:
+      city: Bangkok
+      country: Thailand
+    disciplines:
+      - experiential
+      - interactive
+    founded: 2002
+    added_at: '2026-12-30T05:38:43.741Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kiranamaya
+    url: https://www.kiranamaya.com/
+    description: Builds projection mapping, motion tracking and interactive LED exhibits for science centres and museums.
+    hq:
+      city: Kuala Lumpur
+      country: Malaysia
+    offices:
+      - city: Kuching
+        country: Malaysia
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    added_at: '2026-12-30T05:38:43.742Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/krnm
+  - name: Filamen
+    url: https://www.wearefilamen.my/
+    description: Produces architectural projection mapping, media art installations and festivals for artists working with digital media.
+    hq:
+      city: Kuala Lumpur
+      country: Malaysia
+    disciplines:
+      - experiential
+    founded: 2016
+    added_at: '2026-12-30T05:38:43.743Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: H1GH-L0W
+    url: https://high-low.kr/
+    description: Creates sensor-driven installations, generative sound visualizations, live concert visuals and projection mapping.
+    hq:
+      city: Seoul
+      country: South Korea
+    disciplines:
+      - experiential
+      - interactive
+      - motion-design
+    social:
+      instagram: https://www.instagram.com/studio.h1ghl0w/
+    added_at: '2026-12-30T05:38:43.744Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Comix
+    url: https://www.thisiscomix.com/
+    description: Creates real-time effects in Notch and directs screen content for arena tours, stadium shows and festivals.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - motion-design
+    founded: 2009
+    added_at: '2026-12-30T05:38:43.745Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Nocte
+    url: https://www.nocte.co.uk/
+    description: Designs stage visuals and immersive installations, including the visual design for the FKA twigs Eusexua arena tour.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - motion-design
+    founded: 2011
+    added_at: '2026-12-30T05:38:43.746Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/noctestudio
+  - name: The Light Surgeons
+    url: https://lightsurgeons.com/
+    description: Combines live cinema, surround sound and interactive projections in performances and gallery installations.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.747Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: PFA Studios
+    url: https://pfa-studios.com/
+    description: Creates motion graphics, interactive installations and stage visuals for performers and brands.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - experiential
+      - motion-design
+      - interactive
+    added_at: '2026-12-30T05:38:43.748Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: TWOFIFTYK
+    url: https://twofiftyk.com/
+    description: Designs stages and produces animated screen content and visual effects for concerts and dance festivals.
+    hq:
+      city: Eindhoven
+      country: Netherlands
+    disciplines:
+      - experiential
+      - motion-design
+      - vfx
+    added_at: '2026-12-30T05:38:43.749Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/twofiftyk
+      linkedin: https://www.linkedin.com/company/twofiftyk
+    careers: https://twofiftyk.com/careers
+  - name: Desilence
+    url: https://www.dslnc.com/
+    description: Creates live visuals for electronic musicians, dance productions and installations, including the Golden Bug V.I.C.T.O.R live show.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.750Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/desilence_
+  - name: Hamill Industries
+    url: https://hamillindustries.com/
+    description: Builds custom tools for stage visuals and installations and directs touring visuals for Floating Points.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.751Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      vimeo: https://vimeo.com/hamillindustries
+      instagram: https://www.instagram.com/hamill_industries
+  - name: Collectif Coin
+    url: https://www.collectif-coin.com/
+    description: Combines light, sound and movement in digital art installations and live performances.
+    hq:
+      city: Grenoble
+      country: France
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.752Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Collectif Scale
+    url: https://www.collectifscale.com/
+    description: Uses programmed LEDs, robotics and projection mapping to synchronize light and movement with music on stage and in museums.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - experiential
+      - motion-design
+      - interactive
+    added_at: '2026-12-30T05:38:43.753Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Bruyant
+    url: https://www.studiobruyant.com/fr/
+    description: Combines generative graphics, sound and game design in participatory installations such as Chroma Perspectio.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.754Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Isotone Studio
+    url: https://www.isotonestudio.com/
+    description: Produces projection mapping, generative visuals and sound for installations and live performances.
+    hq:
+      city: Montréal
+      country: Canada
+    offices:
+      - city: Paris
+        country: France
+    disciplines:
+      - experiential
+      - motion-design
+    founded: 2018
+    added_at: '2026-12-30T05:38:43.755Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Mostly Noise
+    url: https://mostlynoise.ca/
+    description: Creates immersive audiovisual performances for domes with abstract sound and minimalist moving images.
+    hq:
+      city: Montréal
+      country: Canada
+    disciplines:
+      - experiential
+      - motion-design
+    founded: 2022
+    added_at: '2026-12-30T05:38:43.756Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/itsmostlynoise
+  - name: Projet EVA
+    url: https://projet-eva.org/en/
+    description: Builds interactive installations and performances using robotics, video and spatial sound.
+    hq:
+      city: Montréal
+      country: Canada
+    disciplines:
+      - experiential
+      - interactive
+    founded: 2003
+    added_at: '2026-12-30T05:38:43.757Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Visual Endeavors
+    url: https://visualendeavors.com/
+    description: Produces real-time visuals in Notch for live shows and develops interactive installations for public spaces and brands.
+    hq:
+      city: Santa Cruz
+      country: United States
+    disciplines:
+      - experiential
+      - interactive
+      - motion-design
+    added_at: '2026-12-30T05:38:43.758Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/visualendeavors
+      linkedin: https://www.linkedin.com/company/visualendeavors
+  - name: YHELLOW
+    url: https://weareyhellow.com/
+    description: Produces stage visuals and screen content for touring artists including Martin Garrix and The Smashing Pumpkins.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - experiential
+      - motion-design
+      - vfx
+    added_at: '2026-12-30T05:38:43.759Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: HyperVisual
+    url: https://www.hypervisual.studio/
+    description: Designs 3D stage visuals for musicians and creates motion graphics for artist promotions and brand films.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - experiential
+      - motion-design
+      - cg
+    added_at: '2026-12-30T05:38:43.760Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: WHATEVR Creative Studios
+    url: https://whatevrstudios.com/
+    description: Produces concert films for stage screens, including visuals for ACRAZE, alongside artist videos and brand campaigns.
+    hq:
+      city: Miami
+      country: United States
+    disciplines:
+      - experiential
+      - live-action
+    added_at: '2026-12-30T05:38:43.761Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/whatevrstudios
+  - name: Azarek
+    url: https://azarek.com/
+    description: Creates projection mapping for cathedrals, town halls and castles alongside motion graphics and documentary films.
+    hq:
+      city: Lyon
+      country: France
+    disciplines:
+      - experiential
+      - motion-design
+      - live-action
+    founded: 2002
+    notable:
+      - Les Habits de Lumière
+      - Lumières de Laval
+    added_at: '2026-12-30T05:38:43.762Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: ODD Agency
+    url: https://www.oddagency.it/
+    description: Designs architectural projections, interactive museums and public festivals around the history of Sicilian landmarks.
+    hq:
+      city: Palermo
+      country: Italy
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - Al Qasr
+      - Il sogno di Guglielmo
+      - La pietra, il mare, le stelle
+    added_at: '2026-12-30T05:38:43.763Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/odd_agency
+  - name: OOOPStudio
+    url: https://www.ooopstudio.it/
+    description: Creates video scenery for opera, theatre and dance, plus projection mapping for buildings and public spaces.
+    hq:
+      city: Albinea
+      country: Italy
+    disciplines:
+      - experiential
+      - motion-design
+    notable:
+      - Morgana
+      - Dissolving Boundaries
+    added_at: '2026-12-30T05:38:43.764Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/ooopstudio
+      vimeo: https://vimeo.com/ooopstudio
+  - name: Image Project
+    url: https://www.imageproject.it/
+    description: Produces video projections for events and dining experiences alongside live television and streaming productions.
+    hq:
+      city: Florence
+      country: Italy
+    disciplines:
+      - experiential
+      - live-action
+    added_at: '2026-12-30T05:38:43.765Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Monsuton
+    url: https://www.monsuton.com/
+    description: Maps motion graphics onto facades, tables and small objects and produces 360° video and virtual reality experiences.
+    hq:
+      city: Barcelona
+      country: Spain
+    offices:
+      - city: Madrid
+        country: Spain
+      - city: Alicante
+        country: Spain
+    disciplines:
+      - experiential
+      - motion-design
+      - xr
+    added_at: '2026-12-30T05:38:43.766Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      vimeo: https://vimeo.com/monsuton
+      instagram: https://www.instagram.com/monsuton_studio
+      linkedin: https://www.linkedin.com/company/monsuton-creativos
+  - name: TNL
+    url: https://www.tnl.de/
+    description: Designs architectural projections and light installations for city events, museums and outdoor campaigns.
+    hq:
+      city: Bielefeld
+      country: Germany
+    disciplines:
+      - experiential
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T05:38:43.767Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/tnl_illumination
+    careers: https://www.tnl.de/jobs/
+  - name: Eon Visuals
+    url: https://eonvisuals.com/en/
+    description: Creates 2D and 3D animation for video mapping, live events and augmented and virtual reality applications.
+    hq:
+      city: Warsaw
+      country: Poland
+    disciplines:
+      - experiential
+      - 2d-animation
+      - 3d-animation
+      - xr
+    added_at: '2026-12-30T05:38:43.768Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kameleon Light
+    url: https://www.kameleon-light.pl/
+    description: Combines 3D projection mapping with laser shows, holographic displays and interactive installations.
+    hq:
+      city: Warsaw
+      country: Poland
+    disciplines:
+      - experiential
+      - 3d-animation
+      - interactive
+    added_at: '2026-12-30T05:38:43.769Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      youtube: https://www.youtube.com/@kameleonlight
+  - name: LightSide Studio
+    url: https://www.lightside.cz/
+    description: Produces motion design and film for architectural mapping, stage projections and 360° installations.
+    hq:
+      city: Prague
+      country: Czech Republic
+    disciplines:
+      - experiential
+      - motion-design
+      - live-action
+    notable:
+      - Uncensored 360
+      - Červená Řečice Castle
+    added_at: '2026-12-30T05:38:43.770Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/lightsidestudio
+      youtube: https://www.youtube.com/@lightsidestudio9651
+  - name: XLAB Solutions
+    url: https://www.xlab.cz/
+    description: Builds real-time holographic displays, interactive installations and projection mapping for exhibitions and live events.
+    hq:
+      city: Prague
+      country: Czech Republic
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T05:38:43.771Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    careers: https://www.xlab.cz/join-us
+  - name: QUIX
+    url: https://quix.cz/
+    description: Designs stage scenery and video mapping for live performances and corporate events.
+    hq:
+      city: Prague
+      country: Czech Republic
+    disciplines:
+      - experiential
+    markets:
+      - brand
+    added_at: '2026-12-30T05:38:43.772Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/quixevent
+      linkedin: https://www.linkedin.com/company/quix-event
+      youtube: https://www.youtube.com/@quixart
+  - name: Světlostroj
+    url: https://svetlostroj.cz/
+    description: Pairs projection mapping with music and lasers for shows designed around local landmarks.
+    hq:
+      city: Liberec
+      country: Czech Republic
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.773Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Vent Media
+    url: https://www.ventmedia.co.uk/
+    description: Creates real-time motion graphics, interactive installations and multi-screen projections for performance and public art.
+    hq:
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - interactive
+      - motion-design
+    added_at: '2026-12-30T05:38:43.774Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/vent_media
+  - name: POW
+    url: https://pow.media/
+    description: Projects campaign artwork and animations onto landmarks and landscapes for brands and advocacy groups.
+    hq:
+      country: United Kingdom
+    disciplines:
+      - experiential
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Choose Love × Katharine Hamnett
+      - Project Slingshot
+    added_at: '2026-12-30T05:38:43.775Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/projectionsonwalls
+      linkedin: https://www.linkedin.com/company/projections-on-walls
+  - name: Evenlode Films
+    url: https://www.evenlodefilms.com/
+    description: Produces films and architectural light shows using 2D and 3D projection mapping.
+    hq:
+      city: Cheltenham
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - live-action
+    added_at: '2026-12-30T05:38:43.776Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/evenlodefilms
+      linkedin: https://www.linkedin.com/company/evenlode-films
+      youtube: https://www.youtube.com/@EvenlodeFilms
+  - name: CreativeVR Studios
+    url: https://www.creativevr.ro/
+    description: Develops interactive mirrors, augmented reality campaigns, virtual environments and projection mapping for events.
+    hq:
+      city: Bucharest
+      country: Romania
+    disciplines:
+      - experiential
+      - interactive
+      - xr
+    markets:
+      - brand
+      - advertising
+    founded: 2016
+    added_at: '2026-12-30T05:38:43.777Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 3DLP
+    url: https://3dlp.ro/en
+    description: Plans and runs multi-projector displays for buildings, festival stages and outdoor events.
+    hq:
+      city: Bucharest
+      country: Romania
+    disciplines:
+      - experiential
+    notable:
+      - Halloween at Bran Castle 2026
+    added_at: '2026-12-30T05:38:43.778Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Grandpa's Studio
+    url: https://www.grandpas.studio/
+    description: Synchronizes architectural projections and motion graphics with sound, lighting and live performance.
+    hq:
+      city: Porto
+      country: Portugal
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.779Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/grandpas_studio
+      youtube: https://www.youtube.com/@grandpas.studio
+      vimeo: https://vimeo.com/grandpaslab
+      linkedin: https://www.linkedin.com/company/grandpasstudio
+  - name: Limelight
+    url: https://www.limelight.art/
+    description: Creates projection mapping for buildings and sculptures, interactive LED games and 3D content for light festivals.
+    hq:
+      city: Budapest
+      country: Hungary
+    disciplines:
+      - experiential
+      - interactive
+      - cg
+    added_at: '2026-12-30T05:38:43.780Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Luxmuralis
+    url: https://www.luxmuralis.com/
+    description: Pairs projected artworks by Peter Walker with music by David Harper for light shows inside cathedrals and abbeys.
+    hq:
+      city: Lichfield
+      country: United Kingdom
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.781Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Image'indoor
+    url: https://www.imageindoor.com/
+    description: Designs large-scale image projections and lighting for historic buildings and heritage sites.
+    hq:
+      city: Chartres
+      country: France
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T05:38:43.782Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Instants Publics
+    url: https://www.instantspublics.com/
+    description: Develops architectural video mapping and walking trails of light installations based on local history.
+    hq:
+      country: France
+    disciplines:
+      - experiential
+    notable:
+      - Sarlat, Lumières du Périgord
+      - Chartres, mille ans d’éclat
+    added_at: '2026-12-30T05:38:43.783Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Submedia
+    url: https://www.submedia.nl/
+    description: Builds museum exhibits that combine projection mapping, animation and real-time interaction.
+    hq:
+      city: Heerlen
+      country: Netherlands
+    disciplines:
+      - experiential
+      - interactive
+      - motion-design
+    added_at: '2026-12-30T05:38:43.784Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Moon Light
+    url: https://moon-light.be/
+    description: Animates architectural facades and creates immersive video installations and stage projections for theatre.
+    hq:
+      country: Belgium
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T05:38:43.785Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/moon_light_videomapping
+      youtube: https://www.youtube.com/@MoonLight-d4i

@@ -1,0 +1,573 @@
+studios:
+  - name: Alpha Studio
+    url: https://www.alphastudio.fr/
+    description: Develops museum games and multi-user displays controlled by touch, sensors, joysticks and physical objects.
+    hq:
+      city: Lyon
+      country: France
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T05:38:43.836Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Mazedia
+    url: https://www.mazedia.fr/
+    description: Creates mobile museum guides and interactive exhibits with 3D object viewers, maps and multilingual labels.
+    hq:
+      city: Saint-Herblain
+      country: France
+    disciplines:
+      - interactive
+      - experiential
+    founded: 1994
+    notable:
+      - Wezit In Situ
+      - Belgian Beer World
+      - Museon Arlaten
+    added_at: '2026-12-30T05:38:43.837Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Play
+    url: https://studioplay.nl/
+    description: Develops hardware and software for interactive lighting, digital graffiti walls and museum installations.
+    hq:
+      city: Amsterdam
+      country: Netherlands
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Digital Graffiti 2.0
+      - ARTWORLD
+      - Lights, Diamonds, Action!
+    added_at: '2026-12-30T05:38:43.838Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Rnul interactive
+    url: https://rnul.nl/
+    description: Builds camera-based museum installations that turn visitors and handmade objects into animated characters.
+    hq:
+      city: Rotterdam
+      country: Netherlands
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Biophilia
+      - NAi 24/7
+      - Dresscodes
+    added_at: '2026-12-30T05:38:43.839Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kiss the Frog
+    url: https://www.kissthefrog.nl/
+    description: Designs and develops interactive exhibits for science museums, sports collections and family attractions.
+    hq:
+      city: Delft
+      country: Netherlands
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - LEGO House
+      - Vrak Museum of Wrecks
+      - 'Soccer: More Than a Game'
+    added_at: '2026-12-30T05:38:43.840Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MuseumTech
+    url: https://museumtech.nl/
+    description: Builds audio stations and interactive displays for museum collections, from custom electronics to visitor software.
+    hq:
+      city: '''s-Hertogenbosch'
+      country: Netherlands
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Het Hijgend Hert
+      - MuseDAC+
+    added_at: '2026-12-30T05:38:43.841Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/museumtech
+  - name: Redrum
+    url: https://www.redrumbureau.com/
+    description: Produces immersive films, sound and virtual reality experiences for museums and public exhibitions.
+    hq:
+      country: Netherlands
+    disciplines:
+      - experiential
+      - xr
+    notable:
+      - Protect the Wonders of the Deep Sea
+    added_at: '2026-12-30T05:38:43.842Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    careers: https://www.redrumbureau.com/jobs
+  - name: Medienstation
+    url: https://www.medienstation.de/
+    description: Develops educational touchscreen games, animated exhibits and sensor-driven installations for museums and trade shows.
+    hq:
+      city: Castrop-Rauxel
+      country: Germany
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T05:38:43.843Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: finke.media
+    url: https://www.finke.media/
+    description: Plans and programs interactive media exhibits for museums, historical exhibitions and memorials.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Humboldt Forum
+      - Jüdisches Museum Berlin
+      - Technisches Museum Wien
+    added_at: '2026-12-30T05:38:43.844Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/finke.media
+  - name: Pixel Stag
+    url: https://www.pixelstag.com/
+    description: Develops interactive software and audiovisual presentations for museums and heritage sites and maintains exhibition systems.
+    hq:
+      city: Roslin
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T05:38:43.845Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      vimeo: https://vimeo.com/pixelstag
+  - name: DNA Studio
+    url: https://www.dnastudio.live/
+    description: Designs software and hardware for interactive installations, live performances and digital museum exhibits.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - DRIFT
+      - JOYFOLD
+      - 955 <= 996
+    added_at: '2026-12-30T05:38:43.846Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/dnastudio.live
+  - name: Clay Interactive
+    url: https://www.clayinteractive.co.uk/
+    description: Creates digital exhibits for museums with custom physical controls, large projections and mobile apps.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+    founded: 2007
+    added_at: '2026-12-30T05:38:43.847Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/clayinteractive
+      vimeo: https://vimeo.com/clayinteractive
+  - name: auroraMeccanica
+    url: https://www.aurorameccanica.it/
+    description: Designs interactive video installations and multimedia trails that explore the stories behind museum objects.
+    hq:
+      city: Turin
+      country: Italy
+    disciplines:
+      - interactive
+      - experiential
+    founded: 2007
+    notable:
+      - Museo Rodari
+      - Forte di Bard
+      - Museo Angelo Mosso
+    added_at: '2026-12-30T05:38:43.848Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Interactive Sound
+    url: https://www.interactivesound.it/
+    description: Combines sound design and interactive video environments for museum galleries and corporate exhibitions.
+    hq:
+      city: Turin
+      country: Italy
+    disciplines:
+      - interactive
+      - experiential
+    founded: 2001
+    added_at: '2026-12-30T05:38:43.849Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Creative Studio Lab
+    url: https://www.creativestudiolab.it/
+    description: Develops projection mapping, interactive kiosks and custom software that connects physical exhibits to digital displays.
+    hq:
+      city: Segrate
+      country: Italy
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T05:38:43.850Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Variable
+    url: https://variable.io/
+    description: Creates generative artwork and interactive data visualizations with custom software, including WebGL tools for designing graphics.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - interactive
+    notes: Sources include https://variable.io/studio/ and https://variable.io/notes/gsk3-generative-design-with-nodes/
+    added_at: '2026-12-30T05:38:43.851Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      vimeo: https://vimeo.com/variablestudio
+      instagram: https://www.instagram.com/variable_io
+  - name: Bureau Cool
+    url: https://bureau.cool/
+    description: Creates generative animations and interactive websites, including a WebGL journey along the Berlin Marathon course for Nike.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - interactive
+      - motion-design
+    notes: Sources include https://bureau.cool/imprint and https://bureau.cool/work/nike-run-berlin-2024
+    added_at: '2026-12-30T05:38:43.852Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/bureau___cool
+  - name: RAVE SPACE
+    url: https://ravespace.io/
+    description: Builds browser-based 3D environments for events and live streams, including a virtual nightclub where visitors can watch DJs perform.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - interactive
+    notes: Sources include https://ravespace.io/imprint/ and https://ravespace.io/projects/rave-space-club
+    added_at: '2026-12-30T05:38:43.853Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Sirpin Studio
+    url: https://www.sirpin.studio/
+    description: Develops branded browser experiences with Three.js alongside augmented reality lenses and virtual reality projects.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - interactive
+      - xr
+    notes: Sources include https://www.sirpin.studio/
+    added_at: '2026-12-30T05:38:43.854Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: plus B
+    url: https://www.plusb.de/
+    description: Builds interactive 3D viewers and product configurators for websites and online stores.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.plusb.de/impressum/ and https://www.plusb.de/leistungen/3d/
+    added_at: '2026-12-30T05:38:43.855Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    careers: https://www.plusb.de/karriere/
+  - name: ZWET
+    url: https://www.zwetdesign.com/
+    description: Produces WebGL applications, interactive configurators and 3D animations that explain industrial products.
+    hq:
+      city: Stadthagen
+      country: Germany
+    disciplines:
+      - interactive
+      - product-viz
+      - 3d-animation
+    notes: Sources include https://www.zwetdesign.com/impressum/ and https://www.zwetdesign.com/interaktive-3d-anwendungen/webgl-agentur/
+    added_at: '2026-12-30T05:38:43.856Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/zwetdesign
+      youtube: https://www.youtube.com/@zwetdesign
+      vimeo: https://vimeo.com/zwetdesign
+  - name: TRImachine
+    url: https://www.trimachine.com/
+    description: Creates browser-based simulations, assembly guides and WebGL configurators for products such as e-bikes and carports.
+    hq:
+      city: Potsdam
+      country: Germany
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.trimachine.com/impressum and https://www.trimachine.com/3d-agentur-webgl
+    added_at: '2026-12-30T05:38:43.857Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DREIRAUM
+    url: https://dreiraum.studio/
+    description: Builds interactive 3D websites with Three.js, WebGL and scroll-driven animation.
+    hq:
+      city: Leipzig
+      country: Germany
+    disciplines:
+      - interactive
+    notes: The studio identifies Leipzig as its base and lists a separate mailing address in its imprint. Sources include https://dreiraum.studio/ and https://dreiraum.studio/three-js-agentur/
+    added_at: '2026-12-30T05:38:43.858Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Burrow
+    url: https://www.im-burrow.com/
+    description: Combines creative coding and web development with custom type design and experiments in digital typography.
+    hq:
+      city: Berlin
+      country: Germany
+    disciplines:
+      - interactive
+    notes: Sources include https://www.im-burrow.com/studio
+    added_at: '2026-12-30T05:38:43.859Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/imburrow
+  - name: Nullab Studio
+    url: https://nullab.studio/
+    description: Uses creative coding to build interactive exhibits and visual experiments for museums and events.
+    hq:
+      country: Germany
+    disciplines:
+      - interactive
+      - experiential
+    notes: The studio lists Cologne and Augsburg. Sources include https://nullab.studio/about
+    added_at: '2026-12-30T05:38:43.860Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Meta
+    url: https://www.studiometa.fr/
+    description: Develops interactive websites and maps, including a WebGL and Mapbox guide to Rhône Valley wines.
+    hq:
+      city: Kintzheim
+      country: France
+    disciplines:
+      - interactive
+    notes: Registered office in Kintzheim, with studios in Strasbourg and Paris. Sources include https://www.studiometa.fr/mentions-legales/ and https://www.studiometa.fr/etude-de-cas/vins-rhone
+    added_at: '2026-12-30T05:38:43.861Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/studio-meta
+      instagram: https://www.instagram.com/studiometa
+  - name: Studio Raclette
+    url: https://www.studioraclette.com/
+    description: Builds WebGL product configurators and interactive 3D scenes for browsers alongside real-time Unity applications.
+    hq:
+      city: Lille
+      country: France
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.studioraclette.com/contact and https://www.studioraclette.com/agence-configurateur-3d
+    added_at: '2026-12-30T05:38:43.862Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/studio_raclette
+      linkedin: https://www.linkedin.com/company/studio-raclette
+    careers: https://www.studioraclette.com/jobs
+  - name: 7AGENCY
+    url: https://7agency.fr/
+    description: Develops real-time WebGL scenes for websites, combining custom shaders, animated models and user interaction.
+    hq:
+      city: Lyon
+      country: France
+    disciplines:
+      - interactive
+    notes: Sources include https://7agency.fr/legal and https://7agency.fr/experiences-immersives-3d
+    added_at: '2026-12-30T05:38:43.863Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Nexia Studio
+    url: https://nexiastudio.fr/
+    description: Creates interactive browser scenes with Three.js, WebGL and custom GLSL shaders.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - interactive
+    notes: Sources include https://nexiastudio.fr/mentions-legales/ and https://nexiastudio.fr/services/webgl-3d-web/
+    added_at: '2026-12-30T05:38:43.864Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/nexiastudio-fr
+      instagram: https://www.instagram.com/nexia.studio.fr
+      youtube: https://www.youtube.com/@Nexia-Studio
+  - name: Hervé
+    url: https://herve.paris/
+    description: Designs brand websites and develops interactive WebGL experiences and animated interfaces.
+    hq:
+      city: Paris
+      country: France
+    disciplines:
+      - interactive
+    notes: Sources include https://herve.paris/services/sites-et-experiences-digitales
+    added_at: '2026-12-30T05:38:43.865Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/studio.herve
+      linkedin: https://www.linkedin.com/company/herve-studio
+  - name: Neve
+    url: https://neve.dev/
+    description: Builds creative web frameworks with WebGL and Three.js and develops generative media, interactive installations and XR projects.
+    hq:
+      city: Milan
+      country: Italy
+    disciplines:
+      - interactive
+      - xr
+    notes: Sources include https://neve.dev/studio/
+    added_at: '2026-12-30T05:38:43.866Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/neve_____________
+  - name: Ortica
+    url: https://www.ortica.io/
+    description: Develops Three.js browser games, interactive homepage scenes and product configurators using optimized Blender models.
+    hq:
+      city: Padua
+      country: Italy
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.ortica.io/studio and https://www.ortica.io/siti-web-3d
+    added_at: '2026-12-30T05:38:43.867Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lumi
+    url: https://www.lumicompany.it/
+    description: Builds parametric product configurators for the web using CAD data, Three.js and WebGL rendering.
+    hq:
+      city: Treviglio
+      country: Italy
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.lumicompany.it/contatti and https://www.lumicompany.it/soluzioni/sviluppo-web-custom/configuratori-web-3d
+    added_at: '2026-12-30T05:38:43.868Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/lumicompany
+      instagram: https://www.instagram.com/lumicompany.it
+  - name: Hilo Studio
+    url: https://hilostudiolab.com/
+    description: Designs and develops interactive Three.js websites and custom 3D configurators for manufacturers.
+    hq:
+      city: Madrid
+      country: Spain
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://hilostudiolab.com/servicios/diseno-web-3d
+    added_at: '2026-12-30T05:38:43.869Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/hilostudiolab
+      linkedin: https://www.linkedin.com/company/hilo-studio
+  - name: Several
+    url: https://several.pro/
+    description: Creates interactive 3D websites with Three.js, integrating animated scenes into web interfaces.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - interactive
+    notes: Sources include https://several.pro/contacto/ and https://several.pro/agencia-desarrollo-web-3d-threejs/
+    added_at: '2026-12-30T05:38:43.870Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/several.pro
+      linkedin: https://www.linkedin.com/company/several-pro
+  - name: CPQ Factory
+    url: https://www.cpqfactory.com/
+    description: Builds browser configurators that generate 3D product models from dimensions and rules using Three.js, Babylon.js or Verge3D.
+    hq:
+      city: Bladel
+      country: Netherlands
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.cpqfactory.com/over-ons
+    added_at: '2026-12-30T05:38:43.871Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      linkedin: https://www.linkedin.com/company/cpqfactory
+  - name: Digital KISS
+    url: https://www.digitalkiss.nl/
+    description: Creates interactive globes and product configurators for websites with Three.js and React Three Fiber.
+    hq:
+      city: Naarden
+      country: Netherlands
+    disciplines:
+      - interactive
+      - product-viz
+    notes: Sources include https://www.digitalkiss.nl/contact and https://www.digitalkiss.nl/blog/3d-op-het-web-met-threejs
+    added_at: '2026-12-30T05:38:43.872Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+    social:
+      instagram: https://www.instagram.com/digitalkiss.nl
+  - name: Software Vrienden
+    url: https://www.softwarevrienden.nl/
+    description: Develops WebGL applications, browser-based product configurators and virtual reality training simulations.
+    hq:
+      city: Deventer
+      country: Netherlands
+    disciplines:
+      - interactive
+      - product-viz
+      - xr
+    notes: Sources include https://www.softwarevrienden.nl/contact and https://www.softwarevrienden.nl/3d-applicaties-en-games/
+    added_at: '2026-12-30T05:38:43.873Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Werkpro6
+    url: https://werkpro6.com/
+    description: Builds Three.js product configurators that let visitors change dimensions and materials in the browser.
+    hq:
+      country: Netherlands
+    disciplines:
+      - interactive
+      - product-viz
+    notes: The studio lists central Netherlands. Sources include https://werkpro6.com/3d-configuratoren
+    added_at: '2026-12-30T05:38:43.874Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

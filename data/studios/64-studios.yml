@@ -240,6 +240,9 @@ studios:
     added_at: '2026-11-08T20:25:13.792Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/3d-estate-polska
+      youtube: https://www.youtube.com/@3DEstate
   - name: Rendart
     url: https://rendart.pl/
     description: Zabrze studio making 3D renderings, animations, virtual tours and sales websites for residential developers.
@@ -254,6 +257,9 @@ studios:
     added_at: '2026-11-08T20:25:13.793Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/studio-rendart
+      instagram: https://www.instagram.com/studiorendart
   - name: Render Art Studio
     url: https://renderartstudio.com/
     description: Warsaw archviz studio making exterior and interior renderings and animations for architects, developers and urban planners.
@@ -460,6 +466,8 @@ studios:
     added_at: '2026-11-08T20:25:13.806Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      vimeo: https://vimeo.com/luminator
   - name: Panopticon Films
     url: https://www.panopticon-films.com/en
     description: Kraków film and 3D animation studio producing commercials, product films, CGI integration and documentaries.
@@ -750,6 +758,7 @@ studios:
     added_at: '2026-11-08T20:25:13.821Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://thundercode.se/careers/
   - name: Stardust Effects
     url: https://stardusteffects.com/
     description: VFX studio creating visual effects for film, television and commercials.

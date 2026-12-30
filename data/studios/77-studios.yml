@@ -194,6 +194,7 @@ studios:
     social:
       instagram: https://www.instagram.com/habitatxr/
       linkedin: https://www.linkedin.com/company/habitatxr/
+      youtube: https://www.youtube.com/@habitatxr
     added_at: '2026-11-09T00:44:05.520Z'
     url_status: ok
     url_last_verified: '2026-12-02'
@@ -532,6 +533,8 @@ studios:
     added_at: '2026-11-09T02:47:52.318Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      vimeo: https://vimeo.com/globacore
   - name: KOVR
     url: https://www.kovr.ca/
     description: Edmonton VR studio, founded in 2016 as part of KO Group, building custom VR training and education experiences.
@@ -787,6 +790,9 @@ studios:
       - Musée national de l'Histoire du Québec
     social:
       vimeo: https://vimeo.com/transversalworks
+      instagram: https://www.instagram.com/transversal.works
+      linkedin: https://www.linkedin.com/company/transversal-works
+      youtube: https://www.youtube.com/@transversal_works
     added_at: '2026-11-09T02:47:52.331Z'
     url_status: ok
     url_last_verified: '2026-12-02'
@@ -828,6 +834,7 @@ studios:
     social:
       instagram: https://www.instagram.com/gsmstudios.world
       linkedin: https://www.linkedin.com/company/gsmstudiosworld
+      youtube: https://www.youtube.com/@gsmstudiosworld
     added_at: '2026-11-09T02:47:52.333Z'
     url_status: ok
     url_last_verified: '2026-12-02'

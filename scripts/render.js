@@ -270,6 +270,7 @@ const SITE_BASE = 'https://3d.devanshutak.xyz';
 // The site gets a short title and a one-line purpose so search is the first thing a
 // visitor meets; the README keeps the long descriptive title and intro for GitHub.
 function readmeHeader() {
+  const { total, deprecated } = catalog.catalogCounts();
   return [
     '# [3D Resources: Software, Assets, Tutorials & Tools for 3D Artists](https://3d.devanshutak.xyz)',
     '',
@@ -278,7 +279,9 @@ function readmeHeader() {
     '[![Validate](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml/badge.svg)](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml)',
     '[![Live site](https://img.shields.io/badge/live%20site-3d.devanshutak.xyz-7c3aed)](https://3d.devanshutak.xyz)',
     '',
-    '> A curated collection of **free and paid 3D resources**: software, assets, textures, HDRIs, tutorials, plugins, and learning material for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine. Covers 3D modeling, animation, VFX, rendering, game development, motion graphics, and digital art.',
+    `> **${total.toLocaleString('en-US')} catalog entries** for 3D artists, animators, VFX teams and game developers. Find free and paid software, models, textures, HDRIs, plugins and tutorials for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine.`,
+    '',
+    `> The catalog keeps ${deprecated.toLocaleString('en-US')} deprecated entries for reference. Browse active resources below or explore [interactive studios](${SITE_BASE}/studios/?d=interactive), [audiovisual studios](${SITE_BASE}/studios/?q=audiovisual) and [projection mapping teams](${SITE_BASE}/studios/?q=projection%20mapping).`,
     '',
     '> 🔍 **Looking for something specific?** Use the interactive site at **[3d.devanshutak.xyz](https://3d.devanshutak.xyz)**. Search and filter by License · Platform · Workflow · Output.',
     '',
@@ -294,7 +297,7 @@ function siteHeader() {
   return [
     '# 3D Resources',
     '',
-    '<p class="site-tagline">Curated catalog of 3D software, assets, tutorials and tools. Search below or browse by <a href="/sections/">section</a> or <a href="/tags/">tag</a>.</p>',
+    `<p class="site-tagline">${catalog.publicCountLabel()} catalog entries for 3D, animation, VFX and game development. Search active resources or browse by <a href="/sections/">section</a> or <a href="/tags/">tag</a>.</p>`,
     '',
     `<p class="site-meta">Curated by <a href="https://devanshutak.xyz">Devanshu Tak</a> · <a href="${SUGGEST_URL}">Suggest a resource</a> · <a href="${CONTRIBUTING_URL}">Contribute</a> · <a href="/graph">Explore the graph</a> · <a href="/studios/">Studios directory</a> · <a href="/game-studios/">Game studios</a></p>`,
     '',

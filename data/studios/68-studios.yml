@@ -647,6 +647,12 @@ studios:
     added_at: '2026-11-08T22:14:00.517Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    social:
+      linkedin: https://www.linkedin.com/company/tiltlabs
+      instagram: https://www.instagram.com/tiltlabs_io
+      youtube: https://www.youtube.com/@TILTLABS
+      vimeo: https://vimeo.com/tiltlabs
+    careers: https://tiltlabs.io/career/
   - name: Infobells
     url: https://www.infobells.com/
     description: Bengaluru kids content producer making animated nursery rhymes and stories in Hindi and regional Indian languages.

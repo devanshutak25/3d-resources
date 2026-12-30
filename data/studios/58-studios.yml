@@ -693,6 +693,7 @@ studios:
     added_at: '2026-11-06T14:26:06.249Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.artificialrome.com/jobs
   - name: Muharraqi Studios
     url: https://muharraqi-studios.com/
     description: Small CGI studio making architectural visualization, animation and interactive 3D for developers, architects and government clients in the Gulf.
@@ -711,6 +712,7 @@ studios:
     added_at: '2026-11-06T14:26:06.250Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://muharraqi-studios.com/careers
   - name: Third
     url: https://thethird.de/
     description: Architectural visualization studio making images and animation that tell the story behind architectural designs.

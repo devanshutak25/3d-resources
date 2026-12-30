@@ -441,6 +441,8 @@ studios:
     added_at: '2026-11-09T00:44:05.431Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/quanta.works
   - name: Leste
     url: https://lestebr.com/
     description: Creative studio making animation, installations, institutional video and cultural projects for brands.

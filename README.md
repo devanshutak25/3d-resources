@@ -5,7 +5,9 @@
 [![Validate](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml/badge.svg)](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml)
 [![Live site](https://img.shields.io/badge/live%20site-3d.devanshutak.xyz-7c3aed)](https://3d.devanshutak.xyz)
 
-> A curated collection of **free and paid 3D resources**: software, assets, textures, HDRIs, tutorials, plugins, and learning material for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine. Covers 3D modeling, animation, VFX, rendering, game development, motion graphics, and digital art.
+> **5,000 catalog entries** for 3D artists, animators, VFX teams and game developers. Find free and paid software, models, textures, HDRIs, plugins and tutorials for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine.
+
+> The catalog keeps 132 deprecated entries for reference. Browse active resources below or explore [interactive studios](https://3d.devanshutak.xyz/studios/?d=interactive), [audiovisual studios](https://3d.devanshutak.xyz/studios/?q=audiovisual) and [projection mapping teams](https://3d.devanshutak.xyz/studios/?q=projection%20mapping).
 
 > 🔍 **Looking for something specific?** Use the interactive site at **[3d.devanshutak.xyz](https://3d.devanshutak.xyz)**. Search and filter by License · Platform · Workflow · Output.
 

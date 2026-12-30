@@ -15,6 +15,15 @@ function t(name, fn) {
   catch (e) { console.error(`  FAIL ${name}\n    ${e.message}`); fail++; }
 }
 
+t('public totals include deprecated rows and count cross-listings once', () => {
+  const rows = [...catalog.iterEntries()];
+  assert.deepStrictEqual(catalog.catalogCounts(), {
+    total: rows.length,
+    deprecated: rows.filter(({ entry }) => entry.deprecated).length
+  });
+  assert.strictEqual(catalog.publicCountLabel(), rows.length.toLocaleString('en-US'));
+});
+
 t('loadSections returns array', () => {
   const s = catalog.loadSections();
   assert(Array.isArray(s.sections) && s.sections.length > 0);

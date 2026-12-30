@@ -656,6 +656,8 @@ studios:
     added_at: '2026-11-08T20:25:13.924Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/something-random-s-a
   - name: President Studio
     url: https://www.president-studio.com/
     description: Warsaw developer and publisher of simulation and builder games, including Crime Scene Cleaner and Viking City Builder.
@@ -710,6 +712,8 @@ studios:
     added_at: '2026-11-08T20:25:13.927Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/spectral-games
   - name: Space Boat Studios
     url: https://spaceboatstudios.com/
     description: Łódź developer of simulation and party games such as Pirate Simulator, Holy Cow! and Dystopians.

@@ -212,6 +212,7 @@ studios:
     added_at: '2026-11-08T20:25:13.598Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://www.moonmonster.be/jobs/
   - name: Myron Games
     url: https://www.myronsoftware.com/
     description: VR game studio behind Deisim and Underworld Overseer.
@@ -856,6 +857,7 @@ studios:
     added_at: '2026-11-08T20:25:13.634Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    careers: https://knucklehead-studios.com/jobs
   - name: Savanna Developments
     url: https://www.savannadevelopments.com/
     description: Indie studio making AI-powered games, including Verbal Verdict on Steam.

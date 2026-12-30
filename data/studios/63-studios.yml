@@ -78,6 +78,10 @@ studios:
     added_at: '2026-11-08T20:25:13.734Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/rising-pixel
+      instagram: https://www.instagram.com/rising_pixel
+      youtube: https://www.youtube.com/@Risingpixel
   - name: Prexenz
     url: https://prexenz.com/
     description: VR, AR and mixed reality studio making interactive heritage, tourism and training visualisations for institutions and companies.
@@ -595,6 +599,7 @@ studios:
     social:
       instagram: https://www.instagram.com/dwokvideo/
       linkedin: https://it.linkedin.com/company/d-wok
+      vimeo: https://vimeo.com/dwok
     added_at: '2026-11-08T20:25:13.762Z'
     url_status: unreachable
     url_last_verified: '2026-12-02'
