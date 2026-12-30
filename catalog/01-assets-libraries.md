@@ -128,6 +128,7 @@ General asset marketplaces across multiple engines and tools.
 - [Cubebrush](https://cubebrush.co/) <span class="lic-pill lic-paid">Paid</span>. Marketplace for game art assets, brushes, textures and tutorials sold by artists.
 - [Envato](https://elements.envato.com/) <span class="lic-pill lic-paid">Paid</span>. Subscription with unlimited downloads of stock video, music, sound effects, 3D, graphics, fonts, LUTs and video templates.
 - [Fab (Epic)](https://www.fab.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Unified marketplace (UE, Sketchfab, ArtStation).
+- [Gumroad](https://gumroad.com/) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. Marketplace where creators sell or share 3D models, materials and plugins directly with artists.<br><small class="see-also">See also: <a href="10-tools-pipeline-utilities.md#plugin--addon-marketplaces">Tools, Pipeline & Utilities → Plugin & Addon Marketplaces</a></small>
 - [Jinxxy](https://jinxxy.com/) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. Creator marketplace for VR and VTubing goods: avatars, clothing, worlds, scripts and tools.
 - [Julio Sillet (Gumroad)](https://juliosillet.gumroad.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Free and paid PBR texture sets and material packs.
 - [MotionElements](https://www.motionelements.com/) <span class="lic-pill lic-paid">Paid</span>. Royalty-free stock marketplace for video, After Effects templates and music, sold per item or by subscription.
@@ -347,6 +348,7 @@ Free and paid SFX and music libraries for games, reels, and film.
 - [Soundimage.org](https://soundimage.org/). Eric Matyas's library of free original music, sound effects and texture images for games and film, free with attribution.
 - [Soundsnap](https://www.soundsnap.com/) <span class="lic-pill lic-paid">Paid</span>. Subscription library of royalty-free sound effects with unlimited downloads for games, film and video.
 - [Soundstripe](https://www.soundstripe.com/) <span class="lic-pill lic-paid">Paid</span>. Subscription or per-song licensing for 120k+ human-made music tracks, 100k+ sound effects and stock video.<br><small class="see-also">See also: <a href="01-assets-libraries.md#stock-footage">Assets & Libraries → Stock Footage</a></small>
+- [SoundTin](https://soundtin.com/sounds/video-editing). Preview and download MP3 and WAV effects for cuts, reveals and reactions, including AI-generated sounds with license terms on each sound page.
 - [Soundza](https://soundza.com/). Library of free sound effects, loops, one-shots and sample packs, royalty-free for commercial use.
 - [Uppbeat](https://uppbeat.io/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Royalty-free music library for creators, with free and paid tiers.
 - [ZapSplat](https://www.zapsplat.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Large library of free sound effects, with paid plans for more downloads.

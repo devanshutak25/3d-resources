@@ -17,12 +17,12 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 
 Models, textures, HDRIs, audio, stock. Everything downloadable.
 
-**[Open all 386 entries](catalog/01-assets-libraries.md)**
+**[Open all 388 entries](catalog/01-assets-libraries.md)**
 
 - [Model Libraries: Free &amp; General](catalog/01-assets-libraries.md#model-libraries-free--general) (38)
 - [Model Libraries: Specialized](catalog/01-assets-libraries.md#model-libraries-specialized) (40)
 - [Model Libraries: Architecture &amp; Furniture](catalog/01-assets-libraries.md#model-libraries-architecture--furniture) (20)
-- [Asset Marketplaces](catalog/01-assets-libraries.md#asset-marketplaces) (13)
+- [Asset Marketplaces](catalog/01-assets-libraries.md#asset-marketplaces) (14)
 - [Free Asset Giveaways](catalog/01-assets-libraries.md#free-asset-giveaways) (6)
 - [Software-Specific Asset Libraries](catalog/01-assets-libraries.md#software-specific-asset-libraries) (17)
 - [HDRIs](catalog/01-assets-libraries.md#hdris) (14)
@@ -31,7 +31,7 @@ Models, textures, HDRIs, audio, stock. Everything downloadable.
 - [Textures: Premium](catalog/01-assets-libraries.md#textures-premium) (5)
 - [Stock Images &amp; References](catalog/01-assets-libraries.md#stock-images--references) (31)
 - [Stock Footage](catalog/01-assets-libraries.md#stock-footage) (15)
-- [Audio: SFX &amp; Music Libraries](catalog/01-assets-libraries.md#audio-sfx--music-libraries) (35)
+- [Audio: SFX &amp; Music Libraries](catalog/01-assets-libraries.md#audio-sfx--music-libraries) (36)
 - [Fonts](catalog/01-assets-libraries.md#fonts) (30)
 - [Icons](catalog/01-assets-libraries.md#icons) (32)
 - [Game Assets](catalog/01-assets-libraries.md#game-assets) (52)
@@ -212,7 +212,7 @@ Cross-cutting learning hubs, communities, inspiration showcases, industry contex
 
 Every application in one place with license, pricing, platform and tags. Topic sections show the same tables next to their tutorials.
 
-**[Open all 1023 entries](catalog/12-software-reference.md)**
+**[Open all 1024 entries](catalog/12-software-reference.md)**
 
 - [3D Software: Free](catalog/12-software-reference.md#3d-software-free) (29)
 - [3D Software: Free Tier](catalog/12-software-reference.md#3d-software-free-tier) (11)
@@ -233,7 +233,7 @@ Every application in one place with license, pricing, platform and tags. Topic s
 - [Retopology &amp; UV Software](catalog/12-software-reference.md#retopology--uv-software) (18)
 - [Virtual Production Software](catalog/12-software-reference.md#virtual-production-software) (43)
 - [Level Design &amp; Map Editing Software](catalog/12-software-reference.md#level-design--map-editing-software) (11)
-- [Pipeline &amp; Production Management Software](catalog/12-software-reference.md#pipeline--production-management-software) (70)
+- [Pipeline &amp; Production Management Software](catalog/12-software-reference.md#pipeline--production-management-software) (71)
 - [Misc 3D Utilities Software](catalog/12-software-reference.md#misc-3d-utilities-software) (44)
 - [Scientific &amp; Medical Visualization Software](catalog/12-software-reference.md#scientific--medical-visualization-software) (56)
 - [Software Reference: Legacy &amp; Defunct](catalog/12-software-reference.md#software-reference-legacy--defunct) (4)

@@ -412,7 +412,7 @@ Showcases, portfolios, and visual reference hubs.
 - [Dash Slide Puzzle (Runner Up - Animation/Design)](https://devpost.com/software/dash-slide-puzzle). Flutter Puzzle Hack runner-up for animation and design: a slide puzzle race against an AI bot, built with Flutter and Rive.
 - [Disney Research](https://www.disneyresearch.com/). Research lab site listing Disney Research publications in graphics, animation, vision and robotics.
 - [Drew Berry (WEHI TV)](https://www.wehi.edu.au/wehi-tv). Drew Berry's reference biomedical animation work at the Walter and Eliza Hall Institute.
-- [DSH Explore — 3D Worlds](https://dshapp.ai/gallery?channel=worlds) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. A gallery of interactive 3D scenes for studying camera moves, lighting and how objects respond to input in a browser.
+- [DSH Explore: 3D Worlds](https://dshapp.ai/gallery?channel=worlds) <span class="lic-pill lic-mixed" title="Mix of free and paid items">Mixed</span>. A gallery of interactive 3D scenes for studying camera moves, lighting and how objects respond to input in a browser.
 - [Foundation HTML5 Animation with JavaScript](https://link.springer.com/book/10.1007/978-1-4302-3666-5) <span class="lic-pill lic-paid">Paid</span>. Everything you need to know to create animation using the HTML5 canvas.
 - [Gene Kogan: Perlin Noise](https://genekogan.com/code/p5js-perlin-noise/). Introduction to 2D and 3D perlin noise.
 - [GPT-3 Demo](https://gpt3demo.com/). Showcase of GPT-3 examples, demos, apps, and NLP use-cases.
