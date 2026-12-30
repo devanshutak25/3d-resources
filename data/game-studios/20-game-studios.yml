@@ -179,6 +179,7 @@ studios:
       - mobile
     platforms:
       - mobile
+      - console
     notable:
       - Even if TEMPEST
     founded: 1999
@@ -233,6 +234,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/hap_inc/
   - name: Select Button
     url: http://selectbutton.jp/
     description: Tokyo mobile developer of Magikarp Jump and co-developer of Pokémon Sleep.
@@ -268,6 +271,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/wonderfyglobal/
+      linkedin: https://www.linkedin.com/company/wonderfyinc/
   - name: enish
     url: https://www.enish.com/
     description: Tokyo developer of licensed mobile games for anime and idol brands.
@@ -298,6 +304,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@asobimo_en/
   - name: Kemco
     url: https://www.kemco-games.com/
     description: Hiroshima publisher and developer of mobile and console RPGs.
@@ -446,6 +454,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@pocketpair/
   - name: AREA 35
     url: https://area35east.com/
     description: Tokyo indie studio behind the Tiny Metal tactics games.
@@ -464,6 +474,10 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/area35inc/
+      linkedin: https://www.linkedin.com/company/area35-co-ltd/
+      youtube: https://www.youtube.com/@AREA35/
   - name: Type-Moon
     url: https://typemoon.com/
     description: Visual novel studio behind Fate/stay night and Tsukihime.
@@ -614,6 +628,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/qureate/
   - name: Odencat
     url: https://odencat.com/
     description: Tokyo indie studio behind the RPG Meg's Monster.
@@ -775,6 +791,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/oinkgms/
   - name: Hakababunko
     url: https://www.hakaba-bunko.net/
     description: Indie developer of the mystery adventure Urban Myth Dissolution Center.
@@ -806,6 +824,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@kotakecreate/
+      instagram: https://www.instagram.com/kotakecreate/
   - name: Xemono
     url: https://xemono.life/
     description: Tokyo indie studio behind Needy Streamer Overload.

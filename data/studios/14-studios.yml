@@ -193,6 +193,7 @@ studios:
       - archviz
       - xr
       - interactive
+      - cg
     markets:
       - real-estate
     founded: 2007
@@ -224,6 +225,7 @@ studios:
     disciplines:
       - archviz
       - live-action
+      - cg
     markets:
       - brand
       - advertising
@@ -437,6 +439,7 @@ studios:
         country: United Arab Emirates
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     size: small
@@ -522,6 +525,7 @@ studios:
       - archviz
       - xr
       - interactive
+      - cg
     markets:
       - real-estate
     size: mid
@@ -691,6 +695,7 @@ studios:
       - xr
       - product-viz
       - interactive
+      - cg
     markets:
       - advertising
     size: small
@@ -716,6 +721,7 @@ studios:
     disciplines:
       - product-viz
       - archviz
+      - cg
     markets:
       - advertising
       - real-estate
@@ -815,6 +821,7 @@ studios:
       - archviz
       - xr
       - interactive
+      - cg
     markets:
       - brand
       - real-estate
@@ -892,6 +899,7 @@ studios:
       country: United Kingdom
     disciplines:
       - archviz
+      - cg
     markets:
       - brand
       - real-estate
@@ -1124,6 +1132,7 @@ studios:
       - xr
       - live-action
       - interactive
+      - cg
     markets:
       - real-estate
     size: small

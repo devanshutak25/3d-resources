@@ -369,3 +369,457 @@ studios:
     social:
       instagram: https://www.instagram.com/vrilliant_studios
       linkedin: https://www.linkedin.com/company/vrilliantswitzerland
+  - name: EXIT VR
+    url: https://exit-vr.de/
+    description: Develops multiplayer VR escape games with cooperative puzzles for arcades and escape rooms.
+    hq:
+      city: Berlin
+      country: Germany
+    segments:
+      - vr
+    platforms:
+      - vr
+    founded: 2016
+    notable:
+      - 'HUXLEY: Save the Future'
+      - 'HUXLEY 2: The Adventure Begins'
+    added_at: '2026-12-30T06:15:44.819Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lazarus Studios
+    url: https://lazarusstudios.nl/
+    description: Develops free-roam VR games for arcades, including team shooters, cooperative archery and party games.
+    hq:
+      country: Netherlands
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - VRSUS
+      - Nockturne
+      - Partolli
+    added_at: '2026-12-30T06:15:44.820Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: CharacterBank
+    url: https://character-bank.com/
+    description: Develops fantasy role-playing games for VR headsets.
+    hq:
+      city: Kyoto
+      country: Japan
+    segments:
+      - vr
+    platforms:
+      - vr
+    founded: 2019
+    notable:
+      - RUINSMAGUS
+      - Knights of Fiona
+    added_at: '2026-12-30T06:15:44.821Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: UNIVRS
+    url: https://univrs.jp/
+    description: Develops VR action games based on anime franchises.
+    hq:
+      city: Tokyo
+      country: Japan
+    segments:
+      - vr
+    platforms:
+      - vr
+    founded: 2016
+    notable:
+      - 'Attack on Titan VR: Unbreakable'
+    added_at: '2026-12-30T06:15:44.822Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Devs United Games
+    url: https://devsunitedgames.com/
+    description: Develops VR fishing simulations that recreate real fishing locations.
+    hq:
+      city: Seoul
+      country: South Korea
+    segments:
+      - vr
+      - simulation
+    platforms:
+      - vr
+    notable:
+      - Real VR Fishing
+    added_at: '2026-12-30T06:15:44.823Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Dark Matter Game Production
+    url: https://darkmattergame.net/
+    description: Develops educational math games for children and mobile arcade games.
+    hq:
+      country: Nepal
+      city: Kathmandu
+    segments:
+      - indie
+      - kids-edu
+      - mobile
+    platforms:
+      - mobile
+      - web
+    notable:
+      - Kidsage
+      - Sprite Ninja Run
+    added_at: '2026-12-30T06:15:44.824Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Aurecas Games
+    url: https://www.aurecas.com/
+    description: Develops mobile strategy and tower defense games.
+    hq:
+      country: Brazil
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Space Defense: Idle Tower TD'
+    added_at: '2026-12-30T06:15:44.825Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Devcats
+    url: https://www.devcatsgames.com/
+    description: Makes cat-themed hidden object and puzzle games that promote animal rescue and adoption.
+    hq:
+      country: Brazil
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - A Building Full of Cats 2
+    added_at: '2026-12-30T06:15:44.826Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Berzah Games
+    url: https://www.berzahgames.com/
+    description: Develops PC action games inspired by Turkic mythology and builds VR training simulations.
+    hq:
+      city: Ankara
+      country: Turkey
+    segments:
+      - indie
+    platforms:
+      - pc
+      - vr
+    notable:
+      - URUZ "Return of The Er Kishi"
+    added_at: '2026-12-30T06:15:44.827Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Red Horizon
+    url: https://www.redhorizon.net/en
+    description: Develops VR action games and interactive flight simulations for therapists.
+    hq:
+      city: Istanbul
+      country: Turkey
+    segments:
+      - indie
+      - vr
+    platforms:
+      - pc
+      - vr
+    notable:
+      - Black Trail VR
+    added_at: '2026-12-30T06:15:44.828Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Eat Pant Games
+    url: https://www.eatpantgames.com/
+    description: Develops 3D adventure platformers for PC and consoles.
+    hq:
+      country: New Zealand
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Teeto
+    added_at: '2026-12-30T06:15:44.829Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hesperus Games
+    url: https://www.hesperusgames.com/
+    description: Makes detective games in which players cross-reference documents to solve mysteries.
+    hq:
+      country: New Zealand
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - A Case of Fraud
+    added_at: '2026-12-30T06:15:44.830Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DreamStone
+    url: https://www.dreamstonevr.com/
+    description: Develops casual mobile games including aquarium simulations, arcade shooters and puzzles.
+    hq:
+      country: China
+      city: Shanghai
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Aquarium King:Fish Tycoon
+      - Bubble Sweepers
+    added_at: '2026-12-30T06:15:44.831Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Surgical Scalpels
+    url: https://www.surgicalscalpels.com/
+    description: Develops science fiction shooters for PC, including the zero-gravity multiplayer game Boundary.
+    hq:
+      country: China
+      city: Shenzhen
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Boundary
+    added_at: '2026-12-30T06:15:44.832Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Motionlab Interactive
+    url: https://www.motionlabinteractive.co.uk/
+    description: Develops mobile darts simulations, timing puzzles and arcade games.
+    hq:
+      city: Morecambe
+      country: United Kingdom
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - PDC Darts Match
+      - OrbitR
+      - 50 Loops
+    added_at: '2026-12-30T06:15:44.833Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 501 Fun
+    url: https://www.501fun.com/
+    description: Develops augmented reality darts, virtual archery and interactive miniature golf games for entertainment venues.
+    hq:
+      city: Aylesford
+      country: United Kingdom
+    segments:
+      - simulation
+    notable:
+      - Augmented Reality Darts
+      - Virtual Archery
+      - Interactive Mini Golf
+    added_at: '2026-12-30T06:15:44.834Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DB Creations
+    url: https://dbcreations.studio/
+    description: Develops augmented and virtual reality games, including real-time strategy games for Meta Quest.
+    hq:
+      country: United States
+      city: Bellevue
+    segments:
+      - vr
+    platforms:
+      - vr
+    notable:
+      - Crystal Commanders
+    added_at: '2026-12-30T06:15:44.835Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: FarBridge
+    url: https://farbridge.com/
+    description: Develops and co-develops games for virtual reality headsets, computers, consoles and mobile devices.
+    hq:
+      country: United States
+      city: Austin
+    segments:
+      - vr
+      - co-dev
+    platforms:
+      - vr
+      - pc
+      - console
+      - mobile
+    founded: 2017
+    careers: https://farbridge.com/careers
+    notable:
+      - 'Homeworld: Vast Reaches'
+    added_at: '2026-12-30T06:15:44.836Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gimzat
+    url: https://www.gimzat.com/
+    description: Makes mobile arcade games in which players steer through obstacles at high speed.
+    hq:
+      country: Egypt
+      city: Cairo
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Speed Maze - The Galaxy Run
+    added_at: '2026-12-30T06:53:30.557Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tafra Games
+    url: https://www.tafragames.com/
+    description: Develops mobile action games about fighting waves of zombies and monsters.
+    hq:
+      country: Egypt
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Zombie Survivor!
+    added_at: '2026-12-30T06:53:30.558Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Xiden Games
+    url: https://xidengames.com/
+    description: Builds action games for Android and Windows based on West African mythology.
+    hq:
+      country: Nigeria
+      city: Abuja
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - mobile
+      - pc
+    notable:
+      - 'Sango: The Thunder God'
+    added_at: '2026-12-30T06:53:30.559Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Talent Digital
+    url: https://www.talentdigital.art/
+    description: Develops fighting and multiplayer party games for PC and mobile.
+    hq:
+      country: South Africa
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - mobile
+    notable:
+      - Super Dragon Punch Force 3
+    added_at: '2026-12-30T06:53:30.560Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Chroma Pixel Games
+    url: https://chromapixelgames.com/
+    description: Makes action-adventure games and educational games for learners across Africa.
+    hq:
+      country: Zambia
+      city: Lusaka
+    segments:
+      - indie
+      - kids-edu
+    platforms:
+      - pc
+      - console
+      - mobile
+    added_at: '2026-12-30T06:53:30.561Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Keme Games
+    url: https://kemegames.com/
+    description: Creates casual Android games including hidden-object and sorting puzzles.
+    hq:
+      country: Egypt
+      city: Alexandria
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2026
+    notable:
+      - 'Find Bun: Hidden Objects'
+    added_at: '2026-12-30T06:53:30.562Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Atlas Fox Studios
+    url: https://atlasfoxstudios.com/
+    description: Creates multiplayer mobile games including hide-and-seek and forest survival games.
+    hq:
+      country: Morocco
+      city: Tangier
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Moo And Seek
+      - The Forest Hates You
+    added_at: '2026-12-30T06:53:30.563Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Boda Games Studio
+    url: https://boda.games/
+    description: Makes drifting, car combat and police chase games for Android and iOS inspired by Gulf street culture.
+    hq:
+      country: Egypt
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Drift War: Hajwala Online'
+      - 'Trouble Maker: Police Escape'
+    added_at: '2026-12-30T06:53:30.564Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: NewGates Studio
+    url: https://newgates.itch.io/
+    description: Creates puzzle and action games for mobile and PC, including the kitten puzzle game Yarn Trail.
+    hq:
+      country: Tunisia
+      city: Tunis
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - mobile
+      - pc
+    notable:
+      - Yarn Trail
+      - Recoil
+    added_at: '2026-12-30T06:53:30.565Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: IKRO Games
+    url: https://ikro.games/
+    description: Makes simulation, puzzle and arcade games for mobile and PC, and builds custom games for brands.
+    hq:
+      country: Morocco
+      city: Casablanca
+    offices:
+      - city: Agadir
+        country: Morocco
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+      - pc
+    notable:
+      - 'Business Goat: Simulator Life'
+    added_at: '2026-12-30T06:53:30.566Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

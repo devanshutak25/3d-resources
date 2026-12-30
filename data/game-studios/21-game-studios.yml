@@ -32,6 +32,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      artstation: https://www.artstation.com/chillasart/
   - name: Regista
     url: https://regista.co.jp/en/
     description: Visual novel developer of Root Double and I/O.
@@ -49,6 +51,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@Regista_ENG/
   - name: Qute
     url: https://qute.co.jp/
     description: Small developer of vertical shooters such as Eschatos and Ginga Force.
@@ -101,6 +105,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/novect_official/
   - name: Team Ladybug
     url: https://teamladybug.info/
     description: Indie team behind Touhou Luna Nights and Deedlit in Wonder Labyrinth.
@@ -149,6 +155,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@wobblytoothgames/
   - name: Edelweiss
     url: https://edelweiss.skr.jp/
     description: 'Small Tokyo studio behind Sakuna: Of Rice and Ruin.'
@@ -435,6 +443,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/scriptwelder/
   - name: Andrade Games
     url: https://andrade-games.com/
     description: Developer of 1917 - The Alien Invasion and Heidelberg 1693.
@@ -524,6 +534,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/korion.interactive/
+      youtube: https://www.youtube.com/@KORIONGmbH/
   - name: LKA
     url: https://www.lka.it/
     description: Developer of Martha Is Dead and The Town of Light.
@@ -625,6 +638,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/onionsoupinteractive/
+      linkedin: https://www.linkedin.com/company/onionsoupinteractive/
   - name: Orange Pixel
     url: https://orangepixel.net/
     description: Developer of Gunslugs and Snake Core.

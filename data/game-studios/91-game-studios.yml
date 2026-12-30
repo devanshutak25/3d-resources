@@ -1,0 +1,345 @@
+studios:
+  - name: Rocket Flair Studios
+    url: https://www.rocketflair.com/
+    description: Makes strategy and management games about building settlements and running research facilities.
+    hq:
+      country: United Kingdom
+      city: Omagh
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Surviving the Abyss
+    added_at: '2026-12-30T06:53:30.817Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Italic Pig
+    url: https://www.italicpig.com/
+    description: Creates story-driven adventure games and farming simulations in which players befriend dinosaurs.
+    hq:
+      country: United Kingdom
+      city: Holywood
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Paleo Pines
+    added_at: '2026-12-30T06:53:30.818Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Boneloaf
+    url: https://gangbeasts.game/
+    description: Makes multiplayer party games with physics-based brawling and hazardous arenas.
+    hq:
+      country: United Kingdom
+      city: Sheffield
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Gang Beasts
+    added_at: '2026-12-30T06:53:30.819Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Odd Bug Studio
+    url: https://www.oddbug.co.uk/
+    description: Creates side-scrolling action RPGs set in a medieval world of warring animal kingdoms.
+    hq:
+      country: United Kingdom
+      city: Manchester
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Tails of Iron 2: Whiskers of Winter'
+    added_at: '2026-12-30T06:53:30.820Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Trickjump Games
+    url: https://www.trickjumpgames.com/
+    description: Makes factory automation games in which players mine resources and assemble spacecraft in orbit.
+    hq:
+      country: United Kingdom
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Outworld Station
+    added_at: '2026-12-30T06:53:30.821Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Junkfish
+    url: https://www.teamjunkfish.com/
+    description: Develops survival horror and strategy games for PC and consoles.
+    hq:
+      country: United Kingdom
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Monstrum
+    added_at: '2026-12-30T06:53:30.822Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hugecalf Studios
+    url: https://hugecalf.com/
+    description: Creates physics-based games that combine driving with golf or challenge players to build working ski lifts.
+    hq:
+      country: United Kingdom
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Turbo Golf Racing
+    added_at: '2026-12-30T06:53:30.823Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tall Team
+    url: https://tall.team/
+    description: Builds multiplayer kart battle games for browsers and mobile devices.
+    hq:
+      country: Ireland
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - web
+      - mobile
+    notable:
+      - SmashKarts.io
+    added_at: '2026-12-30T06:53:30.824Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Silent Games
+    url: https://www.silentgames-studio.com/
+    description: Develops action RPGs for PC and consoles with a focus on combat and character customisation.
+    hq:
+      country: United Kingdom
+      city: Newcastle upon Tyne
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    founded: 2018
+    notable:
+      - Empyreal
+    added_at: '2026-12-30T06:53:30.825Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Supersolid
+    url: https://supersolid.com/
+    description: Makes casual mobile games about cooking, merging items and decorating homes.
+    hq:
+      country: United Kingdom
+      city: London
+    segments:
+      - aa
+      - mobile
+    platforms:
+      - mobile
+    founded: 2012
+    notable:
+      - Cook & Merge
+    added_at: '2026-12-30T06:53:30.826Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Outsider Games
+    url: https://outsidergames.com/
+    description: Makes hand-drawn adventure games and action platformers inspired by comic books.
+    hq:
+      country: United Kingdom
+      city: Belfast
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Jennifer Wilde: Unlikely Revolutionaries'
+    added_at: '2026-12-30T06:53:30.827Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Virtual Crux
+    url: https://virtualcrux.com/
+    description: Develops physics-based platform games built around movement and speedrunning.
+    hq:
+      country: United States
+      city: Salt Lake City
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Current
+    added_at: '2026-12-30T06:53:30.828Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Smart Raven Studio
+    url: https://smartraven.studio/
+    description: Makes tactical deckbuilding games in which players combine dice to trigger chain reactions.
+    hq:
+      country: United States
+      city: Irvine
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Rune Dice
+    added_at: '2026-12-30T06:53:30.829Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Earth Giant
+    url: https://earthgiantgames.com/
+    description: Develops science fiction horror games set in underwater environments.
+    hq:
+      country: United States
+      city: Seattle
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - CRUSH DEPTH
+    added_at: '2026-12-30T06:53:30.830Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bay 12 Games
+    url: https://www.bay12games.com/
+    description: Creates detailed fantasy simulations in which players manage a fortress or explore a procedurally generated world.
+    hq:
+      country: United States
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Dwarf Fortress
+    added_at: '2026-12-30T06:53:30.831Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Stray Bombay
+    url: https://www.straybombay.com/
+    description: Makes cooperative first-person shooters in which players fight through waves of aliens.
+    hq:
+      country: United States
+      city: Seattle
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - The Anacrusis
+    added_at: '2026-12-30T06:53:30.832Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Cold Iron Studios
+    url: https://coldironstudios.com/
+    description: Develops cooperative third-person survival shooters set in the Alien universe.
+    hq:
+      country: United States
+    segments:
+      - aa
+    platforms:
+      - pc
+      - console
+    notable:
+      - 'Aliens: Fireteam Elite'
+    added_at: '2026-12-30T06:53:30.833Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: The Odd Gentlemen
+    url: https://www.theoddgentlemen.com/
+    description: Develops story-driven adventure games and puzzle platformers.
+    hq:
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - The Misadventures of P.B. Winterbottom
+      - King’s Quest
+    added_at: '2026-12-30T06:53:30.834Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Turbo Button
+    url: https://www.turbo-button.com/
+    description: Makes comedic virtual reality puzzle games with escape rooms linked by an elevator.
+    hq:
+      country: United States
+      city: Los Angeles
+    segments:
+      - indie
+      - vr
+    platforms:
+      - pc
+      - vr
+    notable:
+      - Floor Plan 2
+    added_at: '2026-12-30T06:53:30.835Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Question
+    url: https://www.questiongames.com/
+    description: Creates cooperative horror games and narrative card battlers.
+    hq:
+      country: United States
+      city: Tiburon
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - The Blackout Club
+      - The Killing Stone
+    added_at: '2026-12-30T06:53:30.836Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Eleventh Hour Games
+    url: https://www.eleventhhour.games/
+    description: Develops fantasy action role-playing games with character classes, crafting and dungeon exploration.
+    hq:
+      country: United States
+    segments:
+      - aa
+    platforms:
+      - pc
+    notable:
+      - Last Epoch
+    added_at: '2026-12-30T06:53:30.837Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hidden Variable Studios
+    url: https://www.hiddenvariable.com/
+    description: Creates mobile puzzle games and develops fighting games with external partners.
+    hq:
+      country: United States
+      city: Los Angeles
+    segments:
+      - indie
+      - mobile
+      - co-dev
+    platforms:
+      - mobile
+      - pc
+    notable:
+      - Bag It!
+      - Skullgirls Mobile
+    added_at: '2026-12-30T06:53:30.838Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

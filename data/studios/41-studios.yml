@@ -118,6 +118,7 @@ studios:
       - title-design
       - 2d-animation
       - 3d-animation
+      - motion-design
     markets:
       - episodic
       - film
@@ -160,6 +161,7 @@ studios:
       country: United States
     disciplines:
       - virtual-production
+      - vfx
     markets:
       - film
       - episodic
@@ -287,6 +289,7 @@ studios:
     disciplines:
       - virtual-production
       - xr
+      - vfx
     markets:
       - advertising
       - film
@@ -336,6 +339,8 @@ studios:
       - 3d-animation
       - experiential
       - mocap
+      - interactive
+      - cg
     markets:
       - brand
       - advertising
@@ -560,6 +565,7 @@ studios:
     disciplines:
       - outsourcing
       - 3d-animation
+      - vfx
     markets:
       - games
     notes: Site lists Shanghai (Yangpu), Tianjin and Dalian entities; claims full level art on 30+ games.
@@ -710,6 +716,7 @@ studios:
       - stop-motion
       - 2d-animation
       - 3d-animation
+      - vfx
     markets:
       - episodic
       - advertising
@@ -765,6 +772,7 @@ studios:
     disciplines:
       - outsourcing
       - 2d-animation
+      - cg
     markets:
       - games
     founded: 1996
@@ -804,6 +812,7 @@ studios:
       country: Canada
     disciplines:
       - outsourcing
+      - vfx
     markets:
       - games
     size: mid
@@ -917,6 +926,7 @@ studios:
     disciplines:
       - outsourcing
       - 3d-animation
+      - vfx
     markets:
       - games
     size: mid
@@ -1089,6 +1099,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - motion-design
+      - cg
     markets:
       - advertising
     social:

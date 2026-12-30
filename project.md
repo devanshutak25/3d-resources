@@ -420,11 +420,14 @@ left open, remove when done.
   Village) in §07. Houdini FX/simulations still 2 entries.
 
 **Studio directories (built 2026-10-31, split 2026-11-03, see §4b + CHANGELOG):**
-- `/studios/` 4,237 and `/game-studios/` 4,211 (16 closed) on 2026-12-30. Recheck in January 2027: Bonfire, Pixomondo, astragon Development (closure announced, not proven finished); also check Intrepid Studios and ON Animation Studios. They were 4,043 (108 countries) and 4,202 (106 countries) on 2026-11-09, after round 9
+- `/studios/` 4,675 and `/game-studios/` 4,511 (17 closed) on 2026-12-30. Recheck in January 2027: Bonfire, Pixomondo, astragon Development (closure announced, not proven finished); also check Intrepid Studios and ON Animation Studios. They were 4,043 (108 countries) and 4,202 (106 countries) on 2026-11-09, after round 9
   (North America + Europe second pass, +413 / +490). Round 8 (South America + Africa) stood at 3,630 / 3,712, round 7
   (Asia-Pacific) at 3,436 / 3,587, round 6 (Europe) at 3,075 / 3,238. Disciplines: archviz 461, product viz 238,
   interactive 251, VP 123, mocap 79, AI production 66, scanning 38, previs 29; games: simulation 166, kids-edu 114, UGC 50,
   VR 116. Japan 289 / 314, India 199 / 98, Australia 122 / 119, Korea 59 / 112, China 43 / 93.
+- Round 13 (2026-12-30) focused on game developers. Added 282 game studios across 63 countries and updated 141 existing listings. The game directory now has 4,511 studios, including 17 marked closed. 73 new entries have country-only headquarters. Added 117 social links, 22 platform tags, 38 segment tags and seven game credits to existing entries. Marked Archiact closed.
+- Round 12 (2026-12-30) focused on VFX, motion design and CG. Added 288 production studios in 72 countries. Filled missing discipline tags on 306 existing listings and added 32 social links to 17 of those studios. The directory now has 993 VFX, 1,154 motion design and 980 CG listings. 14 additions have country-only headquarters.
+- Round 11 (2026-12-30) added 150 production studios and 18 game developers in 48 countries. The production directory now has 598 interactive and 751 experiential listings, including 15 existing studios with newly added tags. 20 additions have country-only headquarters.
 - Round 10 (2026-12-30) added 199 production studios and 15 game developers across 47 countries, including interactive installations, creative coding, projection mapping, live visuals and location-based games. Updated links for 118 existing studios.
 - Round 9 (2026-11-09, North America + Central America + Caribbean, Europe second pass): 14 agents, both directories.
   Agent + main-session probe only; 155 of 903 rows are country-only HQ, none have `size`, 425 medium + 9 low confidence.

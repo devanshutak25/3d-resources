@@ -18,6 +18,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/soleilgamestudios/
   - name: Imagineer
     url: https://www.imagineer.co.jp/
     description: Tokyo developer and publisher of the Fitness Boxing series.
@@ -54,6 +56,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/success_corp_official/
   - name: Access Games
     url: http://www.accessgames.co.jp/
     description: Osaka developer of Deadly Premonition.
@@ -109,6 +113,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@Dragamigames/
   - name: IzanagiGames
     url: https://izanagigames.co.jp/
     description: Tokyo developer and publisher of narrative titles such as Death Come True.
@@ -181,6 +187,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/bokehgamestudio/
+      youtube: https://www.youtube.com/@BokehGameStudio/
   - name: YS Net
     url: https://www.ysnet.games/
     description: Tokyo studio led by Yu Suzuki, developer of Shenmue III.
@@ -217,6 +226,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/gendesign_inc/
+      youtube: https://www.youtube.com/@gendesign4714/
   - name: Nude Maker
     url: http://www.nudemaker.jp/
     description: 'Tokyo studio behind Steel Battalion: Heavy Armor and Infinite Space.'
@@ -291,6 +303,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/technobrain_jpn/
   - name: CyberStep
     url: https://cshd.cyberstep.com/
     description: Tokyo developer of online games such as GetAmped and Cosmic Break.
@@ -519,6 +533,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/jupiter_jp1/
   - name: Matrix Software
     url: https://www.matrixsoft.co.jp/
     description: Tokyo developer of Alundra and the 3D remakes of Final Fantasy III and IV.
@@ -541,6 +557,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@Matrix_Corp/
+      instagram: https://www.instagram.com/matrixsoft_official/
   - name: Genki
     url: https://www.genki.co.jp/
     description: Tokyo developer of the Tokyo Xtreme Racer street-racing series.
@@ -561,6 +580,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@GenkiCoLtdOfficial/
   - name: Tamsoft
     url: https://www.tamsoft.co.jp/
     description: Tokyo developer of the Onechanbara series and Senran Kagura and Captain Tsubasa games.
@@ -654,6 +675,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/hamster_corporation/
   - name: Gemdrops
     url: http://www.gemdrops.co.jp/
     description: Tokyo co-development studio working on titles such as Crystar.
@@ -877,6 +900,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/hunexplay/
   - name: Ganbarion
     url: https://www.ganbarion.co.jp/
     description: Fukuoka co-development studio behind Pandora's Tower and several One Piece games.
@@ -896,3 +921,5 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@ganbarionch5840/

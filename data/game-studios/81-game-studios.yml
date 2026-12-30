@@ -55,6 +55,7 @@ studios:
     platforms:
       - pc
       - console
+      - web
     founded: 2012
     notable:
       - Junkster
@@ -145,6 +146,7 @@ studios:
       - co-dev
     platforms:
       - pc
+      - vr
     notable:
       - Rallyallyally
     social:

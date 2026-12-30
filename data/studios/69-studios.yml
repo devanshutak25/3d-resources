@@ -261,6 +261,7 @@ studios:
       - 3d-animation
       - cinematics
       - outsourcing
+      - cg
     markets:
       - episodic
       - film
@@ -373,6 +374,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - games
@@ -465,6 +467,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -525,6 +528,7 @@ studios:
       country: Japan
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 2007
@@ -570,6 +574,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -709,6 +714,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 2021
@@ -740,6 +746,7 @@ studios:
       country: Japan
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - brand

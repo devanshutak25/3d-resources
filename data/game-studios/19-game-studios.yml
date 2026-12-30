@@ -159,6 +159,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/kichijoji_brownies/
   - name: historia
     url: https://historia.co.jp/
     description: Tokyo co-development studio behind The Caligula Effect 2.
@@ -194,6 +196,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/alvion_group/
   - name: Cyclone Zero
     url: https://www.cyclone-zero.jp/
     description: Co-development studio on Arc System Works and French-Bread fighting games.
@@ -552,6 +556,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/neuron_age/
   - name: Rainy Frog
     url: https://rainyfrog.com/en
     description: Studio porting and publishing indie games on consoles.
@@ -622,6 +628,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/kairosoft_studio/
   - name: QualiArts
     url: https://qualiarts.jp/
     description: CyberAgent mobile studio behind Gakuen Idolmaster and Idoly Pride.
@@ -760,6 +768,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@AkatsukiGames_official/
   - name: Pokelabo
     url: https://pokelabo.co.jp/
     description: Sega Sammy mobile studio behind SINoALICE.
@@ -866,3 +876,5 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-13'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/wfs_info/

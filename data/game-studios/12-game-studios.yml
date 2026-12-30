@@ -320,6 +320,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.076Z'
+    social:
+      linkedin: https://www.linkedin.com/company/grove-st-games/
   - name: Shiver Entertainment
     url: https://shiver.net/
     description: Porting and co-development studio behind Switch versions of AAA games.
@@ -544,6 +546,7 @@ studios:
       country: United States
     segments:
       - co-dev
+      - vr
     platforms:
       - console
       - pc
@@ -805,6 +808,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.380Z'
+    social:
+      instagram: https://instagram.com/ubisoftquebec/
   - name: Ubisoft Toronto
     url: https://toronto.ubisoft.com/
     description: 'Ubisoft studio that led Far Cry 6 and Splinter Cell: Blacklist.'
@@ -825,6 +830,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.393Z'
+    social:
+      linkedin: https://www.linkedin.com/company/ubisoft-toronto/
+      instagram: https://www.instagram.com/ubisofttoronto/
   - name: Ubisoft Sherbrooke
     url: https://sherbrooke.ubisoft.com/
     description: Ubisoft production studio that co-develops Assassin's Creed and Far Cry titles.
@@ -865,6 +873,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.424Z'
+    social:
+      linkedin: https://www.linkedin.com/company/ubisoftsaguenay/
+      instagram: https://www.instagram.com/ubisoftsaguenay/
   - name: WB Games Montréal
     url: https://wbgamesmontreal.com/
     description: 'Warner Bros. Games studio behind Batman: Arkham Origins and Gotham Knights.'

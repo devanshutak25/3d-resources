@@ -500,6 +500,8 @@ studios:
     added_at: '2026-11-08T20:25:13.814Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    notable:
+      - Room Zero
   - name: Kraken Empire
     url: https://www.krakenempire.com/
     description: Indie studio behind the 3D space shooter Kromaia and the physics-based strategy game Toy Tactics.
@@ -861,3 +863,5 @@ studios:
     added_at: '2026-11-08T20:25:13.836Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    notable:
+      - Microbian

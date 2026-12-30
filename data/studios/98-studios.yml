@@ -1,0 +1,421 @@
+studios:
+  - name: Wrecking Crew Media
+    url: https://www.wreckingcrewmedia.com/
+    description: Produces motion graphics, animation and live-action footage for short commercials and corporate films.
+    hq:
+      country: United States
+      city: Pittsburgh
+    disciplines:
+      - motion-design
+      - live-action
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T06:28:05.145Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Motifmotion
+    url: https://motifmotion.com/
+    description: Animates typography, data graphics and software interfaces for product demonstrations and social ads.
+    hq:
+      country: United States
+      city: Philadelphia
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.146Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: PrimeToGo
+    url: https://www.primetogo.com/
+    description: Creates 2D and 3D animation, motion graphics and tracked graphics for commercial and corporate videos.
+    hq:
+      country: United States
+      city: Philadelphia
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T06:28:05.147Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Digital Art Service
+    url: https://digitalartservice.com/
+    description: Builds 3D models, renders animations and produces motion graphics and visual effects.
+    hq:
+      country: United States
+      city: Cincinnati
+    disciplines:
+      - cg
+      - 3d-animation
+      - motion-design
+      - vfx
+    added_at: '2026-12-30T06:28:05.148Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Pixel Fiction
+    url: https://www.pixelfictionfx.com/
+    description: Combines CG animation, motion graphics, visual effects and editing for screen and installation projects.
+    hq:
+      country: United States
+      city: Cincinnati
+    disciplines:
+      - cg
+      - motion-design
+      - vfx
+      - experiential
+    added_at: '2026-12-30T06:28:05.149Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Doozy Crew
+    url: https://www.doozycrew.com/
+    description: Designs broadcast graphics, animated logos and stadium LED visuals for brands and sports teams.
+    hq:
+      country: United States
+      city: Columbus
+    disciplines:
+      - motion-design
+      - vfx
+      - experiential
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.150Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Suplex FX
+    url: https://www.suplexfx.com/
+    description: Creates digital environments, beauty retouching and 2D and 3D composites for film, television and commercials.
+    hq:
+      country: United States
+      city: Atlanta
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - film
+      - episodic
+      - advertising
+    added_at: '2026-12-30T06:28:05.151Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Arclight Studios
+    url: https://www.arclightstudios.com/
+    description: Produces visual effects, motion graphics and title sequences for screen productions.
+    hq:
+      country: United States
+    disciplines:
+      - vfx
+      - motion-design
+      - title-design
+    markets:
+      - film
+    added_at: '2026-12-30T06:28:05.152Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: FUGO Studios
+    url: https://fugostudios.com/
+    description: Shoots commercials and produces visual effects, motion graphics and animation in-house.
+    hq:
+      country: United States
+      city: Atlanta
+    disciplines:
+      - vfx
+      - motion-design
+      - live-action
+    markets:
+      - advertising
+    added_at: '2026-12-30T06:28:05.153Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Black Bird Motion Media
+    url: https://blackbirdme.com/
+    description: Provides on-set VFX supervision, compositing and animated graphics for film, television and commercial productions.
+    hq:
+      country: United States
+      city: Atlanta
+    disciplines:
+      - vfx
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - advertising
+    added_at: '2026-12-30T06:28:05.154Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: ShockBox
+    url: https://www.shockboxvfx.com/
+    description: Creates visual effects, main titles and 2D and 3D animation for film, television and corporate clients.
+    hq:
+      country: United States
+      city: Atlanta
+    offices:
+      - city: New York City
+        country: United States
+      - city: Los Angeles
+        country: United States
+    disciplines:
+      - vfx
+      - motion-design
+      - title-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - brand
+    added_at: '2026-12-30T06:28:05.155Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: AFD Creative
+    url: https://www.afdcreative.com/
+    description: Produces motion design, animation and immersive media alongside film and video projects.
+    hq:
+      country: United States
+      city: Boston
+    disciplines:
+      - motion-design
+      - experiential
+    added_at: '2026-12-30T06:28:05.156Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Mass FX Media
+    url: https://www.massfxmedia.com/
+    description: Creates visual effects, animation and motion graphics for documentaries, television and brand campaigns.
+    hq:
+      city: Denver
+      country: United States
+    disciplines:
+      - vfx
+      - motion-design
+    markets:
+      - film
+      - episodic
+      - advertising
+    notable:
+      - The Grab
+    added_at: '2026-12-30T06:28:05.157Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Midnight Snacks
+    url: https://www.midnight-snacks.com/
+    description: Produces animated explainers, product demos and widescreen event graphics, with compositing and visual effects cleanup.
+    hq:
+      city: Denver
+      country: United States
+    disciplines:
+      - motion-design
+      - vfx
+      - experiential
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.158Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Madeby
+    url: https://www.madeby.tv/
+    description: Creates animated software demos, product launch videos and illustrated explainers for brands.
+    hq:
+      city: Salt Lake City
+      country: United States
+    disciplines:
+      - motion-design
+      - 3d-animation
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.159Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Chaz Studios
+    url: https://chazstudios.io/
+    description: Creates interactive animations, product motion graphics and brand films for enterprise software companies.
+    hq:
+      country: United States
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.160Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Watts Media
+    url: https://www.wearewatts.com/
+    description: Produces 2D and 3D motion graphics for corporate films, product videos and brand campaigns.
+    hq:
+      city: Seattle
+      country: United States
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.161Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LightBuddy Studios
+    url: https://www.lightbuddystudios.com/
+    description: Combines CG and practical effects with live footage for commercials, films and television.
+    hq:
+      city: Seattle
+      country: United States
+    disciplines:
+      - vfx
+      - cg
+      - motion-design
+    markets:
+      - advertising
+      - film
+      - episodic
+    added_at: '2026-12-30T06:28:05.162Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Victory Studios
+    url: https://www.victorystudios.com/
+    description: Creates motion graphics, 3D animation and visual effects composites for video productions.
+    hq:
+      city: Seattle
+      country: United States
+    disciplines:
+      - motion-design
+      - 3d-animation
+      - vfx
+    added_at: '2026-12-30T06:28:05.163Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Motion FX Studio
+    url: https://www.mfxstudio.com/
+    description: Produces 2D and 3D animations, motion graphics and animated logos for brands.
+    hq:
+      city: Seattle
+      country: United States
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.164Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: The Other House
+    url: https://theotherhouse.com/
+    description: Designs motion graphics, brand identities and visual effects for commercial productions.
+    hq:
+      city: Portland
+      country: United States
+    disciplines:
+      - motion-design
+      - vfx
+    markets:
+      - brand
+      - advertising
+    founded: 2011
+    added_at: '2026-12-30T06:28:05.165Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Abstract Frame
+    url: https://www.abstractframe.com/
+    description: Produces visual effects for feature films, television and commercials with a distributed team of artists.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - vfx
+    markets:
+      - film
+      - episodic
+      - advertising
+    added_at: '2026-12-30T06:28:05.166Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Canimagine FX
+    url: https://www.canimaginefx.com/
+    description: Creates digital environments, screen replacements and effects simulations for independent films, series and commercials.
+    hq:
+      city: Los Angeles
+      country: United States
+    disciplines:
+      - vfx
+    markets:
+      - film
+      - episodic
+      - advertising
+    added_at: '2026-12-30T06:28:05.167Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Shepherd VFX
+    url: https://www.shepherdvfx.com/
+    description: Provides on-set visual effects supervision, compositing and finishing for commercials.
+    hq:
+      city: Santa Monica
+      country: United States
+    disciplines:
+      - vfx
+    markets:
+      - advertising
+    founded: 2019
+    added_at: '2026-12-30T06:28:05.168Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Inside Job Films
+    url: https://www.insidejobvfx.com/
+    description: Produces photorealistic product renders and 3D animation for television ads and visual effects for independent films.
+    hq:
+      country: United States
+    disciplines:
+      - cg
+      - product-viz
+      - 3d-animation
+      - vfx
+    markets:
+      - advertising
+      - film
+    notable:
+      - Shark
+      - Ninja
+    added_at: '2026-12-30T06:28:05.169Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Katana Studio
+    url: https://www.katanaus.com/
+    description: Builds, lights and renders CG imagery and 3D animations for brands.
+    hq:
+      city: Tustin
+      country: United States
+    disciplines:
+      - cg
+      - 3d-animation
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.170Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: VIZTEK Studios
+    url: https://viztekstudios.com/
+    description: Designs sports broadcast graphics, animated 3D billboards and visual effects for commercials.
+    hq:
+      country: United States
+    disciplines:
+      - motion-design
+      - title-design
+      - vfx
+      - cg
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Phoenix Suns
+      - Michigan State Spartans
+    added_at: '2026-12-30T06:28:05.171Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

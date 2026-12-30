@@ -571,3 +571,142 @@ studios:
     added_at: '2026-12-30T05:38:43.874Z'
     url_status: ok
     url_last_verified: '2026-12-30'
+  - name: New Amsterdam
+    url: https://newamsterdam.pl/
+    description: Designs museum exhibits with interactive displays, sound and architectural projection mapping.
+    hq:
+      city: Kraków
+      country: Poland
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Centennial Hall
+      - Wawel Międzymurze
+    added_at: '2026-12-30T06:15:44.819Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Imerton
+    url: https://imerton.pl/
+    description: Designs and builds museum exhibitions with interactive multimedia stations and physical scenery.
+    hq:
+      city: Wrocław
+      country: Poland
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T06:15:44.820Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: deeper.vision
+    url: https://deeper.vision/
+    description: Builds light installations and interactive projections for festivals, institutions and brand events.
+    hq:
+      city: Prague
+      country: Czech Republic
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T06:15:44.821Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 3dsense
+    url: https://3dsense.cz/
+    description: Creates interactive museum exhibits, projection mapping, light installations and AR and VR applications.
+    hq:
+      city: Prague
+      country: Czech Republic
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    added_at: '2026-12-30T06:15:44.822Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LaLuz Visual Studio
+    url: https://laluz.hu/
+    description: Designs architectural projection mapping and light paintings for festivals, concerts and public celebrations.
+    hq:
+      city: Budapest
+      country: Hungary
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T06:15:44.823Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Freelusion
+    url: https://freelusion.com/
+    description: Combines dance choreography with animated projections and interactive stage visuals for theatre and live shows.
+    hq:
+      city: Budapest
+      country: Hungary
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T06:15:44.824Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Prizma Visuals
+    url: https://prizmavisuals.com/
+    description: Develops sound-reactive installations, live visuals and projection mapping for domes and festival stages.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - The Dome at Ozora Festival
+    added_at: '2026-12-30T06:15:44.825Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LIGHTWORK
+    url: https://lightwork.bg/
+    description: Animates building facades with 3D projection mapping and combines projections with LED screens for indoor shows.
+    hq:
+      city: Sofia
+      country: Bulgaria
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T06:15:44.826Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Digital Mind
+    url: https://www.digitalmind.rs/
+    description: Develops multi-touch exhibits, motion-controlled games and mixed reality experiences for museums and brands.
+    hq:
+      city: Belgrade
+      country: Serbia
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    added_at: '2026-12-30T06:15:44.827Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MP-STUDIO
+    url: https://mp-studio.eu/
+    description: Produces architectural projection mapping, visual effects and interactive exhibitions for festivals and public events.
+    hq:
+      city: Sofia
+      country: Bulgaria
+    disciplines:
+      - experiential
+      - interactive
+      - vfx
+    added_at: '2026-12-30T06:15:44.828Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: HoPro
+    url: https://hopro.lt/
+    description: Designs and builds interactive exhibitions and multimedia installations for museums and visitor centres.
+    hq:
+      city: Vilnius
+      country: Lithuania
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T06:15:44.829Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

@@ -1,0 +1,761 @@
+studios:
+  - name: Phantasya
+    url: https://phantasya.it/
+    description: Designs multimedia exhibitions with interactive installations, holograms and projection mapping for art and cultural venues.
+    hq:
+      country: Italy
+      city: Naples
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - 'Dalí: Spellbound'
+    added_at: '2026-12-30T06:15:44.930Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Girasomnis
+    url: https://girasomnis.com/
+    description: Combines live dance with projection mapping and digital stage effects for corporate shows and events.
+    hq:
+      country: Spain
+      city: Valencia
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T06:15:44.931Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Blit Studio
+    url: https://blit.studio/
+    description: Creates interactive art installations, VR experiences and projection mapping for dining and exhibition spaces.
+    hq:
+      country: Spain
+      city: Barcelona
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    notable:
+      - ECHOES
+      - Horitzó
+      - Forced to Hope
+      - Data-Ism
+    added_at: '2026-12-30T06:15:44.932Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: QatroGatos Pixel Factory
+    url: https://qatrogatos.com/
+    description: Creates 3D animation, façade projection mapping and interactive environments in Unity and Unreal Engine.
+    hq:
+      country: Spain
+      city: A Coruña
+    disciplines:
+      - 3d-animation
+      - experiential
+      - interactive
+      - xr
+    added_at: '2026-12-30T06:15:44.933Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Content.Or
+    url: https://www.contentor.pt/
+    description: Combines animation, video and 3D imagery in projection mapping for buildings, objects and event spaces.
+    hq:
+      country: Portugal
+      city: Oeiras
+    disciplines:
+      - experiential
+      - motion-design
+    added_at: '2026-12-30T06:15:44.934Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: RSB
+    url: https://rsb.pt/
+    description: Develops projected animations, virtual presenters and interactive exhibits for corporate events and trade show stands.
+    hq:
+      country: Portugal
+      city: Porto
+    offices:
+      - city: Lisbon
+        country: Portugal
+    disciplines:
+      - experiential
+      - interactive
+    notable:
+      - Coca-Cola
+    added_at: '2026-12-30T06:15:44.935Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Profuse Audiovisual
+    url: https://www.profuse.es/
+    description: Creates projection mapping, holographic presentations and interactive installations for conferences and corporate events.
+    hq:
+      country: Spain
+      city: Camas
+    offices:
+      - city: Madrid
+        country: Spain
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T06:15:44.936Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Útopi
+    url: https://utopi.es/
+    description: Produces projection mapping, digital stage scenery and interactive stories for cultural heritage and performing arts projects.
+    hq:
+      country: Spain
+      city: Granada
+    disciplines:
+      - experiential
+      - interactive
+    added_at: '2026-12-30T06:15:44.937Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: RUGE Audiovisuales
+    url: https://www.rugeaudiovisuales.com/
+    description: Produces architectural projection mapping and tabletop projections synchronized with sound and physical effects.
+    hq:
+      country: Spain
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T06:15:44.938Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: V.P.M
+    url: https://vpm.cat/
+    description: Creates generative visuals, architectural projection mapping and interactive audiovisual pieces for international light festivals.
+    hq:
+      country: Spain
+    disciplines:
+      - interactive
+      - experiential
+      - vfx
+    founded: 2014
+    notable:
+      - Lambda (Waves of Matter)
+      - Iterations
+      - Aporia
+    added_at: '2026-12-30T06:15:44.939Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Visual Tempo
+    url: https://visualtempo.es/
+    description: Designs projection mapping for vehicles and event spaces with a team of visual artists and projection technicians.
+    hq:
+      country: Spain
+      city: Barcelona
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T06:15:44.940Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Maxina
+    url: https://maxina.es/
+    description: Develops virtual reality experiences and immersive exhibitions about Galician culture and history.
+    hq:
+      country: Spain
+      city: Santiago de Compostela
+    disciplines:
+      - xr
+      - experiential
+    notable:
+      - Orixes
+      - Castelao. Mirar por Galicia
+    added_at: '2026-12-30T06:15:44.941Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lightscape
+    url: https://www.lightscape.ie/
+    description: Creates live tour visuals, projection mapping for stadiums and interactive LED installations.
+    hq:
+      city: Dublin
+      country: Ireland
+    disciplines:
+      - motion-design
+      - experiential
+      - interactive
+    notable:
+      - Hozier Unreal Unearth World Tour 25
+      - Thomond Park Stadium Projection
+      - LED Cube
+    added_at: '2026-12-30T06:15:44.942Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Solasine Labs
+    url: https://www.solasine.com/
+    description: Builds interactive installations, architectural projection mapping and augmented reality experiences for festivals, museums and brands.
+    hq:
+      city: Dublin
+      country: Ireland
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    notable:
+      - Dublin Winter Lights
+    added_at: '2026-12-30T06:15:44.943Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: BCVR Immersive
+    url: https://www.bcvr.io/
+    description: Models buildings for projection mapping and synchronizes animation with soundtracks for festivals and museums.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - xr
+    founded: 2019
+    notable:
+      - Innercube
+    added_at: '2026-12-30T06:15:44.944Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Voxel Studio
+    url: https://www.voxelstudio.co.uk/
+    description: Develops touch tables, VR exhibits, motion graphics and projection mapping for museums and visitor attractions.
+    hq:
+      city: Stoke-on-Trent
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+      - motion-design
+      - xr
+    notable:
+      - 'Dexter: The Experience'
+      - Hiscox - The Control Room
+    added_at: '2026-12-30T06:15:44.945Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Genetic Moo
+    url: https://www.geneticmoo.com/
+    description: Codes interactive environments where museum visitors play with simulated creatures and video game imagery.
+    hq:
+      city: Margate
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Microworld
+      - Magic Place
+    added_at: '2026-12-30T06:15:44.946Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Octopus Immersive
+    url: https://octopusimmersive.co.uk/
+    description: Uses robotics and custom software to make interactive installations and mixed reality performances that respond to audiences.
+    hq:
+      city: Bristol
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    added_at: '2026-12-30T06:15:44.947Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: ONYVA! Studio
+    url: https://www.onyva.studio/
+    description: Creates immersive light installations, virtual reality experiences and animated stage backdrops.
+    hq:
+      city: Leeds
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - xr
+    notable:
+      - Eternal Ensemble
+      - My Seagrass Adventure
+      - PEEL Fusion
+    added_at: '2026-12-30T06:15:44.948Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: AVimmerse
+    url: https://www.avimmerse.co.uk/
+    description: Develops interactive XR experiences for heritage sites, universities and community history projects.
+    hq:
+      city: Manchester
+      country: United Kingdom
+    disciplines:
+      - xr
+      - interactive
+    notable:
+      - Warrington Castle Project
+    added_at: '2026-12-30T06:15:44.949Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bright Side Studios
+    url: https://www.brightsidestudios.co.uk/
+    description: Makes animations for architectural projection mapping, holographic displays and water screens at festivals and museums.
+    hq:
+      city: Edinburgh
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - motion-design
+    notable:
+      - The Enchanted Forest
+      - Edinburgh Science Festival - Elemental
+    added_at: '2026-12-30T06:15:44.950Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MY10Productions
+    url: https://my10productions.co.uk/
+    description: Produces building projection mapping shows and films for festivals and campus openings.
+    hq:
+      city: Northampton
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - live-action
+    added_at: '2026-12-30T06:15:44.951Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Peel X
+    url: https://peelx.co.uk/
+    description: Builds augmented reality apps and interactive storytelling experiences for cultural and educational institutions.
+    hq:
+      city: Skipton
+      country: United Kingdom
+    disciplines:
+      - xr
+      - interactive
+    added_at: '2026-12-30T06:15:44.952Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Experience Studios
+    url: https://www.experience-studios.com/
+    description: Combines hand-drawn animation and motion capture with live visual programming, lighting and laser design for concerts.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - experiential
+      - mocap
+      - motion-design
+    notable:
+      - Sammy Virji at O2 Brixton Academy
+    added_at: '2026-12-30T06:15:44.953Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Visual Impact Productions
+    url: https://visualimpactproduction.com/
+    description: Develops interactive installations for visitor attractions and creates real-time visuals and live camera effects for concert tours.
+    hq:
+      country: United Kingdom
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - 50 Cent Legacy Tour
+      - Shawn Mendes On the Road Again Tour
+    added_at: '2026-12-30T06:15:44.954Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Two Suns Creative
+    url: https://twosuns.agency/
+    description: Creates concert visuals that combine live camera feeds, animated textures, stop motion and lyric graphics.
+    hq:
+      city: London
+      country: United Kingdom
+    disciplines:
+      - motion-design
+      - experiential
+      - stop-motion
+    notable:
+      - Sugababes 2025 UK and EU arena tour
+    added_at: '2026-12-30T06:15:44.955Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Trivium Interactive
+    url: https://www.triviuminteractive.com/
+    description: Develops touchscreen games, interactive databases and media shows for museum galleries.
+    hq:
+      country: United States
+      city: Boston
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Museum of Exploration
+    added_at: '2026-12-30T06:15:44.956Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: RLMG
+    url: https://www.rlmg.com/
+    description: Creates interactive exhibits, films and immersive installations for museums and visitor centers.
+    hq:
+      country: United States
+      city: Watertown
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Ruckus!
+      - Elk Country Visitor Center
+    added_at: '2026-12-30T06:15:44.957Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Digital Ambiance
+    url: https://digitalambiance.com/
+    description: Builds responsive architectural lighting and projection installations for public spaces, workplaces and hospitality venues.
+    hq:
+      country: United States
+      city: Berkeley
+    disciplines:
+      - interactive
+      - experiential
+    markets:
+      - brand
+    notable:
+      - The Lagunitas Experience
+      - Strata
+    added_at: '2026-12-30T06:15:44.958Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Luminary Design Co.
+    url: https://www.luminarydesign.com/
+    description: Creates interactive installations and augmented reality displays for retailers, museums and sports venues.
+    hq:
+      country: United States
+      city: Baton Rouge
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    markets:
+      - brand
+    notable:
+      - Connectopia
+      - Watercolors
+    added_at: '2026-12-30T06:15:44.959Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Breeze Creative
+    url: https://www.breezecreative.com/
+    description: Develops motion-sensitive projection games and augmented reality sandboxes for museums and play spaces.
+    hq:
+      country: United States
+      city: Miami
+    disciplines:
+      - interactive
+      - experiential
+      - xr
+    notable:
+      - Draw Alive
+      - Animated Sandbox
+      - Build Alive
+    added_at: '2026-12-30T06:15:44.960Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Spotted Yeti Media
+    url: https://www.spottedyeti.com/
+    description: Produces marketing videos and designs projection mapping shows for public art festivals.
+    hq:
+      country: United States
+      city: Covington
+    disciplines:
+      - experiential
+      - live-action
+    markets:
+      - brand
+    notable:
+      - Celestial Serenade
+    added_at: '2026-12-30T06:15:44.961Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Future House Studios
+    url: https://www.futurehousestudios.com/
+    description: Produces in-game animation, trailers and interactive experiences for game developers and theme parks.
+    hq:
+      country: United States
+      city: Pleasant Grove
+    disciplines:
+      - interactive
+      - experiential
+      - outsourcing
+      - xr
+    markets:
+      - games
+    added_at: '2026-12-30T06:15:44.962Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Mad Systems
+    url: https://madsystems.com/
+    description: Programs interactive exhibits and builds audiovisual systems for museums, visitor centers and themed attractions.
+    hq:
+      country: United States
+      city: Orange
+    disciplines:
+      - interactive
+      - experiential
+    added_at: '2026-12-30T06:15:44.963Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Electric Playhouse
+    url: https://www.electricplayhouse.com/
+    description: Designs immersive games and interactive environments for museums, schools and traveling exhibitions.
+    hq:
+      country: United States
+      city: Albuquerque
+    disciplines:
+      - interactive
+      - experiential
+    notable:
+      - Electric Playhouse Travels
+      - Bisti Beast
+    added_at: '2026-12-30T06:15:44.964Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: G&A Strategy and Design
+    url: https://gallagherdesign.com/
+    description: Designs exhibitions and produces digital media for museums and cultural institutions.
+    hq:
+      country: United States
+    disciplines:
+      - experiential
+    notable:
+      - National Medal of Honor Museum
+    added_at: '2026-12-30T06:15:44.965Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Quixotic
+    url: https://www.quixoticfusion.com/
+    description: Combines projection mapping, aerial performance, dance and live music in stage shows and brand launches.
+    hq:
+      country: United States
+      city: Kansas City
+    disciplines:
+      - experiential
+    markets:
+      - brand
+    notable:
+      - Winterland
+      - Dark Forest
+    added_at: '2026-12-30T06:15:44.966Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DWP LIVE
+    url: https://dwplive.com/
+    description: Produces projection mapping and live visuals for performances and immersive installations.
+    hq:
+      country: United States
+      city: Nashville
+    disciplines:
+      - experiential
+    notable:
+      - Genesis
+    added_at: '2026-12-30T06:15:44.967Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lightswitch
+    url: https://lightswitch.net/
+    description: Designs lighting and visual media for concert tours, museum exhibits and live events.
+    hq:
+      country: United States
+    disciplines:
+      - experiential
+    added_at: '2026-12-30T06:15:44.968Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DMP Media
+    url: https://www.dmpmedia.co.za/
+    description: Creates architectural renderings, video walkthroughs and virtual reality presentations for property developers and architects.
+    hq:
+      city: Stellenbosch
+      country: South Africa
+    disciplines:
+      - archviz
+      - xr
+      - cg
+    markets:
+      - real-estate
+    added_at: '2026-12-30T06:28:04.884Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Epitome Studios
+    url: https://thisisepitome.com/
+    description: Produces visual effects and motion graphics for commercials, music videos and branded films.
+    hq:
+      city: Cape Town
+      country: South Africa
+    disciplines:
+      - vfx
+      - motion-design
+      - live-action
+    markets:
+      - advertising
+      - music-video
+      - brand
+    added_at: '2026-12-30T06:28:04.885Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Partners in Crime
+    url: https://studio-pic.com/
+    description: Creates CGI product imagery, animation and motion design for technology, cosmetics and furniture brands.
+    hq:
+      city: Cape Town
+      country: South Africa
+    disciplines:
+      - cg
+      - product-viz
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    notable:
+      - SkinCeuticals
+      - Intel
+      - Kramer
+      - IBM
+    added_at: '2026-12-30T06:28:04.886Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Meshratio Animation Studios
+    url: https://meshratio.com/
+    description: Produces 3D animation, motion graphics, visual effects and virtual reality experiences for brands.
+    hq:
+      city: Lagos
+      country: Nigeria
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - vfx
+      - xr
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:04.887Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Related Motion Studio
+    url: https://relatedmotionstudios.com/
+    description: Directs brand films and develops motion identities and interactive 3D web experiences.
+    hq:
+      city: Lagos
+      country: Nigeria
+    disciplines:
+      - motion-design
+      - interactive
+      - live-action
+    markets:
+      - brand
+    founded: 2024
+    notable:
+      - Okurase Rum Tide Lines
+    added_at: '2026-12-30T06:28:04.888Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Nairoreel Productions
+    url: https://nairoreelproductions.com/
+    description: Makes animated commercials, CG short films and product visualizations for East African clients.
+    hq:
+      city: Nairobi
+      country: Kenya
+    disciplines:
+      - 3d-animation
+      - vfx
+      - motion-design
+      - product-viz
+      - cg
+    markets:
+      - advertising
+      - film
+      - brand
+    notable:
+      - Tranzit
+      - KFC
+      - Reload KE
+    added_at: '2026-12-30T06:28:04.889Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Skylit Creations
+    url: https://www.skylitcreations.com/
+    description: Produces animated short films and motion graphics for organizations communicating research and environmental issues.
+    hq:
+      city: Nairobi
+      country: Kenya
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - motion-design
+    markets:
+      - film
+      - medical-science
+    notable:
+      - The Last Ticket
+    added_at: '2026-12-30T06:28:04.890Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Nuts
+    url: https://nuts-vfx.com/
+    description: Creates CG product stills, animation and visual effects for print, outdoor, digital and television campaigns.
+    hq:
+      city: Cairo
+      country: Egypt
+    disciplines:
+      - cg
+      - 3d-animation
+      - product-viz
+      - vfx
+    markets:
+      - advertising
+    founded: 2015
+    notable:
+      - Almarai
+      - Visa
+      - Nestlé
+    added_at: '2026-12-30T06:28:04.891Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Sheen Studios
+    url: https://www.sheenstudios.net/
+    description: Provides visual effects, animation, editing and color grading for commercials, films, television and music videos.
+    hq:
+      city: 6th of October City
+      country: Egypt
+    disciplines:
+      - vfx
+    markets:
+      - advertising
+      - film
+      - episodic
+      - music-video
+    added_at: '2026-12-30T06:28:04.892Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Scale Creation
+    url: https://scalecreation.com/
+    description: Produces commercials and corporate documentaries with in-house compositing and visual effects.
+    hq:
+      city: Cairo
+      country: Egypt
+    disciplines:
+      - live-action
+      - vfx
+    markets:
+      - advertising
+      - brand
+    notable:
+      - KAYAN International Trade
+    added_at: '2026-12-30T06:28:04.893Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Pix and Love
+    url: https://pixandlove.net/
+    description: Produces 3D animation and visual effects for advertisers and agencies.
+    hq:
+      city: Casablanca
+      country: Morocco
+    disciplines:
+      - 3d-animation
+      - vfx
+    markets:
+      - advertising
+    added_at: '2026-12-30T06:28:04.894Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

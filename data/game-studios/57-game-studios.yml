@@ -303,6 +303,7 @@ studios:
       country: Czech Republic
     segments:
       - indie
+      - vr
     platforms:
       - pc
       - console
@@ -832,6 +833,7 @@ studios:
       country: Finland
     segments:
       - indie
+      - simulation
     platforms:
       - pc
     founded: 2014

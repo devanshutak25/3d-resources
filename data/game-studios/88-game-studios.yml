@@ -1,0 +1,794 @@
+studios:
+  - name: Supercosi
+    url: https://www.supercosi.com/
+    description: Makes casual mobile games including multiplayer dice games.
+    hq:
+      country: France
+      city: Paris
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2021
+    notable:
+      - 'Yatzy Royale: Dice Game Online'
+    added_at: '2026-12-30T06:53:30.667Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: IsCool Entertainment
+    url: https://www.iscoolentertainment.com/
+    description: Creates free-to-play word puzzles and social card games for phones and tablets.
+    hq:
+      country: France
+      city: Paris
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Garden of Words
+      - Wordox
+      - Chicken & Egg Puzzle
+    added_at: '2026-12-30T06:53:30.668Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: WanadevStudio
+    url: https://wanadevstudio.com/en/
+    description: Develops rhythm racing, survival horror and strategy games for PC and VR.
+    hq:
+      country: France
+      city: Lyon
+    segments:
+      - indie
+      - vr
+    platforms:
+      - pc
+      - vr
+    notable:
+      - Ragnarock
+      - 'Propagation: Paradise Hotel'
+      - 'Vestiges: Fallen Tribes'
+    added_at: '2026-12-30T06:53:30.669Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Miju Games
+    url: https://mijugames.com/
+    description: Develops survival crafting games in which players build bases and terraform planets.
+    hq:
+      country: France
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+      - console
+    notable:
+      - The Planet Crafter
+    added_at: '2026-12-30T06:53:30.670Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Frozax Games
+    url: https://frozax.com/
+    description: Makes logic puzzles for mobile, PC and Nintendo Switch.
+    hq:
+      country: France
+      city: Lyon
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - console
+      - mobile
+    founded: 2019
+    notable:
+      - Tents and Trees
+    added_at: '2026-12-30T06:53:30.671Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Mobigame
+    url: https://mobigame.net/
+    description: Develops mobile arcade games including endless runners and puzzle platformers.
+    hq:
+      country: France
+      city: Paris
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Zombie Tsunami
+      - EDGE
+      - EDGE Extended
+    added_at: '2026-12-30T06:53:30.672Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Valem Studio
+    url: https://valemstudio.com/
+    description: Develops and co-develops virtual and mixed reality games including narrative detective adventures.
+    hq:
+      country: Belgium
+      city: Liège
+    segments:
+      - indie
+      - vr
+      - co-dev
+    platforms:
+      - pc
+      - vr
+    notable:
+      - Detective VR
+    added_at: '2026-12-30T06:53:30.673Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Fire Foot Studios
+    url: https://firefootstudios.com/
+    description: Makes cooperative survival horror games in which players solve puzzles while evading enemies.
+    hq:
+      country: Belgium
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Jester: A Foolish Ritual'
+    added_at: '2026-12-30T06:53:30.674Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Baviux
+    url: https://baviux.com/
+    description: Develops casual mobile games including arcade platformers and bubble shooters.
+    hq:
+      country: Spain
+      city: Elche
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Trog Smash Island
+    added_at: '2026-12-30T06:53:30.675Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Malapata Studio
+    url: https://malapatastudio.com/booknook/
+    description: Makes puzzle games about arranging belongings and decorating small spaces.
+    hq:
+      country: Spain
+      city: Málaga
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Camper Van: Make it Home'
+    added_at: '2026-12-30T06:53:30.676Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Platonic Games
+    url: https://platonicgames.com/
+    description: Develops casual mobile games about collecting and caring for virtual pets.
+    hq:
+      country: Spain
+      city: Madrid
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2015
+    notable:
+      - Sailor Cats
+    added_at: '2026-12-30T06:53:30.677Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Chorrus Games
+    url: https://chorrusgames.com/
+    description: Creates action platformers for mobile devices and licenses HTML5 games for browsers.
+    hq:
+      country: Spain
+      city: Collado Villalba
+    segments:
+      - mobile
+      - indie
+    platforms:
+      - mobile
+      - web
+    notable:
+      - Unbroken Soul
+      - Super Oscar
+    added_at: '2026-12-30T06:53:30.678Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Noxfall Studios
+    url: https://noxfallstudios.com/
+    description: Develops survival roguelites inspired by Norse mythology.
+    hq:
+      country: Spain
+      city: Madrid
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2018
+    notable:
+      - 'Nordic Ashes: Survivors of Ragnarok'
+    added_at: '2026-12-30T06:53:30.679Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: AstralShift
+    url: https://astralshiftpro.com/
+    description: Develops narrative horror adventures and role-playing games for PC.
+    hq:
+      country: Portugal
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2022
+    notable:
+      - Little Goody Two Shoes
+      - Hell Maiden
+    added_at: '2026-12-30T06:53:30.680Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Whalestork Interactive
+    url: https://whalestork.com/
+    description: Makes hand-drawn point-and-click adventures with psychological thriller stories.
+    hq:
+      country: Portugal
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - The Night is Grey
+    added_at: '2026-12-30T06:53:30.681Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Alkimia Interactive
+    url: https://www.alkimiainteractive.com/
+    description: Develops fantasy role-playing games, including the remake of Gothic.
+    hq:
+      country: Spain
+      city: Barcelona
+    segments:
+      - aa
+    platforms:
+      - pc
+    notable:
+      - Gothic 1 Remake
+    added_at: '2026-12-30T06:53:30.682Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Infinigon Games
+    url: https://infinigongames.com/
+    description: Develops original and licensed games for PC and consoles, including cooking adventures and family sports games.
+    hq:
+      country: Spain
+      city: Barcelona
+    offices:
+      - city: Tokyo
+        country: Japan
+    segments:
+      - indie
+      - co-dev
+    platforms:
+      - pc
+      - console
+    founded: 2014
+    notable:
+      - Epic Chef
+      - 'Gigantosaurus: Dino Sports'
+    added_at: '2026-12-30T06:53:30.683Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Numantian Games
+    url: https://numantiangames.com/
+    description: Develops strategy games and role-playing games for PC, including a colony defense game set during a zombie outbreak.
+    hq:
+      country: Spain
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2013
+    notable:
+      - They Are Billions
+      - Lords of Xulima
+    added_at: '2026-12-30T06:53:30.684Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: TLR Games
+    url: https://tlrgames.com/
+    description: Creates independent PC games and co-develops narrative adventures.
+    hq:
+      country: Spain
+      city: Bilbao
+    segments:
+      - indie
+      - co-dev
+    platforms:
+      - pc
+    notable:
+      - Runeomicon
+      - The Longest Road on Earth
+    added_at: '2026-12-30T06:53:30.685Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Ellipsis
+    url: https://www.studioellipsis.com/
+    description: Develops multiplayer horror games for PC, including the upcoming squad-based extraction game Nightholme.
+    hq:
+      country: Portugal
+      city: Lisbon
+    segments:
+      - aaa
+    platforms:
+      - pc
+    parent: FunPlus
+    added_at: '2026-12-30T06:53:30.686Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Faelight Games
+    url: https://www.faelight.games/
+    description: Develops idle simulation games about building and expanding computer networks.
+    hq:
+      country: India
+      city: Vadodara
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - 'Idle Networks: Tech Tycoon'
+    added_at: '2026-12-30T06:53:30.687Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Advaita Interactive
+    url: https://advaitainteractive.com/
+    description: Creates episodic detective adventures that combine visual novel storytelling with hidden object puzzles.
+    hq:
+      country: India
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Inspectorium: Hidden Objects'
+    added_at: '2026-12-30T06:53:30.688Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MindYourLogic Studios
+    url: https://studios.mindyourlogic.com/
+    description: Makes mobile detective games in which players solve cases through riddles and logic puzzles.
+    hq:
+      country: India
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Detective IQ 3: Lost Future'
+    added_at: '2026-12-30T06:53:30.689Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tiny Tactics
+    url: https://www.tinytactics.com/
+    description: Develops match-three puzzle games with theme park building and decoration.
+    hq:
+      country: India
+      city: Hyderabad
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Match Carnival: Match 3 Game'
+    added_at: '2026-12-30T06:53:30.690Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: HFG Entertainments
+    url: https://hfgentertainments.com/
+    description: Builds mobile escape games with horror stories, hidden clues and room puzzles.
+    hq:
+      country: India
+      city: Chennai
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Horror Escape: Scary Sneak'
+    added_at: '2026-12-30T06:53:30.691Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Greysprings
+    url: https://www.greysprings.com/
+    description: Creates preschool games that teach phonics, letter tracing and coloring.
+    hq:
+      country: India
+      city: New Delhi
+    segments:
+      - mobile
+      - kids-edu
+    platforms:
+      - mobile
+    notable:
+      - ABC Phonics Tracing & Coloring
+    added_at: '2026-12-30T06:53:30.692Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Photon Tadpole
+    url: https://photontadpole.com/
+    description: Makes digital playhouses where children create characters and act out everyday stories.
+    hq:
+      country: India
+      city: Mumbai
+    segments:
+      - mobile
+      - kids-edu
+    platforms:
+      - mobile
+    notable:
+      - 'Lila’s World: Create Play Learn'
+    added_at: '2026-12-30T06:53:30.693Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: illusion Arc
+    url: https://illusionarc.com/
+    description: Develops Bengali arcade, racing and board games for mobile devices and browsers.
+    hq:
+      country: Bangladesh
+      city: Dhaka
+    segments:
+      - mobile
+    platforms:
+      - mobile
+      - web
+    notable:
+      - Khelo R
+    added_at: '2026-12-30T06:53:30.694Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SpaceTimer
+    url: https://space-timer.com/
+    description: Develops casual mobile games with international publishing partners.
+    hq:
+      country: Sri Lanka
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Million Coins
+    added_at: '2026-12-30T06:53:30.695Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Orantix
+    url: https://orantix.com/
+    description: Makes small arcade and memory games for Android phones.
+    hq:
+      country: Sri Lanka
+      city: Colombo
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Tap to Jump
+      - Memory Flip
+      - Magnet Dash
+    added_at: '2026-12-30T06:53:30.696Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: WGEN Games
+    url: https://wgen.dev/
+    description: Develops mobile puzzle and simulation games, including a laundromat management game.
+    hq:
+      country: Sri Lanka
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Washing Bad
+    added_at: '2026-12-30T06:53:30.697Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SwoyeFlabs
+    url: https://swoyeflabs.com/
+    description: Develops mobile board games, sports games and off-road driving simulations.
+    hq:
+      country: Nepal
+      city: Pokhara
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - 'Carrom Board Game: Disc Strike'
+    added_at: '2026-12-30T06:53:30.698Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gameload Studio
+    url: https://thegameload.com/
+    description: Makes truck driving and ambulance rescue simulations for Android.
+    hq:
+      country: Pakistan
+      city: Lahore
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - US Truck Driving Cargo Games
+      - City Ambulance Rescue Sim Game
+    added_at: '2026-12-30T06:53:30.699Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Standard Games Studios
+    url: https://standardgamesstudio.com/
+    description: Develops 3D racing games and train driving simulations for Android.
+    hq:
+      country: Pakistan
+      city: Lahore
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Speed Car Race 3D - Car Games
+      - Train Driver 3D - Train Games
+    added_at: '2026-12-30T06:53:30.700Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: PocketsPlay
+    url: https://www.pocketsplay.com/
+    description: Creates mobile traffic racing games and interactive fidget toys.
+    hq:
+      country: Pakistan
+      city: Lahore
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Highway Traffic Car Racing 3D
+      - Fidget Pop Master
+    added_at: '2026-12-30T06:53:30.701Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Ceylon Games
+    url: https://www.ceygames.com/
+    description: Develops mobile adaptations of traditional Sri Lankan card games and casual brain teasers.
+    hq:
+      country: Sri Lanka
+      city: Bandarawela
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Omi Game: Sinhala Card Game'
+      - 'Tricky Master: The Brain Test'
+    added_at: '2026-12-30T06:53:30.702Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Vandrouka Games
+    url: https://www.vandrouka.games/
+    description: Develops mobile merge puzzles with island exploration and building restoration.
+    hq:
+      city: Limassol
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2020
+    notable:
+      - Merge Islanders
+    added_at: '2026-12-30T06:53:30.703Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Puzzle Point
+    url: https://puzzlepoint.com/
+    description: Develops and publishes mobile match-three puzzle games.
+    hq:
+      city: Limassol
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2019
+    notable:
+      - 'Tropicmania: Match-3 Adventure'
+    added_at: '2026-12-30T06:53:30.704Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Urmobi
+    url: https://urmobi.games/
+    description: Makes casual mobile games including spot-the-difference puzzles.
+    hq:
+      city: Limassol
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Find The Difference. Spot it.
+    added_at: '2026-12-30T06:53:30.705Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Madfatcat
+    url: https://madfatcat.com/
+    description: Develops mobile games about pirate fleets, aerial combat and off-road driving.
+    hq:
+      city: Nicosia
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Privateers: Pirate Wars'
+    added_at: '2026-12-30T06:53:30.706Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: FeoFun
+    url: https://feofun.com/
+    description: Creates mobile action games and driving simulators.
+    hq:
+      city: Nicosia
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Elemental Master
+    added_at: '2026-12-30T06:53:30.707Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Advant Studio
+    url: https://advantstudio.com/
+    description: Builds casual mobile games including an idle game about becoming a video blogger.
+    hq:
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2019
+    notable:
+      - Lamar - Idle Vlogger
+    added_at: '2026-12-30T06:53:30.708Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: TOP APP GAMES
+    url: https://topapp.games/
+    description: Creates competitive mobile strategy games that combine unit merging and real-time battles.
+    hq:
+      city: Limassol
+      country: Cyprus
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - LUDUS
+    added_at: '2026-12-30T06:53:30.709Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Flying Squirrel Games Malta
+    url: https://flying-squirrel-games.com/
+    description: Develops dirt track racing games for mobile devices and provides game development and porting services.
+    hq:
+      country: Malta
+    segments:
+      - mobile
+      - co-dev
+    platforms:
+      - mobile
+    notable:
+      - Dirt Trackin 3
+    added_at: '2026-12-30T06:53:30.710Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Little Sewing Machine
+    url: https://www.littlesewingmachine.com/
+    description: Develops hand-drawn narrative horror adventures for PC and consoles.
+    hq:
+      country: Italy
+      city: Catania
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Bye Sweet Carole
+    added_at: '2026-12-30T06:53:30.711Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Crossfall Games
+    url: https://stonemachia.com/
+    description: Makes action RPGs with chess-inspired combat and environments drawn from Italian art and folklore.
+    hq:
+      country: Italy
+      city: Milan
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Stonemachia
+    added_at: '2026-12-30T06:53:30.712Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 58BLADES
+    url: https://www.58blades.com/
+    description: Develops strategy games including a first-person deckbuilder based on rock, paper, scissors.
+    hq:
+      country: Italy
+      city: Bologna
+    segments:
+      - indie
+    platforms:
+      - pc
+      - mobile
+    notable:
+      - Handmancers
+    added_at: '2026-12-30T06:53:30.713Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: CyberLab Studios
+    url: https://cyberlabstudios.dev/
+    description: Develops arcade football games for PC and helps other indie teams prototype games.
+    hq:
+      country: Italy
+      city: Catania
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Improbable Soccer
+    added_at: '2026-12-30T06:53:30.714Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Madit Entertainment
+    url: https://thehandofglory.com/
+    description: Develops point-and-click detective adventures in the Hand of Glory series.
+    hq:
+      country: Italy
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Roots in the Sky - The Hand of Glory 2
+    added_at: '2026-12-30T06:53:30.715Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tricky Tribe
+    url: https://trickytribe.com/
+    description: Develops free-to-play mobile survival games in which players manage island settlements.
+    hq:
+      country: Slovenia
+      city: Kranj
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Tinker Island
+    added_at: '2026-12-30T06:53:30.716Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

@@ -1,0 +1,806 @@
+studios:
+  - name: SKIDOS
+    url: https://skidos.com/
+    description: Creates mobile learning games for children covering math, reading and social skills.
+    hq:
+      country: Denmark
+      city: Copenhagen
+    segments:
+      - kids-edu
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - SKIDOS Kids Learning Games
+    added_at: '2026-12-30T06:53:30.767Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Trophy Games
+    url: https://trophy-games.com/
+    description: Develops mobile management simulations about running airlines, trucking companies and farms.
+    hq:
+      country: Denmark
+      city: Copenhagen
+    segments:
+      - simulation
+      - mobile
+    platforms:
+      - mobile
+    founded: 2006
+    notable:
+      - Airline Manager
+      - Farm Manager
+      - Truck Manager
+    added_at: '2026-12-30T06:53:30.768Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Keepsake Games
+    url: https://keepsake.games/
+    description: Makes cooperative space adventures where players pilot a ship and fight on foot.
+    hq:
+      country: Sweden
+      city: Stockholm
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Jump Space
+    added_at: '2026-12-30T06:53:30.769Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Vlambeer
+    url: https://www.vlambeer.com/
+    description: Makes arcade action games and roguelike shooters for PC, consoles and mobile devices.
+    hq:
+      country: Netherlands
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+      - mobile
+    notable:
+      - Nuclear Throne
+      - Super Crate Box
+      - Ridiculous Fishing
+    added_at: '2026-12-30T06:53:30.770Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Donkey Crew
+    url: https://www.donkey.team/
+    description: Develops open-world survival games that combine settlement building with real-time combat.
+    hq:
+      country: Poland
+      city: Wrocław
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Bellwright
+    added_at: '2026-12-30T06:53:30.771Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: GameHunters
+    url: https://gamehunters-studio.com/
+    description: Makes PC simulation games about workshop trades, including firearm repair and restoration.
+    hq:
+      country: Poland
+      city: Warsaw
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Gunsmith Simulator
+    added_at: '2026-12-30T06:53:30.772Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Games Incubator
+    url: https://games-i.com/
+    description: Develops and publishes simulation games about animal care, salvage and other occupations.
+    hq:
+      country: Poland
+      city: Warsaw
+    segments:
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Animal Shelter 2
+    added_at: '2026-12-30T06:53:30.773Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Mass Creation
+    url: https://www.mass-creation.com/
+    description: Develops arcade action games with cooperative play and side-scrolling combat.
+    hq:
+      country: Poland
+      city: Warsaw
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Shing!
+    added_at: '2026-12-30T06:53:30.774Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Baked Games
+    url: https://www.bakedgames.pl/
+    description: Makes first-person simulation games about the daily routines of prison officers.
+    hq:
+      country: Poland
+      city: Katowice
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Prison Simulator
+    added_at: '2026-12-30T06:53:30.775Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Split Light Studio
+    url: https://www.splitlightstudio.com/
+    description: Creates virtual reality adventures and horror games for PC headsets.
+    hq:
+      country: Poland
+      city: Słupsk
+    segments:
+      - vr
+    platforms:
+      - pc
+      - vr
+    notable:
+      - 'Pirates VR: Jolly Roger'
+    added_at: '2026-12-30T06:53:30.776Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Play2Chill
+    url: https://www.play2chill.com/
+    description: Develops historical city builders and vehicle repair simulators for PC.
+    hq:
+      country: Poland
+      city: Warsaw
+    segments:
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - 'Aztecs: The Last Sun'
+    added_at: '2026-12-30T06:53:30.777Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Wooden Alien
+    url: https://www.woodenalien.com/
+    description: Makes tactical survival games that combine turn-based combat with social relationships.
+    hq:
+      country: Poland
+      city: Kraków
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Space Prison
+    added_at: '2026-12-30T06:53:30.778Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kube Games
+    url: https://imperiumsgame.com/
+    description: Develops historical turn-based strategy games about diplomacy, trade and warfare.
+    hq:
+      country: Czech Republic
+      city: Prague
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Imperiums: Greek Wars'
+    added_at: '2026-12-30T06:53:30.779Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Angry Cat Studios
+    url: https://angrycatstudios.com/
+    description: Develops tactical PC games with squad combat and turn-based missions.
+    hq:
+      country: Hungary
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2015
+    notable:
+      - 'USC: Counterforce'
+    added_at: '2026-12-30T06:53:30.780Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DeGenerals
+    url: https://degenerals.com/
+    description: Develops military simulation games about restoring tanks and commanding them in battle.
+    hq:
+      country: Poland
+      city: Łódź
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Tank Mechanic Simulator
+    added_at: '2026-12-30T06:53:30.781Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Superkami
+    url: https://superkami.games/
+    description: Develops open-world survival games with village management and cooperative play.
+    hq:
+      country: Poland
+      city: Warsaw
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Sengoku Dynasty
+    added_at: '2026-12-30T06:53:30.782Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: HypnoticAnts
+    url: https://hypnoticants.com/
+    description: Co-develops PC simulation games about demolition, salvage and recycling.
+    hq:
+      country: Poland
+    segments:
+      - co-dev
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Deconstruction Simulator
+      - Ship Graveyard Simulator 2
+    added_at: '2026-12-30T06:53:30.783Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bartoš Studio
+    url: https://bartos-studio.com/
+    description: Creates virtual reality puzzle games that use motion controls for swordplay and throwing.
+    hq:
+      country: Slovakia
+      city: Trnava
+    segments:
+      - indie
+      - vr
+    platforms:
+      - pc
+      - vr
+    notable:
+      - Tengutana
+    added_at: '2026-12-30T06:53:30.784Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Nanopike
+    url: https://nanopike.com/galaxyhighways/
+    description: Develops twin-stick space shooters for PC.
+    hq:
+      country: Slovakia
+      city: Košice
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Galaxy Highways
+    added_at: '2026-12-30T06:53:30.785Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kiragames
+    url: https://kiragames.com/
+    description: Develops sliding block puzzles and other logic games for mobile players.
+    hq:
+      country: Thailand
+      city: Nakhon Ratchasima
+    offices:
+      - city: Chiang Mai
+        country: Thailand
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - mobile
+    founded: 2009
+    notable:
+      - Unblock Me
+    added_at: '2026-12-30T06:53:30.786Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Debuz
+    url: https://www.debuz.com/
+    description: Develops online role-playing games and Roblox experiences, including the long-running Thai MMORPG Asura Online.
+    hq:
+      country: Thailand
+      city: Bangkok
+    segments:
+      - mobile
+      - ugc
+    platforms:
+      - pc
+      - mobile
+    founded: 2001
+    notable:
+      - Asura Online
+    added_at: '2026-12-30T06:53:30.787Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Divmob
+    url: https://divmob.com/
+    description: Makes mobile action RPGs, side-scrolling strategy games and zombie shooters.
+    hq:
+      country: Vietnam
+      city: Ho Chi Minh City
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2012
+    notable:
+      - 'Heroes Infinity: Super Heroes'
+      - Zombie Age 3
+      - Epic Heroes War
+    added_at: '2026-12-30T06:53:30.788Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Suga Studio
+    url: https://imba.co/
+    description: Develops mobile games ranging from roguelike archery combat to home decoration puzzles.
+    hq:
+      country: Singapore
+      city: Singapore
+    offices:
+      - city: Ho Chi Minh City
+        country: Vietnam
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Archer Hunter - Adventure Game
+    added_at: '2026-12-30T06:53:30.789Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Nexar Games
+    url: https://nexargames.com/en/
+    description: Develops and publishes mobile games including zombie survival shooters and strategy games.
+    hq:
+      country: Vietnam
+      city: Hanoi
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'MineZ Survivor: Shooting RPG'
+    added_at: '2026-12-30T06:53:30.790Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Own Games
+    url: https://own-games.com/
+    description: Makes mobile games inspired by Indonesian food, toys and everyday life, including a food stall management game.
+    hq:
+      country: Indonesia
+      city: Bandung
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Tahu Bulat
+    added_at: '2026-12-30T06:53:30.791Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Maleo
+    url: https://bussimulator.id/
+    description: Develops a bus driving simulator with Indonesian routes, custom liveries and online multiplayer.
+    hq:
+      country: Indonesia
+      city: Surabaya
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Bus Simulator Indonesia
+    added_at: '2026-12-30T06:53:30.792Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gemmob Studio
+    url: https://gemmob.com/
+    description: Builds mobile action games including side-scrolling combat games and space shooters.
+    hq:
+      country: Vietnam
+      city: Hanoi
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Overdrive II: Shadow Battle'
+    added_at: '2026-12-30T06:53:30.793Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: CMZ Soft
+    url: https://cmzsoft.com/en
+    description: Designs casual puzzle games for phones, including 3D block sorting games.
+    hq:
+      country: Vietnam
+      city: Hanoi
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2025
+    notable:
+      - 'Cube Tidy: Sort & Fill'
+    added_at: '2026-12-30T06:53:30.794Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Minder Games
+    url: https://minder.studio/
+    description: Creates mobile puzzles about organizing objects and sorting colors in 3D.
+    hq:
+      country: Vietnam
+      city: Hanoi
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Neatnest: Fridge Organizing 3D'
+      - 'Gemsculpt: 3D Color Sort'
+    added_at: '2026-12-30T06:53:30.795Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Vemarix
+    url: https://vemarix.com/
+    description: Develops color sorting games and collections of offline puzzles for mobile devices.
+    hq:
+      country: Vietnam
+      city: Hanoi
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Bird Puzzle - Color Game
+      - Puzex - Games Without Internet
+    added_at: '2026-12-30T06:53:30.796Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Momin Games
+    url: https://momin.games/en
+    description: Develops mobile merge and sorting puzzles and builds casual games for international publishers.
+    hq:
+      country: Vietnam
+      city: Hanoi
+    segments:
+      - mobile
+      - co-dev
+    platforms:
+      - mobile
+    notable:
+      - 'Squishy Merge: Sort Buddies'
+      - 'Hole Fusion: BlockPuzzle'
+    added_at: '2026-12-30T06:53:30.797Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Solitary Studios
+    url: https://www.solitarystudios.games/
+    description: Creates horror games for Windows in which players investigate unsettling events and spot anomalies.
+    hq:
+      country: Philippines
+      city: Los Baños
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2019
+    notable:
+      - That's Not My Mom!
+    added_at: '2026-12-30T06:53:30.798Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Heap Games
+    url: https://www.heapgames.com/
+    description: Develops idle shop management games and block puzzles for mobile devices.
+    hq:
+      country: Turkey
+      city: Ankara
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Supermarket Idle: Simulator'
+    added_at: '2026-12-30T06:53:30.799Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Zinky Games
+    url: https://www.zinkygames.com/
+    description: Makes mobile puzzles about sorting, stacking and matching objects.
+    hq:
+      country: Turkey
+      city: Istanbul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Stack Crash
+      - Vending Fever
+      - Color Splash Jam
+    added_at: '2026-12-30T06:53:30.800Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Momend
+    url: https://momend.com/
+    description: Develops multiplayer mobile shooters featuring customizable combat robots.
+    hq:
+      country: Turkey
+      city: Ankara
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Mech Wars Online Robot Battles
+    added_at: '2026-12-30T06:53:30.801Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Noho Games
+    url: https://noho.games/
+    description: Developed the mobile runner Gun Gang, in which players recruit a crowd of shooters.
+    hq:
+      country: Turkey
+      city: Istanbul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Gun Gang
+    added_at: '2026-12-30T06:53:30.802Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tiramisu Studios
+    url: https://tiramisu.game/
+    description: Creates mobile drift racing games with car customization and online duels.
+    hq:
+      country: Turkey
+      city: Istanbul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Drift Max Pro
+      - Drift Max City
+    added_at: '2026-12-30T06:53:30.803Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Backpack Games
+    url: https://www.backpack.games/
+    description: Develops casual mobile games about sorting bricks, managing water parks and parking cars.
+    hq:
+      country: Turkey
+      city: Ankara
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Brick Stacks
+      - Water Park Jam
+      - Parking Lot Lines
+    added_at: '2026-12-30T06:53:30.804Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Valvolex
+    url: https://valvolex.com/
+    description: Makes mobile racing games set on highways and off-road rally courses.
+    hq:
+      country: Turkey
+      city: Ankara
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Racing Limits
+      - Rally Racer Dirt
+    added_at: '2026-12-30T06:53:30.805Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: FOMO Games
+    url: https://www.fomo.gs/
+    description: Develops casual mobile puzzles about clearing traffic jams and untangling ropes.
+    hq:
+      country: Turkey
+      city: Istanbul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Traffic Escape!
+      - 'Twisted Ropes: Untangle 3D'
+      - Seat Jam 3D
+    added_at: '2026-12-30T06:53:30.806Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MagicLab
+    url: https://magiclab.com.tr/
+    description: Develops casual mobile games including visual matching puzzles and hexagonal tile puzzles.
+    hq:
+      country: Turkey
+      city: Ankara
+    offices:
+      - city: Izmir
+        country: Turkey
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Bubble Match
+      - HexMoji
+    added_at: '2026-12-30T06:53:30.807Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Snax Games
+    url: https://snaxgames.com/
+    description: Makes mobile tile puzzles that combine matching and merging with party decoration.
+    hq:
+      country: Israel
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - 'Parties & Puzzles: Tile Games'
+    added_at: '2026-12-30T06:53:30.808Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Pazu Games
+    url: https://pazugames.com/
+    description: Makes role-playing and creative play apps for children, including the virtual world Avatar World.
+    hq:
+      country: Israel
+      city: Yokneam Illit
+    segments:
+      - mobile
+      - kids-edu
+    platforms:
+      - mobile
+    notable:
+      - Avatar World
+    added_at: '2026-12-30T06:53:30.809Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hoppa-Play
+    url: https://www.hoppa-play.com/
+    description: Develops mobile sorting puzzles and adventure games.
+    hq:
+      country: Israel
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Yarn Twist
+      - Bus Buddies
+      - Coffee Go
+    added_at: '2026-12-30T06:53:30.810Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hammurabi Games
+    url: https://hammurabigames.com/
+    description: Develops mobile cooking games where players prepare Turkish dishes and manage restaurants.
+    hq:
+      country: Turkey
+      city: Istanbul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Kebab World
+    added_at: '2026-12-30T06:53:30.811Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: NJD Games
+    url: https://www.njdgames.com/
+    description: Builds arcade driving games with drifting challenges on roads inspired by Saudi Arabia and Japan.
+    hq:
+      country: Saudi Arabia
+      city: Riyadh
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Hajwala Corsa 2
+      - KOH
+      - Drift Toon
+    added_at: '2026-12-30T06:53:30.812Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Kammelna Gaming Group
+    url: https://kgg.co/
+    description: Develops Arabic multiplayer card and board games, including Baloot, Jackaroo and Tarneeb.
+    hq:
+      country: Saudi Arabia
+      city: Riyadh
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Kammelna
+    added_at: '2026-12-30T06:53:30.813Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tamatem Games
+    url: https://tamatem.co/
+    description: Develops mobile games including the open-world delivery simulator King of Delivery 2 and publishes localized games for Arabic speakers.
+    hq:
+      country: Jordan
+      city: Amman
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2013
+    notable:
+      - King of Delivery 2
+    added_at: '2026-12-30T06:53:30.814Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Brilliant Skies
+    url: https://fromthedepthsgame.com/
+    description: Develops a sandbox simulation in which players build and command vehicles on land, at sea and in space.
+    hq:
+      country: United Kingdom
+      city: Aberdeen
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - From the Depths
+    added_at: '2026-12-30T06:53:30.815Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 10:10 Games
+    url: https://www.1010games.com/
+    description: Develops action adventures that bring licensed film and television characters into the same game.
+    hq:
+      country: United Kingdom
+      city: Warrington
+    segments:
+      - aa
+    platforms:
+      - pc
+    notable:
+      - Funko Fusion
+    added_at: '2026-12-30T06:53:30.816Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

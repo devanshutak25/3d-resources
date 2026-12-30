@@ -215,6 +215,7 @@ studios:
     segments:
       - co-dev
       - vr
+      - simulation
     platforms:
       - mobile
       - pc

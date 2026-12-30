@@ -312,6 +312,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.422Z'
+    social:
+      instagram: https://www.instagram.com/squanchgames/
+      youtube: https://www.youtube.com/@SquanchGames/
   - name: AdHoc Studio
     url: https://adhocstudio.com/
     description: Narrative studio of former Telltale developers, maker of the superhero workplace game Dispatch.
@@ -488,6 +491,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.518Z'
+    social:
+      instagram: https://www.instagram.com/nicalisinc/
   - name: Blendo Games
     url: https://blendogames.com/
     description: Indie studio of Brendon Chung, maker of Thirty Flights of Loving and Skin Deep.
@@ -626,6 +631,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:37.592Z'
+    social:
+      instagram: https://www.instagram.com/wolfiregram/
   - name: Monomi Park
     url: https://monomipark.com/
     description: Indie studio behind the Slime Rancher series.

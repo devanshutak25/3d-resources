@@ -65,6 +65,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     url_status: ok
@@ -79,6 +80,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     social:
@@ -207,6 +209,7 @@ studios:
       - archviz
       - 3d-animation
       - product-viz
+      - cg
     markets:
       - real-estate
     offices:
@@ -306,6 +309,7 @@ studios:
     disciplines:
       - xr
       - archviz
+      - cg
     markets:
       - real-estate
     social:
@@ -324,6 +328,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     social:
@@ -341,6 +346,7 @@ studios:
       country: United Arab Emirates
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     social:
@@ -475,6 +481,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     founded: 1995
@@ -658,6 +665,7 @@ studios:
       - 3d-animation
       - xr
       - interactive
+      - cg
     markets:
       - real-estate
     offices:

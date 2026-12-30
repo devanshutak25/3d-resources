@@ -26,6 +26,7 @@ studios:
     platforms:
       - console
       - pc
+      - mobile
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
@@ -207,6 +208,7 @@ studios:
     segments:
       - indie
       - aa
+      - vr
     platforms:
       - pc
       - console
@@ -856,6 +858,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/atlus_official/
   - name: Nintendo
     url: https://www.nintendo.com/jp/index.html
     description: Kyoto platform holder and developer of the Mario, Zelda and Animal Crossing series.

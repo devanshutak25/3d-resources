@@ -226,6 +226,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:38.711Z'
+    social:
+      instagram: https://www.instagram.com/capygames/
   - name: Tribute Games
     url: https://tributegames.com/
     description: 'Pixel-art studio behind TMNT: Shredder''s Revenge.'

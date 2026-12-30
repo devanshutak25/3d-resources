@@ -9,6 +9,7 @@ studios:
       - product-viz
       - motion-design
       - experiential
+      - cg
     markets:
       - advertising
       - music-video
@@ -31,6 +32,7 @@ studios:
       - archviz
       - product-viz
       - vfx
+      - cg
     markets:
       - advertising
       - brand
@@ -125,6 +127,7 @@ studios:
     disciplines:
       - experiential
       - motion-design
+      - interactive
     markets:
       - brand
       - music-video
@@ -284,6 +287,7 @@ studios:
       - outsourcing
       - product-viz
       - xr
+      - cg
     markets:
       - games
       - advertising
@@ -307,6 +311,7 @@ studios:
     disciplines:
       - vfx
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -332,6 +337,7 @@ studios:
     disciplines:
       - 3d-animation
       - vfx
+      - cg
     markets:
       - episodic
       - film
@@ -448,6 +454,7 @@ studios:
       country: India
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     founded: 2023
@@ -514,6 +521,7 @@ studios:
     disciplines:
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - advertising
       - brand

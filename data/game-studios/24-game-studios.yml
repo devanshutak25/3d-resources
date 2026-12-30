@@ -471,6 +471,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/fatbotgames/
   - name: Chibig
     url: https://chibig.com/
     description: Developer of Mika and the Witch's Mountain and Creatures of Ava.
@@ -724,6 +726,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/drakkardev/
   - name: Origamihero Games
     url: https://www.origamihero.com/ori6/
     description: Developer of Drowning Cross and Unstrong Legacy.

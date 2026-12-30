@@ -655,3 +655,18 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > Also, do an enrichment pass on the studios lists, find more studios, interactive and audio/visual dev studios and projection mapping folks as well. Run a big fleer of subagents and find more please
 
 **Answered:** Updated public copy, added specialty search links and imported 214 verified studios across both directories. Enriched 118 existing listings.
+
+**Prompt:** (2026-12-30)
+> do an enrichment pass on the studios lists, find more studios, interactive and audio/visual dev studios and projection mapping folks as well. Run a big fleet of subagents (atleast 10) and find more please
+
+**Answered:** Ten agents researched regional leads. Studio discovery round 11 added 150 production studios and 18 game developers across 48 countries. Added missing discipline tags to 15 existing studios.
+
+**Prompt:** (2026-12-30)
+> Can you do the same for VFX, Motion Design, and CG studios a fleet of 20 sub-agents
+
+**Answered:** Used 20 agents. Added 288 production studios in 72 countries. Filled missing discipline tags on 306 existing listings and added 32 social links to 17 of those studios.
+
+**Prompt:** (2026-12-30)
+> Can you do the same for game studios with a fleet of 20 sub-agents And once done commit and push
+
+**Answered:** Used 20 agents. Added 282 game studios across 63 countries and updated 141 existing listings. The game directory now has 4,511 studios, including 17 marked closed.

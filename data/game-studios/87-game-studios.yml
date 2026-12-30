@@ -1,0 +1,819 @@
+studios:
+  - name: Unreliable Narrators
+    url: https://www.unreliablenarrators.games/
+    description: Develops narrative games based on historical events, including the First World War adventure The Caribou Trail.
+    hq:
+      country: Canada
+      city: Montréal
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - The Caribou Trail
+    added_at: '2026-12-30T06:53:30.617Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Only By Midnight
+    url: https://www.onlybymidnight.com/
+    description: Develops PC games including the card-based strategy game Ctrl Alt Deal and the arcade shooter Curved Space.
+    hq:
+      country: Canada
+      city: Edmonton
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Ctrl Alt Deal
+      - Curved Space
+    added_at: '2026-12-30T06:53:30.618Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Hilltop Studios
+    url: https://www.hilltop.so/
+    description: Creates narrative games that combine investigation with puzzles and resource management.
+    hq:
+      country: Canada
+      city: Toronto
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Curse of Resthaven
+      - Lil' Guardsman
+    added_at: '2026-12-30T06:53:30.619Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Ho Games Studio
+    url: https://hogames.ca/
+    description: Makes psychological horror games, including Am I Nima, in which players combine words to convince a mother they are her daughter.
+    hq:
+      country: Canada
+      city: Vancouver
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2024
+    notable:
+      - Am I Nima
+    added_at: '2026-12-30T06:53:30.620Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: HeartLoop Games
+    url: https://heartloopgames.com/
+    description: Develops Poly Fighter, a single-player roguelike fighting game where players learn new moves after each victory.
+    hq:
+      country: Canada
+      city: Montréal
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Poly Fighter
+    added_at: '2026-12-30T06:53:30.621Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Paralives Studio
+    url: https://www.paralives.com/
+    description: Develops Paralives, a life simulation game where players build homes and manage the lives of their inhabitants.
+    hq:
+      country: Canada
+      city: Montréal
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Paralives
+    added_at: '2026-12-30T06:53:30.622Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Evil Trout Inc.
+    url: https://eviltrout.com/
+    description: Creates mystery games in which players use clues to solve puzzles and reconstruct events.
+    hq:
+      country: Canada
+      city: Toronto
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - The Incident at Galley House
+    added_at: '2026-12-30T06:53:30.623Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SUPERBOX
+    url: https://superboxgo.com/
+    description: Develops mobile puzzle games and idle RPGs, including match-three games for Android and iOS.
+    hq:
+      country: South Korea
+      city: Seoul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2016
+    notable:
+      - Jewels Uncharted
+      - Paradise Jewel
+    added_at: '2026-12-30T06:53:30.624Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: PLAYHARD
+    url: https://playhardlab.com/
+    description: Makes mobile management games in which players expand factories and automate production.
+    hq:
+      country: South Korea
+      city: Seoul
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Factory Inc.
+    added_at: '2026-12-30T06:53:30.625Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Buff Studio
+    url: https://www.buffstudio.com/
+    description: Creates narrative adventures and choice-driven stories for PC, consoles and mobile devices.
+    hq:
+      country: South Korea
+      city: Seoul
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - console
+      - mobile
+    notable:
+      - Blue Wednesday
+      - Underworld Office
+      - 7Days
+    added_at: '2026-12-30T06:53:30.626Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Team Tapas
+    url: https://teamtapas.com/
+    description: Develops mobile RPGs that combine fantasy adventures with cooking and fishing.
+    hq:
+      country: South Korea
+      city: Paju
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Bistro Heroes
+      - A Girl Adrift
+    added_at: '2026-12-30T06:53:30.627Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Super Awesome
+    url: https://www.superawesome.co.kr/
+    description: Develops mobile puzzle games featuring licensed characters and original drawing mechanics.
+    hq:
+      country: South Korea
+      city: Seoul
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2014
+    notable:
+      - Hello Kitty Friends
+      - Hamster Town
+    added_at: '2026-12-30T06:53:30.628Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DHGAMES
+    url: https://www.dhgames.com/cn/index.html
+    description: Develops idle role-playing games and strategy games for mobile devices.
+    hq:
+      country: China
+      city: Chengdu
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Idle Heroes
+      - Infinite Magicraid
+    added_at: '2026-12-30T06:53:30.629Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gala Sports
+    url: https://www.galasports.com/
+    description: Builds mobile sports simulations with real-time football and baseball matches.
+    hq:
+      country: China
+      city: Shenzhen
+    offices:
+      - city: Chengdu
+        country: China
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    founded: 2013
+    notable:
+      - Total Football
+      - MLB Clutch Hit Baseball
+    added_at: '2026-12-30T06:53:30.630Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: GOAT Games
+    url: https://www.goatgames.com/
+    description: Develops and publishes mobile fantasy RPGs and strategy games for international audiences.
+    hq:
+      country: China
+      city: Guangzhou
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    parent: Baotong Technology
+    founded: 2019
+    notable:
+      - 'Bloodline: Heroes of Lithas'
+      - Dungeon Hunter 6
+    added_at: '2026-12-30T06:53:30.631Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gameduchy
+    url: https://www.gameduchy.com/
+    description: Makes mobile role-playing games built around collecting mechs and assembling combat squads.
+    hq:
+      country: China
+      city: Hangzhou
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 2009
+    notable:
+      - Iron Saga
+    added_at: '2026-12-30T06:53:30.632Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MoreFun Studios
+    url: https://morefunstudios.com/
+    description: Develops tactical extraction shooters for mobile devices and PC.
+    hq:
+      country: China
+    segments:
+      - mobile
+    platforms:
+      - pc
+      - mobile
+    parent: Tencent Games
+    notable:
+      - Arena Breakout
+      - 'Arena Breakout: Infinite'
+    added_at: '2026-12-30T06:53:30.633Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Minidragon
+    url: https://www.minidragon.net/
+    description: Creates mobile games including a virtual pet simulator where players draw and trade pixel-art pets.
+    hq:
+      country: Hong Kong
+      city: Hong Kong
+    segments:
+      - indie
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Pixel Petz
+    added_at: '2026-12-30T06:53:30.634Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lakoo
+    url: https://lakoo.com/
+    description: Develops online role-playing games for iOS and Android, including the open-world MMORPG Teon.
+    hq:
+      country: Hong Kong
+      city: Hong Kong
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    founded: 1999
+    notable:
+      - Teon
+      - Empire Online
+    added_at: '2026-12-30T06:53:30.635Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Noxy Games
+    url: https://noxygames.com/lanota/
+    description: Makes mobile rhythm games that pair musical challenges with illustrated stories.
+    hq:
+      country: Taiwan
+      city: Taipei
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Lanota
+    added_at: '2026-12-30T06:53:30.636Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Selkies Interactive
+    url: https://www.selkiesinteractive.com/
+    description: Creates underwater narrative adventures in which players explore flooded landscapes and recover memories.
+    hq:
+      country: Germany
+      city: Berlin
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Echoes of Mora
+    added_at: '2026-12-30T06:53:30.637Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Slow Bros.
+    url: https://slow-bros.com/
+    description: Builds narrative games using physical sets and handmade characters scanned into 3D environments.
+    hq:
+      country: Germany
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Harold Halibut
+    added_at: '2026-12-30T06:53:30.638Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: ByteRockers' Games
+    url: https://www.byterockers.games/
+    description: Develops PC games including rhythm-based combat games and turn-based strategy titles.
+    hq:
+      country: Germany
+      city: Berlin
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Beat Slayer
+      - Solnox - Grimoire of Seasons
+    added_at: '2026-12-30T06:53:30.639Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Dionic Software
+    url: https://dionicsoftware.com/
+    description: Makes sandbox building games and colony simulations with resource management and factory automation.
+    hq:
+      country: Germany
+      city: Munich
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - HavenCraft
+      - InfraSpace
+    added_at: '2026-12-30T06:53:30.640Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gentlymad Studios
+    url: https://gentlymad.org/
+    description: Develops survival city builders in which players manage settlements in a post-apocalyptic world.
+    hq:
+      country: Germany
+      city: Wiesbaden
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Endzone 2
+    added_at: '2026-12-30T06:53:30.641Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LAB132
+    url: https://lab132.com/
+    description: Develops racing platformers and space station management games and provides technical support to other studios.
+    hq:
+      country: Germany
+      city: Heidelberg
+    segments:
+      - indie
+      - co-dev
+    platforms:
+      - pc
+    founded: 2017
+    notable:
+      - Astral Tracks
+      - orbit.industries
+    added_at: '2026-12-30T06:53:30.642Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Claymore Game Studios
+    url: https://claymore-games.com/
+    description: Develops real-time tactics games for PC and consoles featuring squad-based stealth missions.
+    hq:
+      country: Germany
+      city: Darmstadt
+    segments:
+      - aa
+    platforms:
+      - pc
+      - console
+    parent: Kalypso Media Group
+    notable:
+      - 'Commandos: Origins'
+    added_at: '2026-12-30T06:53:30.643Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: com8com1 Software
+    url: https://www.com8com1.com/
+    description: Makes action games including side-scrolling platformers and arcade shooters.
+    hq:
+      country: Germany
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2017
+    notable:
+      - Go! Go! Mister Chickums
+    added_at: '2026-12-30T06:53:30.644Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Positive Impact Games
+    url: https://www.positive-games.com/
+    description: Develops cozy games about restoring ecosystems and caring for wildlife.
+    hq:
+      country: Germany
+      city: Hamburg
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2024
+    notable:
+      - The Regreening
+    added_at: '2026-12-30T06:53:30.645Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Salt Castle Studio
+    url: https://www.saltcastlestudio.com/
+    description: Develops mobile games and multiplayer party games for PC and consoles.
+    hq:
+      country: Austria
+      city: Salzburg
+    segments:
+      - indie
+      - mobile
+    platforms:
+      - pc
+      - console
+      - mobile
+    notable:
+      - Chapeau
+      - Cats & Plates
+    added_at: '2026-12-30T06:53:30.646Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Simuverse Interactive
+    url: https://www.simuverse.at/de/home.html
+    description: Develops rail and ski resort simulators, including subway driving games for PC and consoles.
+    hq:
+      country: Austria
+      city: Vienna
+    segments:
+      - simulation
+    platforms:
+      - pc
+      - console
+    founded: 2017
+    notable:
+      - SubwaySim 2
+    added_at: '2026-12-30T06:53:30.647Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: DU&I
+    url: https://duandigames.com/
+    description: Makes animal-themed spatial puzzles and customizable virtual spaces for focused work.
+    hq:
+      country: Germany
+      city: Munich
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Cats Organized Neatly
+      - Virtual Cottage 2
+    added_at: '2026-12-30T06:53:30.648Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Horizont Computergrafik
+    url: https://horizontcomputergrafik.com/
+    description: Creates tactical games in which players wire together electronic modules to control turn-based battles.
+    hq:
+      country: Germany
+      city: Berlin
+    segments:
+      - indie
+    platforms:
+      - pc
+    founded: 2022
+    notable:
+      - Rogue Voltage
+    added_at: '2026-12-30T06:53:30.649Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Wither Studios
+    url: https://witherstudios.com/
+    description: Creates horror adventures and side-scrolling platformers for PC and mobile devices.
+    hq:
+      city: Pittsburgh
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+      - mobile
+    notable:
+      - IMMURE
+      - Crowman & Wolfboy
+    added_at: '2026-12-30T06:53:30.650Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: BlackFoot Studios
+    url: https://blackfootstudios.com/
+    description: Develops tactical first-person shooters with squad-based missions and customizable weapons.
+    hq:
+      country: United States
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - GROUND BRANCH
+    added_at: '2026-12-30T06:53:30.651Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Good Dog Studios
+    url: https://www.gooddogstudios.com/
+    description: Develops a management simulation in which players run martial arts gyms and train students.
+    hq:
+      city: Orlando
+      country: United States
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    added_at: '2026-12-30T06:53:30.652Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tearcell Game Studio
+    url: https://tearcellgames.com/
+    description: Makes narrative point-and-click horror games for PC.
+    hq:
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Somnipathy
+    added_at: '2026-12-30T06:53:30.653Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Portable Moose
+    url: https://portablemoose.com/
+    description: Develops episodic horror adventures about supernatural mysteries for PC and consoles.
+    hq:
+      city: Pittsburgh
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+      - console
+    notable:
+      - Sally Face
+    added_at: '2026-12-30T06:53:30.654Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bowlcut Studios
+    url: https://bowlcutstudios.com/
+    description: Builds multiplayer arena games in which wizards draft spells and compete in team battles.
+    hq:
+      city: Grand Rapids
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - MageQuit
+    added_at: '2026-12-30T06:53:30.655Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: OtherSide Entertainment
+    url: https://otherside-e.com/
+    description: Develops stealth games with solo and cooperative heists.
+    hq:
+      city: Boston
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+    parent: Aonic
+    notable:
+      - Thick as Thieves
+    added_at: '2026-12-30T06:53:30.656Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Computer Lunch
+    url: https://games.computerlunch.com/
+    description: Makes science games that let players explore evolution, technology and natural history.
+    hq:
+      city: New York
+      country: United States
+    segments:
+      - indie
+      - mobile
+      - kids-edu
+    platforms:
+      - pc
+      - mobile
+    founded: 2009
+    notable:
+      - 'Cell to Singularity: Evolution Never Ends'
+    added_at: '2026-12-30T06:53:30.657Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Solecismic Software
+    url: https://www.solecismic.com/
+    description: Develops text-based American football simulations covering roster management, contracts and play calling.
+    hq:
+      city: Canton
+      country: United States
+    segments:
+      - simulation
+      - indie
+    platforms:
+      - pc
+    founded: 1998
+    notable:
+      - Front Office Football Nine
+    added_at: '2026-12-30T06:53:30.658Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Sports Mogul
+    url: https://www.sportsmogul.com/
+    description: Creates baseball and American football simulations where players manage professional teams across seasons.
+    hq:
+      country: United States
+    segments:
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - Baseball Mogul
+      - Football Mogul
+    added_at: '2026-12-30T06:53:30.659Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Wolverine Studios
+    url: https://wolverinestudios.com/
+    description: Develops college and professional sports management simulations with recruiting, drafting and coaching.
+    hq:
+      country: United States
+    segments:
+      - indie
+      - simulation
+    platforms:
+      - pc
+    notable:
+      - 'Draft Day Sports: Pro Basketball'
+      - 'Draft Day Sports: College Basketball'
+    added_at: '2026-12-30T06:53:30.660Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Burgos Games
+    url: https://store.steampowered.com/developer/BurgosGames
+    description: Makes puzzle platformers that switch between 2D and 3D perspectives.
+    hq:
+      country: United States
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Neko Ghost, Jump!
+    added_at: '2026-12-30T06:53:30.661Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: The Artistocrats
+    url: https://www.the-artistocrats.com/
+    description: Develops military strategy games with real-time battles and turn-based campaigns.
+    hq:
+      country: Belgium
+      city: Hasselt
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - 'Starship Troopers: Terran Command'
+      - 'Order of Battle: World War II'
+    added_at: '2026-12-30T06:53:30.662Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Funtomata
+    url: https://www.funtomata.com/
+    description: Makes point-and-click adventures that help children explore emotions through stories and puzzles.
+    hq:
+      country: Belgium
+      city: Chaineux
+    segments:
+      - indie
+      - kids-edu
+    platforms:
+      - pc
+    notable:
+      - 'Asfalia: Panic at the Mansion'
+    added_at: '2026-12-30T06:53:30.663Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Arpentor Studio
+    url: https://arpentor.studio/
+    description: Develops strategy games that combine deckbuilding with city management.
+    hq:
+      country: France
+      city: Lyon
+    segments:
+      - indie
+    platforms:
+      - pc
+    notable:
+      - Dawnmaker
+    added_at: '2026-12-30T06:53:30.664Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gaminho
+    url: https://www.gaminho.com/
+    description: Makes mobile sports management games about running football, basketball and tennis teams.
+    hq:
+      country: France
+      city: Paris
+    segments:
+      - mobile
+      - simulation
+    platforms:
+      - mobile
+    notable:
+      - Idle Eleven
+      - Top Seed Tennis Manager
+      - Idle Five
+    added_at: '2026-12-30T06:53:30.665Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Dual Cat
+    url: https://www.dualcat.io/
+    description: Develops and publishes casual mobile games including drink-making simulations, runners and puzzles.
+    hq:
+      country: France
+      city: Saint-Mandé
+    segments:
+      - mobile
+    platforms:
+      - mobile
+    notable:
+      - Bubble Tea!
+      - Long Neck Run
+      - Jelly Fill
+    added_at: '2026-12-30T06:53:30.666Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

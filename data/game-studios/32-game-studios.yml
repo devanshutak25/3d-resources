@@ -934,6 +934,7 @@ studios:
       country: Sweden
     segments:
       - indie
+      - simulation
     platforms:
       - pc
       - console

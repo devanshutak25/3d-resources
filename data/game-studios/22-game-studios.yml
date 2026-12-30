@@ -19,6 +19,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://instagram.com/g5games/
   - name: Lykke Studios
     url: https://www.lykkestudios.com/
     description: Developer of stitch. and lumen..
@@ -198,6 +200,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/mightanddelight/
   - name: Old Skull Games
     url: https://www.oldskullgames.com/
     description: 'Developer of Detective Jackie: Mystic Case and SpongeBob: Patty Pursuit.'
@@ -279,6 +283,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      youtube: https://www.youtube.com/@irongateofficial/
   - name: Studio Pango
     url: https://www.studio-pango.com/fr/
     description: Mobile game developer behind Pango Bakery.
@@ -353,6 +359,10 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      linkedin: https://www.linkedin.com/company/wolcenstudio/
+      youtube: https://www.youtube.com/@WolcenStudio/
+      instagram: https://www.instagram.com/wolcenstudio/
   - name: Detach Entertainment
     url: https://detach-entertainment.com/
     description: Developer of Scribble It!.
@@ -564,6 +574,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      linkedin: https://www.linkedin.com/company/paintbucketgames/
+      instagram: https://www.instagram.com/paintbucketgames/
   - name: OSome Studio
     url: https://www.osome-studio.com/
     description: 'Developer of Asterix & Obelix XXXL: The Ram From Hibernia and The Smurfs: Mission Vileaf.'
@@ -703,6 +716,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/realjugglers/
+      youtube: https://www.youtube.com/@jugglergames7901/
   - name: Invader Studios
     url: https://invaderstudiosofficial.com/
     description: 'Developer of Daymare: 1998 and Daymare 1994: Sandcastle.'
@@ -817,6 +833,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/hutch.games/
+      linkedin: https://www.linkedin.com/company/hutch-games-ltd/
   - name: Awaken Realms
     url: https://awakenrealms.com/
     description: 'Developer of Tainted Grail: Conquest.'

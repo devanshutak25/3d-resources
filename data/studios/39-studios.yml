@@ -72,6 +72,7 @@ studios:
     disciplines:
       - 3d-animation
       - virtual-production
+      - cg
     markets:
       - episodic
     founded: 2019
@@ -230,6 +231,7 @@ studios:
     disciplines:
       - 2d-animation
       - stop-motion
+      - vfx
     markets:
       - film
     notable:
@@ -416,6 +418,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - film
       - advertising
@@ -425,6 +428,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:21:04.145Z'
+    social:
+      youtube: https://www.youtube.com/@SweatboxAnimation/
   - name: Doze Studio
     url: https://doze.studio/
     description: Nantes motion design studio founded in 2012, making 2D and 3D animation, commercials and animated identities for brands and agencies.
@@ -503,6 +508,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -652,6 +658,7 @@ studios:
       country: Luxembourg
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -854,6 +861,7 @@ studios:
       - vfx
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - games
       - advertising

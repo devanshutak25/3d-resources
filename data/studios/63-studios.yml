@@ -390,6 +390,7 @@ studios:
       country: Italy
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
     notable:
@@ -662,6 +663,7 @@ studios:
     disciplines:
       - 3d-animation
       - vfx
+      - cg
     markets:
       - film
       - episodic
@@ -732,12 +734,18 @@ studios:
       - 2d-animation
       - vfx
       - live-action
+      - cg
     markets:
       - advertising
       - brand
     added_at: '2026-11-08T20:25:13.769Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      behance: https://www.behance.net/alchemiq/
+      vimeo: https://vimeo.com/alchemiqstudio/
+      linkedin: https://www.linkedin.com/company/alchemiq-studio/
+      instagram: https://www.instagram.com/alchemiqstudio/
   - name: Anima-Pol
     url: https://www.animapol.pl/
     description: Łódź animation studio producing children's series and films in 2D, puppet and 3D animation, plus documentaries.

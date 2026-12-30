@@ -40,6 +40,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:51.055Z'
+    closed: 2024
+    notes: Closed in August 2024. https://www.uploadvr.com/archiact-studio-closure/
   - name: Survios
     url: https://survios.com/studio/
     description: 'VR studio behind Raw Data, Sprint Vector and Alien: Rogue Incursion.'
@@ -1024,6 +1026,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:36.689Z'
+    social:
+      instagram: https://www.instagram.com/realundeadlabs/
   - name: World's Edge
     url: https://www.ageofempires.com/
     description: Xbox studio that steers the Age of Empires franchise with partner developers.

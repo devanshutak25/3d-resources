@@ -91,6 +91,7 @@ studios:
       - pc
       - console
       - mobile
+      - web
     parent: Ubisoft
     founded: 2009
     careers: https://bluemammoth.com/careers/
@@ -397,6 +398,7 @@ studios:
       country: United States
     segments:
       - indie
+      - vr
     platforms:
       - pc
       - vr

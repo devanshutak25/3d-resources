@@ -318,6 +318,7 @@ studios:
     segments:
       - indie
       - co-dev
+      - vr
     platforms:
       - web
       - pc
@@ -800,6 +801,7 @@ studios:
     segments:
       - indie
       - co-dev
+      - vr
     platforms:
       - pc
       - console

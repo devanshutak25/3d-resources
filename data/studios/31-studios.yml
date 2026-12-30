@@ -285,6 +285,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - brand
       - advertising
@@ -434,6 +435,7 @@ studios:
       - product-viz
       - archviz
       - 3d-animation
+      - cg
     markets:
       - brand
       - advertising
@@ -456,6 +458,7 @@ studios:
     disciplines:
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - brand
       - advertising
@@ -551,6 +554,7 @@ studios:
         country: Ireland
     disciplines:
       - archviz
+      - cg
     markets:
       - brand
       - real-estate
@@ -663,6 +667,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - brand
       - advertising
@@ -720,6 +725,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - brand
       - real-estate
@@ -781,6 +787,7 @@ studios:
       country: Portugal
     disciplines:
       - archviz
+      - cg
     markets:
       - brand
       - advertising
@@ -802,6 +809,7 @@ studios:
       - product-viz
       - 3d-animation
       - xr
+      - cg
     markets:
       - brand
       - advertising
@@ -838,6 +846,7 @@ studios:
     disciplines:
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - brand
       - advertising
@@ -856,6 +865,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     founded: 2015

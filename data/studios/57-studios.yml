@@ -148,6 +148,7 @@ studios:
       - 3d-animation
       - vfx
       - cinematics
+      - cg
     markets:
       - film
       - episodic
@@ -294,6 +295,7 @@ studios:
       country: Germany
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -351,6 +353,7 @@ studios:
     disciplines:
       - vfx
       - outsourcing
+      - cg
     markets:
       - film
       - episodic
@@ -470,6 +473,7 @@ studios:
     disciplines:
       - vfx
       - 3d-animation
+      - cg
     markets:
       - film
       - advertising
@@ -887,6 +891,7 @@ studios:
       - archviz
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - real-estate
       - brand
@@ -926,6 +931,7 @@ studios:
       - archviz
       - 3d-animation
       - xr
+      - cg
     markets:
       - real-estate
     social:

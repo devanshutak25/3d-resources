@@ -323,12 +323,16 @@ studios:
     disciplines:
       - outsourcing
       - 3d-animation
+      - vfx
     markets:
       - games
     founded: 2026
     added_at: '2026-11-05T21:33:58.597Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      artstation: https://www.artstation.com/seikenstudio/
+      linkedin: https://www.linkedin.com/company/seikenstudio/
   - name: Two Fingers Studio
     url: https://twofingers-studio.com/
     description: Game art outsourcing studio making characters, hair, weapons and environments for international game projects.
@@ -802,6 +806,7 @@ studios:
       country: Cyprus
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     social:
@@ -834,6 +839,7 @@ studios:
       country: Greece
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     social:

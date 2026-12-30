@@ -272,6 +272,7 @@ studios:
       country: United States
     disciplines:
       - virtual-production
+      - vfx
     markets:
       - film
       - episodic
@@ -492,6 +493,7 @@ studios:
       - vfx
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - film
       - episodic
@@ -927,6 +929,7 @@ studios:
       country: Iceland
     disciplines:
       - vfx
+      - cg
     markets:
       - episodic
       - film
@@ -1001,6 +1004,7 @@ studios:
       country: United States
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -1030,6 +1034,7 @@ studios:
         country: Canada
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -1057,6 +1062,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -1081,6 +1087,7 @@ studios:
         country: France
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
     size: large
@@ -1105,6 +1112,7 @@ studios:
       country: France
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
     size: large
@@ -1127,6 +1135,7 @@ studios:
       country: United States
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -1155,6 +1164,7 @@ studios:
         country: Spain
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -1182,6 +1192,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -1215,6 +1226,7 @@ studios:
         country: United States
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -1325,6 +1337,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -1376,6 +1389,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
       - film

@@ -496,6 +496,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 1980
@@ -823,6 +824,7 @@ studios:
       country: Spain
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -835,6 +837,8 @@ studios:
     added_at: '2026-11-08T20:25:13.724Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+    social:
+      instagram: https://www.instagram.com/lightboxanimationstudios/
   - name: Tomavision
     url: https://www.tomavision.net/
     description: Creative production company offering animation services for audiences of all ages.

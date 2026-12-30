@@ -263,6 +263,7 @@ studios:
       country: Ireland
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -323,6 +324,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - stop-motion
+      - cg
     markets:
       - film
       - episodic
@@ -439,6 +441,7 @@ studios:
     disciplines:
       - 3d-animation
       - vfx
+      - cg
     markets:
       - film
       - episodic
@@ -450,6 +453,9 @@ studios:
     careers: https://www.arxanima.com/career
     url_status: redirect
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/arxanima/
+      linkedin: https://www.linkedin.com/company/arxanima/
   - name: Sardinha em Lata
     url: https://www.sardinhaemlata.com/
     description: Portuguese animation producer and studio making feature films, series and shorts, plus commissioned and advertising work.

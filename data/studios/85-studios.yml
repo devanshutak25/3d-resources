@@ -107,6 +107,7 @@ studios:
       - vfx
       - 3d-animation
       - title-design
+      - cg
     markets:
       - film
       - advertising
@@ -333,6 +334,7 @@ studios:
     disciplines:
       - vfx
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -340,6 +342,9 @@ studios:
     added_at: '2026-11-09T02:47:52.711Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/hifi_3d/
+      linkedin: https://www.linkedin.com/company/hifi-3d/
   - name: Cromo3D
     url: https://cromo3d.com/
     description: Architectural visualization studio making photoreal exterior, interior and landscape renderings for architects, developers and brands.

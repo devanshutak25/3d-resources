@@ -96,6 +96,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:58.780Z'
+    social:
+      linkedin: https://www.linkedin.com/company/new-world-interactive/
   - name: Stoic
     url: https://stoicstudio.com/
     description: Studio of former BioWare developers, maker of The Banner Saga trilogy.
@@ -188,6 +190,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@KIWIWALKS/
   - name: REMIMORY
     url: http://www.remimory.com/
     description: Small studio making puzzle and rhythm games such as Color Symphony and 222 Hearts.
@@ -207,6 +211,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/remimory/
   - name: Studio Bside
     url: https://www.studiobside.com/
     description: Developer of the mobile RPG Counter:Side.
@@ -239,6 +245,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      linkedin: https://www.linkedin.com/company/mintrocket-studio/
+      youtube: https://www.youtube.com/@mintrocket_official/
   - name: CRT Games
     url: https://crtgames.co.kr/
     description: Studio reviving classic arcade games such as Snow Bros. and Psychic 5 for modern platforms.
@@ -386,6 +395,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/cassel_games/
+      youtube: https://www.youtube.com/@casselgames/
   - name: Magic Cube
     url: http://magiccubegames.com/
     description: Busan studio making mobile RPGs such as Merge & Blade.
@@ -460,6 +472,7 @@ studios:
       country: South Korea
     segments:
       - aa
+      - vr
     platforms:
       - console
       - pc
@@ -571,6 +584,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      linkedin: https://www.linkedin.com/company/zepetto/
   - name: MAIET Entertainment
     url: https://www.maiet.co.kr/
     description: 'Developer of the online shooter GunZ: The Duel and the MMORPG RaiderZ.'
@@ -789,6 +804,8 @@ studios:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    notable:
+      - 'The Kingdom of the Winds: Yeon'
   - name: CookApps
     url: https://cookapps.com/
     description: Mobile developer of casual puzzle and idle RPG games.

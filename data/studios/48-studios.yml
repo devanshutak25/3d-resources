@@ -302,6 +302,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - motion-design
+      - cg
     markets:
       - episodic
       - film
@@ -717,12 +718,17 @@ studios:
       - vfx
       - 3d-animation
       - ai-production
+      - cg
     markets:
       - advertising
       - film
     added_at: '2026-11-05T21:33:58.451Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/cameofx/
+      linkedin: https://www.linkedin.com/company/cameo-fx/
+      youtube: https://www.youtube.com/@Cameo_FX/
   - name: Whimsy Games
     url: https://whimsygames.co/
     description: Full-cycle game development and art production studio working for publishers on mobile, PC and console titles.

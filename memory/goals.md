@@ -15,6 +15,9 @@ Project-level goals and intent for 3d_resources.
 - 2026-10-31: /studios/ directory: every animation/VFX/motion/CG/archviz/game/VP/XR/outsourcing studio in the world. v10 at 4,043 + 4,202 game studios (2026-11-09, round 9 North America + Europe second pass). Next: same country-agent method (docs/playbooks/studio-discovery.md): Middle East, US/Canada long tail from the gamedevmap CSV split by state, Egypt production retry, studios.json split decision (both >3,000), size pass on new rows (LinkedIn), mainland China, Maghreb/Levant/Gulf, previs (23), JS-only award sites (CICLOPE, AICP, Clio, Promax) with a headless browser.
 
 ## Done
+- 2026-12-30: Added 282 game studios across 63 countries and updated 141 existing listings. The game directory now has 4,511 studios, including 17 marked closed.
+- 2026-12-30: Added 288 production studios in 72 countries. Filled missing discipline tags on 306 existing listings and added 32 social links to 17 of those studios.
+- 2026-12-30: Studio discovery round 11 added 150 production studios and 18 game developers across 48 countries. Added missing discipline tags to 15 existing studios.
 - 2026-12-30: Published the 5,000-entry milestone and completed studio discovery round 10. Added 214 studios and enriched 118 existing listings.
 - 2026-12-30: Reviewed #127 through #134. Added five resources and cross-listed Gumroad.
 - 2026-12-26: Issue/PR triage #122-#126 (1 added, 4 declined). 0 open.

@@ -506,9 +506,11 @@ studios:
       country: United States
     segments:
       - aa
+      - vr
     platforms:
       - pc
       - console
+      - vr
     notable:
       - Six Days in Fallujah
       - Golem
@@ -918,6 +920,8 @@ studios:
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:58.780Z'
     careers: https://www.storm8.com/careers/index.html
+    social:
+      linkedin: https://www.linkedin.com/company/storm8/
   - name: Spacetime Studios
     url: https://www.spacetimestudios.com/
     description: Austin mobile MMO studio behind Arcane Legends and Pocket Legends.
@@ -993,6 +997,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:32:58.780Z'
+    social:
+      instagram: https://www.instagram.com/chromatic_games/
   - name: Re-Logic
     url: https://re-logic.com/
     description: Indie studio behind the sandbox game Terraria.

@@ -8,6 +8,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     size: large
@@ -62,6 +63,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
     founded: 2007
@@ -113,6 +115,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
     size: large
@@ -166,6 +169,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
       - advertising
@@ -195,6 +199,7 @@ studios:
         country: United States
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
     size: mid
@@ -271,6 +276,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -325,6 +331,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -415,6 +422,7 @@ studios:
     disciplines:
       - 3d-animation
       - experiential
+      - cg
     markets:
       - film
     founded: 1994
@@ -441,6 +449,7 @@ studios:
       - 3d-animation
       - 2d-animation
       - live-action
+      - cg
     markets:
       - episodic
       - film
@@ -533,6 +542,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - stop-motion
+      - cg
     markets:
       - film
       - episodic
@@ -555,6 +565,7 @@ studios:
       country: Ukraine
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -693,6 +704,7 @@ studios:
       country: Japan
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -905,6 +917,7 @@ studios:
     disciplines:
       - 3d-animation
       - vfx
+      - cg
     markets:
       - film
       - episodic
@@ -975,6 +988,7 @@ studios:
       country: Malaysia
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -1023,6 +1037,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -1166,6 +1181,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - film
       - episodic

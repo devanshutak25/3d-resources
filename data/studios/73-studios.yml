@@ -247,6 +247,7 @@ studios:
       - motion-design
       - archviz
       - xr
+      - cg
     markets:
       - advertising
       - brand
@@ -664,6 +665,7 @@ studios:
       - outsourcing
       - 3d-animation
       - cinematics
+      - vfx
     markets:
       - games
     added_at: '2026-11-08T22:14:00.763Z'
@@ -681,6 +683,7 @@ studios:
       - motion-design
       - cinematics
       - virtual-production
+      - cg
     markets:
       - film
       - episodic

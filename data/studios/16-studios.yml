@@ -155,6 +155,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - vfx
+      - cg
     markets:
       - episodic
       - film
@@ -681,6 +682,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -812,6 +814,7 @@ studios:
       - vfx
       - 3d-animation
       - experiential
+      - cg
     markets:
       - film
       - episodic
@@ -837,6 +840,7 @@ studios:
       country: China
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -854,6 +858,7 @@ studios:
       country: China
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
     founded: 2013

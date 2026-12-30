@@ -175,6 +175,7 @@ studios:
     disciplines:
       - outsourcing
       - cg
+      - vfx
     markets:
       - games
     careers: https://www.cgbot.com/careers
@@ -192,6 +193,7 @@ studios:
     disciplines:
       - outsourcing
       - cg
+      - vfx
     markets:
       - games
     social:
@@ -618,6 +620,7 @@ studios:
       country: China
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - games

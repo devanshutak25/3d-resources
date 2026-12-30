@@ -598,6 +598,7 @@ studios:
     disciplines:
       - archviz
       - interactive
+      - cg
     markets:
       - real-estate
     notable:
@@ -698,6 +699,7 @@ studios:
       country: United Kingdom
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     notable:
@@ -736,6 +738,7 @@ studios:
       - 3d-animation
       - 2d-animation
       - vfx
+      - cg
     markets:
       - advertising
       - episodic
@@ -853,6 +856,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - film
     founded: 2018

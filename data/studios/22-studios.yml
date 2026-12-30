@@ -115,6 +115,7 @@ studios:
       - live-action
       - vfx
       - 3d-animation
+      - cg
     markets:
       - episodic
     size: mid
@@ -136,6 +137,7 @@ studios:
     disciplines:
       - vfx
       - previs
+      - cg
     markets:
       - film
       - episodic
@@ -535,6 +537,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
       - film

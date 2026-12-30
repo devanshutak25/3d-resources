@@ -929,6 +929,7 @@ studios:
     segments:
       - co-dev
       - indie
+      - vr
     platforms:
       - pc
       - console
@@ -949,10 +950,12 @@ studios:
       country: Argentina
     segments:
       - co-dev
+      - vr
     platforms:
       - mobile
       - pc
       - console
+      - vr
     founded: 2019
     size: mid
     notes: Size band from LinkedIn.

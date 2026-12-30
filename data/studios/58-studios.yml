@@ -9,6 +9,7 @@ studios:
       - archviz
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - real-estate
       - brand
@@ -16,6 +17,9 @@ studios:
     added_at: '2026-11-06T14:26:06.211Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/arcmedia_uk/
+      linkedin: https://www.linkedin.com/company/arcmedia-ltd/
   - name: Nbucle
     url: https://nbucle.com/
     description: Architectural communication studio making visuals, branding and marketing content for architecture and real estate projects.
@@ -56,6 +60,7 @@ studios:
       country: Mauritius
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
       - brand
@@ -71,6 +76,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     notable:
@@ -199,6 +205,7 @@ studios:
       - 3d-animation
       - motion-design
       - vfx
+      - cg
     markets:
       - advertising
       - brand
@@ -352,6 +359,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     social:
@@ -407,6 +415,7 @@ studios:
     disciplines:
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - brand
       - advertising
@@ -430,6 +439,7 @@ studios:
       - archviz
       - product-viz
       - 3d-animation
+      - cg
     markets:
       - real-estate
       - brand
@@ -469,6 +479,7 @@ studios:
       - archviz
       - 3d-animation
       - interactive
+      - cg
     markets:
       - real-estate
       - brand
@@ -526,6 +537,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     social:
@@ -542,6 +554,7 @@ studios:
     disciplines:
       - archviz
       - 3d-animation
+      - cg
     markets:
       - real-estate
     notable:
@@ -704,6 +717,7 @@ studios:
       - archviz
       - 3d-animation
       - interactive
+      - cg
     markets:
       - real-estate
     founded: 2004
@@ -875,6 +889,7 @@ studios:
       - motion-design
       - 2d-animation
       - 3d-animation
+      - vfx
     markets:
       - advertising
       - brand

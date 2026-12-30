@@ -130,6 +130,7 @@ studios:
       country: Sweden
     segments:
       - co-dev
+      - vr
     platforms:
       - pc
       - console

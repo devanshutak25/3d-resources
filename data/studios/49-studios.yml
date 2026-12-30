@@ -240,6 +240,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     notable:
@@ -292,6 +293,7 @@ studios:
       - cg
       - archviz
       - interactive
+      - motion-design
     markets:
       - real-estate
       - episodic
@@ -388,6 +390,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - motion-design
+      - vfx
     markets:
       - advertising
       - episodic

@@ -48,6 +48,7 @@ studios:
     disciplines:
       - cinematics
       - 3d-animation
+      - cg
     markets:
       - games
       - episodic
@@ -157,6 +158,7 @@ studios:
       - 3d-animation
       - cinematics
       - mocap
+      - cg
     markets:
       - episodic
       - film
@@ -483,6 +485,7 @@ studios:
       - outsourcing
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - games
       - film

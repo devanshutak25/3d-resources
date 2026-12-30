@@ -53,6 +53,7 @@ studios:
       country: Japan
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -69,6 +70,7 @@ studios:
       - 3d-animation
       - cinematics
       - previs
+      - cg
     markets:
       - games
       - film
@@ -183,6 +185,7 @@ studios:
       country: Japan
     disciplines:
       - product-viz
+      - cg
     markets:
       - brand
       - advertising
@@ -243,6 +246,7 @@ studios:
       country: Japan
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -292,6 +296,7 @@ studios:
       - mocap
       - scanning
       - virtual-production
+      - cg
     markets:
       - film
       - episodic
@@ -299,6 +304,8 @@ studios:
     added_at: '2026-11-08T22:14:00.649Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      youtube: https://www.youtube.com/@ToeiZukunLab/
   - name: MADBOX
     url: https://madbox.jp/
     description: Anime and video production company covering 3DCG, colour design, editing and illustration.
@@ -308,6 +315,7 @@ studios:
     disciplines:
       - 3d-animation
       - outsourcing
+      - cg
     markets:
       - episodic
     added_at: '2026-11-08T22:14:00.650Z'
@@ -322,6 +330,7 @@ studios:
     disciplines:
       - 3d-animation
       - outsourcing
+      - cg
     markets:
       - episodic
       - film
@@ -515,6 +524,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -642,6 +652,7 @@ studios:
     disciplines:
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - episodic
       - film
@@ -866,6 +877,7 @@ studios:
       country: South Korea
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -885,6 +897,7 @@ studios:
       - 3d-animation
       - cinematics
       - xr
+      - cg
     markets:
       - games
     social:

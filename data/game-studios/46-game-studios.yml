@@ -87,6 +87,7 @@ studios:
       country: United States
     segments:
       - mobile
+      - simulation
     platforms:
       - mobile
     founded: 2006
@@ -956,6 +957,8 @@ studios:
       - indie
     platforms:
       - vr
+      - pc
+      - console
     founded: 2016
     notable:
       - Zero Caliber VR

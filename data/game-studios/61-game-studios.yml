@@ -474,6 +474,7 @@ studios:
       country: Italy
     segments:
       - indie
+      - vr
     platforms:
       - pc
       - vr
@@ -833,6 +834,7 @@ studios:
     platforms:
       - pc
       - vr
+      - console
     founded: 2021
     notable:
       - War of Wheels

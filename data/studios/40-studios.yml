@@ -39,6 +39,7 @@ studios:
       country: United Arab Emirates
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 2013
@@ -518,6 +519,8 @@ studios:
       - motion-design
       - xr
       - live-action
+      - experiential
+      - cg
     markets:
       - advertising
       - brand
@@ -942,6 +945,7 @@ studios:
       - vfx
       - 3d-animation
       - stop-motion
+      - cg
     markets:
       - film
       - episodic
@@ -1011,6 +1015,7 @@ studios:
       - 3d-animation
       - 2d-animation
       - outsourcing
+      - cg
     markets:
       - episodic
       - film

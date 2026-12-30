@@ -246,6 +246,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:49.406Z'
+    social:
+      instagram: https://instagram.com/mgaiastudio/
   - name: Pippin Games
     url: https://www.pippingames.com/
     description: Indie studio making casual and mid-core games with anime themes.

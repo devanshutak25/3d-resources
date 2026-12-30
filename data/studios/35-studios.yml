@@ -28,6 +28,7 @@ studios:
       - 3d-animation
       - product-viz
       - motion-design
+      - cg
     markets:
       - advertising
       - brand
@@ -691,6 +692,7 @@ studios:
     disciplines:
       - experiential
       - motion-design
+      - interactive
     size: small
     notable:
       - Cite Memoire

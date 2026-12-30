@@ -48,6 +48,7 @@ studios:
       country: India
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -364,12 +365,15 @@ studios:
       - outsourcing
       - cinematics
       - 3d-animation
+      - vfx
     markets:
       - games
     founded: 2013
     added_at: '2026-11-08T22:14:00.500Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/pencillati_studios/
   - name: Squad VFX
     url: https://www.squadvfx.com/
     description: Mumbai visual effects and animation studio working on films, series and commercials.
@@ -399,11 +403,14 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     added_at: '2026-11-08T22:14:00.502Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/digitoonz.official/
   - name: Rhinestone VFX
     url: https://rhinestonevfx.com/
     description: Hyderabad VFX studio providing compositing, roto and CG outsourcing for feature films and streaming shows.
@@ -413,12 +420,16 @@ studios:
     disciplines:
       - vfx
       - outsourcing
+      - cg
     markets:
       - film
       - episodic
     added_at: '2026-11-08T22:14:00.503Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/rhinestonevfx-private-limited/
+      instagram: https://www.instagram.com/rhinestonevfxofficial/
   - name: Magmyth VFX Studio
     url: https://magmyth.com/
     description: Kochi VFX studio serving Malayalam cinema with visual effects, CGI and compositing since 2008.

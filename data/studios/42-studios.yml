@@ -643,6 +643,7 @@ studios:
     disciplines:
       - experiential
       - xr
+      - interactive
     social:
       instagram: https://www.instagram.com/designiollc/
       behance: https://www.behance.net/design-io
@@ -811,6 +812,7 @@ studios:
       - motion-design
       - 3d-animation
       - vfx
+      - cg
     markets:
       - advertising
       - music-video
@@ -819,6 +821,10 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-05T16:25:15.106Z'
+    social:
+      instagram: https://www.instagram.com/kumoproductions/
+      youtube: https://www.youtube.com/@kumo.productions/
+      vimeo: https://vimeo.com/kumoproductions/
   - name: LIGHT THE WAY
     url: https://light-the-way.jp/
     description: Tokyo video-led design company planning and producing commercials, promo videos, music videos and event visuals.

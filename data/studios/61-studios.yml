@@ -424,6 +424,7 @@ studios:
       country: Denmark
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
     notable:
@@ -433,6 +434,9 @@ studios:
     added_at: '2026-11-08T20:25:13.652Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/sparreproduction/
+      linkedin: https://www.linkedin.com/company/sparreproduction/
   - name: Made by Us
     url: https://www.madebyus.dk/
     description: Production and 2D animation studio making series, films and campaigns.
@@ -559,6 +563,7 @@ studios:
     disciplines:
       - vfx
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -606,6 +611,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
     founded: 2016
@@ -713,6 +719,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - film
     social:
@@ -882,6 +889,7 @@ studios:
     disciplines:
       - vfx
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic

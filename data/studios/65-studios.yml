@@ -531,6 +531,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -636,6 +637,7 @@ studios:
       - 3d-animation
       - motion-design
       - interactive
+      - cg
     markets:
       - episodic
       - advertising
@@ -841,6 +843,7 @@ studios:
       country: United Kingdom
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     founded: 2005
@@ -859,6 +862,7 @@ studios:
     disciplines:
       - archviz
       - xr
+      - cg
     markets:
       - real-estate
     social:
@@ -905,6 +909,7 @@ studios:
       - xr
       - interactive
       - experiential
+      - vfx
     markets:
       - brand
       - medical-science

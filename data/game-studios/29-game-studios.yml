@@ -345,6 +345,7 @@ studios:
     segments:
       - indie
       - simulation
+      - vr
     notable:
       - 'Thief Simulator VR: Greenview Street'
     founded: 2010
@@ -353,6 +354,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    platforms:
+      - vr
   - name: Amistech Games
     url: https://amistech.com/
     description: Developer of the car-building life sim My Summer Car.
@@ -786,6 +789,7 @@ studios:
       country: Poland
     segments:
       - co-dev
+      - vr
     platforms:
       - pc
       - console

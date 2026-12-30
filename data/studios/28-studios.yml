@@ -143,6 +143,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -565,6 +566,7 @@ studios:
       - vfx
       - motion-design
       - xr
+      - cg
     markets:
       - advertising
       - episodic
@@ -826,6 +828,7 @@ studios:
       - stop-motion
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - advertising
       - episodic
@@ -903,6 +906,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     social:
@@ -922,6 +926,7 @@ studios:
       - vfx
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - games
       - advertising

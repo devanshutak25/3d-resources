@@ -8,6 +8,7 @@ studios:
       - 3d-animation
       - vfx
       - outsourcing
+      - cg
     markets:
       - episodic
       - film
@@ -552,6 +553,7 @@ studios:
       country: South Korea
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -602,6 +604,7 @@ studios:
         country: India
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -652,6 +655,7 @@ studios:
       country: France
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic

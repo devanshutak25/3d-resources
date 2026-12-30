@@ -219,6 +219,7 @@ studios:
       - 3d-animation
       - motion-design
       - live-action
+      - cg
     markets:
       - advertising
       - brand
@@ -308,6 +309,7 @@ studios:
         country: United States
     disciplines:
       - vfx
+      - cg
     markets:
       - episodic
       - film
@@ -434,6 +436,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -478,6 +481,7 @@ studios:
       country: Canada
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
     size: mid
@@ -544,6 +548,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 2002

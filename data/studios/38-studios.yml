@@ -64,6 +64,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - games
       - episodic
@@ -191,6 +192,7 @@ studios:
       country: South Korea
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 2008
@@ -856,6 +858,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - stop-motion
+      - cg
     markets:
       - film
       - episodic
@@ -937,6 +940,7 @@ studios:
       - stop-motion
       - 2d-animation
       - experiential
+      - interactive
     markets:
       - brand
       - music-video

@@ -4,6 +4,12 @@ Internal work log for the catalog, newest first. Moved out of `project.md` §11 
 (entries kept verbatim). New entries go at the top. `project.md` §11 keeps only what is still open.
 Shorter dated decisions live in `memory/decisions.md`.
 
+- 2026-12-30: **Game studio directory.** Added 282 game studios across 63 countries and updated 141 existing listings. The game directory now has 4,511 studios, including 17 marked closed. The two directories contain 9,186 listings.
+
+- 2026-12-30: **VFX, motion design and CG studios.** Added 288 production studios in 72 countries. Filled missing discipline tags on 306 existing listings and added 32 social links to 17 of those studios. The two directories now contain 8,904 listings.
+
+- 2026-12-30: **Interactive, audiovisual and projection mapping studios.** Studio discovery round 11 added 150 production studios and 18 game developers across 48 countries. Added missing discipline tags to 15 existing studios. Both directories now list 8,616 studios combined.
+
 - 2026-12-23: **Issue/PR triage #116-#121.** Merged #117 Seele AI (licence corrected to Paid, image input only). Applied the #121 Cosindra correction (9f2114d). Declined + closed #116, #118, #119, #120. Catalog 4,993.
 
 - 2026-12-23: **Added GNM (Google) and NNCleanup (Pixelmania)** on user request, §09 3d-generation and ai-assisted-cg-tools. lepoly and VS/Goods skipped. Catalog 4,992 (includes Magic Hour, #114).

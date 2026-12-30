@@ -88,6 +88,7 @@ studios:
       country: United States
     disciplines:
       - product-viz
+      - cg
     markets:
       - brand
       - advertising
@@ -319,6 +320,7 @@ studios:
     disciplines:
       - xr
       - experiential
+      - interactive
     markets:
       - brand
     size: small
@@ -477,6 +479,7 @@ studios:
       - product-viz
       - xr
       - interactive
+      - cg
     markets:
       - advertising
     size: small
@@ -767,6 +770,7 @@ studios:
       country: Mexico
     disciplines:
       - experiential
+      - interactive
     added_at: '2026-10-30T21:40:17.280Z'
     url_status: ok
     url_last_verified: '2026-12-02'
@@ -845,6 +849,7 @@ studios:
       country: United Kingdom
     disciplines:
       - experiential
+      - interactive
     markets:
       - brand
     size: small
@@ -911,6 +916,7 @@ studios:
         country: United Arab Emirates
     disciplines:
       - experiential
+      - interactive
     markets:
       - brand
     size: mid
@@ -934,6 +940,7 @@ studios:
     disciplines:
       - experiential
       - xr
+      - interactive
     markets:
       - brand
     size: small

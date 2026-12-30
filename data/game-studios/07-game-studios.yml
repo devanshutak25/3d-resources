@@ -39,6 +39,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:25:50.082Z'
+    social:
+      instagram: https://www.instagram.com/mojiken/
   - name: Touchten Games
     url: https://www.touchten.com/
     description: Mobile studio behind Ramen Chain and Piper's Pet Cafe.

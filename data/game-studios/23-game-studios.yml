@@ -511,6 +511,10 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/joindotsgmbh/
+      youtube: https://www.youtube.com/@Joindots/
+      linkedin: https://www.linkedin.com/company/joindots-gmbh/
   - name: Exkee
     url: https://www.exkee.com/
     description: Developer of Voodoo Dice and ColorZ.
@@ -531,6 +535,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      linkedin: https://www.linkedin.com/company/exkee/
   - name: Hidden Trap
     url: https://hiddentrap.com/
     description: Spanish studio that ports and publishes indie games on consoles.
@@ -683,6 +689,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/sneakyboxstudios/
+      linkedin: https://www.linkedin.com/company/sneakybox/
   - name: Chaosmonger Studio
     url: http://www.chaosmonger.com/
     description: Developer of Encodya and Soul Tolerance.
@@ -717,6 +726,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/redphantomgames/
   - name: Star Drifters
     url: https://stardrifters.com/
     description: 'Developer of Driftland: The Magic Revival and First Dwarf.'

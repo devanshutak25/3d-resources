@@ -4,6 +4,9 @@ Used for round 6 (Europe, 2026-11-09: 14 agents, 945 raw -> 935 added) and round
 13 agents, 722 raw -> 712 added), round 8 (South America + Africa, 2026-11-09: 12 agents, 328 raw -> 319 added) and
 round 9 (North America + Europe second pass, 2026-11-09: 14 agents, 912 raw -> 903 added).
 Round 10 (2026-12-30) covered interactive, audiovisual and projection mapping work worldwide, including location-based games. Eight agents researched 11 batches, yielding 214 additions from 215 candidates.
+Round 11 (2026-12-30) followed up with ten regional agents plus a Central and Eastern Europe pass. All 168 candidates passed after checking three venue references. Local-language searches, museum exhibition credits and festival programmes yielded additional studios.
+Round 12 (2026-12-30) covered VFX, motion design and CG with 20 regional agents and a separate Caucasus search. Imported 288 of 292 candidates. Check matches for “parked” in vehicle renders and words like “sparked”.
+Round 13 (2026-12-30) used 20 agents for game studios plus a Cyprus and Malta pass. Imported 282 of 286 candidates. Check game credits as well as names for possible duplicates. A shared credit may indicate co-development or porting.
 Still to run: Middle East (regions = `COUNTRY_REGION` in `scripts/lib/studios.js`); US long tail (gamedevmap CSV).
 Rules for what a studio is live in `project.md` §4b; this file is the how.
 

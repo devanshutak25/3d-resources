@@ -93,6 +93,7 @@ studios:
       country: Singapore
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - episodic
       - film
@@ -181,6 +182,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - outsourcing
+      - cg
     markets:
       - episodic
       - film
@@ -206,6 +208,7 @@ studios:
     disciplines:
       - outsourcing
       - cinematics
+      - vfx
     markets:
       - games
     notable:
@@ -246,6 +249,7 @@ studios:
       country: Philippines
     disciplines:
       - outsourcing
+      - vfx
     markets:
       - games
     size: mid
@@ -368,6 +372,7 @@ studios:
       - vfx
       - 3d-animation
       - cinematics
+      - cg
     markets:
       - film
       - episodic
@@ -447,6 +452,7 @@ studios:
     disciplines:
       - vfx
       - product-viz
+      - cg
     markets:
       - film
       - episodic
@@ -688,6 +694,7 @@ studios:
     disciplines:
       - 3d-animation
       - 2d-animation
+      - cg
     markets:
       - episodic
     added_at: '2026-10-31T05:09:10.968Z'

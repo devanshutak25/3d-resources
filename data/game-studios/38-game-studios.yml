@@ -578,9 +578,17 @@ studios:
       country: Italy
     segments:
       - indie
+      - vr
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    platforms:
+      - pc
+      - console
+      - mobile
+      - vr
+    notable:
+      - 'Loading Human: Chapter 1'
   - name: Carbon Studio
     url: https://carbonstudio.pl/
     description: 'Polish VR studio behind The Wizards and Warhammer Age of Sigmar: Tempestfall.'

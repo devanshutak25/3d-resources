@@ -44,9 +44,11 @@ studios:
       country: United States
     segments:
       - indie
+      - vr
     platforms:
       - pc
       - console
+      - vr
     notable:
       - Skulls of the Shogun
       - 'Galak-Z: The Dimensional'

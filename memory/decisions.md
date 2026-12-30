@@ -332,3 +332,15 @@ Architectural / structural decisions w/ rationale + date.
 - Public copy uses all 5,000 primary entries, including 132 deprecated. The README discloses both figures. Filters and exports still count only their own active records. Updated GitHub About as well.
 - Studio discovery round 10 added 199 production studios and 15 game developers in 47 countries. All 214 homepages returned HTTP 200. Excluded Triotech after timeouts. Expo Tech and Studio Play described client projects, and Sübmerce named Rama Judicial, clearing keyword flags.
 - Added 55 career links and 100 social links to 118 existing listings from studio websites. Search recognizes common audiovisual and projection mapping terms.
+
+## 2026-12-30 studio discovery round 11
+- All 168 websites returned HTTP 200. Artcom Diffusion, Digital Ambiance and Espacio Digital 360 referenced casino venues in project credits. Studio Z in Dhaka and Studio Z in São Paulo have distinct sites and portfolios.
+- Added interactive to 14 existing listings describing interactive installations and experiential to one describing projection mapping.
+
+## 2026-12-30 studio discovery round 12
+- All 288 imported sites returned HTTP 200. Skipped Norte Studio Image after timeouts, NewProduction because of overlapping member studios, and two animation companies without clear specialty evidence. Cabbage Film Factory, Visual Stuff and Brink Arc had harmless text matches.
+- Added tags for explicitly described services. Excluded capture providers that only mentioned VFX as a client industry.
+
+## 2026-12-30 game studio discovery round 13
+- Excluded Neith Owl Games because staffing estimates conflicted, Violet Saint because of a certificate mismatch, SandCastles Studio for injected gambling links and VIVUGA for casino games. Under the Stairs returned a CAPTCHA, so its homepage status is unset.
+- Kept distinct developers with shared credits after checking the games. Archiact closed in 2024. Four additions qualified on staff size without a listed release.

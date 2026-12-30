@@ -123,6 +123,7 @@ studios:
       country: New Zealand
     disciplines:
       - vfx
+      - cg
     markets:
       - film
       - episodic
@@ -696,11 +697,14 @@ studios:
       country: Malaysia
     disciplines:
       - archviz
+      - cg
     markets:
       - real-estate
     added_at: '2026-11-08T22:14:00.717Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/nvrtdesign_/
   - name: MMP Singapore
     url: https://mmpeople.com.sg/
     description: Singapore experiential design studio producing interpretive galleries, interactive walls, projection mapping and immersive museum media.

@@ -64,6 +64,7 @@ studios:
       country: Spain
     segments:
       - kids-edu
+      - simulation
     platforms:
       - web
       - mobile
@@ -243,6 +244,7 @@ studios:
       country: United States
     segments:
       - indie
+      - simulation
     platforms:
       - pc
       - vr

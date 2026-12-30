@@ -78,6 +78,7 @@ studios:
     disciplines:
       - stop-motion
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -518,6 +519,7 @@ studios:
     disciplines:
       - motion-design
       - 2d-animation
+      - vfx
     markets:
       - brand
       - advertising

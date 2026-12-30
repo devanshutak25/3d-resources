@@ -204,6 +204,7 @@ studios:
     segments:
       - indie
       - mobile
+      - simulation
     platforms:
       - pc
       - mobile
@@ -840,6 +841,7 @@ studios:
       country: Argentina
     segments:
       - indie
+      - vr
     platforms:
       - pc
       - console

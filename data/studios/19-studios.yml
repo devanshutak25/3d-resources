@@ -82,6 +82,7 @@ studios:
     disciplines:
       - outsourcing
       - cg
+      - vfx
     markets:
       - games
       - film
@@ -212,6 +213,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -263,6 +265,7 @@ studios:
       - 2d-animation
       - 3d-animation
       - stop-motion
+      - cg
     markets:
       - episodic
       - film
@@ -514,6 +517,7 @@ studios:
       country: South Africa
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic
@@ -562,6 +566,7 @@ studios:
     disciplines:
       - 3d-animation
       - vfx
+      - cg
     markets:
       - episodic
       - games
@@ -705,6 +710,7 @@ studios:
       country: Argentina
     disciplines:
       - 3d-animation
+      - cg
     markets:
       - film
       - episodic

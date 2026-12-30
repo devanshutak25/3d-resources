@@ -209,6 +209,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/teamasobi/
+      linkedin: https://www.linkedin.com/company/teamasobi/
   - name: Polyphony Digital
     url: https://www.polyphony.co.jp/company/
     description: Sony first-party studio behind the Gran Turismo series.
@@ -336,6 +339,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/teamninjastudio/
   - name: Bandai Namco Studios
     url: https://www.bandainamcostudios.com/
     description: Bandai Namco's main development arm, behind Tekken, Ace Combat and Tales.
@@ -357,6 +362,9 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      linkedin: https://www.linkedin.com/company/bandai-namco-studios-inc-/
+      youtube: https://www.youtube.com/@BandainamcoStudios/
   - name: Bandai Namco Forge Digitals
     url: https://fd.bandainamco.jp/
     description: Bandai Namco studio behind the Super Robot Wars series and mobile titles.
@@ -436,6 +444,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/taito_japan/
   - name: SNK
     url: https://www.snk-corp.co.jp/us/
     description: Osaka developer of The King of Fighters, Fatal Fury and Samurai Shodown.
@@ -457,6 +467,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      youtube: https://www.youtube.com/@SNK_OfficialChannel/
   - name: Spike Chunsoft
     url: https://www.spike-chunsoft.co.jp:443/
     description: Tokyo developer of the Danganronpa, Zero Escape and Mystery Dungeon series.
@@ -478,6 +490,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/spike_chunsoft/
   - name: Level-5
     url: https://www.level5.co.jp/
     description: Fukuoka developer of the Professor Layton, Yo-kai Watch, Inazuma Eleven and Ni no Kuni series.
@@ -539,6 +553,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:35:19.369Z'
+    social:
+      instagram: https://www.instagram.com/nihonfalcom1981/
   - name: Marvelous
     url: https://www.marv.jp/
     description: Tokyo developer and publisher of the Story of Seasons, Rune Factory and Senran Kagura series.

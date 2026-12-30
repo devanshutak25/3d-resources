@@ -483,6 +483,10 @@ studios:
     added_at: '2026-10-31T05:09:10.967Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      linkedin: https://www.linkedin.com/company/agateint/
+      instagram: https://www.instagram.com/agateint/
+      youtube: https://www.youtube.com/@AgateGames/
   - name: Digital Happiness
     url: https://www.digitalhappiness.net/
     description: Bandung game developer behind the DreadOut survival horror series, making games for PC and console players.
@@ -679,6 +683,10 @@ studios:
     added_at: '2026-10-31T05:09:10.968Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      instagram: https://www.instagram.com/gameanax/
+      behance: https://www.behance.net/gameanax/
+      artstation: https://www.artstation.com/gameanax/
   - name: 300Mind
     url: https://300mind.studio/
     description: Game development studio in Ahmedabad building 2D and 3D games in Unity, Unreal and Roblox for mobile, PC, console and VR.
@@ -688,6 +696,7 @@ studios:
     segments:
       - co-dev
       - ugc
+      - vr
     platforms:
       - pc
       - console
@@ -711,6 +720,7 @@ studios:
     segments:
       - co-dev
       - indie
+      - vr
     platforms:
       - pc
       - console

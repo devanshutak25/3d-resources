@@ -105,6 +105,7 @@ studios:
       country: Taiwan
     segments:
       - indie
+      - vr
     platforms:
       - pc
       - vr
@@ -650,6 +651,7 @@ studios:
       - vr
     platforms:
       - vr
+      - pc
     notable:
       - Squingle Arcade
     social:

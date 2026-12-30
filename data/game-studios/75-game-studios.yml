@@ -407,11 +407,14 @@ studios:
     platforms:
       - pc
       - mobile
+      - console
     parent: Aonic
     careers: https://jobs.bkom.com/jobs/Careers
     added_at: '2026-11-09T02:47:52.326Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    notable:
+      - 'Tales from Candlekeep: Tomb of Annihilation'
   - name: Borealys Games
     url: https://borealysgames.com/
     description: Montreal indie studio of 25+ people, developer of the spell-crafting action game Mages of Mystralia.

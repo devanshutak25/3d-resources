@@ -150,6 +150,7 @@ studios:
     disciplines:
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - episodic
     founded: 2017
@@ -385,6 +386,7 @@ studios:
     disciplines:
       - 3d-animation
       - outsourcing
+      - cg
     markets:
       - episodic
       - games
@@ -468,6 +470,7 @@ studios:
     disciplines:
       - archviz
       - product-viz
+      - cg
     markets:
       - real-estate
       - brand
@@ -501,6 +504,7 @@ studios:
     disciplines:
       - product-viz
       - motion-design
+      - cg
     markets:
       - brand
       - advertising
@@ -602,6 +606,7 @@ studios:
     disciplines:
       - archviz
       - xr
+      - cg
     markets:
       - real-estate
     added_at: '2026-11-08T22:14:00.619Z'
@@ -664,6 +669,7 @@ studios:
     disciplines:
       - archviz
       - xr
+      - cg
     markets:
       - real-estate
     added_at: '2026-11-08T22:14:00.623Z'
@@ -759,12 +765,15 @@ studios:
     disciplines:
       - 3d-animation
       - outsourcing
+      - cg
     markets:
       - episodic
       - games
     added_at: '2026-11-08T22:14:00.629Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      youtube: https://www.youtube.com/@studiomikata7588/
   - name: BeRISE
     url: https://berise.co.jp/
     description: VR, AR and CG content studio headquartered in Hiroshima with offices in Tokyo and Osaka.

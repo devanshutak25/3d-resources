@@ -1,0 +1,867 @@
+studios:
+  - name: Art Solomon Studio
+    url: https://artsolomon.mk/
+    description: Creates animation and visual effects for marketing campaigns.
+    hq:
+      city: Skopje
+      country: North Macedonia
+    disciplines:
+      - vfx
+    markets:
+      - advertising
+      - brand
+    founded: 2020
+    added_at: '2026-12-30T06:28:05.045Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 令和CG
+    url: https://reiwacg.jp/index.html
+    description: Produces 3D animation and composites shots for television, streaming and theatrical anime.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - 3d-animation
+    markets:
+      - episodic
+      - film
+    founded: 2019
+    added_at: '2026-12-30T06:28:05.046Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Raphica
+    url: https://raphica.co.jp/
+    description: Creates 3D graphics for entertainment projects and exhibitions such as All of Evangelion.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - experiential
+    markets:
+      - brand
+    founded: 2014
+    added_at: '2026-12-30T06:28:05.047Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Z-FLAG CG TEAM
+    url: https://z-flag.com/
+    description: Creates 3D models and visual effects for anime, feature films and television commercials.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - vfx
+    markets:
+      - episodic
+      - advertising
+      - film
+    founded: 2005
+    added_at: '2026-12-30T06:28:05.048Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Skymill
+    url: https://www.skymill.co.jp
+    description: Builds cel-shaded 3D character models and environments for games and animated films.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+    markets:
+      - games
+      - film
+    founded: 2013
+    added_at: '2026-12-30T06:28:05.049Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MOUNTAIN STUDIO
+    url: https://mountain-st.com/
+    description: Produces motion graphics and 3D animation for promotional videos, including game trailers for Nippon Ichi Software.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - motion-design
+      - 3d-animation
+    markets:
+      - games
+      - advertising
+    added_at: '2026-12-30T06:28:05.050Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SAMURAI PICTURES
+    url: https://samurai-pictures.com/
+    description: Produces 3D animation for films, commercials and promotional videos.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - 3d-animation
+    markets:
+      - film
+      - advertising
+    founded: 2009
+    added_at: '2026-12-30T06:28:05.051Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 株式会社イマージュ
+    url: https://www.img.co.jp/
+    description: Produces visual effects and fully animated CG sequences for films, television dramas and games.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - vfx
+      - 3d-animation
+    markets:
+      - film
+      - episodic
+      - games
+    added_at: '2026-12-30T06:28:05.052Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: STUDIO KAIBA
+    url: https://studio-kaiba.co.jp/
+    description: Creates motion graphics, CG imagery and character designs for music videos and entertainment productions.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - motion-design
+      - cg
+    markets:
+      - music-video
+    founded: 2014
+    added_at: '2026-12-30T06:28:05.053Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SAZABI
+    url: https://sazabi.co.jp/
+    description: Produces visual effects, opening sequences and concert visuals for television dramas, music videos and live shows.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - vfx
+      - title-design
+      - experiential
+    markets:
+      - episodic
+      - music-video
+    founded: 2018
+    added_at: '2026-12-30T06:28:05.054Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: +Ring
+    url: https://ringer.tokyo/
+    description: Creates 3D graphics and composites visual effects for commercials and music videos.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - vfx
+    markets:
+      - advertising
+      - music-video
+    added_at: '2026-12-30T06:28:05.055Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: unknownCASE
+    url: https://www.unknowncase.com/
+    description: Produces 3D animation and concert visuals, including footage for the 2025 Macross Frontier live show.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - 3d-animation
+      - experiential
+    markets:
+      - episodic
+    added_at: '2026-12-30T06:28:05.056Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Aura Studio
+    url: https://www.aura-studio.co.jp/
+    description: Produces CG animation for television anime, including the second season of Skeleton Knight in Another World.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - cg
+      - 3d-animation
+    markets:
+      - episodic
+    founded: 2016
+    added_at: '2026-12-30T06:28:05.057Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: N-DESIGN
+    url: https://www.ndesign.co.jp/
+    description: Creates visual effects and CG sequences for feature films, streaming dramas and games.
+    hq:
+      country: Japan
+      city: Tokyo
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - film
+      - episodic
+      - games
+    founded: 2001
+    added_at: '2026-12-30T06:28:05.058Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Gorky Films
+    url: https://www.gorkyfilms.com.ar/
+    description: Provides visual effects, motion graphics, animation and title design for film and television.
+    hq:
+      country: Argentina
+      city: Buenos Aires
+    disciplines:
+      - vfx
+      - motion-design
+      - title-design
+    markets:
+      - film
+      - episodic
+    added_at: '2026-12-30T06:28:05.059Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Batalla Studio
+    url: https://www.studiobatalla.com/
+    description: Produces 3D animation and visual effects for commercials, films and series.
+    hq:
+      country: Argentina
+    disciplines:
+      - 3d-animation
+      - vfx
+      - cg
+    markets:
+      - advertising
+      - film
+      - episodic
+    notable:
+      - Mabe
+      - BIC
+    added_at: '2026-12-30T06:28:05.060Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Borondo Post
+    url: https://www.borondopost.com/
+    description: Handles visual effects cleanup and creates 2D and 3D graphics for commercials, fiction and nonfiction productions.
+    hq:
+      country: Mexico
+      city: Mexico City
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - advertising
+    added_at: '2026-12-30T06:28:05.061Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: VertigoFX
+    url: https://vertigovfx.com/
+    description: Creates visual effects for feature films and streaming series.
+    hq:
+      country: Mexico
+      city: Tijuana
+    disciplines:
+      - vfx
+    markets:
+      - film
+      - episodic
+    notable:
+      - Los Gringo Hunters
+      - El Círculo
+    added_at: '2026-12-30T06:28:05.062Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: JackoBot Studio
+    url: https://jackobot.com/
+    description: Produces animated films and combines live footage with digital environments and simulations.
+    hq:
+      country: Colombia
+      city: Bogotá
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - vfx
+    markets:
+      - film
+    notable:
+      - Francisco el Hombre
+      - Cerebro
+    added_at: '2026-12-30T06:28:05.063Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LOVO
+    url: https://lovofx.com/
+    description: Creates visual effects for feature films and makes 3D motion graphics and product visuals for brand campaigns.
+    hq:
+      country: Colombia
+      city: Bogotá
+    disciplines:
+      - vfx
+      - motion-design
+      - cg
+      - product-viz
+    markets:
+      - film
+      - brand
+      - advertising
+    notable:
+      - Vive 100 Blueberry
+      - Rotoplas Tinaco Plus
+    added_at: '2026-12-30T06:28:05.064Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: M Studio Producciones
+    url: https://www.mstudioprod.com/
+    description: Produces motion graphics, 3D imagery and visual effects for commercials and corporate videos.
+    hq:
+      country: Chile
+      city: Santiago
+    disciplines:
+      - motion-design
+      - vfx
+      - cg
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Aramco
+      - ShopRite
+      - Entel
+    added_at: '2026-12-30T06:28:05.065Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LUXST
+    url: https://www.luxst.cl/
+    description: Creates anamorphic billboard animations, product renders and social ads that composite 3D objects into street footage.
+    hq:
+      country: Chile
+      city: Santiago
+    disciplines:
+      - cg
+      - 3d-animation
+      - product-viz
+      - vfx
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Honor Magic7 Lite
+      - Alfa Romeo
+      - Poett
+    added_at: '2026-12-30T06:28:05.066Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Potrero Films
+    url: https://potrerofilms.cl/
+    description: Produces live-action and CG commercials, music videos and event films with in-house 3D animation and compositing.
+    hq:
+      country: Chile
+    disciplines:
+      - live-action
+      - cg
+      - 3d-animation
+      - vfx
+    markets:
+      - advertising
+      - music-video
+      - brand
+    notable:
+      - Lollapalooza 2025
+    added_at: '2026-12-30T06:28:05.067Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Ananá Estudio
+    url: https://ananaestudio.com/
+    description: Creates 3D product animations, event projections and animated content for brands and agencies.
+    hq:
+      country: Argentina
+      city: Buenos Aires
+    disciplines:
+      - 3d-animation
+      - product-viz
+      - experiential
+      - cg
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Mercado Libre
+      - Gafa
+      - Natura
+      - Ripio
+    added_at: '2026-12-30T06:28:05.068Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bambula
+    url: https://bambula.tv/
+    description: Produces animation, motion graphics and visual effects for commercial clients.
+    hq:
+      country: Argentina
+      city: Buenos Aires
+    disciplines:
+      - motion-design
+      - vfx
+    markets:
+      - advertising
+    added_at: '2026-12-30T06:28:05.069Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lunatic
+    url: https://www.lunatic.pe/
+    description: Creates 3D animation, simulations, visual effects and motion graphics for advertising campaigns.
+    hq:
+      country: Peru
+      city: Lima
+    disciplines:
+      - cg
+      - 3d-animation
+      - vfx
+      - motion-design
+    markets:
+      - advertising
+    notable:
+      - Artesco
+      - Hyundai
+      - Old Spice
+    added_at: '2026-12-30T06:28:05.070Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: La Post-A Studio
+    url: https://www.lapost-a.com/
+    description: Creates motion graphics, 2D animation and e-learning videos for companies.
+    hq:
+      country: Peru
+      city: Lima
+    disciplines:
+      - motion-design
+      - 2d-animation
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.071Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: CINETV Films
+    url: https://cinetvfilms.com/
+    description: Creates CG characters, motion graphics and visual effects for commercials and corporate films.
+    hq:
+      country: Ecuador
+      city: Quito
+    disciplines:
+      - cg
+      - 3d-animation
+      - motion-design
+      - vfx
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T06:28:05.072Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: shizuo
+    url: https://www.shizuo.tv/
+    description: Designs broadcast graphics, animated brand identities and promotional videos for entertainment and consumer brands.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - motion-design
+      - title-design
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Crunchyroll Expo
+      - Sony Music Japan
+      - Coca-Cola Creations
+    added_at: '2026-12-30T06:28:05.073Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: sophon studio
+    url: https://sophonstudio.com/
+    description: Creates motion graphics, LED stage visuals and interactive installations for corporate events.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - motion-design
+      - experiential
+      - interactive
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.074Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Fractal Digital
+    url: https://www.fractaldigital.ae/
+    description: Produces anamorphic displays, 3D animation and immersive content for trade shows and brand spaces.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - cg
+      - 3d-animation
+      - experiential
+      - xr
+    markets:
+      - brand
+      - advertising
+    notable:
+      - IKTVA 2025
+    added_at: '2026-12-30T06:28:05.075Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Innova8
+    url: https://innova8.ae/
+    description: Produces CGI and live-action videos for brand campaigns.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - cg
+      - live-action
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Flowers.ae
+    added_at: '2026-12-30T06:28:05.076Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: MotionLink
+    url: https://motionlink.live/
+    description: Creates brand films and promotional videos with motion graphics, editing and sound design.
+    hq:
+      city: Beirut
+      country: Lebanon
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T06:28:05.077Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Active Gear Studio
+    url: https://activegear.studio/
+    description: Combines CGI and visual effects with augmented and virtual reality for interactive brand campaigns.
+    hq:
+      city: Beirut
+      country: Lebanon
+    disciplines:
+      - cg
+      - vfx
+      - xr
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.078Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Poink
+    url: https://studiopoink.com/
+    description: Makes animated explainers, character films and commercials for technology companies.
+    hq:
+      city: Tel Aviv
+      country: Israel
+    disciplines:
+      - motion-design
+      - 2d-animation
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Wiz
+      - CyberArk
+    added_at: '2026-12-30T06:28:05.079Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SCPG
+    url: https://scpg.tv/
+    description: Produces visual effects, 3D graphics and motion design for commercials and brand films.
+    hq:
+      city: Tel Aviv
+      country: Israel
+    disciplines:
+      - vfx
+      - motion-design
+      - cg
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Amdocs
+      - Datarails
+    added_at: '2026-12-30T06:28:05.080Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Rally
+    url: https://www.studio-rally.com/
+    description: Designs brand identities and packaging with 3D animation and motion graphics.
+    hq:
+      city: Kuwait City
+      country: Kuwait
+    disciplines:
+      - 3d-animation
+      - motion-design
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.081Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Viola TV
+    url: https://violatv.com/
+    description: Makes animated children’s series, educational videos and commercials in 2D and 3D.
+    hq:
+      city: Riyadh
+      country: Saudi Arabia
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - motion-design
+    markets:
+      - episodic
+      - advertising
+    added_at: '2026-12-30T06:28:05.082Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Arcade VFX
+    url: https://www.arcadevfx.com/
+    description: Creates visual effects for feature films and television series.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - vfx
+    markets:
+      - film
+      - episodic
+    notable:
+      - The Amateur
+      - Platonic
+      - The Witcher
+    added_at: '2026-12-30T06:28:05.083Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: VFX Istanbul
+    url: https://vfx.istanbul/
+    description: Builds digital characters, creatures and virtual environments for film and television productions.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - cg
+      - 3d-animation
+      - virtual-production
+      - vfx
+    markets:
+      - film
+      - episodic
+    added_at: '2026-12-30T06:28:05.084Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: BRIG VFX
+    url: https://brigvfx.com/
+    description: Produces visual effects for films, series and commercials, including digital skies and period details.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - film
+      - episodic
+      - advertising
+    notable:
+      - Turbulence
+    added_at: '2026-12-30T06:28:05.085Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Karasinek Film & Post Production
+    url: https://karasinek.com.tr/
+    description: Handles visual effects, editing, color grading and sound for films, television series and commercials.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - vfx
+    markets:
+      - film
+      - episodic
+      - advertising
+    notable:
+      - Cebran
+    added_at: '2026-12-30T06:28:05.086Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tonic Effects
+    url: https://toniceffects.com/
+    description: Provides compositing, CGI, motion graphics and finishing for commercials and branded content.
+    hq:
+      city: Istanbul
+      country: Turkey
+    disciplines:
+      - vfx
+      - cg
+      - motion-design
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.087Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: EBmedia
+    url: https://ebmedia.ae/
+    description: Creates 3D animations, interactive models and anamorphic advertising for brands.
+    hq:
+      city: Dubai
+      country: United Arab Emirates
+    disciplines:
+      - cg
+      - vfx
+      - 3d-animation
+      - interactive
+    markets:
+      - brand
+      - advertising
+    founded: 2012
+    notable:
+      - Monster Energy Drink
+    added_at: '2026-12-30T06:28:05.088Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: FRAME
+    url: https://frame.dk/
+    description: Creates 3D product films for luxury watchmakers, furniture makers and design brands.
+    hq:
+      country: Denmark
+      city: Copenhagen
+    disciplines:
+      - 3d-animation
+      - cg
+      - product-viz
+    markets:
+      - brand
+      - advertising
+    notable:
+      - HAY Waves
+      - Ulysse Nardin Our Planet
+      - Montblanc Meisterstück
+    added_at: '2026-12-30T06:28:05.089Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SEEN
+    url: https://www.seen.dk/
+    description: Produces photorealistic CGI and campaign imagery for brands.
+    hq:
+      country: Denmark
+      city: Copenhagen
+    disciplines:
+      - cg
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Børsen Gazelle 2026
+    added_at: '2026-12-30T06:28:05.090Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Jumper
+    url: https://www.studiojumper.dk/
+    description: Creates visual effects for music videos, stage visuals for concerts and motion graphics for campaigns.
+    hq:
+      country: Denmark
+      city: Aarhus
+    disciplines:
+      - vfx
+      - motion-design
+      - experiential
+    markets:
+      - music-video
+      - advertising
+      - brand
+    notable:
+      - Lukas Graham, To Know A Girl
+      - OZZY stage visuals
+    added_at: '2026-12-30T06:28:05.091Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: The View Masters
+    url: https://theviewmasters.com/
+    description: Designs motion graphics for television, live events, commercials, films and virtual reality experiences.
+    hq:
+      country: Netherlands
+      city: Amsterdam
+    disciplines:
+      - motion-design
+      - experiential
+      - xr
+    markets:
+      - advertising
+      - film
+      - episodic
+      - brand
+    notable:
+      - SAP Sapphire 2025
+    added_at: '2026-12-30T06:28:05.092Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Furst
+    url: https://www.wearefurst.nl/
+    description: Produces broadcast graphics, visual effects and sports programme packages for television producers and networks.
+    hq:
+      country: Netherlands
+    offices:
+      - city: Utrecht
+        country: Netherlands
+      - city: Wageningen
+        country: Netherlands
+    disciplines:
+      - motion-design
+      - title-design
+      - vfx
+    markets:
+      - episodic
+      - brand
+    notable:
+      - Oranjezomer 2025
+      - Eredivisie International
+    added_at: '2026-12-30T06:28:05.093Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: RoboMG
+    url: https://www.robomg.com/
+    description: Makes animated explainers, campaign films and motion identities for clubs, companies and public organisations.
+    hq:
+      country: Netherlands
+      city: Rotterdam
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Club Bruges
+      - Amsterdam Rainproof
+      - MijnNCSC
+    added_at: '2026-12-30T06:28:05.094Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

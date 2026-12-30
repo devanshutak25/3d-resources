@@ -34,6 +34,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      youtube: https://www.youtube.com/@damagestate/
   - name: Noobz from Poland
     url: https://www.noobzfrompoland.com/
     description: Developer of Total Tank Simulator.
@@ -385,6 +387,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      linkedin: https://www.linkedin.com/company/lab42-limited/
   - name: Lapovich Team
     url: http://capitalgame.tilda.ws/
     description: 'Developer of Kapital: Sparks of Revolution and State of Anarchy: Master of Mayhem.'
@@ -417,6 +421,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      youtube: https://www.youtube.com/@Sengi_Games/
   - name: Spiral Circus
     url: https://www.spiralcircusgames.com/
     description: Developer of Silt.
@@ -570,6 +576,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      instagram: https://www.instagram.com/stillalivegames/
   - name: Lazy Monday Games
     url: https://www.lazymondaygames.com/
     description: Developer of Golf Gang and Final Directive.
@@ -827,6 +835,8 @@ studios:
     url_status: ok
     url_last_verified: '2026-12-02'
     added_at: '2026-11-02T20:55:47.768Z'
+    social:
+      youtube: https://www.youtube.com/@teamkwakwa/
   - name: Duality Games
     url: https://dualitygames.eu/
     description: 'Developer of Accident and BarnFinders: The Pilot.'

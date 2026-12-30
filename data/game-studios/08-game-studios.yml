@@ -762,6 +762,7 @@ studios:
       country: United States
     segments:
       - vr
+      - simulation
     platforms:
       - vr
     parent: Google

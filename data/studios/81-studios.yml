@@ -125,12 +125,17 @@ studios:
     disciplines:
       - vfx
       - 3d-animation
+      - cg
     markets:
       - film
       - advertising
     added_at: '2026-11-09T02:47:52.499Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    social:
+      vimeo: https://vimeo.com/icevfx/
+      instagram: https://www.instagram.com/icestudiomexico/
+      linkedin: https://www.linkedin.com/company/ice-vfx-studio/
   - name: Maxia Studio
     url: https://maxiastudio.com/
     description: Mexico City studio doing VFX, compositing, rotoscoping, CGI, motion graphics and 2D animation for brands and production companies.
@@ -142,6 +147,7 @@ studios:
       - motion-design
       - 2d-animation
       - 3d-animation
+      - cg
     markets:
       - advertising
       - film

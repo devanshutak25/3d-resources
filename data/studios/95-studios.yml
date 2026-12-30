@@ -1,0 +1,880 @@
+studios:
+  - name: Orbit Studio
+    url: https://orbit.studio/
+    description: Produces CG animation for product launches, retail displays and social campaigns, and composites visual effects for live action.
+    hq:
+      country: France
+      city: Bordeaux
+    disciplines:
+      - 3d-animation
+      - cg
+      - motion-design
+      - vfx
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Shinsegae 2026
+    added_at: '2026-12-30T06:28:04.995Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: FAKE IT
+    url: https://www.fakeit.studio/
+    description: Makes 3D product films, motion graphics and visual effects for advertising and music campaigns.
+    hq:
+      country: France
+      city: Lille
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - vfx
+      - product-viz
+    markets:
+      - advertising
+      - brand
+    notable:
+      - Pomme Tour 2027 announcement
+    added_at: '2026-12-30T06:28:04.996Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: PikPik Prod
+    url: https://www.pikpikprod.be/
+    description: Produces motion graphics, 3D explainers and live-action videos for companies and public institutions.
+    hq:
+      country: Belgium
+      city: Brussels
+    disciplines:
+      - motion-design
+      - 3d-animation
+      - live-action
+    markets:
+      - brand
+    notable:
+      - Besix - NY 2025
+    added_at: '2026-12-30T06:28:04.997Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio FRHM
+    url: https://frhm.be/
+    description: Creates product CGI, launch films and motion graphics for brands and agencies.
+    hq:
+      country: Belgium
+      city: Antwerp
+    disciplines:
+      - cg
+      - product-viz
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    founded: 2025
+    notable:
+      - Volvo Trucks
+    added_at: '2026-12-30T06:28:04.998Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Haste
+    url: https://www.haste.be/
+    description: Produces technical 3D animation, medical device visualizations and concert visuals.
+    hq:
+      country: Belgium
+      city: Antwerp
+    disciplines:
+      - 3d-animation
+      - cg
+      - product-viz
+      - experiential
+    markets:
+      - medical-science
+      - brand
+    notable:
+      - AutoStore
+      - Bedal FlexGrip
+    added_at: '2026-12-30T06:28:04.999Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Manpaard
+    url: https://www.manpaard.be/
+    description: Designs animated identities, explainers and event graphics for brands and broadcasters.
+    hq:
+      country: Belgium
+    disciplines:
+      - motion-design
+      - title-design
+    markets:
+      - brand
+      - episodic
+    notable:
+      - BX1 - Capter Bruxelles
+      - Visit Brussels - The Flipdeck
+    added_at: '2026-12-30T06:28:05.000Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Rebond Créatif
+    url: https://rebondcreatif.com/
+    description: Produces animated explainers, motion graphics and corporate films for businesses.
+    hq:
+      country: France
+      city: Strasbourg
+    disciplines:
+      - motion-design
+      - live-action
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.001Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Bluevista
+    url: https://www.bluevistaprod.com/
+    description: Produces 3D animation, motion graphics, projection mapping and virtual reality experiences for businesses and events.
+    hq:
+      country: France
+      city: Champagne-au-Mont-d’Or
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - experiential
+      - xr
+    markets:
+      - brand
+    founded: 2004
+    notable:
+      - Eiffage Expercité
+    added_at: '2026-12-30T06:28:05.002Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Unstatic
+    url: https://www.unstatic.tv/
+    description: Makes 2D and 3D motion graphics and composites CG objects into live footage for social campaigns.
+    hq:
+      country: France
+      city: Nantes
+    disciplines:
+      - motion-design
+      - 2d-animation
+      - 3d-animation
+      - vfx
+    markets:
+      - advertising
+      - brand
+    founded: 2012
+    notable:
+      - Mondial Relay x Tour de France
+    added_at: '2026-12-30T06:28:05.003Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Ugoki
+    url: https://www.ugoki.fr/
+    description: Produces illustrated motion graphics and live-action videos for corporate communications.
+    hq:
+      country: France
+      city: Nantes
+    disciplines:
+      - motion-design
+      - live-action
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.004Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Noff
+    url: https://noff-antwerp.com/
+    description: Creates CG product imagery and animated campaigns for brands.
+    hq:
+      country: Belgium
+      city: Antwerp
+    disciplines:
+      - cg
+      - product-viz
+      - 3d-animation
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.005Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studiosept Agency
+    url: https://www.studiosept.be/
+    description: Produces industrial and corporate films, animated videos and motion graphics for companies.
+    hq:
+      country: Belgium
+      city: Herstal
+    offices:
+      - city: Luxembourg
+        country: Luxembourg
+    disciplines:
+      - motion-design
+      - live-action
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.006Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Ondre Studios
+    url: https://ondre.pt/
+    description: Produces 3D animation and motion graphics for brands and agencies, from storyboards through sound design.
+    hq:
+      city: Lisbon
+      country: Portugal
+    disciplines:
+      - 3d-animation
+      - motion-design
+    markets:
+      - advertising
+      - brand
+    founded: 2019
+    added_at: '2026-12-30T06:28:05.007Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Musgo Studio
+    url: https://musgostudio.com/
+    description: Creates CGI, visual effects and motion graphics for commercials, branded content and films.
+    hq:
+      city: Lisbon
+      country: Portugal
+    disciplines:
+      - cg
+      - vfx
+      - motion-design
+    markets:
+      - advertising
+      - brand
+      - film
+    notable:
+      - Camisola 2026/27 for Sporting CP
+    added_at: '2026-12-30T06:28:05.008Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: E-Motions Creative
+    url: https://e-motionscreative.com/
+    description: Produces CGI and visual effects for advertising, cinema and television, with motion capture and motion graphics services.
+    hq:
+      city: Lisbon
+      country: Portugal
+    disciplines:
+      - cg
+      - vfx
+      - mocap
+      - motion-design
+    markets:
+      - advertising
+      - film
+      - episodic
+    founded: 2015
+    added_at: '2026-12-30T06:28:05.009Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: METRÓPOLIS VFX
+    url: https://www.metropolis-vfx.com/
+    description: Provides previsualization, on-set supervision, CG and compositing for film and television productions.
+    hq:
+      city: Madrid
+      country: Spain
+    disciplines:
+      - vfx
+      - previs
+      - cg
+    markets:
+      - film
+      - episodic
+    founded: 2025
+    added_at: '2026-12-30T06:28:05.010Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Malevo
+    url: https://www.malevo.tv/
+    description: Designs motion graphics for brand campaigns and event identities.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Wallapop Wrapped
+      - MWC Stinger
+    added_at: '2026-12-30T06:28:05.011Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Clim Studio
+    url: https://studioclim.com/
+    description: Creates animated product launch films, CG campaigns and motion identities for brands.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - motion-design
+      - cg
+      - product-viz
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    notable:
+      - Cal&Dar Launch Film
+      - Amazon Motion Social Campaign
+    added_at: '2026-12-30T06:28:05.012Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Antaviana VFX & Postproduction
+    url: https://antavianafilms.com/
+    description: Produces visual effects and CGI for feature films and television productions.
+    hq:
+      city: Barcelona
+      country: Spain
+    offices:
+      - city: Pamplona
+        country: Spain
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - film
+      - episodic
+    notable:
+      - Balandrau, viento salvaje
+    added_at: '2026-12-30T06:28:05.013Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SAUVAGE.TV
+    url: https://www.sauvage.tv/
+    description: Produces commercials and music videos with an in-house animation and visual effects team.
+    hq:
+      city: Barcelona
+      country: Spain
+    disciplines:
+      - vfx
+      - live-action
+    markets:
+      - advertising
+      - music-video
+    notable:
+      - 'Powerade: Power Your Fate'
+    added_at: '2026-12-30T06:28:05.014Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Minimo VFX
+    url: https://minimovfx.com/
+    description: Builds and rigs CG characters and creatures for animated features and series.
+    hq:
+      city: Barcelona
+      country: Spain
+    offices:
+      - city: Las Palmas de Gran Canaria
+        country: Spain
+    disciplines:
+      - cg
+      - 3d-animation
+      - vfx
+    markets:
+      - film
+      - episodic
+    notable:
+      - The Twits
+      - Wolf King
+    added_at: '2026-12-30T06:28:05.015Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: STU VFX
+    url: https://stuvfx.com/
+    description: Provides rotoscoping, paint cleanup and compositing for feature films, television series and commercials.
+    hq:
+      country: India
+      city: Chennai
+    disciplines:
+      - vfx
+      - outsourcing
+    markets:
+      - film
+      - episodic
+      - advertising
+    founded: 2025
+    added_at: '2026-12-30T06:28:05.016Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Grafiska
+    url: https://www.grafiskadesignstudio.com/
+    description: Creates 3D product animations and renders for consumer brands.
+    hq:
+      country: India
+      city: Pune
+    disciplines:
+      - product-viz
+      - 3d-animation
+      - cg
+    markets:
+      - advertising
+      - brand
+    founded: 2019
+    notable:
+      - Lava Agni 4
+    added_at: '2026-12-30T06:28:05.017Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: GETVFX Studios
+    url: https://www.getvfxstudios.com/
+    description: Produces visual effects and 3D animation for films, music videos and product commercials.
+    hq:
+      country: India
+      city: Mohali
+    disciplines:
+      - vfx
+      - cg
+      - 3d-animation
+      - product-viz
+    markets:
+      - film
+      - music-video
+      - advertising
+    notable:
+      - Rabb Da Radio 3
+    added_at: '2026-12-30T06:28:05.018Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Ayushmi Creation
+    url: https://www.ayushmicreation.com/
+    description: Produces corporate films, 2D and 3D animations and safety training videos for industrial clients.
+    hq:
+      country: India
+      city: Vadodara
+    offices:
+      - city: Ahmedabad
+        country: India
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - motion-design
+      - live-action
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T06:28:05.019Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Prismart Studio
+    url: https://prismartstudio.com/
+    description: Creates 3D character animation, explainer videos and virtual reality experiences for brands and education providers.
+    hq:
+      country: India
+      city: New Delhi
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - xr
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.020Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Studio Huncho
+    url: https://studiohuncho.com/
+    description: Designs motion graphics and animated brand campaigns for technology startups and payments companies.
+    hq:
+      country: India
+      city: Bengaluru
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    founded: 2024
+    notable:
+      - Pine Labs
+    added_at: '2026-12-30T06:28:05.021Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: The Maréa Studio
+    url: https://www.themareastudio.com/
+    description: Creates motion graphics, product explainers and launch films for brands.
+    hq:
+      country: India
+      city: Mumbai
+    disciplines:
+      - motion-design
+    markets:
+      - brand
+      - advertising
+    founded: 2024
+    added_at: '2026-12-30T06:28:05.022Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Frame Makerzzz
+    url: https://www.framemakerzzz.com/
+    description: Produces 3D industrial animations, motion graphics and explainer videos for businesses.
+    hq:
+      country: India
+      city: Mumbai
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - cg
+    markets:
+      - brand
+      - advertising
+    founded: 2015
+    added_at: '2026-12-30T06:28:05.023Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Brink Arc
+    url: https://www.brinkarc.com/
+    description: Creates architectural renders and animated walkthroughs for architects and interior designers.
+    hq:
+      country: India
+      city: Ahmedabad
+    disciplines:
+      - archviz
+      - cg
+      - 3d-animation
+    markets:
+      - real-estate
+    notable:
+      - Amor Elite
+    added_at: '2026-12-30T06:28:05.024Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Southeast Media
+    url: https://www.southeastmedia.in/
+    description: Produces 3D medical animations and anatomical visualizations for pharmaceutical and healthcare clients.
+    hq:
+      country: India
+    disciplines:
+      - 3d-animation
+      - cg
+      - motion-design
+    markets:
+      - medical-science
+    added_at: '2026-12-30T06:28:05.025Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Dark Bird Films
+    url: https://www.darkbirdfilms.com/
+    description: Creates animated brand idents, motion graphics and title sequences for campaigns and films.
+    hq:
+      country: India
+      city: Bengaluru
+    disciplines:
+      - motion-design
+      - title-design
+      - live-action
+    markets:
+      - brand
+      - advertising
+      - film
+    founded: 2016
+    added_at: '2026-12-30T06:28:05.026Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Dream Engine Animation Studio
+    url: https://dreamengine.in/
+    description: Produces 3D surgical animations, mechanical demonstrations and explainer videos for healthcare and industrial clients.
+    hq:
+      country: India
+      city: Mumbai
+    disciplines:
+      - 3d-animation
+      - motion-design
+    markets:
+      - medical-science
+      - brand
+    added_at: '2026-12-30T06:28:05.027Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Eilan Digital
+    url: https://eilandigital.com/
+    description: Makes 3D animations, motion graphics and visual effects for industrial brands and medical training videos.
+    hq:
+      country: India
+    disciplines:
+      - 3d-animation
+      - motion-design
+      - vfx
+    markets:
+      - medical-science
+      - brand
+    added_at: '2026-12-30T06:28:05.028Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: W&E
+    url: https://www.wegroups.eu/
+    description: Produces 3D machinery animations, product renders and virtual tours for manufacturers and property developers.
+    hq:
+      city: Rome
+      country: Italy
+    disciplines:
+      - cg
+      - product-viz
+      - 3d-animation
+      - archviz
+      - xr
+    markets:
+      - brand
+      - real-estate
+    added_at: '2026-12-30T06:28:05.029Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Blanc Animation
+    url: https://www.blancanimation.com/
+    description: Makes animated commercials and motion graphics for businesses using 2D and 3D animation.
+    hq:
+      city: Agropoli
+      country: Italy
+    disciplines:
+      - 3d-animation
+      - 2d-animation
+      - cg
+      - motion-design
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.030Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Tredigraph
+    url: https://www.tredigraph.com/
+    description: Produces 3D animations, advertising renders and real-time product presentations for companies and agencies.
+    hq:
+      city: Spilamberto
+      country: Italy
+    disciplines:
+      - 3d-animation
+      - cg
+      - product-viz
+    markets:
+      - advertising
+      - brand
+    social:
+      linkedin: https://www.linkedin.com/company/tredigraph-srl
+    added_at: '2026-12-30T06:28:05.031Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Palantir Digital
+    url: https://www.palantirdigital.com/
+    description: Creates visual effects for feature films and television series.
+    hq:
+      city: Rome
+      country: Italy
+    disciplines:
+      - vfx
+    markets:
+      - film
+      - episodic
+    notable:
+      - Ammazzare stanca
+      - US Palmese
+      - Diabolik chi sei?
+    added_at: '2026-12-30T06:28:05.032Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: LIGHTCUT FILM
+    url: https://www.lightcutfilm.com/
+    description: Provides visual effects, broadcast design and post-production for films, commercials and television.
+    hq:
+      city: Rome
+      country: Italy
+    disciplines:
+      - vfx
+      - title-design
+      - motion-design
+    markets:
+      - film
+      - advertising
+      - episodic
+    notable:
+      - Gaami
+      - Esterno Notte
+    added_at: '2026-12-30T06:28:05.033Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Morphic
+    url: https://morphic.gr/
+    description: Creates motion graphics and 3D product animations for technology, biotech and design brands.
+    hq:
+      city: Athens
+      country: Greece
+    disciplines:
+      - motion-design
+      - 3d-animation
+      - cg
+    markets:
+      - brand
+      - advertising
+    added_at: '2026-12-30T06:28:05.034Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: 2D3DFX
+    url: https://www.2d3dfx.ro/
+    description: Produces 2D and 3D animation, CGI and video for companies and advertising agencies.
+    hq:
+      city: Bucharest
+      country: Romania
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - cg
+    markets:
+      - brand
+      - advertising
+    founded: 2015
+    added_at: '2026-12-30T06:28:05.035Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: SEESHARP
+    url: https://seesharpstudio.com/
+    description: Creates CGI campaigns and animated product films for brands including SALT and BOBNET.
+    hq:
+      city: Bucharest
+      country: Romania
+    disciplines:
+      - cg
+      - 3d-animation
+    markets:
+      - brand
+      - advertising
+    notable:
+      - SALT - Verde
+      - BOBNET - Telerenta
+    social:
+      instagram: https://www.instagram.com/seesharpstudio/
+    added_at: '2026-12-30T06:28:05.036Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Enter Studio
+    url: https://enterstudio.bg/
+    description: Produces 3D product commercials and visual effects for television and digital campaigns.
+    hq:
+      city: Sofia
+      country: Bulgaria
+    disciplines:
+      - 3d-animation
+      - product-viz
+      - cg
+      - vfx
+    markets:
+      - advertising
+      - brand
+    notable:
+      - 98th Academy Awards opening sequence
+    added_at: '2026-12-30T06:28:05.037Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Parallax Motion
+    url: https://parallaxmotion.com/
+    description: Creates digital environments, visual effects and key art for feature films.
+    hq:
+      city: Sofia
+      country: Bulgaria
+    disciplines:
+      - vfx
+      - cg
+    markets:
+      - film
+    notable:
+      - Primitive War
+      - Scurry
+    added_at: '2026-12-30T06:28:05.038Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Linearender
+    url: https://www.linearender.com/
+    description: Creates architectural renders and animated previews of proposed buildings and interiors.
+    hq:
+      city: Limena
+      country: Italy
+    disciplines:
+      - cg
+      - archviz
+      - 3d-animation
+    markets:
+      - real-estate
+    added_at: '2026-12-30T06:28:05.039Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: ARTU Creative Lab
+    url: https://www.artu-creativelab.it/
+    description: Turns 3D models into product renders and technical animations for industrial manufacturers.
+    hq:
+      city: San Lazzaro di Savena
+      country: Italy
+    disciplines:
+      - cg
+      - product-viz
+      - 3d-animation
+    markets:
+      - brand
+    added_at: '2026-12-30T06:28:05.040Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Lumark VFX
+    url: https://lumarkvfx.com/
+    description: Creates CG environments, set extensions and simulations for commercials, music videos and films.
+    hq:
+      city: Belgrade
+      country: Serbia
+    disciplines:
+      - vfx
+      - cg
+      - 3d-animation
+    markets:
+      - advertising
+      - music-video
+      - film
+    notable:
+      - DAVOR
+    added_at: '2026-12-30T06:28:05.041Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Super sweet
+    url: https://supersweet.rs/
+    description: Produces animated commercials, social videos, explainers and television graphics for brands and broadcasters.
+    hq:
+      city: Belgrade
+      country: Serbia
+    disciplines:
+      - 2d-animation
+      - 3d-animation
+      - motion-design
+      - vfx
+      - title-design
+    markets:
+      - advertising
+      - brand
+    notable:
+      - TV Prva news intro
+    added_at: '2026-12-30T06:28:05.042Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Loopa
+    url: https://loopa.studio/
+    description: Creates motion graphics and character animation for brands including Celtra and Re:do.
+    hq:
+      city: Ljubljana
+      country: Slovenia
+    disciplines:
+      - motion-design
+      - 3d-animation
+    markets:
+      - brand
+    founded: 2022
+    social:
+      instagram: https://www.instagram.com/studio_loopa
+    added_at: '2026-12-30T06:28:05.043Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'
+  - name: Zootrop Studio
+    url: https://zootrop.com.mk/
+    description: Produces animated brand videos, commercials and motion graphics for LED screens.
+    hq:
+      city: Skopje
+      country: North Macedonia
+    disciplines:
+      - motion-design
+      - experiential
+    markets:
+      - advertising
+      - brand
+    added_at: '2026-12-30T06:28:05.044Z'
+    url_status: ok
+    url_last_verified: '2026-12-30'

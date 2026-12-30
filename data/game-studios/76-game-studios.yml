@@ -708,6 +708,9 @@ studios:
     added_at: '2026-11-09T02:47:52.392Z'
     url_status: ok
     url_last_verified: '2026-12-02'
+    notable:
+      - SteamWorld Heist
+      - Mini Metro
   - name: Sarbakan
     url: https://sarbakanstudio.com/en/
     description: Quebec City full-service studio making branded and original games since 1998, with over 1000 titles including arcade games.
