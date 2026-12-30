@@ -601,3 +601,15 @@ entries:
       - Outreach
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: DSH Explore — 3D Worlds
+    url: https://dshapp.ai/gallery?channel=worlds
+    added_at: '2026-12-30T01:17:26Z'
+    description: A gallery of interactive 3D scenes for studying camera moves, lighting and how objects respond to input in a browser.
+    entry_type: inspiration
+    license: Mixed
+    best_for: Comparing close-ups and wide shots in interactive scenes
+    tags:
+      workflow: [reference, lighting]
+      output: [generalist]
+      platform: [web]
+    readme_tags: [Interactive, Web 3D]
