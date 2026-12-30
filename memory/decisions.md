@@ -322,3 +322,8 @@ Architectural / structural decisions w/ rationale + date.
 - Added #124 Kisto (maker-disclosed) to §06 motion-graphics-inspiration. Only outside mention found is the toools.design listing; accepted as a free inspiration gallery (user OK). Per-piece credits not checked.
 - Declined + closed on the track-record rule: #123 Lumio Lighting (repo 2026-12-16, 5 stars), #126 Camwright (0 stars, 2 downloads per release file), #125 aivd.ai (also edited generated `catalog/`).
 - Declined + closed #122 Card Tilt: web UI hover effect, out of scope.
+
+## 2026-12-30 triage of #127 through #134
+- Merged #127 Horrd Garden after Rare Works tested 20 plants in Blender, #132 claymation with an independent published animation and #134 DSH Explore with a browsable gallery of interactive scenes. Normalized the DSH title.
+- Added #128 SoundTin with per-sound licensing and AI disclosure, and #131 Link in Seconds under pipeline software with its 5 MB free storage limit and G2 user reviews.
+- Cross-listed the existing Gumroad entry in Asset Marketplaces for #130. Declined #129 Unreal Essential Suite and #133 NENE Video pending evidence of independent use.

@@ -145,9 +145,11 @@ entries:
   - name: Gumroad
     url: https://gumroad.com/
     added_at: '2026-04-16T19:59:30.000Z'
-    description: Creator-direct marketplace.
+    description: Marketplace where creators sell or share 3D models, materials and plugins directly with artists.
     entry_type: marketplace
-    license: Paid
+    license: Mixed
+    dual_listed_in:
+      - assets-libraries/asset-marketplaces
     readme_tags:
       - Cross-Platform
       - Creator-direct

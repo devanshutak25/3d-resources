@@ -643,3 +643,8 @@ Older prompts (to 2026-09-30): `memory/archive/user-prompts-2026Q2Q3.md`.
 > add Kisto, chuck the rest
 
 **Answered:** Added Kisto to §06 motion-graphics-inspiration (catalog 4,995), closed #124. Declined + closed #122, #123, #125, #126 with comments. Committed + pushed.
+
+**Prompt:** (2026-12-30)
+> check open PR's and issues, close, merge & add items if ok
+
+**Answered:** Reviewed five PRs and three issues. Merged three PRs, added two issue suggestions, cross-listed Gumroad and declined two submissions. Catalog reached 5,000 entries.

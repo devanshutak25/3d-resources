@@ -664,3 +664,14 @@ entries:
     added_at: '2026-11-10T11:10:44.509Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: SoundTin
+    url: https://soundtin.com/sounds/video-editing
+    added_at: '2026-12-30T05:28:42.483Z'
+    description: Preview and download MP3 and WAV effects for cuts, reveals and reactions, including AI-generated sounds with license terms on each sound page.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow: [audio-design]
+      output: [motion-graphics, film-vfx]
+      platform: [web]
+    readme_tags: [Sound Effects, MP3/WAV]

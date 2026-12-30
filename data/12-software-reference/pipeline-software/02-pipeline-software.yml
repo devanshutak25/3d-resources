@@ -465,3 +465,14 @@ entries:
     added_at: '2026-11-10T11:10:44.237Z'
     url_last_verified: '2026-12-02'
     url_status: ok
+  - name: Link in Seconds
+    url: https://linkinseconds.com/video-to-link
+    added_at: '2026-12-30T05:28:42.483Z'
+    description: Share a turntable or playblast for browser playback and replace the video at the same link after revisions.
+    license: Freemium
+    pricing: Free up to 5 MB total, paid plans from $1.50/mo
+    entry_type: service
+    tags:
+      output: [motion-graphics, film-vfx]
+      platform: [web]
+    readme_tags: [Video Sharing, Browser Playback]
