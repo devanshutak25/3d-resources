@@ -320,3 +320,23 @@ entries:
     url_status: redirect
     url_last_verified: '2026-12-02'
     added_at: '2026-11-08T19:03:24.603Z'
+  - name: Horrd Garden
+    url: https://horrd.com/models/garden/
+    added_at: '2026-12-27T14:16:25Z'
+    description: CC0 garden plants and trees with measured dimensions, GLB downloads and editable Blender files for architectural scenes.
+    license: Free
+    entry_type: asset-source
+    tags:
+      output:
+        - archviz
+      platform:
+        - web
+      tech:
+        - cc0
+        - glb
+        - blender
+      workflow:
+        - modeling
+    readme_tags:
+      - CC0
+      - Vegetation
