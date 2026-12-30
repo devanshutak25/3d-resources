@@ -40,3 +40,21 @@ entries:
     url_status: ok
     url_last_verified: '2026-11-30'
     pricing_last_verified: '2026-11-30'
+  - name: Polyfork
+    url: https://polyfork.dev/
+    added_at: '2026-12-30T17:50:55Z'
+    description: Low-poly models and themed kits, built by AI agents, with color and shape settings and GLB, FBX, USDZ and Three.js module downloads.
+    license: Freemium
+    entry_type: asset-source
+    pricing: Low-poly models free, HD editions $15/mo
+    tags:
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - glb
+    readme_tags:
+      - Low-Poly
+      - Freemium
+    best_for: Matching low-poly sets for game scenes
