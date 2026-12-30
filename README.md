@@ -158,7 +158,7 @@ Fundamentals. Concept art, composition, color, typography, photography, cinemato
 
 Generative AI and ML tools across image, video, 3D, texture, audio. AI motion capture is also under Animation &amp; Rigging.
 
-**[Open all 533 entries](catalog/09-ai-ml-for-cg.md)**
+**[Open all 534 entries](catalog/09-ai-ml-for-cg.md)**
 
 - [Machine Learning for CG](catalog/09-ai-ml-for-cg.md#machine-learning-for-cg) (26)
 - [Image Generation](catalog/09-ai-ml-for-cg.md#image-generation) (37)
@@ -166,7 +166,7 @@ Generative AI and ML tools across image, video, 3D, texture, audio. AI motion ca
 - [3D Generation](catalog/09-ai-ml-for-cg.md#3d-generation) (56)
 - [Texture &amp; Material Generation](catalog/09-ai-ml-for-cg.md#texture--material-generation) (15)
 - [ComfyUI Ecosystem](catalog/09-ai-ml-for-cg.md#comfyui-ecosystem) (31)
-- [AI-Assisted CG Tools](catalog/09-ai-ml-for-cg.md#ai-assisted-cg-tools) (79)
+- [AI-Assisted CG Tools](catalog/09-ai-ml-for-cg.md#ai-assisted-cg-tools) (80)
 - [AI Audio &amp; Music](catalog/09-ai-ml-for-cg.md#ai-audio--music) (26)
 - [Open-Source Models (HuggingFace)](catalog/09-ai-ml-for-cg.md#open-source-models-huggingface) (40)
 - [Research Papers](catalog/09-ai-ml-for-cg.md#research-papers) (191)
@@ -195,7 +195,7 @@ Viewers, converters, USD, plugin marketplaces, pipeline standards, and miscellan
 
 Cross-cutting learning hubs, communities, inspiration showcases, industry context, career data, and arch-viz.
 
-**[Open all 408 entries](catalog/11-learning-community-industry.md)**
+**[Open all 409 entries](catalog/11-learning-community-industry.md)**
 
 - [YouTube Channels: Motion Graphics &amp; Cinema 4D](catalog/11-learning-community-industry.md#youtube-channels-motion-graphics--cinema-4d) (29)
 - [YouTube Channels: Blender](catalog/11-learning-community-industry.md#youtube-channels-blender) (58)
@@ -204,7 +204,7 @@ Cross-cutting learning hubs, communities, inspiration showcases, industry contex
 - [Paid Tutorial Platforms](catalog/11-learning-community-industry.md#paid-tutorial-platforms) (33)
 - [Patreon Creators](catalog/11-learning-community-industry.md#patreon-creators) (28)
 - [3D Communities &amp; Forums](catalog/11-learning-community-industry.md#3d-communities--forums) (159)
-- [3D Inspiration &amp; Showcase](catalog/11-learning-community-industry.md#3d-inspiration--showcase) (42)
+- [3D Inspiration &amp; Showcase](catalog/11-learning-community-industry.md#3d-inspiration--showcase) (43)
 - [Salary &amp; Career Data](catalog/11-learning-community-industry.md#salary--career-data) (9)
 - [Industry Trends 2025-2026](catalog/11-learning-community-industry.md#industry-trends-2025-2026) (12)
 

@@ -304,6 +304,7 @@ AI tools that augment traditional CG workflows.
 - [Aura](https://www.tryaura.dev/) <span class="lic-pill lic-paid">Paid</span>. AI agent for Unreal 5.4+ and Unity that builds features in the editor, then playtests them to find bugs.
 - [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills). Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor covering Blender modeling, UVs, PBR, baking, rigging, animation, export and QA.
 - [blender-kiln](https://github.com/elithril/blender-kiln). Claude Code skill that drives Blender through an MCP server to model, clean up, texture, optimize, validate and export game, web or print assets from a description or photo.
+- [claymation](https://github.com/fournarin/claymation). Agent skill that has Claude Code, Codex or Cursor sculpt and animate stop-motion style clay scenes in Three.js, with a browser page that turns a drawing into clay.
 - [ClipDrop: Image Upscaler](https://clipdrop.co/image-upscaler) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. AI image upscaler and enhancer.
 - [Comfy MCP](https://github.com/Comfy-Org/comfy-mcp). Official local MCP server that lets Claude Code, Cursor and other agents install models and nodes, build workflows and run batches on a local ComfyUI.<br><small class="see-also">See also: <a href="09-ai-ml-for-cg.md#comfyui-ecosystem">AI & Machine Learning for CG → ComfyUI Ecosystem</a></small>
 - [ComfyUI-BlenderAI-node](https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node). Run ComfyUI workflows inside Blender.
