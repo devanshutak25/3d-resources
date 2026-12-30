@@ -17,11 +17,11 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 
 Models, textures, HDRIs, audio, stock. Everything downloadable.
 
-**[Open all 385 entries](catalog/01-assets-libraries.md)**
+**[Open all 386 entries](catalog/01-assets-libraries.md)**
 
 - [Model Libraries: Free &amp; General](catalog/01-assets-libraries.md#model-libraries-free--general) (38)
 - [Model Libraries: Specialized](catalog/01-assets-libraries.md#model-libraries-specialized) (40)
-- [Model Libraries: Architecture &amp; Furniture](catalog/01-assets-libraries.md#model-libraries-architecture--furniture) (19)
+- [Model Libraries: Architecture &amp; Furniture](catalog/01-assets-libraries.md#model-libraries-architecture--furniture) (20)
 - [Asset Marketplaces](catalog/01-assets-libraries.md#asset-marketplaces) (13)
 - [Free Asset Giveaways](catalog/01-assets-libraries.md#free-asset-giveaways) (6)
 - [Software-Specific Asset Libraries](catalog/01-assets-libraries.md#software-specific-asset-libraries) (17)
