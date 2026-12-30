@@ -823,3 +823,23 @@ entries:
     url_last_verified: '2026-12-09'
     url_status: ok
     pricing_last_verified: '2026-12-09'
+  - name: Musepool
+    url: https://musepool.art/en
+    added_at: '2026-12-30T17:13:00.000Z'
+    description: Local reference library for images, videos and 3D models, sorted into boards. AI describes their light, materials and camera moves.
+    license: Freemium
+    pricing: Free, Starter $3.99/mo
+    entry_type: software
+    best_for: Image, video and 3D references
+    tags:
+      workflow:
+        - reference
+        - concept
+      platform:
+        - mac
+        - win
+      tech:
+        - mcp
+    readme_tags:
+      - 3D Viewer
+      - Boards
