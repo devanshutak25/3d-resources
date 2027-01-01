@@ -14,7 +14,7 @@ entries:
     readme_tags:
       - Top Leaderboard
       - Native Audio
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -33,7 +33,7 @@ entries:
     readme_tags:
       - Motion Brushes
       - Consistency
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -53,7 +53,7 @@ entries:
     readme_tags:
       - OpenAI
       - Sunsetting
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -72,7 +72,7 @@ entries:
     readme_tags:
       - 5min Clips
       - Motion Brush
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -91,7 +91,7 @@ entries:
     readme_tags:
       - Extended Gen
       - Stylized
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -110,7 +110,7 @@ entries:
     readme_tags:
       - Director Model
       - Character Consist
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -129,7 +129,7 @@ entries:
     readme_tags:
       - HDR
       - Atmospheric
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -151,7 +151,7 @@ entries:
     readme_tags:
       - Open Weights
       - 14GB VRAM
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -174,7 +174,7 @@ entries:
     readme_tags:
       - Open Source
       - MoE Diffusion
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -198,7 +198,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     pricing: Free weights (LTX-2.x Community License; paid above $10M revenue)
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Vidu
     url: https://www.vidu.com/
@@ -215,7 +215,7 @@ entries:
     readme_tags:
       - 16s
       - Human Motion
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -234,7 +234,7 @@ entries:
     readme_tags:
       - Style Modes
       - Consistency
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -253,7 +253,7 @@ entries:
     readme_tags:
       - Ex-DeepMind
       - V2V
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -273,7 +273,7 @@ entries:
     readme_tags:
       - Open Source
       - Genmo
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -294,7 +294,7 @@ entries:
     readme_tags:
       - Open Source
       - Tsinghua
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -315,7 +315,7 @@ entries:
     readme_tags:
       - Top Quality
       - Native Audio
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -336,7 +336,7 @@ entries:
     readme_tags:
       - Filmmaking
       - Scenebuilder
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -357,7 +357,7 @@ entries:
     readme_tags:
       - Pre-production
       - Storyboards
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -380,8 +380,8 @@ entries:
     readme_tags:
       - Script to Video
       - Timeline
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: redirect
     dual_listed_in:
       - ai-ml-for-cg/video-generation
   - name: Drawstory
@@ -401,7 +401,7 @@ entries:
     readme_tags:
       - Cinematography
       - Continuity
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -421,7 +421,7 @@ entries:
         - web
     readme_tags:
       - All-in-one
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -441,7 +441,7 @@ entries:
         - web
     readme_tags:
       - Avatars
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -461,7 +461,7 @@ entries:
         - web
     readme_tags:
       - Marketing
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -481,7 +481,7 @@ entries:
         - web
     readme_tags:
       - Film Studio
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
@@ -503,7 +503,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.028Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -527,7 +527,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.030Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -551,7 +551,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.032Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -574,7 +574,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.034Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -597,7 +597,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.036Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Non-Commercial
@@ -625,7 +625,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.038Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -650,7 +650,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.039Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -674,7 +674,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     added_at: '2026-10-05T08:51:07.041Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -703,7 +703,7 @@ entries:
       - Reference Images
       - Continuity
     best_for: Consistent characters and products
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-10-31'
   - name: VidGen Studio
@@ -730,7 +730,7 @@ entries:
       - Previs
     best_for: Directing a multi-scene AI film before rendering
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     pricing_last_verified: '2026-11-05'
   - name: MiniMax H3
     url: https://huggingface.co/MiniMaxAI/MiniMax-H3
@@ -761,7 +761,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.384Z'
   - name: Orkas VideoStudio
     url: https://github.com/Orkas-AI/Orkas-VideoStudio
@@ -776,7 +776,7 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.152Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Mago Studio
     url: https://github.com/MagoStudio/MagoStudio
@@ -790,5 +790,5 @@ entries:
         - ai-generative
         - gpu
     added_at: '2026-11-10T11:10:44.272Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

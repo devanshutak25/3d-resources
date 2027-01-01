@@ -13,7 +13,7 @@ studios:
       - brand
     notes: Site live-checked 2026-11-03; HQ and description from search results and model knowledge, not the site text.
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:02:00.305Z'
     careers: https://lukehalls.com/jobs/
   - name: Maverick Frame
@@ -37,7 +37,7 @@ studios:
       linkedin: https://www.linkedin.com/company/maverickframe/
       behance: https://www.behance.net/maverickframe
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.627Z'
   - name: Vyonyx
     url: https://vyonyx.com/
@@ -53,7 +53,7 @@ studios:
       - advertising
       - real-estate
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.669Z'
   - name: Soluis
     url: https://www.soluis.com/
@@ -73,7 +73,7 @@ studios:
       instagram: https://www.instagram.com/soluisgroup/
       linkedin: https://www.linkedin.com/company/soluis-group/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.713Z'
   - name: VMI Studio
     url: https://vmistudio.com/
@@ -94,7 +94,7 @@ studios:
       instagram: https://www.instagram.com/vmistudio/
       linkedin: https://www.linkedin.com/company/vmi-studio/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.753Z'
   - name: Renderly
     url: https://www.renderly.co.uk/
@@ -115,7 +115,7 @@ studios:
       linkedin: https://www.linkedin.com/company/renderlyuk
       behance: https://www.behance.net/renderlyuk
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.797Z'
   - name: 3DLines
     url: https://www.3dlines.co.uk/
@@ -136,7 +136,7 @@ studios:
       instagram: https://www.instagram.com/3d_lines_uk
       linkedin: https://www.linkedin.com/company/3dlines
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.835Z'
   - name: Chilli Pepper Designs
     url: https://chillipepperdesigns.co.uk/
@@ -155,7 +155,7 @@ studios:
       instagram: https://www.instagram.com/chillipepperdesignscgi
       linkedin: https://www.linkedin.com/company/chillipepperdesigns
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.872Z'
   - name: CGIFurniture
     url: https://cgifurniture.com/
@@ -177,7 +177,7 @@ studios:
       linkedin: https://www.linkedin.com/company/cgifurniture
       behance: https://www.behance.net/cgi-furniture
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.910Z'
   - name: ArchiCGI
     url: https://archicgi.com/
@@ -198,7 +198,7 @@ studios:
       linkedin: https://www.linkedin.com/company/archicgi
       behance: https://www.behance.net/archicgi
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.948Z'
   - name: Play-Time
     url: https://www.play-time.es/
@@ -214,7 +214,7 @@ studios:
     social:
       instagram: https://www.instagram.com/playtime.barcelona
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:17.985Z'
   - name: 3D-Vizual
     url: https://3d-vizual.dk/
@@ -231,7 +231,7 @@ studios:
       - advertising
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.022Z'
   - name: Simulated Image
     url: https://www.simulatedimage.dk/
@@ -251,7 +251,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/simulated-image
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.061Z'
   - name: Treedee
     url: https://treedee.fi/
@@ -269,7 +269,7 @@ studios:
       instagram: https://www.instagram.com/treedeeoy
       linkedin: https://www.linkedin.com/company/treedee-oy
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.098Z'
   - name: Voima Graphics
     url: https://voimagraphics.fi/
@@ -290,7 +290,7 @@ studios:
       linkedin: https://www.linkedin.com/company/voima-graphics
       behance: https://www.behance.net/voimagraphics
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.136Z'
   - name: 3D Talo
     url: https://3dtalo.fi/
@@ -307,7 +307,7 @@ studios:
     social:
       instagram: https://www.instagram.com/3dtalo
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.174Z'
   - name: 3D Media
     url: https://3dmedia.hr/
@@ -324,7 +324,7 @@ studios:
     social:
       instagram: https://www.instagram.com/3dmediavisualisation
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.211Z'
   - name: DD3D Studio
     url: https://www.dd3d-studio.com/
@@ -338,7 +338,7 @@ studios:
       - brand
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.249Z'
   - name: RhineRender
     url: https://www.rhinerender.de/
@@ -360,7 +360,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rhinerender
       behance: https://www.behance.net/rhinerender
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.286Z'
   - name: renderstudios
     url: https://www.renderstudios.de/
@@ -377,7 +377,7 @@ studios:
       instagram: https://www.instagram.com/render.studios
       linkedin: https://www.linkedin.com/company/renderstudiosofficial
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.323Z'
   - name: Infinity Vision
     url: https://www.infinity-vision.de/
@@ -391,7 +391,7 @@ studios:
       - brand
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.361Z'
   - name: Blok Studio
     url: https://blokstudio.pl/
@@ -405,7 +405,7 @@ studios:
       - brand
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.399Z'
   - name: Scope Studio
     url: https://scopestudio.pl/
@@ -423,7 +423,7 @@ studios:
       instagram: https://www.instagram.com/scopestudio.pl
       linkedin: https://www.linkedin.com/company/scopestudio3d
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.436Z'
   - name: Modelight
     url: https://modelight.pl/
@@ -439,7 +439,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/modelight-animation-3d-studio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.475Z'
   - name: GDA-V
     url: https://www.gda-v.com/
@@ -457,7 +457,7 @@ studios:
     social:
       instagram: https://www.instagram.com/gdav.studio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.513Z'
   - name: BLOOM3D
     url: https://bloom3d.pt/
@@ -471,8 +471,8 @@ studios:
       - brand
       - advertising
       - real-estate
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.552Z'
   - name: OnStudio
     url: https://www.onstudio.pt/
@@ -494,7 +494,7 @@ studios:
       linkedin: https://www.linkedin.com/company/onstudio
       vimeo: https://vimeo.com/onstudiolisbon
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.592Z'
   - name: ARTFUSION
     url: https://www.artfusion.pt/
@@ -513,7 +513,7 @@ studios:
     social:
       instagram: https://www.instagram.com/artfusionarchitecture
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.631Z'
   - name: Original 3D Studio
     url: https://original3dstudio.ro/
@@ -534,7 +534,7 @@ studios:
       linkedin: https://www.linkedin.com/company/original-3dstudio
       behance: https://www.behance.net/original3dstudio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.673Z'
   - name: Proyecto 3D Valencia
     url: https://www.proyecto3dvalencia.es/
@@ -550,7 +550,7 @@ studios:
       - real-estate
     founded: 2014
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.713Z'
   - name: Visualfabrik
     url: https://visualfabrik.com/
@@ -570,7 +570,7 @@ studios:
       instagram: https://www.instagram.com/visualfabrik
       linkedin: https://www.linkedin.com/company/visualfabrik
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.754Z'
   - name: Arquitecturas3D
     url: https://arquitecturas3d.com/
@@ -588,7 +588,7 @@ studios:
       behance: https://www.behance.net/arquitecturas3d
       vimeo: https://vimeo.com/arquitecturas3d
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.795Z'
   - name: Vimap Studio
     url: https://vimapstudio.com/
@@ -606,7 +606,7 @@ studios:
       linkedin: https://www.linkedin.com/company/vimapstudio
       behance: https://www.behance.net/mapev7
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.834Z'
   - name: Kuskon 3D Stüdyo
     url: https://kuskon.com/
@@ -621,7 +621,7 @@ studios:
       - brand
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.875Z'
   - name: imagine-ist
     url: https://imagine-ist.com/
@@ -641,7 +641,7 @@ studios:
       linkedin: https://www.linkedin.com/company/imagine-ist
       behance: https://www.behance.net/imagine-ist
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.917Z'
   - name: notooSTUDIO
     url: https://www.notoostudio.com/
@@ -659,7 +659,7 @@ studios:
       - advertising
       - real-estate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.956Z'
   - name: Atelier Crilo
     url: https://www.ateliercrilo.com/
@@ -678,7 +678,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ateliercrilo
       vimeo: https://vimeo.com/noicrilo
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:18.997Z'
   - name: Rendering.no
     url: https://rendering.no/
@@ -695,7 +695,7 @@ studios:
       instagram: https://www.instagram.com/rendering.no
       linkedin: https://www.linkedin.com/company/rendering-no
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.038Z'
   - name: Goldbox
     url: https://www.goldbox.no/
@@ -715,7 +715,7 @@ studios:
       linkedin: https://www.linkedin.com/company/goldbox-as
       vimeo: https://vimeo.com/goldbox
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.079Z'
   - name: 3D House
     url: https://3dhouse.se/
@@ -731,7 +731,7 @@ studios:
     social:
       behance: https://www.behance.net/3dhouse
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.118Z'
   - name: Novovision
     url: https://novovision.se/
@@ -750,7 +750,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/novovision-ab
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.158Z'
   - name: Visualisera
     url: https://visualisera.se/
@@ -769,7 +769,7 @@ studios:
     social:
       instagram: https://www.instagram.com/visualisera.se
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.200Z'
   - name: Studio Nois
     url: https://www.studionois.se/
@@ -786,7 +786,7 @@ studios:
       instagram: https://www.instagram.com/studionoisab
       linkedin: https://www.linkedin.com/company/studio-nois
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.243Z'
   - name: my3D.ie
     url: https://my3d.ie/
@@ -802,7 +802,7 @@ studios:
     social:
       instagram: https://www.instagram.com/my3d.ie.ireland
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.283Z'
   - name: 3D Design Bureau
     url: https://3ddesignbureau.com/
@@ -822,7 +822,7 @@ studios:
       instagram: https://www.instagram.com/3ddesignbureau
       linkedin: https://www.linkedin.com/company/3d-design-bureau
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.322Z'
   - name: Digital Dimensions
     url: https://www.digitaldimensions.ie/
@@ -841,7 +841,7 @@ studios:
     social:
       instagram: https://www.instagram.com/digital.dimensions.dublin
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.360Z'
   - name: Visual Lab
     url: https://www.visuallab.ie/
@@ -860,7 +860,7 @@ studios:
       instagram: https://www.instagram.com/visual_lab_archviz
       linkedin: https://www.linkedin.com/company/visual-lab-ireland
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.397Z'
   - name: 3D-lab
     url: https://3d-lab.be/
@@ -876,7 +876,7 @@ studios:
       instagram: https://www.instagram.com/3dlabbv
       behance: https://www.behance.net/3D-lab
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.436Z'
   - name: Studiomilo
     url: https://studiomilo.com/
@@ -894,7 +894,7 @@ studios:
       instagram: https://www.instagram.com/studiomilo_3d
       linkedin: https://www.linkedin.com/company/studiomilo
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.476Z'
   - name: Be Present
     url: https://bepresent.be/
@@ -913,5 +913,5 @@ studios:
       instagram: https://www.instagram.com/bepresent_be
       linkedin: https://www.linkedin.com/company/bepresent3d
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:20:19.515Z'

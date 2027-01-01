@@ -22,7 +22,7 @@ entries:
       - MCP
     year: 2026
     added_at: '2026-11-08T19:03:24.786Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Meta XR Simulator
     url: https://developers.meta.com/horizon/documentation/unity/xrsim-intro/
@@ -43,7 +43,7 @@ entries:
       - Quest
       - Simulator
     added_at: '2026-11-08T19:03:24.787Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Meta XR All-in-One SDK (Unity)
     url: https://developers.meta.com/horizon/documentation/unity/unity-package-manager/
@@ -70,7 +70,7 @@ entries:
     dual_listed_in:
       - game-development/unity-engine-resources
     added_at: '2026-11-08T19:03:24.788Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: NorthStar (Meta Unity Showcase)
     url: https://github.com/oculus-samples/Unity-NorthStar
@@ -102,7 +102,7 @@ entries:
       - game-development/unity-engine-resources
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.789Z'
   - name: Spectacles Developers (Snap)
     url: https://developers.snap.com/spectacles/home
@@ -124,7 +124,7 @@ entries:
       - AR Glasses
       - Lens Studio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.790Z'
   - name: MindAR
     url: https://github.com/hiukim/mind-ar-js
@@ -145,7 +145,7 @@ entries:
       - WebAR
       - Face Tracking
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.794Z'
     stale: true
     last_pushed: '2024-06-11'
@@ -169,7 +169,7 @@ entries:
       - VPS
       - Geospatial AR
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.795Z'
   - name: Mattercraft (Zappar)
     url: https://zap.works/mattercraft/
@@ -192,7 +192,7 @@ entries:
       - WebAR
       - No-Code
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.796Z'
   - name: encantar.js
     url: https://encantar.dev/
@@ -212,7 +212,7 @@ entries:
         - real-time
         - gpu
     added_at: '2026-11-10T11:10:44.591Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unity EditorVR Hello World (BunnyGun Games)
     url: https://www.youtube.com/watch?v=U0gBRIY3TpE
@@ -223,7 +223,7 @@ entries:
     readme_tags:
       - Unity
       - VR
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -243,7 +243,7 @@ entries:
     readme_tags:
       - Unity
       - SteamVR
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -263,7 +263,7 @@ entries:
     readme_tags:
       - Unity
       - Vive
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -283,7 +283,7 @@ entries:
     readme_tags:
       - Unity
       - Vive
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -303,7 +303,7 @@ entries:
     readme_tags:
       - Unity
       - Vive
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -323,7 +323,7 @@ entries:
     readme_tags:
       - Unity
       - VRTK
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -339,7 +339,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Microsoft's official tutorials for building HoloLens apps in Unity.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -356,7 +356,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Unity Learn tutorials filtered for augmented reality.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:

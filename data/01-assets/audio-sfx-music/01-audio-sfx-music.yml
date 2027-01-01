@@ -13,7 +13,7 @@ entries:
     readme_tags:
       - CC-licensed
       - Community
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: BBC Sound Effects
     url: https://sound-effects.bbcrewind.co.uk/
@@ -29,7 +29,7 @@ entries:
     readme_tags:
       - BBC Archive
       - Non-commercial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free for non-commercial use (RemArc licence); commercial licences sold via Pro Sound Effects
     pricing_last_verified: '2026-12-13'
@@ -42,7 +42,7 @@ entries:
     readme_tags:
       - Free Music
       - CC-licensed
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -58,7 +58,7 @@ entries:
     readme_tags:
       - CC Remixes
       - Community
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -79,7 +79,7 @@ entries:
     readme_tags:
       - Pro SFX
       - Annual Free Bundle
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Motion Array SFX
     url: https://motionarray.com/browse/sound-effects/free/
@@ -90,7 +90,7 @@ entries:
     readme_tags:
       - Free SFX
       - Motion Array
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -106,7 +106,7 @@ entries:
     readme_tags:
       - Curated
       - Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -122,7 +122,7 @@ entries:
     readme_tags:
       - Moby
       - Indie Use
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -145,7 +145,7 @@ entries:
         - web
     readme_tags:
       - Large SFX
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free with attribution; Premium for WAV and unlimited downloads
     pricing_last_verified: '2026-12-13'
@@ -158,7 +158,7 @@ entries:
     readme_tags:
       - Creator Music
       - Freemium
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -181,7 +181,7 @@ entries:
     readme_tags:
       - Subscription
       - Music + SFX
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Knell
     url: https://knell.medieval.software/
@@ -201,7 +201,7 @@ entries:
     readme_tags:
       - SFX Synth
       - Procedural
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: USFXR
     url: https://github.com/zeh/usfxr
@@ -210,7 +210,7 @@ entries:
     entry_type: plugin
     license: Open Source
     deprecated: true
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -231,7 +231,7 @@ entries:
     description: Blender VSE addon to browse, preview, and insert sounds from freesound.org.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -259,7 +259,7 @@ entries:
       - SFX
     dual_listed_in:
       - assets-libraries/stock-footage
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: DailySounds
     url: https://dailysounds.org/
@@ -277,7 +277,7 @@ entries:
     readme_tags:
       - Free SFX
       - Commercial Use
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: FilmCow Royalty Free Sound Effects Library
     url: https://filmcow.itch.io/filmcow-sfx
@@ -297,7 +297,7 @@ entries:
       - SFX
       - WAV
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.371Z'
   - name: Shapeforms Audio Free Sound Effects
     url: https://shapeforms.itch.io/shapeforms-audio-free-sfx
@@ -315,7 +315,7 @@ entries:
     readme_tags:
       - SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.373Z'
   - name: BOOM Library
     url: https://www.boomlibrary.com/
@@ -333,7 +333,7 @@ entries:
     readme_tags:
       - SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.405Z'
   - name: A Sound Effect
     url: https://www.asoundeffect.com/
@@ -352,7 +352,7 @@ entries:
       - SFX
       - Indie Libraries
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.407Z'
   - name: Epidemic Sound
     url: https://www.epidemicsound.com/
@@ -374,7 +374,7 @@ entries:
       - Music
       - SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.409Z'
   - name: Pro Sound Effects
     url: https://www.prosoundeffects.com/
@@ -392,7 +392,7 @@ entries:
     readme_tags:
       - SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.411Z'
   - name: Soundsnap
     url: https://www.soundsnap.com/
@@ -412,7 +412,7 @@ entries:
     readme_tags:
       - SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.412Z'
   - name: Ovani Sound
     url: https://ovanisound.com/
@@ -433,7 +433,7 @@ entries:
       - Game Music
       - SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.414Z'
   - name: 99Sounds
     url: https://99sounds.org/
@@ -452,7 +452,7 @@ entries:
     readme_tags:
       - Free SFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.416Z'
   - name: incompetech
     url: https://incompetech.com/music/royalty-free/
@@ -473,7 +473,7 @@ entries:
       - Music
       - CC BY
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.417Z'
   - name: Soundimage.org
     url: https://soundimage.org/
@@ -491,7 +491,7 @@ entries:
     readme_tags:
       - Game Music
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.419Z'
   - name: ChipTone
     url: https://sfbgames.itch.io/chiptone
@@ -513,7 +513,7 @@ entries:
     readme_tags:
       - SFX Generator
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.422Z'
   - name: jsfxr
     url: https://sfxr.me/
@@ -531,7 +531,7 @@ entries:
     readme_tags:
       - SFX Generator
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.424Z'
   - name: BigSoundBank
     url: https://bigsoundbank.com/
@@ -551,7 +551,7 @@ entries:
       - SFX
       - CC0-like
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.465Z'
   - name: Free To Use Sounds
     url: https://www.freetousesounds.com/
@@ -571,7 +571,7 @@ entries:
       - Field Recordings
       - Ambiences
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.597Z'
   - name: Soundstripe
     url: https://www.soundstripe.com/
@@ -596,7 +596,7 @@ entries:
     dual_listed_in:
       - assets-libraries/stock-footage
     added_at: '2026-11-08T19:03:24.598Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: SFXMint
     url: https://sfxmint.com/
@@ -614,7 +614,7 @@ entries:
       tech:
         - cc0
     added_at: '2026-11-10T11:10:44.346Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: OpenTracks (formerly DOVA-SYNDROME)
     url: https://opentracks.com/
@@ -630,7 +630,7 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.405Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Soundza
     url: https://soundza.com/
@@ -647,7 +647,7 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.467Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: BySFX
     url: https://bysfx.com/
@@ -662,7 +662,7 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.509Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: SoundTin
     url: https://soundtin.com/sounds/video-editing
@@ -671,7 +671,15 @@ entries:
     license: Free
     entry_type: asset-source
     tags:
-      workflow: [audio-design]
-      output: [motion-graphics, film-vfx]
-      platform: [web]
-    readme_tags: [Sound Effects, MP3/WAV]
+      workflow:
+        - audio-design
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Sound Effects
+      - MP3/WAV
+    url_last_verified: '2027-01-01'
+    url_status: ok

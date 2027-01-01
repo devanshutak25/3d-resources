@@ -5,7 +5,7 @@ entries:
     description: 3D Perlin noise meshing via marching cubes for Unreal Engine 4.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -27,7 +27,7 @@ entries:
     description: Speeds up node graph editing in Unreal Engine 4.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -47,7 +47,7 @@ entries:
     description: Adds deep links into the UE4 editor.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -65,7 +65,7 @@ entries:
     description: Set of Hermes deep-link endpoints for Unreal Engine.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -85,7 +85,7 @@ entries:
     description: Adds CSV parsing Blueprint nodes to Unreal Engine.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -103,7 +103,7 @@ entries:
     description: Edit metadata on Blueprint properties, functions, and parameters. UE 5.1+.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -121,7 +121,7 @@ entries:
     description: JWT wrapper subsystem for Unreal Engine.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -141,7 +141,7 @@ entries:
     description: C++20 coroutine plugin integrated with Unreal Engine 5.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -160,7 +160,7 @@ entries:
     description: Common gameplay utilities for Unreal Engine.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -178,7 +178,7 @@ entries:
     description: Combines IGRanges and ranges-v3 for Unreal Engine.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -196,7 +196,7 @@ entries:
     description: Multiple customizable viewports for Unreal Engine, in C++.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -215,7 +215,7 @@ entries:
     description: Sublime Text 3 snippets for writing Unreal Engine 4 game code.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -233,7 +233,7 @@ entries:
     description: VS Code snippets for Unreal Engine, based on the Sublime snippet set.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -251,7 +251,7 @@ entries:
     description: JSON parsing library for Unreal Engine.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -270,7 +270,7 @@ entries:
     description: XML parsing library for Unreal Engine.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -289,7 +289,7 @@ entries:
     description: Windows and Linux containers for Unreal Engine 4.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -306,7 +306,7 @@ entries:
     description: Standalone translation editor for Unreal Engine 4.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -324,7 +324,7 @@ entries:
     description: Fakes a plugin's UE version so it installs on newer engine versions.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -340,7 +340,7 @@ entries:
     description: C# scriptable workflow for automating Unreal Engine project tasks, built on Nuke.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -358,7 +358,7 @@ entries:
     description: Tweening library with curve easing for any value in Unreal Engine.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -378,7 +378,7 @@ entries:
     description: UMG UI tweening library for Unreal Engine, usable from C++.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -401,7 +401,7 @@ entries:
     description: Notes and guide on game development and Unreal Engine programming.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -417,7 +417,7 @@ entries:
     description: Collection of Unreal Engine 4 C++ examples.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -437,7 +437,7 @@ entries:
     description: Control Rig tutorials for character animation. 22 videos.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -458,7 +458,7 @@ entries:
     readme_tags:
       - Unreal
       - Official
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -473,7 +473,7 @@ entries:
     description: 17 ready-to-use animated UMG crosshair widgets with a demo scene.
     entry_type: asset-source
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -495,7 +495,7 @@ entries:
     description: Quest system plugin for Unreal Engine 4.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -515,7 +515,7 @@ entries:
     description: Docs for Texture Graph, Unreal's node-based texture authoring tool.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -531,7 +531,7 @@ entries:
     description: Getting-started tutorial for Unreal's Texture Graph.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -549,7 +549,7 @@ entries:
     description: Texture atlas support for Unreal Engine 4 UMG.
     entry_type: plugin
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -576,7 +576,7 @@ entries:
     readme_tags:
       - Unreal
       - Locomotion
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -601,7 +601,7 @@ entries:
     readme_tags:
       - Unreal
       - Plugin Dev
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -619,7 +619,7 @@ entries:
     description: Low-level .NET library for reading and writing Unreal Engine 4 game assets.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -639,7 +639,7 @@ entries:
     readme_tags:
       - Unreal
       - Mass Sample
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -671,7 +671,7 @@ entries:
       - MCP
       - Official
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.812Z'
   - name: EngineWire (Unreal MCP)
     url: https://github.com/ChiR24/Unreal_mcp
@@ -693,7 +693,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.816Z'
   - name: unreal-mcp (chongdashu)
     url: https://github.com/chongdashu/unreal-mcp
@@ -714,7 +714,7 @@ entries:
     readme_tags:
       - MCP
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.820Z'
   - name: PCGEx
     url: https://github.com/PCGEx/PCGExtendedToolkit
@@ -739,7 +739,7 @@ entries:
     readme_tags:
       - PCG
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.909Z'
   - name: UnrealSharp
     url: https://github.com/UnrealSharp/UnrealSharp
@@ -760,7 +760,7 @@ entries:
     readme_tags:
       - C#
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.911Z'
   - name: glTFRuntime
     url: https://github.com/rdeioris/glTFRuntime
@@ -782,7 +782,7 @@ entries:
     readme_tags:
       - glTF
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.914Z'
   - name: Action Roguelike
     url: https://github.com/tomlooman/ActionRoguelike
@@ -794,7 +794,7 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.290Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: 'Unreal Docs: Samples and Tutorials'
     url: https://dev.epicgames.com/documentation/en-us/unreal-engine/samples-and-tutorials-for-unreal-engine
@@ -806,7 +806,7 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.292Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unreal Engine Documentation
     url: https://dev.epicgames.com/documentation/en-us/unreal-engine
@@ -817,7 +817,7 @@ entries:
         - games
         - generalist
     added_at: '2026-11-10T11:10:44.295Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Devtricks
     url: https://vorixo.github.io/devtricks/
@@ -829,7 +829,7 @@ entries:
       skill:
         - advanced
     added_at: '2026-11-10T11:10:44.297Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: hzFishy's Game Dev Notes
     url: https://notes.hzfishy.fr/
@@ -841,7 +841,7 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.300Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unreal Directive
     url: https://unrealdirective.com/
@@ -853,7 +853,7 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.303Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unreal Garden
     url: https://unreal-garden.com/
@@ -865,7 +865,7 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.306Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: WizardCell
     url: https://wizardcell.com/
@@ -877,7 +877,7 @@ entries:
       skill:
         - advanced
     added_at: '2026-11-10T11:10:44.308Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Box3DUnreal
     url: https://github.com/alattanzio/Box3DUnreal
@@ -893,7 +893,7 @@ entries:
         - physics
         - unreal-plugin
     added_at: '2026-11-10T11:10:44.364Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unreal-MCP (IvanMurzak)
     url: https://github.com/IvanMurzak/Unreal-MCP
@@ -906,5 +906,5 @@ entries:
       tech:
         - unreal-plugin
     added_at: '2026-11-10T11:10:44.367Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

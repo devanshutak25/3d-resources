@@ -15,7 +15,7 @@ entries:
     readme_tags:
       - Mechanical CAD
       - Industry Standard
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: PTC Creo
@@ -34,7 +34,7 @@ entries:
     readme_tags:
       - Parametric CAD
       - Industry Standard
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Siemens NX
     url: https://plm.sw.siemens.com/en-US/nx/
@@ -53,7 +53,7 @@ entries:
     readme_tags:
       - PLM
       - Industry Standard
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: BricsCAD
     url: https://bricscad.octave.com/bricscad
@@ -74,7 +74,7 @@ entries:
     readme_tags:
       - DWG-Compatible
       - Cross-Platform
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Shapr3D
     url: https://www.shapr3d.com/
@@ -94,7 +94,7 @@ entries:
     readme_tags:
       - Touch-first
       - Cross-Platform
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: FreeCAD
@@ -119,7 +119,7 @@ entries:
     readme_tags:
       - Parametric
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Onshape Free
     url: https://www.onshape.com/en/products/free
@@ -141,7 +141,7 @@ entries:
     readme_tags:
       - Cloud CAD
       - Collaborative
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free; Standard $1,500/yr, Professional $2,500/yr per user
     pricing_last_verified: '2026-12-13'
@@ -165,7 +165,7 @@ entries:
     readme_tags:
       - CAD/CAM
       - Personal Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: OpenSCAD
     url: https://openscad.org/
@@ -190,7 +190,7 @@ entries:
     readme_tags:
       - Script-Based
       - Parametric
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: LibreCAD
     url: https://librecad.org/
@@ -214,7 +214,7 @@ entries:
     readme_tags:
       - 2D CAD
       - Drafting
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: AutoCAD
     url: https://www.autodesk.com/products/autocad
@@ -236,7 +236,7 @@ entries:
     readme_tags:
       - Industry Standard
       - 2D/3D Drafting
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: SolidWorks
@@ -258,8 +258,8 @@ entries:
     readme_tags:
       - Mechanical CAD
       - Simulation
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: unreachable
     pricing_last_verified: '2026-12-13'
   - name: CATIA
     url: https://www.3ds.com/products/catia
@@ -279,7 +279,7 @@ entries:
     readme_tags:
       - Aerospace
       - Automotive
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rhino
     url: https://www.rhino3d.com/
@@ -303,7 +303,7 @@ entries:
     readme_tags:
       - NURBS
       - Grasshopper
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Solvespace
@@ -327,7 +327,7 @@ entries:
     readme_tags:
       - Parametric
       - Lightweight
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Bitbybit
     url: https://bitbybit.dev/
@@ -350,7 +350,7 @@ entries:
     readme_tags:
       - Browser
       - Parametric
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: PackCAD
     url: https://packcad.com/
@@ -369,7 +369,7 @@ entries:
     readme_tags:
       - Browser
       - Packaging
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Pascal Editor
     url: https://editor.pascal.app/
@@ -391,7 +391,7 @@ entries:
     readme_tags:
       - Browser
       - Building Editor
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Vectorworks
     url: https://www.vectorworks.net/
@@ -409,7 +409,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.135Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     readme_tags:
       - Subscription
@@ -432,7 +432,7 @@ entries:
         - linux
         - web
     added_at: '2026-10-05T08:51:07.136Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -455,7 +455,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.138Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     readme_tags:
       - Open Source
@@ -476,7 +476,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.140Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -496,7 +496,7 @@ entries:
         - win
         - linux
     added_at: '2026-10-05T08:51:07.141Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -520,7 +520,7 @@ entries:
       tech:
         - mcp
     added_at: '2026-11-05T15:02:34Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -550,7 +550,7 @@ entries:
       - SketchUp Alt
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.640Z'
   - name: JSCAD
     url: https://openjscad.xyz/
@@ -574,7 +574,7 @@ entries:
       tech:
         - procedural
     added_at: '2026-11-10T11:10:44.597Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: BoxesModel
     url: https://boxesmodel.com/
@@ -601,7 +601,7 @@ entries:
       - Gridfinity
     notes: Vendor email suggestion 2026-11-23. Terms effective 2026-10-14, operator is an individual business in China. Licence allows personal prints and selling physical prints; redistributing model files is not allowed.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-23T12:00:00.000Z'
   - name: Gridfinity Gen
     url: https://gridfinitygen.com/
@@ -624,5 +624,5 @@ entries:
       - 3D Printing
       - Gridfinity
     added_at: '2026-12-12T04:39:13.697Z'
-    url_last_verified: '2026-12-12'
+    url_last_verified: '2027-01-01'
     url_status: ok

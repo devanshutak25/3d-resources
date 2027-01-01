@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - Depth/Pose Control
       - Precision
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Dream Textures (Blender)
     url: https://github.com/carson-katri/dream-textures
@@ -40,7 +40,7 @@ entries:
     readme_tags:
       - Blender Addon
       - Local SD
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: ComfyUI-BlenderAI-node
     url: https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node
@@ -60,7 +60,7 @@ entries:
     readme_tags:
       - ComfyUI in Blender
       - Addon
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Coplay
     url: https://coplay.dev
@@ -68,7 +68,7 @@ entries:
     description: AI assistant for Unity that helps build and edit game projects from inside the editor.
     license: Freemium
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -86,7 +86,7 @@ entries:
     description: Real-Time Intermediate Flow Estimation for video frame interpolation (ML framerate upscaling) for Nuke.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -109,7 +109,7 @@ entries:
     description: MCP server and CLI that lets AI assistants control the Unity Editor and call C# methods, in the editor or at runtime.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -129,7 +129,7 @@ entries:
     description: Prompt engineering techniques for GPT-4, including tips, applications, limitations, and additional reading materials.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -145,7 +145,7 @@ entries:
     description: Meta's promptable segmentation for images and video. Masks objects across frames from a single click. Useful for rotoscope and matte work.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -168,7 +168,7 @@ entries:
     description: Corridor Crew's open keying tool. AI-driven chroma key for VFX work.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -191,7 +191,7 @@ entries:
     description: SAM-based rotoscope app. Click-to-mask, propagates across frames.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -214,7 +214,7 @@ entries:
     description: Real-time human video matting. Strong alpha mattes with no greenscreen.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -239,7 +239,7 @@ entries:
     description: SAM plus XMem for interactive video object tracking and segmentation. Useful for roto and matte propagation.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -262,7 +262,7 @@ entries:
     description: Decoupled video segmentation. Long-form, multi-object roto with text or click prompts.
     license: Free NC
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -286,7 +286,7 @@ entries:
     description: Paid AI roto plugin for Nuke and After Effects. Auto-mattes people and objects.
     license: Paid
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     tags:
       workflow:
@@ -308,7 +308,7 @@ entries:
     description: Meta FAIR point tracker for video. Tracks arbitrary points jointly across frames. Useful for matchmove and roto prep.
     license: Free NC
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -332,7 +332,7 @@ entries:
     description: AI-generated visualization prototyping and editing platform, support 2D, 3D models, combined with LLM(Large Language Model) for quick editing.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -350,7 +350,7 @@ entries:
     description: Python library that generates a stylized rendering from an image.
     entry_type: tool
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -368,7 +368,7 @@ entries:
     description: Blender addon that renders an AI image from a text prompt and your scene via Stable Diffusion.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -388,7 +388,7 @@ entries:
     description: Cloud platform for real-time interactive digital humans.
     license: Paid
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     tags:
       tech:
@@ -413,7 +413,7 @@ entries:
     readme_tags:
       - Upscale
       - AI
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: RespawnStack
     url: https://respawnstack.com/
@@ -434,7 +434,7 @@ entries:
       - Game Dev
     best_for: Checking whether AI tool output can ship in a commercial game
     notes: 'Has Sponsors and Advertise pages; no affiliate links live as of 2026-10-31 (issue #29).'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     added_at: '2026-10-30T20:38:59.350Z'
   - name: CorridorKey 2.0
@@ -462,7 +462,7 @@ entries:
       - Keying
       - Matting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:18:43.752Z'
   - name: CorridorKey 2.0 Plugin
     url: https://corridorkey.com/
@@ -489,7 +489,7 @@ entries:
       - Keying
       - Plugin
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:18:43.757Z'
   - name: maya-mcp-server
     url: https://github.com/chadrik/maya-mcp-server
@@ -511,7 +511,7 @@ entries:
       - MCP
       - Maya
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.831Z'
   - name: DaVinci Resolve MCP
     url: https://github.com/samuelgursky/davinci-resolve-mcp
@@ -535,7 +535,7 @@ entries:
       - MCP
       - Resolve
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.833Z'
   - name: After Effects MCP
     url: https://github.com/Dakkshin/after-effects-mcp
@@ -557,8 +557,8 @@ entries:
     readme_tags:
       - MCP
       - After Effects
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.835Z'
   - name: TouchDesigner MCP
     url: https://github.com/8beeeaaat/touchdesigner-mcp
@@ -581,7 +581,7 @@ entries:
       - MCP
       - TouchDesigner
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.837Z'
   - name: Nuke MCP
     url: https://github.com/kleer001/nuke-mcp
@@ -605,7 +605,7 @@ entries:
       - MCP
       - Nuke
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.839Z'
   - name: Substance Painter MCP
     url: https://github.com/elliezu/SubstancePainterMCP
@@ -628,7 +628,7 @@ entries:
       - MCP
       - Substance
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.841Z'
   - name: DCC-MCP
     url: https://dcc-mcp.github.io/
@@ -649,7 +649,7 @@ entries:
       - MCP
       - Multi-DCC
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.843Z'
   - name: FreeCAD MCP
     url: https://github.com/neka-nat/freecad-mcp
@@ -672,7 +672,7 @@ entries:
       - MCP
       - CAD
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.846Z'
   - name: Roblox Studio MCP Server
     url: https://create.roblox.com/docs/studio/mcp
@@ -691,7 +691,7 @@ entries:
       - MCP
       - Roblox
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.848Z'
   - name: Aura
     url: https://www.tryaura.dev/
@@ -712,7 +712,7 @@ entries:
     readme_tags:
       - AI Agent
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.931Z'
   - name: MatteDesk
     url: https://github.com/fishfinger44/MatteDesk
@@ -735,7 +735,7 @@ entries:
       - Roto
       - Matting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.220Z'
   - name: CutieRoto
     url: https://github.com/petermercell/CutieRoto
@@ -756,7 +756,7 @@ entries:
       - Nuke
       - Roto
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.226Z'
   - name: SAM 3 (Segment Anything 3)
     url: https://github.com/facebookresearch/sam3
@@ -777,7 +777,7 @@ entries:
       - Segmentation
       - Roto
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.247Z'
   - name: MatAnyone 2
     url: https://github.com/pq-yang/MatAnyone2
@@ -796,7 +796,7 @@ entries:
     readme_tags:
       - Matting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.250Z'
   - name: VideoMaMa
     url: https://github.com/cvlab-kaist/VideoMaMa
@@ -815,7 +815,7 @@ entries:
     readme_tags:
       - Matting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.252Z'
   - name: Video Depth Anything
     url: https://github.com/DepthAnything/Video-Depth-Anything
@@ -834,7 +834,7 @@ entries:
       - Depth
       - Video
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.256Z'
   - name: IC-Light
     url: https://github.com/lllyasviel/IC-Light
@@ -854,7 +854,7 @@ entries:
     readme_tags:
       - Relighting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.266Z'
   - name: Cosmos DiffusionRenderer (NVIDIA)
     url: https://github.com/nv-tlabs/cosmos-transfer1-diffusion-renderer
@@ -875,7 +875,7 @@ entries:
       - Relighting
       - G-Buffers
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.268Z'
   - name: Light-A-Video
     url: https://github.com/bcmi/Light-A-Video
@@ -896,7 +896,7 @@ entries:
       - Relighting
       - Video
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.271Z'
   - name: DiffusionLight
     url: https://github.com/DiffusionLight/DiffusionLight
@@ -917,7 +917,7 @@ entries:
       - HDRI
       - Light Probe
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.274Z'
     stale: true
     last_pushed: '2024-12-18'
@@ -939,7 +939,7 @@ entries:
       - Retopology
       - Artist Mesh
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.322Z'
   - name: DeepMesh
     url: https://github.com/zhaorw02/DeepMesh
@@ -960,7 +960,7 @@ entries:
       - Retopology
       - Artist Mesh
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.326Z'
   - name: Pallaidium
     url: https://github.com/tin2tin/Pallaidium
@@ -982,7 +982,7 @@ entries:
       - Blender VSE
       - Previs
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.337Z'
   - name: Premiere Pro MCP
     url: https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP
@@ -1005,7 +1005,7 @@ entries:
       - MCP
       - Premiere
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.345Z'
   - name: TDMCP
     url: https://github.com/TouchDesigner/TDMCP
@@ -1029,7 +1029,7 @@ entries:
       - MCP
       - TouchDesigner
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.348Z'
   - name: Kiln
     url: https://kilnstudio.tools/
@@ -1055,5 +1055,5 @@ entries:
       - MCP
       - Procedural
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.577Z'

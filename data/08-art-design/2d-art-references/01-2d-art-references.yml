@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - Fundamentals
       - Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Saint11 Pixel Art
     url: https://www.patreon.com/saint11
@@ -38,7 +38,7 @@ entries:
     readme_tags:
       - Pixel Art
       - Tutorials
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Dimensions.com
     url: https://www.dimensions.com/
@@ -58,7 +58,7 @@ entries:
     readme_tags:
       - Dimensions
       - Reference Data
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Anatomy 360, Free Reference
     url: https://anatomy360.info/anatomy-scan-reference-dump/
@@ -66,7 +66,7 @@ entries:
     description: 3D scanned human reference images.
     license: Free
     entry_type: asset-source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -93,7 +93,7 @@ entries:
         - reference
       output:
         - illustration
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: WikiArt
     url: https://www.wikiart.org/
@@ -111,7 +111,7 @@ entries:
     readme_tags:
       - Art History
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.507Z'
   - name: Google Arts & Culture
     url: https://artsandculture.google.com/
@@ -129,7 +129,7 @@ entries:
       skill:
         - beginner
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.508Z'
   - name: PoseMy.Art
     url: https://posemy.art/
@@ -153,7 +153,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/drawing-painting-3d
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.528Z'
   - name: DesignDoll
     url: https://terawell.net/en/
@@ -177,7 +177,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/drawing-painting-3d
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.529Z'
   - name: Magic Poser
     url: https://magicposer.com/
@@ -196,7 +196,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/drawing-painting-3d
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.530Z'
   - name: Living Lines Library
     url: https://livlily.blogspot.com/
@@ -219,7 +219,7 @@ entries:
     dual_listed_in:
       - art-design-visual-storytelling/animation-principles
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.531Z'
   - name: Lines and Colors
     url: https://www.linesandcolors.com/
@@ -235,14 +235,14 @@ entries:
       platform:
         - web
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.533Z'
   - name: Pixel Art Tutorial Basics for Beginners
     url: https://www.deviantart.com/gasara/art/Pixel-Art-Tutorial-Basics-for-Beginners-356743783
     added_at: '2026-04-16T21:13:44.000Z'
     description: Pixel art basics for beginners.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:

@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Custom Nodes
       - Mgmt
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -28,7 +28,7 @@ entries:
     readme_tags:
       - Workflow Share
       - Community
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -44,7 +44,7 @@ entries:
     readme_tags:
       - Curated
       - Awesome List
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -61,7 +61,7 @@ entries:
     readme_tags:
       - Tutorials
       - Workflows
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -79,7 +79,7 @@ entries:
     readme_tags:
       - ControlNet
       - Commercial-OK
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -110,7 +110,7 @@ entries:
       - ComfyUI
       - Pipeline
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.240Z'
   - name: Comfy Textures
     url: https://github.com/AlexanderDzhoganov/ComfyTextures
@@ -130,7 +130,7 @@ entries:
       - Unreal
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.278Z'
     stale: true
     last_pushed: '2024-07-26'
@@ -158,7 +158,7 @@ entries:
       - ComfyUI
       - Image-to-3D
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.307Z'
   - name: ComfyUI-Hunyuan3DWrapper
     url: https://github.com/kijai/ComfyUI-Hunyuan3DWrapper
@@ -179,7 +179,7 @@ entries:
       - ComfyUI
       - Hunyuan3D
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.309Z'
   - name: ComfyUI-Trellis2
     url: https://github.com/visualbruno/ComfyUI-Trellis2
@@ -201,7 +201,7 @@ entries:
       - ComfyUI
       - TRELLIS
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.310Z'
   - name: ComfyUI for Nuke
     url: https://github.com/vinavfx/ComfyUI-for-Nuke
@@ -224,7 +224,7 @@ entries:
       - Nuke
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.312Z'
   - name: ComfyUI-OCIO
     url: https://github.com/SlavaSexton/ComfyUI-OCIO
@@ -244,7 +244,7 @@ entries:
       - OCIO
       - EXR
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.313Z'
   - name: CoCoTools IO
     url: https://github.com/Conor-Collins/ComfyUI-CoCoTools_IO
@@ -263,7 +263,7 @@ entries:
       - EXR
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.315Z'
   - name: ComfyUI-qwenmultiangle
     url: https://github.com/jtydhr88/ComfyUI-qwenmultiangle
@@ -284,7 +284,7 @@ entries:
       - Camera Angles
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.316Z'
   - name: Yedp Action Director
     url: https://github.com/yedp123/ComfyUI-Yedp-Action-Director
@@ -305,7 +305,7 @@ entries:
       - ControlNet
       - Mixamo
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.318Z'
   - name: ComfyUI-GeometryPack
     url: https://github.com/PozzettiAndrea/ComfyUI-GeometryPack
@@ -327,7 +327,7 @@ entries:
       - Mesh
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.319Z'
   - name: ComfyUI-SeedVR2 Video Upscaler
     url: https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler
@@ -348,7 +348,7 @@ entries:
       - Upscaling
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.321Z'
   - name: Nukomfy
     url: https://github.com/francescolorussi/Nukomfy
@@ -371,7 +371,7 @@ entries:
       - Nuke
       - ComfyUI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.464Z'
   - name: ComfyUI NVIDIA VFX Nodes
     url: https://github.com/Comfy-Org/ComfyUI_Nvidia_VFX_Nodes
@@ -399,7 +399,7 @@ entries:
       - RTX
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.405Z'
   - name: Comfy MCP
     url: https://github.com/Comfy-Org/comfy-mcp
@@ -428,7 +428,7 @@ entries:
       - ai-ml-for-cg/ai-assisted-cg-tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.406Z'
   - name: ComfyUI-WanVideoWrapper
     url: https://github.com/kijai/ComfyUI-WanVideoWrapper
@@ -455,7 +455,7 @@ entries:
       - Wan
       - Video Nodes
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.435Z'
   - name: ComfyUI IPAdapter Plus
     url: https://github.com/cubiq/ComfyUI_IPAdapter_plus
@@ -481,7 +481,7 @@ entries:
     readme_tags:
       - Image Prompt
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.436Z'
   - name: ComfyUI Impact Pack
     url: https://github.com/ltdrdata/ComfyUI-Impact-Pack
@@ -507,7 +507,7 @@ entries:
     readme_tags:
       - Detailer
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.437Z'
   - name: ComfyUI-KJNodes
     url: https://github.com/kijai/ComfyUI-KJNodes
@@ -531,7 +531,7 @@ entries:
     readme_tags:
       - Utility Nodes
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.438Z'
   - name: ComfyUI-VideoHelperSuite
     url: https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite
@@ -557,7 +557,7 @@ entries:
     readme_tags:
       - Video IO
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.439Z'
   - name: ComfyUI ControlNet Auxiliary Preprocessors
     url: https://github.com/Fannovel16/comfyui_controlnet_aux
@@ -583,7 +583,7 @@ entries:
       - ControlNet
       - Preprocessors
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.440Z'
   - name: ComfyUI-Blender
     url: https://github.com/alexisrolland/ComfyUI-Blender
@@ -603,5 +603,5 @@ entries:
         - ai-generative
         - node-based
     added_at: '2026-11-10T11:10:44.189Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

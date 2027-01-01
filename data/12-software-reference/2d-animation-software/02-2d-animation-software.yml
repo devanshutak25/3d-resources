@@ -15,7 +15,7 @@ entries:
     readme_tags:
       - Image→Pixel
       - Conversion
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
@@ -36,7 +36,7 @@ entries:
     readme_tags:
       - Browser
       - Vectorization
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
@@ -55,7 +55,7 @@ entries:
     readme_tags:
       - Pixel Art
       - Editor
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
@@ -76,7 +76,7 @@ entries:
     readme_tags:
       - Windows
       - PSD Support
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
@@ -86,7 +86,7 @@ entries:
     description: Paid with trial, works on Windows. Advanced features tailored to creating pixel art for games.
     license: Paid
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -115,7 +115,7 @@ entries:
     readme_tags:
       - Natural Media
       - Watercolor Sim
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - art-design-visual-storytelling/drawing-painting-3d
@@ -125,7 +125,7 @@ entries:
     description: Native pixel art and animation editor for macOS, iPhone and iPad, with iCloud sync and Apple Pencil support.
     license: Paid
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -156,7 +156,7 @@ entries:
     readme_tags:
       - Browser
       - 2D Animation
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: TVPaint Animation
     url: https://www.tvpaint.com/
@@ -177,7 +177,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.122Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     readme_tags:
       - Paid
@@ -202,7 +202,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.123Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -224,7 +224,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.125Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -236,7 +236,7 @@ entries:
     description: 2D grid-based painting tool from Marmoset.
     license: Paid
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -266,7 +266,7 @@ entries:
       - 2D Rigging
       - Illustration
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.491Z'
   - name: Cartoon Animator
     url: https://www.reallusion.com/cartoon-animator/
@@ -288,7 +288,7 @@ entries:
       - 2D Animation
       - Rigging
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.493Z'
     pricing_last_verified: '2026-12-13'
   - name: Inochi2D
@@ -315,7 +315,7 @@ entries:
       - 2D Puppet
       - VTuber
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.494Z'
   - name: Procreate Dreams
     url: https://procreate.com/dreams
@@ -340,7 +340,7 @@ entries:
     readme_tags:
       - iPad Animation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.475Z'
   - name: RoughAnimator
     url: https://www.roughanimator.com/
@@ -365,7 +365,7 @@ entries:
     readme_tags:
       - Frame-by-Frame
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.476Z'
   - name: Looom
     url: https://www.iorama.studio/looom
@@ -385,7 +385,7 @@ entries:
     readme_tags:
       - Flipbook
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.477Z'
     license: Paid
     pricing: $9.99 on the App Store
@@ -410,7 +410,7 @@ entries:
     readme_tags:
       - Vector Animation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.478Z'
   - name: Dragonframe
     url: https://www.dragonframe.com/
@@ -433,7 +433,7 @@ entries:
     readme_tags:
       - Stop Motion
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.479Z'
   - name: FlipaClip
     url: https://flipaclip.com/
@@ -452,7 +452,7 @@ entries:
       skill:
         - beginner
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.480Z'
   - name: ToonSquid
     url: https://toonsquid.com/
@@ -471,7 +471,7 @@ entries:
         - beginner
         - intermediate
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.481Z'
   - name: CACANi
     url: https://cacani.sg/
@@ -493,7 +493,7 @@ entries:
     readme_tags:
       - Auto Inbetweening
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.482Z'
   - name: SkelForm
     url: https://skelform.org/
@@ -520,7 +520,7 @@ entries:
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.693Z'
   - name: Adobe Character Animator
     url: https://www.adobe.com/products/character-animator.html
@@ -544,7 +544,7 @@ entries:
     dual_listed_in:
       - animation-rigging/ai-motion-capture
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.931Z'
   - name: Rigby2D
     url: https://github.com/jaisurya-dev-art/rigby2d
@@ -569,6 +569,8 @@ entries:
     readme_tags:
       - Open Source
       - 2D Skeletal
+    url_last_verified: '2027-01-01'
+    url_status: ok
   - name: SpriteStudio
     url: https://www.webtech.co.jp/eng/spritestudio/
     added_at: '2026-12-09T01:37:45.000Z'
@@ -590,3 +592,5 @@ entries:
     readme_tags:
       - Game Runtimes
       - Particle Effects
+    url_last_verified: '2027-01-01'
+    url_status: ok

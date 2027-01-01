@@ -6,7 +6,7 @@ entries:
     license: Open Source
     entry_type: tool
     best_for: Free photogrammetry pipeline
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -30,7 +30,7 @@ entries:
     license: Open Source
     entry_type: tool
     best_for: Mesh/point cloud viewer
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -52,7 +52,7 @@ entries:
     license: Open Source
     entry_type: plugin
     best_for: Blender photogrammetry import
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -77,7 +77,7 @@ entries:
     license: Free
     entry_type: reference
     best_for: Photogrammetry learning guide
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:

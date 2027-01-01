@@ -20,7 +20,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Planar Tracking
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -46,7 +46,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Roto/Paint
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
@@ -73,7 +73,7 @@ entries:
     readme_tags:
       - Plugin Suite
       - VFX
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Continuum
@@ -97,7 +97,7 @@ entries:
     readme_tags:
       - Plugin Suite
       - Broadcast
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Mocha AE
@@ -120,7 +120,7 @@ entries:
     readme_tags:
       - Free w/ AE
       - Planar Tracking
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Boris FX Optics
     url: https://borisfx.com/products/optics/
@@ -143,7 +143,7 @@ entries:
     readme_tags:
       - Stylize
       - Lens FX
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Boris FX Particle Illusion
@@ -166,7 +166,7 @@ entries:
     readme_tags:
       - Free
       - Particle Library
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Pro $32/mo or $215/yr
     pricing_last_verified: '2026-12-13'
@@ -189,7 +189,7 @@ entries:
     readme_tags:
       - 3D Titles
       - Broadcast
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Red Giant Complete
     url: https://www.maxon.net/en/red-giant
@@ -212,7 +212,7 @@ entries:
     readme_tags:
       - Plugin Suite
       - Motion Graphics
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -237,7 +237,7 @@ entries:
     readme_tags:
       - Face Tracking
       - VFX
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/matchmoving-tracking
@@ -264,7 +264,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Node-based
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Paid editions; Nuke Non-commercial is free
     pricing_last_verified: '2026-12-13'
@@ -292,7 +292,7 @@ entries:
     readme_tags:
       - Node-based
       - Free with Resolve
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free with DaVinci Resolve; Studio $295 one-time
     pricing_last_verified: '2026-12-13'
@@ -321,7 +321,7 @@ entries:
       - Nuke-like
     dual_listed_in:
       - motion-graphics-video/motion-graphics-inspiration
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: EmberGen
     url: https://jangafx.com/software/embergen/
@@ -347,7 +347,7 @@ entries:
     readme_tags:
       - Real-time Sim
       - Fire/Smoke
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     pricing: Indie $300, Studio $1,600 perpetual (1 yr updates)
     pricing_last_verified: '2026-12-13'
@@ -374,7 +374,7 @@ entries:
     readme_tags:
       - Real-time Sim
       - Liquids
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     pricing: Indie $300, Studio $1,600 perpetual (1 yr updates)
     pricing_last_verified: '2026-12-13'
@@ -404,7 +404,7 @@ entries:
     readme_tags:
       - Real-time
       - Procedural Materials
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: GeoGen (JangaFX)
     url: https://jangafx.com/software/geogen/
@@ -428,7 +428,7 @@ entries:
     readme_tags:
       - Terrain Gen
       - Real-time
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: After Effects
     url: https://www.adobe.com/products/aftereffects.html
@@ -454,14 +454,14 @@ entries:
     readme_tags:
       - Motion Graphics
       - Adobe Suite
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: JangaFX Docs
     url: https://docs.jangafx.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Official EmberGen/LiquiGen documentation and how-to guides.
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -489,7 +489,7 @@ entries:
         - web
       tech:
         - vdb
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: TOOLL3
     url: https://tixl.app/
@@ -500,7 +500,7 @@ entries:
     readme_tags:
       - Real-Time
       - Procedural
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -532,7 +532,7 @@ entries:
     readme_tags:
       - VJ
       - Live Visuals
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -556,7 +556,7 @@ entries:
     readme_tags:
       - Projection Mapping
       - Live
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -581,7 +581,7 @@ entries:
     readme_tags:
       - Real-time VFX
       - Games
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -606,7 +606,7 @@ entries:
     readme_tags:
       - Real-time
       - Node-based
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -627,7 +627,7 @@ entries:
     readme_tags:
       - Web
       - Quick Anim
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: broken
     dual_listed_in:
       - motion-graphics-video/motion-graphics-tools
@@ -655,7 +655,7 @@ entries:
     readme_tags:
       - Nuke Tool
       - Script QC
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Fusion
     url: https://www.blackmagicdesign.com/de/products/fusion
@@ -663,7 +663,7 @@ entries:
     description: Free node-based compositing software from Blackmagic Design.
     entry_type: software
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -682,7 +682,7 @@ entries:
     description: Simple open-source node-based compositing software.
     entry_type: software
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -721,7 +721,7 @@ entries:
     readme_tags:
       - Vector Fields
       - Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Autodesk Flame
     url: https://www.autodesk.com/products/flame/overview
@@ -741,7 +741,7 @@ entries:
         - linux
     notes: Autodesk serves 403 to non-browser user agents; live in a browser.
     added_at: '2026-10-05T08:51:07.430Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Industry Standard
@@ -763,7 +763,7 @@ entries:
       platform:
         - win
     added_at: '2026-10-05T08:51:07.432Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -789,7 +789,7 @@ entries:
       - Keying
       - OFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.353Z'
   - name: ntsc-rs
     url: https://ntsc.rs/
@@ -813,7 +813,7 @@ entries:
       - VHS
       - OFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.363Z'
   - name: DeepC
     url: https://github.com/charlesangus/DeepC
@@ -834,7 +834,7 @@ entries:
       - Nuke
       - Deep
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.372Z'
   - name: LiveActionAOV
     url: https://github.com/lettidude/LiveActionAOV
@@ -861,7 +861,7 @@ entries:
       - Nuke
       - AOVs
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.374Z'
   - name: Nuke Survival Toolkit
     url: https://github.com/CreativeLyons/NukeSurvivalToolkit_publicRelease
@@ -882,7 +882,7 @@ entries:
       - Nuke
       - Gizmos
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.377Z'
   - name: Stamps
     url: https://adrianpueyo.com/stamps/
@@ -903,7 +903,7 @@ entries:
       - Nuke
       - Workflow
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.379Z'
   - name: KnobScripter
     url: https://github.com/adrianpueyo/KnobScripter
@@ -924,7 +924,7 @@ entries:
       - Nuke
       - Python
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.381Z'
   - name: DasGrain
     url: https://www.nukepedia.com/tools/gizmos/other/dasgrain/
@@ -945,7 +945,7 @@ entries:
       - Nuke
       - Grain
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.384Z'
   - name: Twixtor
     url: https://revisionfx.com/products/twixtor/
@@ -966,7 +966,7 @@ entries:
       - Retime
       - Slow Motion
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.428Z'
   - name: purzOS OFX
     url: https://github.com/purzbeats/purzos-ofx
@@ -988,7 +988,7 @@ entries:
       - OFX
       - Glitch
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.459Z'
   - name: ReelSmart Motion Blur
     url: https://revisionfx.com/products/rsmb/
@@ -1004,7 +1004,7 @@ entries:
     readme_tags:
       - Motion Blur
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.882Z'
   - name: Higx Optics
     url: https://higx.net/optics/
@@ -1030,7 +1030,7 @@ entries:
       - Lens Simulation
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.892Z'
   - name: ZEISS CinCraft LensCore
     url: https://www.zeiss.com/photonics-and-optics/en/cinematography/cincraft/lenscore.html
@@ -1050,7 +1050,7 @@ entries:
       - Nuke
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.893Z'
   - name: ONYX AI Matte
     url: https://onyxofx.com/
@@ -1075,7 +1075,7 @@ entries:
       - AI Roto
       - OFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.895Z'
   - name: Volumetric Noise (Compositing Academy)
     url: https://www.compositingacademy.com/volumetric-noise
@@ -1104,7 +1104,7 @@ entries:
       - vfx-compositing-virtual-production/tech-art
     year: 2026
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.896Z'
     pricing_last_verified: '2026-12-13'
   - name: DespillMadness
@@ -1124,7 +1124,7 @@ entries:
       - Nuke
       - Despill
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.928Z'
   - name: Modul8
     url: https://www.garagecube.com/modul8/
@@ -1144,5 +1144,5 @@ entries:
       tech:
         - real-time
     added_at: '2026-11-10T11:10:44.601Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

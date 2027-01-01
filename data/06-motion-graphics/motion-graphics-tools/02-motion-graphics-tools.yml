@@ -14,7 +14,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.480Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Textue
     url: https://tue.lol/textue
@@ -30,8 +30,8 @@ entries:
       platform:
         - win
     added_at: '2026-11-10T11:10:44.482Z'
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: redirect
   - name: MAG (Make Ae Great)
     url: https://broadcastgems.gumroad.com/l/xgmcm
     description: After Effects panel from broadcastGEMs that bundles 24+ scripts for anchor points, align and distribute, layer swapping and keyframe orchestration.
@@ -47,7 +47,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.483Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Renderly 2
     url: https://madebyloop.co.uk/after-effects-scripts/renderly-2-after-effects/
@@ -64,7 +64,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.484Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Stardust
     url: https://superluminal.tv/stardust
@@ -83,7 +83,7 @@ entries:
       tech:
         - node-based
     added_at: '2026-11-10T11:10:44.485Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: AutoFill 2
     url: https://www.plugineverything.com/autofill
@@ -99,7 +99,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.486Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: AfterCodecs
     url: https://www.autokroma.com/AfterCodecs
@@ -117,7 +117,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.487Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: FX Console
     url: https://www.videocopilot.net/tutorials/fx_console_plugin
@@ -135,7 +135,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.489Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: TV Distortion Bundle
     url: https://www.rowbyte.com/tv-distortion-bundle
@@ -153,7 +153,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.490Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Fast Bokeh Pro
     url: https://www.rowbyte.com/fast-bokeh
@@ -173,7 +173,7 @@ entries:
       tech:
         - gpu
     added_at: '2026-11-10T11:10:44.491Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Extrude
     url: https://www.plugineverything.com/extrude
@@ -191,7 +191,7 @@ entries:
       tech:
         - gpu
     added_at: '2026-11-10T11:10:44.493Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Digit Fiddler
     url: https://www.plugineverything.com/digit-fiddler
@@ -207,7 +207,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.494Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: DOF PRO
     url: https://richardrosenman.com/shop/dof-pro-ae/
@@ -225,7 +225,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.495Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: ORB
     url: https://www.videocopilot.net/orb/
@@ -245,7 +245,7 @@ entries:
       tech:
         - pbr
     added_at: '2026-11-10T11:10:44.497Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Influx
     url: https://www.autokroma.com/Influx
@@ -263,7 +263,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.498Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Thicc Stroke
     url: https://www.plugineverything.com/thiccstroke
@@ -280,7 +280,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.499Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Motype
     url: https://www.yanobox.com/Motype/
@@ -296,7 +296,7 @@ entries:
       platform:
         - mac
     added_at: '2026-11-10T11:10:44.501Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Entropy
     url: https://wildconstruct.com/products/entropy
@@ -317,7 +317,7 @@ entries:
         - gpu
         - perpetual
     added_at: '2026-11-10T11:10:44.502Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: iArt
     url: https://www.iart.ai/
@@ -336,7 +336,7 @@ entries:
         - ai-generative
         - subscription
     added_at: '2026-11-10T11:10:44.506Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Atom
     url: https://tryatom.ai/
@@ -355,7 +355,7 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.507Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rive Analyzer
     url: https://nano-step.github.io/rive-analyzer/
@@ -370,7 +370,7 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.517Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rive Animation Viewer (RAV)
     url: https://forge.mograph.life/apps/rav/
@@ -386,7 +386,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.519Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Motion Bro
     url: https://motionbro.com/
@@ -403,7 +403,7 @@ entries:
         - win
         - mac
     added_at: '2026-11-10T11:10:44.524Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rubberhose
     url: https://battleaxe.co/rubberhose
@@ -414,7 +414,7 @@ entries:
     readme_tags:
       - AE Rigging
       - Character
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:

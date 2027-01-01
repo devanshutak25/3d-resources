@@ -18,7 +18,7 @@ entries:
     readme_tags:
       - Node-based
       - Multi-modal
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/comfyui-ecosystem
@@ -40,7 +40,7 @@ entries:
     readme_tags:
       - Artistic
       - Subscription
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -63,7 +63,7 @@ entries:
     readme_tags:
       - Open Weight
       - Photoreal
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -86,7 +86,7 @@ entries:
     readme_tags:
       - Open Weights
       - Self-Host
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -109,7 +109,7 @@ entries:
     readme_tags:
       - OpenAI
       - Text Rendering
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -133,7 +133,7 @@ entries:
     readme_tags:
       - Commercial-Safe
       - Adobe CC
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -155,7 +155,7 @@ entries:
     readme_tags:
       - Real-time
       - Controlled
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -178,7 +178,7 @@ entries:
     readme_tags:
       - Typography
       - Text Rendering
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -203,7 +203,7 @@ entries:
     readme_tags:
       - Consistency
       - Editing
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -226,7 +226,7 @@ entries:
     readme_tags:
       - xAI
       - Photoreal
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -247,7 +247,7 @@ entries:
     readme_tags:
       - Design Focus
       - Vector
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -271,7 +271,7 @@ entries:
     readme_tags:
       - Real-time
       - Upscaling
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -294,7 +294,7 @@ entries:
     readme_tags:
       - Design Canvas
       - Mixed-mode
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -317,7 +317,7 @@ entries:
     readme_tags:
       - Open Source
       - Bilingual
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -341,7 +341,7 @@ entries:
     readme_tags:
       - Tencent
       - DiT
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -364,7 +364,7 @@ entries:
     readme_tags:
       - ByteDance
       - Video Pipeline
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -374,7 +374,7 @@ entries:
     description: Generating retro pixel game characters with Generative Adversarial Networks. Dataset "TinyHero" included.
     license: Open Source
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -394,7 +394,7 @@ entries:
     description: Generate Images/Videos/Animations/Audio/Music/3D Objects with Text and/or Image. Upload your own data to create custom models.
     license: Freemium
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -425,7 +425,7 @@ entries:
     readme_tags:
       - AI PBR
       - Tileable
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
@@ -452,7 +452,7 @@ entries:
     readme_tags:
       - Game-Ready
       - Full Maps
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
@@ -477,7 +477,7 @@ entries:
     readme_tags:
       - Meshy Pipeline
       - Integrated
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
@@ -500,7 +500,7 @@ entries:
     readme_tags:
       - Adobe
       - Prompt-to-Edit
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
@@ -523,8 +523,8 @@ entries:
     readme_tags:
       - Mesh-aware
       - Text→Tex
-    url_last_verified: '2026-12-02'
-    url_status: unreachable
+    url_last_verified: '2027-01-01'
+    url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
     deprecated: true
@@ -549,7 +549,7 @@ entries:
     readme_tags:
       - Substance-alt
       - AI Workflows
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
@@ -569,7 +569,7 @@ entries:
     readme_tags:
       - Pixel Art
       - Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Imagen
     url: https://deepmind.google/models/gemini-image/
@@ -590,8 +590,8 @@ entries:
     readme_tags:
       - Photoreal
       - Google
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: redirect
     dual_listed_in:
       - ai-ml-for-cg/image-generation
   - name: Reve
@@ -612,7 +612,7 @@ entries:
         - concept
     readme_tags:
       - Prompt Adherence
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/image-generation
@@ -636,7 +636,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
     added_at: '2026-10-05T08:51:07.014Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -661,7 +661,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/texture-material-generation
     added_at: '2026-10-05T08:51:07.016Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Non-Commercial
@@ -689,7 +689,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/ai-assisted-cg-tools
     added_at: '2026-10-05T08:51:07.018Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -723,7 +723,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/image-generation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.422Z'
   - name: Seedream 4.0 (ByteDance)
     url: https://seed.bytedance.com/en/seedream4_0
@@ -740,7 +740,7 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.148Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Ludo.ai
     url: https://ludo.ai/
@@ -759,5 +759,5 @@ entries:
       tech:
         - ai-generative
     added_at: '2026-11-10T11:10:44.339Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

@@ -17,7 +17,7 @@ entries:
     readme_tags:
       - Sketch to Render
       - Product Design
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free tier; Professional $49/mo per user
     pricing_last_verified: '2026-12-13'
@@ -38,7 +38,7 @@ entries:
         - ai-generative
     readme_tags:
       - Sketch to Render
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Visualizee
     url: https://visualizee.ai/
@@ -57,7 +57,7 @@ entries:
     readme_tags:
       - Architecture
       - Sketch to Render
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Veras
     url: https://www.evolvelab.io/veras
@@ -77,7 +77,7 @@ entries:
     readme_tags:
       - CAD Plugin
       - Architecture
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: From $202.80/yr
     pricing_last_verified: '2026-12-13'
@@ -97,7 +97,7 @@ entries:
         - ai-generative
     readme_tags:
       - Architecture
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     deprecated: true
     notes: Domain lapsed (parked) as of 2026-10-05.
@@ -117,7 +117,7 @@ entries:
         - ai-generative
     readme_tags:
       - Architecture
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Arko.ai
     url: https://www.arko.ai/
@@ -135,7 +135,7 @@ entries:
         - ai-generative
     readme_tags:
       - Architecture
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: LookX
     url: https://lookx.ai/
@@ -153,7 +153,7 @@ entries:
         - ai-generative
     readme_tags:
       - Architecture
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: The New Black
     url: https://thenewblack.ai/
@@ -176,5 +176,5 @@ entries:
     readme_tags:
       - Fashion Design
       - Virtual Try-On
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

@@ -4,7 +4,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Blog walkthrough of Gaussian Splatting with a Unity plugin demo.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -21,7 +21,7 @@ entries:
     added_at: '2026-04-19T19:05:38.000Z'
     description: YouTube channel run by Ben Mildenhall with talks and videos on NeRF and neural rendering research.
     entry_type: channel
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -39,7 +39,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: YouTube channel on radiance fields, 3D reconstruction and generative AI, with Gaussian splatting tutorials.
     entry_type: channel
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:

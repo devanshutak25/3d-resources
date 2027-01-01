@@ -16,7 +16,7 @@ entries:
     readme_tags:
       - Open Source
       - Tracking
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -37,7 +37,7 @@ entries:
     readme_tags:
       - Render Farm
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -58,7 +58,7 @@ entries:
     readme_tags:
       - Pipeline
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -83,7 +83,7 @@ entries:
     readme_tags:
       - Render Farm
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -106,7 +106,7 @@ entries:
     readme_tags:
       - Render Farm
       - Blender
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -125,7 +125,7 @@ entries:
     readme_tags:
       - Render Farm
       - Guerilla-adjacent
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -139,8 +139,8 @@ entries:
     readme_tags:
       - 3D Data Processing
       - Open Source
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: unreachable
     tags:
       tech:
         - opensource-alt
@@ -167,7 +167,7 @@ entries:
     readme_tags:
       - Geometry Lib
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -190,7 +190,7 @@ entries:
     readme_tags:
       - Render Farm
       - Blender
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -215,8 +215,8 @@ entries:
     readme_tags:
       - Editorial
       - Open Source
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: redirect
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
   - name: Gaffer (GafferHQ compositing)
@@ -237,7 +237,7 @@ entries:
     readme_tags:
       - Look Dev
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - tools-pipeline-utilities/scene-pipeline-tools
@@ -247,7 +247,7 @@ entries:
     description: A procedural terrain generation and procedural modeling toolkit.
     license: Open Source
     entry_type: software
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -264,7 +264,7 @@ entries:
     license: Free
     entry_type: software
     best_for: Mixamo-to-Godot animation import
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -299,7 +299,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Lookdev/Lighting
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - lighting-rendering-shaders/lighting-production
@@ -310,7 +310,7 @@ entries:
     license: Free
     entry_type: software
     best_for: Procedural city map reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -336,7 +336,7 @@ entries:
     readme_tags:
       - Tracking
       - Browser
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Qube!
     url: https://www.pipelinefx.com/
@@ -355,7 +355,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.412Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -374,7 +374,7 @@ entries:
       platform:
         - cloud
     added_at: '2026-10-05T08:51:07.413Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -400,7 +400,7 @@ entries:
     readme_tags:
       - Render Farm
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.583Z'
   - name: TrueNAS Community Edition
     url: https://www.truenas.com/truenas-community-edition/
@@ -422,7 +422,7 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/misc-3d-utilities
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.773Z'
   - name: LucidLink
     url: https://www.lucidlink.com/
@@ -448,7 +448,7 @@ entries:
       - Cloud Storage
       - Remote Teams
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.774Z'
   - name: Atoms Crowd
     url: https://atoms.toolchefs.com/
@@ -463,7 +463,7 @@ entries:
         - film-vfx
         - games
     added_at: '2026-11-10T11:10:44.237Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Link in Seconds
     url: https://linkinseconds.com/video-to-link
@@ -473,6 +473,13 @@ entries:
     pricing: Free up to 5 MB total, paid plans from $1.50/mo
     entry_type: service
     tags:
-      output: [motion-graphics, film-vfx]
-      platform: [web]
-    readme_tags: [Video Sharing, Browser Playback]
+      output:
+        - motion-graphics
+        - film-vfx
+      platform:
+        - web
+    readme_tags:
+      - Video Sharing
+      - Browser Playback
+    url_last_verified: '2027-01-01'
+    url_status: ok

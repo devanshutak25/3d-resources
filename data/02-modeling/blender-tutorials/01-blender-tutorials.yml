@@ -19,7 +19,7 @@ entries:
     readme_tags:
       - Hair
       - Course
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Texture Paint Manual
     url: https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/index.html
@@ -27,7 +27,7 @@ entries:
     description: Official Blender manual for the texture paint mode.
     license: Free
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -47,7 +47,7 @@ entries:
     description: Free ebook on setting up a Python IDE to write Blender add-ons, worked through a sample plugin.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -66,7 +66,7 @@ entries:
     description: Blog of Blender Python snippets to get started with scripting.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -88,7 +88,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Manual
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -106,7 +106,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Rigging
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -124,7 +124,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Compositing
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -142,7 +142,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Tracking
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -160,7 +160,7 @@ entries:
     readme_tags:
       - Blender Docs
       - Python API
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -178,7 +178,7 @@ entries:
     readme_tags:
       - Archviz
       - Blender Books
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -214,7 +214,7 @@ entries:
     dual_listed_in:
       - learning-community-industry/paid-tutorial-platforms
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.584Z'
   - name: Blender Fundamentals (Dev Null Productions)
     url: https://docs.google.com/document/d/1oWYIJWIGyjYJeQ9ZXnwKgS2uFzZ6K8jfILafHJdvg7M/edit
@@ -224,7 +224,7 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.221Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Blender Geometry Nodes Design Patterns
     url: https://docs.google.com/document/d/10c84Mg8OojWg2O7LiruQ_Cgb4kpMxSL4XRTPuQQPuDI/edit
@@ -239,7 +239,7 @@ entries:
         - procedural
         - node-based
     added_at: '2026-11-10T11:10:44.225Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Blender Material Design Patterns
     url: https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g/edit
@@ -254,14 +254,14 @@ entries:
         - procedural
         - node-based
     added_at: '2026-11-10T11:10:44.227Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Blender 2.8 Beginner 3D Modeling Tutorial (tutor4u)
     url: https://www.youtube.com/watch?v=elUJCEC06r8
     added_at: '2026-04-19T19:05:38.000Z'
     description: Video tutorial for beginners that models a hammer in Blender 2.8.
     entry_type: tutorial
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -280,7 +280,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Tutorials, tips and resources for Blender and 3D.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -295,7 +295,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender tutorials, articles and Python scripting notes.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -312,7 +312,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: News, tutorials and training for architectural visualization in Blender.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -327,7 +327,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender Python and node tutorials.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -344,7 +344,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Blender tutorials covering modeling, rendering, animation and particle simulation.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -359,7 +359,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Daily news, art and tutorials for Blender.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -372,7 +372,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: 'Python scripting chapter from the Blender 3D: Noob to Pro wikibook.'
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:

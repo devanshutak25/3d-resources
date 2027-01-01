@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - C4D
       - Mograph
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Motion Graphics
       - Courses
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -44,7 +44,7 @@ entries:
     readme_tags:
       - 3D Motion
       - Mentorship
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -62,7 +62,7 @@ entries:
     readme_tags:
       - C4D
       - Workflow
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -80,7 +80,7 @@ entries:
     readme_tags:
       - Blender
       - $29/mo
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -98,7 +98,7 @@ entries:
     readme_tags:
       - Broad
       - $29/mo
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -116,7 +116,7 @@ entries:
     readme_tags:
       - Pro CG
       - Courses
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -134,7 +134,7 @@ entries:
     readme_tags:
       - C4D + Octane
       - Courses
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -152,7 +152,7 @@ entries:
     readme_tags:
       - Advanced Houdini
       - ILM TD
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -174,7 +174,7 @@ entries:
     readme_tags:
       - CG
       - Per-course
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -192,7 +192,7 @@ entries:
     readme_tags:
       - 3D Design
       - Teachable
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -218,14 +218,14 @@ entries:
     readme_tags:
       - C4D + Redshift
       - 100+ Lessons
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Pixel logic
     url: https://gumroad.com/l/pixel-logic
     added_at: '2026-04-19T17:15:03.000Z'
     description: In-depth pixel art tutorial book.
     entry_type: book
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     tags:
       output:
@@ -245,7 +245,7 @@ entries:
     pricing: Book $47, courses $47 to $69, free 30-page sample
     pricing_last_verified: '2026-11-05'
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -259,8 +259,8 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Introductory tutorial for building VR experiences in Unity.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: broken
     tags:
       output:
         - xr
@@ -277,7 +277,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Game development tutorials for Unity, Unreal Engine and Godot. Articles are open, books and video courses need a subscription.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -294,7 +294,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Setting up Vive Trackers to control objects in Unity.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     tags:
       output:
@@ -312,7 +312,7 @@ entries:
     added_at: '2026-04-19T17:15:03.000Z'
     description: Udacity course on ARKit development using Unity.
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     notes: HTTP 301 to the generic programming school page; the course is gone (checked 2026-12-13).
     deprecated: true

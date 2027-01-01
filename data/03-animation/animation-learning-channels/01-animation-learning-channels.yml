@@ -15,7 +15,7 @@ entries:
     readme_tags:
       - Mograph Education
       - Courses
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Toniko Pantoja
     url: https://www.youtube.com/@TonikoPantoja
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Industry Insight
       - Technique
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -49,7 +49,7 @@ entries:
     readme_tags:
       - Motion Design
       - YouTube
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Alan Becker Tutorials
     url: https://www.youtube.com/@AlanBeckerTutorials
@@ -60,7 +60,7 @@ entries:
     readme_tags:
       - Beginner Friendly
       - Animation Tutorials
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -78,7 +78,7 @@ entries:
     readme_tags:
       - Motion
       - Animation
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -96,7 +96,7 @@ entries:
     readme_tags:
       - Approachable
       - Character Anim
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -111,7 +111,7 @@ entries:
     description: 'Unreal Engine cinematics: animated decals, cinematic environments, faster filmmaking.'
     entry_type: channel
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -127,8 +127,8 @@ entries:
     description: Interactive web explainer of the 12 principles of animation.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: broken
     tags:
       workflow:
         - animation
@@ -145,7 +145,7 @@ entries:
     readme_tags:
       - SwiftUI
       - Rive
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -161,7 +161,7 @@ entries:
     readme_tags:
       - Rive
       - Webflow
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -174,7 +174,7 @@ entries:
     description: Free course that teaches you how to design and code an iOS/SwiftUI app with Rive animated assets, icon animations, custom layouts, and interactions.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -190,7 +190,7 @@ entries:
     description: Beginner to intermediate tutorial for setting up a Flutter web app with Rive animations.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -206,7 +206,7 @@ entries:
     description: Video tutorial that builds an interactive animated login screen in SwiftUI with Rive.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -221,7 +221,7 @@ entries:
     description: Official Rive channel with editor tutorials, feature demos and videos on using Rive files in Unity.
     entry_type: channel
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -236,7 +236,7 @@ entries:
     description: Step-by-step video tutorial on adding Rive animations to buttons in a Flutter app.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -251,7 +251,7 @@ entries:
     description: Best approach for animation in 2023.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -264,7 +264,7 @@ entries:
     description: Techniques to optimize Rive animations in React apps.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -277,8 +277,8 @@ entries:
     description: Plumcat Studio article on using Rive for interactive animation.
     entry_type: reference
     license: Free
-    url_last_verified: '2026-12-02'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: broken
     tags:
       workflow:
         - animation
@@ -290,7 +290,7 @@ entries:
     description: '- Sprinkling some beautiful animations across your app.'
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -303,7 +303,7 @@ entries:
     description: Learn how to create next-level interactive animations for Webflow websites with Rive.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -318,7 +318,7 @@ entries:
     description: '"Rive reduces the time it takes to make complex animation, making some motion items easier and faster to build."'
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -331,7 +331,7 @@ entries:
     description: Live stream with two Rive team members on adding Rive animations to a Flutter project, part 3 of the Flutter Puzzle Hack series.
     entry_type: tutorial
     license: Free
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -344,7 +344,7 @@ entries:
     description: NextJS blog template with Rive to show animated blog thumbnails and syncing scroll to Rive animations deployed on Vercel. Code.
     entry_type: reference
     license: Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -362,7 +362,7 @@ entries:
       skill:
         - advanced
     added_at: '2026-11-10T11:10:44.390Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: BiteyCastle Academy 2dFX Animation Course
     url: https://chluaid.gumroad.com/l/bcafx
@@ -377,7 +377,7 @@ entries:
         - games
         - illustration
     added_at: '2026-11-10T11:10:44.393Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: BaM Animation
     url: https://www.youtube.com/@BaMAnimation
@@ -391,7 +391,7 @@ entries:
       skill:
         - beginner
     added_at: '2026-11-10T11:10:44.395Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Animator Friendly Rigging
     url: https://jasonschleifer.com/afr/
@@ -407,7 +407,7 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.433Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rive Academy Data Binding (School of Motion)
     url: https://schoolofmotion.com/courses/rive-academy-data-binding
@@ -423,7 +423,7 @@ entries:
       skill:
         - advanced
     added_at: '2026-11-10T11:10:44.511Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rive Masterclass
     url: https://www.rivemasterclass.com/
@@ -441,7 +441,7 @@ entries:
         - beginner
         - intermediate
     added_at: '2026-11-10T11:10:44.513Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
     license: Paid
@@ -461,14 +461,14 @@ entries:
       skill:
         - intermediate
     added_at: '2026-11-10T11:10:44.515Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Pomeroy Art Academy
     url: https://www.youtube.com/@pomeroyartacademy
     added_at: '2026-04-19T19:05:38.000Z'
     description: YouTube channel on hand-drawn animation and drawing, with Disney animators fixing and reviewing work.
     entry_type: channel
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -489,7 +489,7 @@ entries:
     readme_tags:
       - Rive
       - YouTube
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -507,7 +507,7 @@ entries:
     readme_tags:
       - Rive
       - SwiftUI
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:

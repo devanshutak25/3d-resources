@@ -15,7 +15,7 @@ studios:
       - Abrir Fronteras
     added_at: '2026-12-30T05:38:43.786Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/trimex.cl
   - name: LIV84
@@ -29,7 +29,7 @@ studios:
       - motion-design
     added_at: '2026-12-30T05:38:43.787Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/liv.84_
   - name: Cimi Uack
@@ -43,7 +43,7 @@ studios:
       - motion-design
     added_at: '2026-12-30T05:38:43.788Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: OCULAB
     url: https://www.oculab.art/
     description: Uses Unreal Engine to map real-time visuals onto geometric structures and builds interactive installations and VR works.
@@ -58,7 +58,7 @@ studios:
       - Sólidos Platónicos
     added_at: '2026-12-30T05:38:43.789Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/oculab.art
   - name: Delight Lab
@@ -74,7 +74,7 @@ studios:
       - Piedra Clavada
     added_at: '2026-12-30T05:38:43.790Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/delight_lab_oficial
   - name: Lima Transmedia
@@ -88,7 +88,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.791Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: EquinoxioLab
     url: https://equinoxiolab.com/
     description: Synchronizes projection mapping, lasers and 3D stage visuals for festivals and builds interactive displays for events.
@@ -104,7 +104,7 @@ studios:
       - KAIA Fest
     added_at: '2026-12-30T05:38:43.792Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/equinoxio-lab
       instagram: https://www.instagram.com/equinoxiolab
@@ -120,8 +120,8 @@ studios:
       - El Palacio Cobra Vida
       - UPTC 70 Años
     added_at: '2026-12-30T05:38:43.793Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: unreachable
+    url_last_verified: '2027-01-01'
   - name: Crisalida Studios
     url: https://www.crisalidastudios.com/
     description: Produces digital stage sets, 3D projection mapping and visual effects for live events.
@@ -134,7 +134,7 @@ studios:
       - cg
     added_at: '2026-12-30T05:38:43.794Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/crisalida_studios
   - name: Experimenta Estudio
@@ -155,7 +155,7 @@ studios:
       - 300 años bajo las estrellas
     added_at: '2026-12-30T05:38:43.795Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/experimentaestudio
       vimeo: https://vimeo.com/experimentaestudio
@@ -174,7 +174,7 @@ studios:
       - Urdimbres Orgánicas
     added_at: '2026-12-30T05:38:43.796Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/hernanroperto
       youtube: https://www.youtube.com/@hernanroperto
@@ -193,7 +193,7 @@ studios:
       - Catedral Metropolitana de Guadalajara
     added_at: '2026-12-30T05:38:43.797Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Medusa Lab
     url: https://medusalab.mx/
     description: Creates architectural projection mapping synchronized with sound and lighting alongside motion graphics, visual effects and XR productions.
@@ -209,7 +209,7 @@ studios:
       - Anahuacalli
     added_at: '2026-12-30T05:38:43.798Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: '[ctrl_v] art'
     url: https://ctrlv-art.com/
     description: Diego Esquivel creates projection mapping, generative visuals and interactive performances for festivals, dance and theatre.
@@ -221,7 +221,7 @@ studios:
       - motion-design
     added_at: '2026-12-30T05:38:43.799Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: VIVID Studios
     url: https://www.vividstudio.me/
     description: Builds projection-mapped environments, interactive installations and digital humans for venues and live shows.
@@ -233,7 +233,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.800Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: IDA GCC
     url: https://www.idagcc.com/
     description: Combines spatial sound, mapped projections and interactive lighting in installations for exhibitions and public events.
@@ -245,7 +245,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.801Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Vantage Studio (VJDXB)
     url: https://www.vjdxb.com/
     description: Creates motion graphics for live VJ sets, architectural projections, awards ceremonies and anamorphic LED displays.
@@ -257,7 +257,7 @@ studios:
       - motion-design
     added_at: '2026-12-30T05:38:43.802Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Skyron
     url: https://skyron.me/
     description: Designs exhibition spaces and produces projection mapping, holograms and AR and VR experiences for them.
@@ -270,7 +270,7 @@ studios:
       - xr
     added_at: '2026-12-30T05:38:43.803Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     careers: https://skyron.me/careers
   - name: Power Interactive
     url: https://powerdxb.com/
@@ -283,7 +283,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.804Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: 3AM
     url: https://3am.digital/
     description: Designs visitor journeys for Expo pavilions and produces panoramic LED visuals, projection mapping and animated films.
@@ -295,7 +295,7 @@ studios:
       - motion-design
     added_at: '2026-12-30T05:38:43.805Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/3am-digital
   - name: Segal AV
@@ -309,7 +309,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.806Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/segal-av
       instagram: https://www.instagram.com/segal.av
@@ -326,7 +326,7 @@ studios:
       - xr
     added_at: '2026-12-30T05:38:43.807Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/nexerium-com
   - name: Spectrum Dimensions
@@ -342,7 +342,7 @@ studios:
     founded: 2020
     added_at: '2026-12-30T05:38:43.808Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Bloom Labs
     url: https://bloomlabs.qa/
     description: Creates interactive brand activations with augmented reality, virtual reality and multimedia storytelling.
@@ -357,7 +357,7 @@ studios:
       - brand
     added_at: '2026-12-30T05:38:43.809Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/bloomlabstech
   - name: ViRDOME
@@ -372,7 +372,7 @@ studios:
       - xr
     added_at: '2026-12-30T05:38:43.810Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/virdome
       instagram: https://www.instagram.com/virdome
@@ -389,7 +389,7 @@ studios:
     founded: 2018
     added_at: '2026-12-30T05:38:43.811Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Flying Submarine
     url: https://www.fly-sub.com/
     description: Prototypes custom hardware for motion-controlled installations, projection mapping and virtual reality experiences.
@@ -403,7 +403,7 @@ studios:
     founded: 2019
     added_at: '2026-12-30T05:38:43.812Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Cre8mania
     url: https://cre8mania.com/
     description: Produces architectural projection mapping, interactive installations and animated shows for public spaces.
@@ -423,7 +423,7 @@ studios:
     founded: 2001
     added_at: '2026-12-30T05:38:43.813Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/cre8mania
   - name: Illusionist Digital Arts Studio
@@ -436,7 +436,7 @@ studios:
       - experiential
     added_at: '2026-12-30T05:38:43.814Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       vimeo: https://vimeo.com/illusionistdigital
       instagram: https://www.instagram.com/illusionistdigitalartstudio
@@ -452,7 +452,7 @@ studios:
       - cg
     added_at: '2026-12-30T05:38:43.815Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/rainmakerproduction
   - name: BİŞEYLER
@@ -472,7 +472,7 @@ studios:
     founded: 2014
     added_at: '2026-12-30T05:38:43.816Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Display Team
     url: https://www.displayteam.com.tr/
     description: Produces digital installations and video mapping for stages and museum exhibits using projections, holograms and LED screens.
@@ -483,7 +483,7 @@ studios:
       - experiential
     added_at: '2026-12-30T05:38:43.817Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: whiteholeLab
     url: https://www.whiteholelab.jp/
     description: Builds hands-on science exhibits that combine physical controls, video and digital signage.
@@ -495,7 +495,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.818Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: studioL Interactive Lab
     url: https://www.studio-net.co.jp/lab/
     description: Creates interactive floors, gesture-controlled walls and projection mapping for museums and play spaces.
@@ -507,7 +507,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.819Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: ASKA
     url: https://www.aska-ltd.jp/
     description: Develops touch-controlled product demonstrations and interactive exhibits for kiosks, digital signs and the web.
@@ -519,7 +519,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.820Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/aska-coltd
     careers: https://www.aska-ltd.jp/careers
@@ -538,7 +538,7 @@ studios:
       - KAGURA Music
     added_at: '2026-12-30T05:38:43.821Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: LUCENT
     url: https://www.lucent-design.co.jp/en/
     description: Combines moving images, light and sound in interactive artworks for public spaces and exhibitions.
@@ -551,7 +551,7 @@ studios:
     founded: 2012
     added_at: '2026-12-30T05:38:43.822Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/lucent_by_takahiromatsuo
   - name: ntlab / yucolab
@@ -566,7 +566,7 @@ studios:
     founded: 2006
     added_at: '2026-12-30T05:38:43.823Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/yucolab
       vimeo: https://vimeo.com/yucolab
@@ -582,7 +582,7 @@ studios:
       - xr
     added_at: '2026-12-30T05:38:43.824Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/thecollectivehk
     careers: https://thecollective.hk/jobs/
@@ -600,7 +600,7 @@ studios:
       - Fading in Bloom
     added_at: '2026-12-30T05:38:43.825Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Light Art
     url: https://www.light-art.net/
     description: Produces architectural projection mapping and interactive digital installations for cultural venues.
@@ -614,7 +614,7 @@ studios:
       - Hong Kong Space Museum projection mapping
     added_at: '2026-12-30T05:38:43.826Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DONT BELIEVE IN STYLE
     url: https://www.dontbelieveinstyle.com/
     description: Develops interactive museum walls, real-time performance visuals and location-based virtual reality experiences.
@@ -630,7 +630,7 @@ studios:
       - Storm Clouds
     added_at: '2026-12-30T05:38:43.827Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/dontbelieveinstyle
       linkedin: https://www.linkedin.com/company/dontbelieveinstyle-com
@@ -648,7 +648,7 @@ studios:
       - InnoTech Gallery at Hong Kong Science Museum
     added_at: '2026-12-30T05:38:43.828Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/studiocassells
     careers: https://www.studiocassells.com/careers
@@ -663,7 +663,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.829Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: SpecialAND
     url: https://specialand.net/
     description: Builds motion-controlled exhibits, kinetic sculptures and mixed reality installations for exhibitions and events.
@@ -676,7 +676,7 @@ studios:
       - xr
     added_at: '2026-12-30T05:38:43.830Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: SHOWLAB
     url: https://showlab.art/
     description: Connects sensors to real-time graphics, sound and multiple projectors so visitors can control digital artworks.
@@ -688,7 +688,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.831Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: MLABART
     url: https://mlabart.com/
     description: Designs and fabricates kinetic sculptures, interactive museum exhibits and immersive projection rooms.
@@ -702,7 +702,7 @@ studios:
       - The Ways in Patterns at Hong Kong Palace Museum
     added_at: '2026-12-30T05:38:43.832Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: YURI Studio
     url: https://expectstudio.com/en/
     description: Develops augmented and virtual reality exhibits with motion controls for visitors.
@@ -716,7 +716,7 @@ studios:
     founded: 2020
     added_at: '2026-12-30T05:38:43.833Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/yuristudio_taiwan
   - name: Luxmin
@@ -730,7 +730,7 @@ studios:
       - interactive
     added_at: '2026-12-30T05:38:43.834Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       youtube: https://www.youtube.com/@luxminart
     careers: https://luxmin.art/careers/
@@ -749,4 +749,4 @@ studios:
       - Le secret des étoiles du dôme
     added_at: '2026-12-30T05:38:43.835Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'

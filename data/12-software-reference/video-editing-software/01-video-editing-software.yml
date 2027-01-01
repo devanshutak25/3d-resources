@@ -23,7 +23,7 @@ entries:
     readme_tags:
       - Free Pro
       - Full Post Pipeline
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free; Studio $295 one-time
     pricing_last_verified: '2026-12-13'
@@ -48,7 +48,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Adobe Suite
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Final Cut Pro
     url: https://www.apple.com/final-cut-pro/
@@ -70,7 +70,7 @@ entries:
     readme_tags:
       - Mac-only
       - Magnetic Timeline
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: $299.99 one-time (Mac) or Apple Creator Studio $12.99/mo
     pricing_last_verified: '2026-12-13'
@@ -95,7 +95,7 @@ entries:
     readme_tags:
       - Open Source
       - Cross-Platform
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Shotcut
     url: https://shotcut.org/
@@ -120,7 +120,7 @@ entries:
     readme_tags:
       - Lightweight
       - Beginner-Friendly
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: GoZen
     url: https://gozen.voylin.com/
@@ -144,14 +144,14 @@ entries:
     readme_tags:
       - Godot-built
       - Alpha
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: DaVinci Resolve Training
     url: https://www.blackmagicdesign.com/products/davinciresolve/training
     added_at: '2026-04-16T19:59:30.000Z'
     description: Official free training (hundreds of hours).
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -163,7 +163,7 @@ entries:
     added_at: '2026-04-16T19:59:30.000Z'
     description: Official Adobe tutorials.
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -193,7 +193,7 @@ entries:
     readme_tags:
       - Open Source
       - Beginner-Friendly
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: OBS
     url: https://github.com/obsproject/obs-studio
@@ -212,7 +212,7 @@ entries:
     readme_tags:
       - Capture
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Avid Media Composer
     url: https://www.avid.com/media-composer
@@ -236,7 +236,7 @@ entries:
     readme_tags:
       - Industry Standard
       - Film/TV
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Vegas Pro
@@ -259,7 +259,7 @@ entries:
     readme_tags:
       - Windows Pro NLE
       - Track-based
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Vegas Movie Studio
@@ -282,7 +282,7 @@ entries:
     readme_tags:
       - Consumer
       - Windows
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     deprecated: true
     notes: Discontinued. The product page redirects to the Vegas home page, which lists only Vegas Pro, Sound Forge and Acid Pro (2026-12-13).
@@ -312,7 +312,7 @@ entries:
     readme_tags:
       - Pro Tier
       - One-time Buy
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Lightworks
@@ -336,7 +336,7 @@ entries:
     readme_tags:
       - Free Tier
       - Pro NLE
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: HitFilm
@@ -359,7 +359,7 @@ entries:
     readme_tags:
       - Editor + VFX
       - Free Tier
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     deprecated: true
   - name: iMovie
@@ -383,7 +383,7 @@ entries:
     readme_tags:
       - Free
       - Apple
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Apple Motion
     url: https://apps.apple.com/us/app/motion/id434290957
@@ -406,8 +406,8 @@ entries:
     readme_tags:
       - FCP Companion
       - Mac
-    url_last_verified: '2026-12-13'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: redirect
     pricing_last_verified: '2026-12-13'
   - name: Apple Compressor
     url: https://apps.apple.com/us/app/compressor/id424390742
@@ -427,8 +427,8 @@ entries:
     readme_tags:
       - FCP Encode
       - Mac
-    url_last_verified: '2026-12-13'
-    url_status: ok
+    url_last_verified: '2027-01-01'
+    url_status: redirect
     pricing_last_verified: '2026-12-13'
   - name: Premiere Rush
     url: https://www.adobe.com/products/premiere-rush.html
@@ -453,7 +453,7 @@ entries:
     readme_tags:
       - Mobile + Desktop
       - Sunsetting
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Premiere Elements
     url: https://www.adobe.com/products/premiere-elements.html
@@ -476,7 +476,7 @@ entries:
     readme_tags:
       - One-time Buy
       - Consumer
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: CapCut Desktop
@@ -500,7 +500,7 @@ entries:
     readme_tags:
       - Free
       - Social-first
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Descript
     url: https://www.descript.com/
@@ -523,7 +523,7 @@ entries:
     readme_tags:
       - Transcript Edit
       - Podcast
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: VEED
@@ -546,7 +546,7 @@ entries:
     readme_tags:
       - Browser
       - Auto-Subs
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Clipchamp
     url: https://clipchamp.com/
@@ -568,7 +568,7 @@ entries:
     readme_tags:
       - Bundled w/ Windows
       - Browser
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: VSDC Free Video Editor
     url: https://www.videosoftdev.com/free-video-editor
@@ -587,7 +587,7 @@ entries:
     readme_tags:
       - Free
       - Windows
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Filmora
     url: https://filmora.wondershare.com/
@@ -610,7 +610,7 @@ entries:
     readme_tags:
       - Beginner
       - Templates
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Olive
     url: https://www.olivevideoeditor.org/
@@ -634,7 +634,7 @@ entries:
     readme_tags:
       - Alpha
       - Stalled
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Avidemux
     url: https://avidemux.sourceforge.net/
@@ -657,7 +657,7 @@ entries:
     readme_tags:
       - Open Source
       - Utility
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: LosslessCut
     url: https://losslesscut.app/
@@ -674,7 +674,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.133Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -700,7 +700,7 @@ entries:
       - Subtitles
       - Resolve
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.351Z'
   - name: Gyroflow
     url: https://gyroflow.xyz/
@@ -724,7 +724,7 @@ entries:
       - Stabilization
       - Gyro
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.361Z'
   - name: Auto-Editor
     url: https://auto-editor.com/
@@ -745,7 +745,7 @@ entries:
       - Silence Cut
       - CLI
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.366Z'
   - name: StoryToolkitAI
     url: https://github.com/octimot/StoryToolkitAI
@@ -767,7 +767,7 @@ entries:
       - Transcription
       - Resolve
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.368Z'
   - name: OpenCut
     url: https://opencut.app/
@@ -789,7 +789,7 @@ entries:
       - Browser
       - CapCut Alt
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.386Z'
   - name: FreeCut
     url: https://www.freecut.net/
@@ -810,7 +810,7 @@ entries:
       - Browser
       - WebGPU
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.389Z'
   - name: Palmier Pro
     url: https://www.palmier.io/
@@ -832,7 +832,7 @@ entries:
       - AI Editing
       - MCP
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.391Z'
   - name: FilmCraft
     url: https://getartcraft.com/apps/filmcraft
@@ -854,7 +854,7 @@ entries:
       - NLE
       - Rust
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.393Z'
   - name: Diffusion Studio
     url: https://diffusion.studio/
@@ -876,7 +876,7 @@ entries:
       - AI Editing
       - Agents
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.399Z'
   - name: MasterSelects
     url: https://www.masterselects.com/
@@ -898,7 +898,7 @@ entries:
       - Browser
       - WebGPU
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.402Z'
   - name: VidStudio
     url: https://vidstudio.app/video-editor
@@ -917,7 +917,7 @@ entries:
       - Browser
       - Local
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.404Z'
   - name: Dehancer
     url: https://www.dehancer.com/
@@ -939,7 +939,7 @@ entries:
       - Film Emulation
       - OFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.417Z'
   - name: Colourlab Ai
     url: https://colourlab.ai/
@@ -961,7 +961,7 @@ entries:
       - Grading
       - Shot Match
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.420Z'
   - name: Lattice
     url: https://videovillage.com/lattice/
@@ -979,7 +979,7 @@ entries:
       - LUT
       - Color
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.422Z'
   - name: Subtitle Edit
     url: https://github.com/SubtitleEdit/subtitleedit
@@ -1001,7 +1001,7 @@ entries:
       - Subtitles
       - SRT
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.465Z'
   - name: Aegisub
     url: https://aegisub.org/
@@ -1023,7 +1023,7 @@ entries:
       - Subtitles
       - Typesetting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.468Z'
   - name: Flowblade
     url: https://jliljebl.github.io/flowblade/
@@ -1042,7 +1042,7 @@ entries:
       - NLE
       - Linux
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.471Z'
   - name: ARRI Film Lab
     url: https://revisionfx.com/products/arrifilmlab/
@@ -1060,5 +1060,5 @@ entries:
       - Film Emulation
       - OFX
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.922Z'

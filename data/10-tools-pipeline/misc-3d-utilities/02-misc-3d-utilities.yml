@@ -6,9 +6,13 @@ entries:
     license: Free
     entry_type: tool
     tags:
-      platform: [web]
-      output: [generalist]
-      skill: [beginner]
-    readme_tags: [3D Printing]
+      platform:
+        - web
+      output:
+        - generalist
+      skill:
+        - beginner
+    readme_tags:
+      - 3D Printing
     url_status: ok
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'

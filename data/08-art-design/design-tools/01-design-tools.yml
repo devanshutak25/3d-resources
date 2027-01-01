@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Design
       - Web
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -23,7 +23,7 @@ entries:
     readme_tags:
       - Code Snippets
       - Images
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -37,7 +37,7 @@ entries:
     readme_tags:
       - ASCII
       - Dithering
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -51,7 +51,7 @@ entries:
     readme_tags:
       - Blob Tracking
       - Effect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     notes: Tool removed; domain redirects to artkit.cc home.
     deprecated: true
@@ -67,7 +67,7 @@ entries:
     readme_tags:
       - Halftone
       - Print Effect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -81,7 +81,7 @@ entries:
     readme_tags:
       - Experimental
       - Type
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -95,7 +95,7 @@ entries:
     readme_tags:
       - Tessellations
       - Patterns
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -109,7 +109,7 @@ entries:
     readme_tags:
       - Tools Directory
       - Curated
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -123,7 +123,7 @@ entries:
     readme_tags:
       - Learning
       - Resources
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -139,7 +139,7 @@ entries:
     readme_tags:
       - Curated
       - Content
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -153,7 +153,7 @@ entries:
     readme_tags:
       - Open Source
       - Directory
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -169,7 +169,7 @@ entries:
     readme_tags:
       - Inspiration
       - Browser Ext
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -183,7 +183,7 @@ entries:
     readme_tags:
       - Mockups
       - Devices
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     deprecated: true
     tags:
@@ -199,7 +199,7 @@ entries:
     readme_tags:
       - Bookmarking
       - Curation
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       platform:
@@ -217,7 +217,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: GraphicBurger
     url: https://graphicburger.com/
@@ -232,7 +232,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Maneken
     url: https://maneken.app/
@@ -247,7 +247,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Mockup World
     url: https://www.mockupworld.co/
@@ -262,7 +262,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Pacdora
     url: https://www.pacdora.com/
@@ -278,7 +278,7 @@ entries:
     readme_tags:
       - Packaging
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Resource Boy
     url: https://resourceboy.com/
@@ -293,7 +293,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Shots.so
     url: https://shots.so/
@@ -308,7 +308,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Smart Mockups
     url: https://smartmockups.com/
@@ -323,7 +323,7 @@ entries:
         - web
     readme_tags:
       - Mockups
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Brandfetch
     url: https://brandfetch.com/
@@ -338,7 +338,7 @@ entries:
         - web
     readme_tags:
       - Branding
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     notes: Site is live; returns 403 to non-browser clients (bot protection). Do not auto-deprecate.
   - name: effect.app
@@ -354,7 +354,7 @@ entries:
         - web
     readme_tags:
       - Effects
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: LottieFiles
     url: https://lottiefiles.com/
@@ -370,7 +370,7 @@ entries:
     readme_tags:
       - Lottie
       - Animation
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Gradientool
     url: https://www.gradientool.com/
@@ -386,7 +386,7 @@ entries:
     readme_tags:
       - Gradients
       - Generator
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Previewed
     url: https://previewed.app/
@@ -402,7 +402,7 @@ entries:
     readme_tags:
       - Mockups
       - 3D
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Haikei
     url: https://haikei.app/
@@ -423,7 +423,7 @@ entries:
       - SVG
       - Generative
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.452Z'
   - name: fffuel
     url: https://www.fffuel.co/
@@ -444,8 +444,8 @@ entries:
     readme_tags:
       - SVG
       - Generators
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.454Z'
   - name: The Bézier Game
     url: https://bezier.method.ac/
@@ -461,7 +461,7 @@ entries:
     readme_tags:
       - Pen Tool
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.502Z'
   - name: Tiny Tools Directory
     url: https://tinytools.directory/
@@ -475,5 +475,5 @@ entries:
       platform:
         - web
     added_at: '2026-11-10T11:10:44.459Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

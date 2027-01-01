@@ -17,7 +17,7 @@ studios:
     size: mid
     founded: 2022
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.047Z'
   - name: Colory Animation Studio
     url: https://colory.vn/
@@ -41,7 +41,7 @@ studios:
     social:
       vimeo: https://vimeo.com/coloryanimation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.092Z'
   - name: Thunder Cloud Studio
     url: https://thundercloud-studio.com/
@@ -63,7 +63,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCpyZIcOZjMvFYeFdnJxB4SQ
     size: mid
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.137Z'
   - name: Life Render
     url: https://www.liferender.com/
@@ -79,7 +79,7 @@ studios:
       - medical-science
     notes: Site gives a Rajagiriya address; a LinkedIn page named liferender says Burbank, CA (unconfirmed same company).
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.183Z'
   - name: Auleek
     url: https://auleek.com/
@@ -107,7 +107,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCwIE9pDkkF8pNDCO7OXyEPQ
     size: small
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.225Z'
   - name: Cycore Studios
     url: https://www.cycorestudios.com/
@@ -131,7 +131,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/cycore-studios/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.264Z'
   - name: Tiltnek Studios
     url: https://tiltnek.com/
@@ -151,8 +151,8 @@ studios:
       youtube: https://youtube.com/@tiltnek
       x: https://x.com/tiltnek
     size: boutique
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.303Z'
   - name: Dreamer Donkey
     url: https://www.dreamerdonkey.com/
@@ -173,7 +173,7 @@ studios:
     size: small
     founded: 2010
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.342Z'
   - name: Studio Britānta
     url: https://www.studiobritanta.com/
@@ -196,7 +196,7 @@ studios:
       instagram: https://www.instagram.com/studio.britanta/
       behance: https://www.behance.net/studiobritanta
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.381Z'
   - name: Incessant Rain Studios
     url: https://www.incessantrain.com/
@@ -222,7 +222,7 @@ studios:
     size: mid
     founded: 2008
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.418Z'
   - name: ICE Animations
     url: https://www.iceanimations.com/
@@ -248,7 +248,7 @@ studios:
     size: large
     founded: 2008
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.460Z'
   - name: 8bit
     url: https://8bit-studio.co.jp/
@@ -273,7 +273,7 @@ studios:
       - Blue Lock
       - Infinite Stratos
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.500Z'
   - name: GONZO
     url: https://gonzo.co.jp/
@@ -296,7 +296,7 @@ studios:
     social:
       youtube: https://www.youtube.com/user/gonzo
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.538Z'
   - name: Tezuka Productions
     url: https://tezuka.co.jp/
@@ -315,7 +315,7 @@ studios:
       - Astro Boy (2003)
       - Black Jack
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.577Z'
   - name: ROBOT COMMUNICATIONS
     url: https://www.robot.co.jp/
@@ -342,7 +342,7 @@ studios:
       instagram: https://www.instagram.com/robot_communications_inc/
       x: https://x.com/robot_inc
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.615Z'
   - name: Studio Deen
     url: https://www.deen.co.jp/
@@ -366,7 +366,7 @@ studios:
       x: https://x.com/St_DEEN_PR
       youtube: https://www.youtube.com/c/StudioDEEN
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.654Z'
   - name: TROYCA
     url: https://troyca.co.jp/
@@ -389,7 +389,7 @@ studios:
       x: https://twitter.com/troyca_inc
       youtube: https://www.youtube.com/channel/UCFYnGaIja9opYiDA58CpoRQ
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.693Z'
   - name: Brain's Base
     url: http://www.brainsbase.co.jp/
@@ -411,7 +411,7 @@ studios:
     social:
       x: https://twitter.com/brains_base
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.733Z'
   - name: Studio Gokumi
     url: https://www.gokumi.co.jp/
@@ -430,8 +430,8 @@ studios:
       - Saki Achiga-hen
     social:
       x: https://twitter.com/St_gokumi
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: unreachable
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.772Z'
   - name: SILVER LINK.
     url: https://www.silverlink.co.jp/
@@ -451,7 +451,7 @@ studios:
     social:
       x: https://x.com/silverlink2007
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.811Z'
   - name: Bascule
     url: https://bascule.co.jp/
@@ -471,7 +471,7 @@ studios:
     social:
       x: https://twitter.com/bascule_inc
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.850Z'
     careers: https://bascule.co.jp/join-us/
   - name: Asahi Production
@@ -492,7 +492,7 @@ studios:
     founded: 1973
     careers: https://asahi-pro.co.jp/recruit
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.889Z'
   - name: Lumine Studio
     url: https://www.luminestudio.com/
@@ -518,7 +518,7 @@ studios:
       x: https://twitter.com/LumineStudio
       youtube: https://www.youtube.com/user/LumineShowreel
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.928Z'
   - name: Illusion CGI Studio
     url: https://www.illusion.co.th/
@@ -541,7 +541,7 @@ studios:
       linkedin: https://www.linkedin.com/company/illusion-cgi-studio/
       behance: https://www.behance.net/IllusionCGIstudio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:13.968Z'
   - name: M2 Animation
     url: https://m2animation.com/
@@ -572,7 +572,7 @@ studios:
       linkedin: https://www.linkedin.com/company/m2animation/
       youtube: https://www.youtube.com/@M2ANIMATIONSTUDIO
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.008Z'
   - name: EEZ Studios
     url: https://www.eezstudios.com/
@@ -595,7 +595,7 @@ studios:
       - Deva Village
       - Butterbear music videos
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.048Z'
   - name: Muffin Animation
     url: https://www.muffinanimation.com/
@@ -614,7 +614,7 @@ studios:
     social:
       youtube: https://www.youtube.com/c/muffinanimation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.086Z'
   - name: Puppeteer Studios
     url: https://www.puppeteerstudios.com/
@@ -636,7 +636,7 @@ studios:
       - Pioneers of Pagonia
       - Black Adam
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.126Z'
   - name: Flystudio
     url: https://flystudio.my/
@@ -663,7 +663,7 @@ studios:
       linkedin: https://www.linkedin.com/company/flystudiokl
       youtube: https://www.youtube.com/@flystudio-asia
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.167Z'
   - name: Xanthus Animation Studio
     url: https://www.xanthus.com.tw/
@@ -681,7 +681,7 @@ studios:
     social:
       youtube: https://www.youtube.com/user/xanthus3D
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.209Z'
   - name: SIMAGE Animation
     url: https://www.simage.hk/
@@ -702,7 +702,7 @@ studios:
       linkedin: https://hk.linkedin.com/company/simage-animation-and-media-ltd
       x: https://x.com/SimageAnimation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.247Z'
   - name: Gonzhu Studios
     url: https://www.gonzhustudios.com/
@@ -720,7 +720,7 @@ studios:
       - episodic
     founded: 2013
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.286Z'
   - name: One Cool Cut
     url: https://www.onecoolcut.com/
@@ -737,7 +737,7 @@ studios:
     social:
       vimeo: https://vimeo.com/onecoolcut
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.328Z'
   - name: idNerd
     url: https://www.idnerd.com/
@@ -761,7 +761,7 @@ studios:
     social:
       linkedin: https://hk.linkedin.com/company/idnerd
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.368Z'
   - name: Moonshine Studio
     url: https://moonshine.tw/
@@ -786,7 +786,7 @@ studios:
     size: large
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.408Z'
   - name: BLACKBOW
     url: https://blackbow.cn/
@@ -804,8 +804,8 @@ studios:
       - Beijing 2022 Winter Olympics opening ceremony
       - China National Day Evening Gala 2019
       - Beijing 8 Minutes show, PyeongChang 2018
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.445Z'
   - name: Gulliver Studios
     url: https://www.gulliverstudios.com/
@@ -826,7 +826,7 @@ studios:
       instagram: https://www.instagram.com/gulliverstudios/
       youtube: https://www.youtube.com/@gulliverstudiosvfx2946
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.603Z'
   - name: ROI VISUAL
     url: https://roivisual.com/
@@ -842,7 +842,7 @@ studios:
       - Robocar POLI
       - Doremi Friends
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.642Z'
   - name: DIGITAL IDEA
     url: http://www.digitalidea.co.kr/
@@ -864,7 +864,7 @@ studios:
       - Train to Busan
       - '#Alive'
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.802Z'
   - name: Rising Sun Pictures
     url: https://www.rsp.com.au/
@@ -888,7 +888,7 @@ studios:
       linkedin: https://www.linkedin.com/company/rising-sun-pictures
       x: https://twitter.com/rspvfx
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.842Z'
   - name: Viskatoons
     url: https://www.viskatoons.com/
@@ -913,7 +913,7 @@ studios:
       vimeo: https://vimeo.com/viskatoons
       youtube: https://www.youtube.com/@ViskatoonsOfficial
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.883Z'
   - name: Virtual Ideas
     url: https://www.virtualideas.com.au/
@@ -938,7 +938,7 @@ studios:
       linkedin: https://au.linkedin.com/company/virtual-ideas
       vimeo: https://vimeo.com/virtualideas
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.921Z'
   - name: Cheeky Little Media
     url: https://cheekylittle.com.au/
@@ -959,7 +959,7 @@ studios:
       linkedin: https://au.linkedin.com/company/cheeky-little
       youtube: https://www.youtube.com/channel/UCcfobVKfEX_wSVxKQuAHpPQ
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:14.960Z'
   - name: KOJO
     url: https://kojo.co/
@@ -996,5 +996,5 @@ studios:
       linkedin: https://www.linkedin.com/company/kojo/
       x: https://twitter.com/KOJOworld
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:48:15.004Z'

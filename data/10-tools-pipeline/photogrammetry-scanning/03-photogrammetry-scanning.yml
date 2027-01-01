@@ -8,7 +8,7 @@ entries:
     readme_tags:
       - Computer Vision
       - Library
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - Foundational
       - HDR/IBL
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -46,7 +46,7 @@ entries:
     readme_tags:
       - Mirror-Ball HDRIs
       - Reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: USC ICT Graphics Lab
     url: https://vgl.ict.usc.edu/
@@ -57,7 +57,7 @@ entries:
     readme_tags:
       - Light Stage
       - Academic
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -79,7 +79,7 @@ entries:
     readme_tags:
       - Historical
       - Free
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     deprecated: true
   - name: PTGui Pro
@@ -102,7 +102,7 @@ entries:
     readme_tags:
       - Industry Standard
       - HDR Stitcher
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Hugin
     url: https://hugin.sourceforge.io/
@@ -125,7 +125,7 @@ entries:
     readme_tags:
       - Open Source
       - Free Stitcher
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: HDR Light Studio
     url: https://www.lightmap.co.uk/
@@ -148,7 +148,7 @@ entries:
     readme_tags:
       - HDRI Editor
       - DCC Bridges
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - software-reference/misc-3d-utilities-software
@@ -162,7 +162,7 @@ entries:
     readme_tags:
       - Canon Book
       - HDR Theory
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -177,7 +177,7 @@ entries:
     readme_tags:
       - Practical
       - HDRI
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     tags:
       output:
@@ -198,7 +198,7 @@ entries:
     readme_tags:
       - Leica
       - Point Cloud
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: FARO SCENE
     url: https://www.faro.com/en/Products/Software/SCENE-Software
@@ -216,8 +216,8 @@ entries:
     readme_tags:
       - FARO
       - Point Cloud
-    url_last_verified: '2026-12-02'
-    url_status: unreachable
+    url_last_verified: '2027-01-01'
+    url_status: ok
   - name: Trimble RealWorks
     url: https://geospatial.trimble.com/products/software/trimble-realworks
     added_at: '2026-05-22T16:39:01.000Z'
@@ -234,7 +234,7 @@ entries:
     readme_tags:
       - Trimble
       - Survey
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Autodesk ReCap Pro
     url: https://www.autodesk.com/products/recap
@@ -254,7 +254,7 @@ entries:
     readme_tags:
       - Autodesk
       - Reality Capture
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: $50/mo or $405/yr
     pricing_last_verified: '2026-12-13'
@@ -275,7 +275,7 @@ entries:
     readme_tags:
       - Scan to Mesh
       - Geomagic
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     notes: Product page removed; redirects to an unrelated Oqton news post.
     deprecated: true
@@ -296,7 +296,7 @@ entries:
     readme_tags:
       - Handheld Scanners
       - Artec
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Pix4D
     url: https://www.pix4d.com/
@@ -318,7 +318,7 @@ entries:
     readme_tags:
       - Drone
       - Mapping
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: From $55/mo
     pricing_last_verified: '2026-12-13'
@@ -342,7 +342,7 @@ entries:
     readme_tags:
       - Open Source
       - Drone
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: CyArk
     url: https://www.cyark.org/
@@ -358,7 +358,7 @@ entries:
     readme_tags:
       - Heritage Scans
       - Open Access
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Open Heritage 3D
     url: https://openheritage3d.org/
@@ -370,7 +370,7 @@ entries:
     readme_tags:
       - Heritage
       - Datasets
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -385,7 +385,7 @@ entries:
     readme_tags:
       - Stanford
       - Foundational
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -406,7 +406,7 @@ entries:
     readme_tags:
       - Volumetric Studio
       - Berlin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: 4DViews
     url: https://www.4dviews.com/
@@ -424,7 +424,7 @@ entries:
     readme_tags:
       - Volumetric Rigs
       - HOLOSYS
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Metastage
     url: https://metastage.com/
@@ -442,7 +442,7 @@ entries:
     readme_tags:
       - Volumetric Studio
       - LA
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     deprecated: true
   - name: Depthkit
@@ -463,7 +463,7 @@ entries:
     readme_tags:
       - Depth Sensor
       - Volumetric
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Ten24
     url: https://ten24.info/
@@ -481,7 +481,7 @@ entries:
     readme_tags:
       - Full-Body Scan
       - Service
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Eisko
     url: https://www.eisko.com/
@@ -497,7 +497,7 @@ entries:
     readme_tags:
       - Digital Humans
       - Service
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: Infinite-Realities (Triple-I)
     url: https://ir-ltd.net/
@@ -513,7 +513,7 @@ entries:
     readme_tags:
       - Scan Service
       - Light Stage
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
   - name: MipMap
     url: https://na.mipmap3d.com/
@@ -536,7 +536,7 @@ entries:
     readme_tags:
       - Drone Mapping
       - Survey
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: COLMAP browser workspace
     url: https://offlinetools.io/colmap-landing/
@@ -559,7 +559,7 @@ entries:
       - SfM
       - COLMAP
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.587Z'
   - name: Shining 3D EinScan
     url: https://www.einscan.com/
@@ -583,7 +583,7 @@ entries:
       - 3D Scanner
       - Structured Light
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.767Z'
   - name: Einstar
     url: https://www.einstar.com/
@@ -607,7 +607,7 @@ entries:
       - 3D Scanner
       - Budget
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.768Z'
   - name: XGRIDS Lixel
     url: https://www.xgrids.com/
@@ -634,7 +634,7 @@ entries:
     dual_listed_in:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.769Z'
   - name: OpenScan
     url: https://www.openscan.eu/
@@ -657,7 +657,7 @@ entries:
       - Open Source
       - DIY
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.770Z'
   - name: Creality 3D Scanners
     url: https://store.creality.com/collections/scanners
@@ -680,7 +680,7 @@ entries:
       - 3D Scanner
       - Budget
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.792Z'
   - name: Clear Angle Studios
     url: https://www.clearanglestudios.co.uk/
@@ -703,7 +703,7 @@ entries:
       - Scanning Service
       - LiDAR
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.793Z'
   - name: ColmapView
     url: https://colmapview.github.io/
@@ -731,7 +731,7 @@ entries:
       - tools-pipeline-utilities/gaussian-splatting-nerf
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.812Z'
   - name: TOPODRONE Pocket 3D
     url: https://topodrone.com/product/lidar/slamlidar/pocket-3d/
@@ -754,7 +754,7 @@ entries:
       - Lidar Scanner
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.823Z'
   - name: XGRIDS Lixel L3
     url: https://www.xgrids.com/intl/lixell3
@@ -776,5 +776,5 @@ entries:
       - Lidar Scanner
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.824Z'

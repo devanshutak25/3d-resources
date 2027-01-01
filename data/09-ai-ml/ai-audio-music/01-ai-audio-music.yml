@@ -5,7 +5,7 @@ entries:
     description: Meta's audio generation stack. MusicGen for music, AudioGen for SFX, EnCodec for neural audio compression.
     license: Free NC
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -27,7 +27,7 @@ entries:
     description: Guide to building, scaling, and evaluating voice AI, from speech recognition to emotional intelligence.
     license: Free
     entry_type: tutorial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     tags:
       tech:
@@ -62,7 +62,7 @@ entries:
       - software-reference/ai-audio-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.409Z'
   - name: MiniMax Music 3
     url: https://huggingface.co/MiniMaxAI/MiniMax-Music3
@@ -90,7 +90,7 @@ entries:
       - software-reference/ai-audio-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.410Z'
   - name: Fish Audio Drama 3
     url: https://huggingface.co/fishaudio/drama-3
@@ -116,7 +116,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.411Z'
     license: Free
     pricing_last_verified: '2026-12-13'
@@ -142,7 +142,7 @@ entries:
       - Speech Enhancement
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.412Z'
   - name: Woosh (Sony AI)
     url: https://github.com/SonyResearch/Woosh
@@ -170,7 +170,7 @@ entries:
       - software-reference/ai-audio-software
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.415Z'
   - name: Stable Audio 3 (open weights)
     url: https://huggingface.co/stabilityai/stable-audio-3-small-sfx
@@ -200,7 +200,7 @@ entries:
       - ai-ml-for-cg/open-source-models-hf
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.416Z'
   - name: VoiceStudio
     url: https://voicestudio.sh/
@@ -230,7 +230,7 @@ entries:
     dual_listed_in:
       - software-reference/ai-audio-software
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.419Z'
   - name: ACE-Step
     url: https://github.com/ACE-Music/ACE-Step
@@ -259,7 +259,7 @@ entries:
       - software-reference/ai-audio-software
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.431Z'
   - name: Kokoro TTS
     url: https://github.com/hexgrad/kokoro
@@ -285,7 +285,7 @@ entries:
       - Text-to-Speech
     year: 2024
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.432Z'
   - name: Chatterbox (Resemble AI)
     url: https://github.com/resemble-ai/chatterbox
@@ -311,7 +311,7 @@ entries:
       - Voice Cloning
       - Text-to-Speech
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.433Z'
   - name: Ultimate Vocal Remover (UVR)
     url: https://github.com/Anjok07/ultimatevocalremovergui
@@ -336,7 +336,7 @@ entries:
     readme_tags:
       - Stem Separation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.434Z'
   - name: AuK (Tencent)
     url: https://github.com/Tencent-Hunyuan/AuK
@@ -361,5 +361,5 @@ entries:
       - Speech Editing
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.459Z'

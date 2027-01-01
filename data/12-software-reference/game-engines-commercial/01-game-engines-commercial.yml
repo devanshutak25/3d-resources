@@ -26,7 +26,7 @@ entries:
     readme_tags:
       - AAA
       - Virtual Production
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free, 5% royalty above $1M; $1,850/seat/yr for non-game use above $10M revenue
     pricing_last_verified: '2026-12-13'
@@ -54,7 +54,7 @@ entries:
     readme_tags:
       - Cross-Platform
       - XR
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free Personal under $200k revenue; Pro $210/mo per seat (annual plan)
     pricing_last_verified: '2026-12-13'
@@ -74,7 +74,7 @@ entries:
     readme_tags:
       - 2D Focus
       - Indie Proven
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     pricing: Free non-commercial; GMRT commercial exports free from 2027-01-01; consoles need Enterprise
   - name: Construct 3
@@ -94,7 +94,7 @@ entries:
     readme_tags:
       - No-code
       - Browser
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: GDevelop
     url: https://gdevelop.io/
@@ -118,7 +118,7 @@ entries:
     readme_tags:
       - No-code
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: RPG Maker MZ
     url: https://www.rpgmakerweb.com/
@@ -136,7 +136,7 @@ entries:
     readme_tags:
       - RPG Focus
       - JavaScript
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: $79.99 one-time
     pricing_last_verified: '2026-12-13'
@@ -159,7 +159,7 @@ entries:
     readme_tags:
       - Visual Novels
       - Industry Standard
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: CryEngine
     url: https://www.cryengine.com/
@@ -179,7 +179,7 @@ entries:
     readme_tags:
       - High-Fidelity
       - PWYW
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: PlayCanvas
     url: https://playcanvas.com/
@@ -200,7 +200,7 @@ entries:
     readme_tags:
       - Browser-Based
       - JavaScript
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free tier; Personal $15/mo, Organization $50/seat/mo
     pricing_last_verified: '2026-12-13'
@@ -223,7 +223,7 @@ entries:
     readme_tags:
       - SDF-Native
       - Early Access
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Evergine
     url: https://evergine.com/
@@ -242,7 +242,7 @@ entries:
     readme_tags:
       - Enterprise
       - Industrial
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: SceneKit
     url: https://developer.apple.com/documentation/scenekit
@@ -260,7 +260,7 @@ entries:
     readme_tags:
       - Apple-Native
       - Proprietary
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: UNIGINE
     url: https://unigine.com/
@@ -281,7 +281,7 @@ entries:
       tech:
         - real-time
     added_at: '2026-10-05T08:51:07.109Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -302,7 +302,7 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.113Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -329,7 +329,7 @@ entries:
       - 2D
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.694Z'
   - name: Leadwerks
     url: https://www.leadwerks.com/
@@ -352,7 +352,7 @@ entries:
     readme_tags:
       - Beginner-Friendly
       - VR
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: $49.99 on Steam
     pricing_last_verified: '2026-12-13'

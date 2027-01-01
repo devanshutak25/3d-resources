@@ -23,7 +23,7 @@ studios:
       linkedin: https://www.linkedin.com/company/spinifex-group
       x: https://twitter.com/spinifexgroup
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Glowbox
     url: https://www.glowbox.io/
@@ -41,7 +41,7 @@ studios:
       linkedin: https://www.linkedin.com/company/glowbox/
       x: https://twitter.com/glowbox/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: BARTKRESA studio
     url: https://www.bartkresa.com/
@@ -57,7 +57,7 @@ studios:
       - Game of Thrones premiere
       - Pope Francis, Philadelphia
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
     social:
       vimeo: https://vimeo.com/bartkresa
@@ -78,7 +78,7 @@ studios:
     social:
       instagram: https://www.instagram.com/ultraviolet.to/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: 3DLabz
     url: https://www.3dlabz.com/
@@ -101,7 +101,7 @@ studios:
       linkedin: https://www.linkedin.com/company/3d-labz-animation-india
       x: https://twitter.com/3dlabz
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: VOKA
     url: https://voka.io/
@@ -124,7 +124,7 @@ studios:
       instagram: https://www.instagram.com/voka.io/
       linkedin: https://www.linkedin.com/company/voka-io/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: NOVAK
     url: https://www.novak.uk/
@@ -139,7 +139,7 @@ studios:
       instagram: https://www.instagram.com/novak_uk/
       x: https://x.com/novak_uk
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Cosmo AV
     url: https://www.cosmoav.com/
@@ -153,7 +153,7 @@ studios:
     social:
       instagram: https://www.instagram.com/cosmoav/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Athem
     url: https://www.athem.fr/
@@ -170,7 +170,7 @@ studios:
       instagram: https://www.instagram.com/atelier_athem/
       linkedin: https://www.linkedin.com/company/athem
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: KARMACHINA
     url: https://www.karmachina.it/
@@ -187,7 +187,7 @@ studios:
       vimeo: https://vimeo.com/karmachina
       linkedin: https://www.linkedin.com/company/karmachina/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Studio Azzurro
     url: https://vimeo.com/studioazzurro
@@ -200,7 +200,7 @@ studios:
     social:
       instagram: https://www.instagram.com/studioazzurro/
     url_status: ok
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Dotdotdot
     url: https://www.dotdotdot.it/
@@ -216,7 +216,7 @@ studios:
       vimeo: https://vimeo.com/dotdotdot
       linkedin: https://www.linkedin.com/company/dotdotdot/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
     careers: https://www.dotdotdot.it/jobs
   - name: Rare Volume
@@ -242,7 +242,7 @@ studios:
       vimeo: https://vimeo.com/rarevolume
       linkedin: https://www.linkedin.com/company/rare-volume/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Felix & Paul Studios
     url: https://www.felixandpaul.com/
@@ -264,7 +264,7 @@ studios:
       linkedin: https://www.linkedin.com/company/felixandpaulstudios
       x: https://x.com/felixandpaul
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: ATOMIC3
     url: https://atomic3.ca/
@@ -276,8 +276,8 @@ studios:
       - experiential
     social:
       x: https://twitter.com/ATOMIC3CA
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Novelab
     url: https://novelab.io/
@@ -296,8 +296,8 @@ studios:
     social:
       instagram: https://instagram.com/novelab_studio
       linkedin: https://linkedin.com/company/novelab
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Anagram
     url: https://weareanagram.co.uk/
@@ -315,7 +315,7 @@ studios:
       instagram: http://instagram.com/weareanagram
       x: https://twitter.com/weareanagram
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: TheGreenEyl
     url: https://thegreeneyl.com/
@@ -331,7 +331,7 @@ studios:
     social:
       instagram: https://www.instagram.com/thegreeneyl/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Tinker Imagineers
     url: https://tinker.nl/en
@@ -346,7 +346,7 @@ studios:
       vimeo: https://vimeo.com/tinkerimagineers
       linkedin: https://www.linkedin.com/company/tinkerimagineers
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Double Take Projections
     url: https://doubletakeprojections.com/
@@ -359,7 +359,7 @@ studios:
     social:
       instagram: https://www.instagram.com/doubletakeprojections/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: SciePro
     url: https://www.sciepro.com/
@@ -379,7 +379,7 @@ studios:
       linkedin: https://linkedin.com/company/sciepro-gmbh
       x: https://x.com/SciePro
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Fusion Animation
     url: https://www.fusionanimation.co.uk/
@@ -400,7 +400,7 @@ studios:
       vimeo: https://vimeo.com/fusionmedicalanimation
       artstation: https://www.artstation.com/fusionanimation
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Visualise
     url: https://visualise.com/
@@ -420,7 +420,7 @@ studios:
       linkedin: https://www.linkedin.com/company/visualise-com
       x: https://twitter.com/_VISUALISE_
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Agile Lens
     url: https://agilelens.com/
@@ -437,7 +437,7 @@ studios:
       linkedin: https://www.linkedin.com/company/agilelens
       x: https://x.com/AgileLens
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Unified Field
     url: https://www.unifiedfield.com/
@@ -452,7 +452,7 @@ studios:
       linkedin: https://www.linkedin.com/company/unified-field/
       vimeo: https://vimeo.com/ufi
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Onionlab
     url: https://www.onionlab.com/
@@ -472,7 +472,7 @@ studios:
       instagram: https://www.instagram.com/onionlab_/
       x: https://twitter.com/onionlab_
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Playmodes Studio
     url: https://www.playmodes.com/
@@ -488,7 +488,7 @@ studios:
       vimeo: https://vimeo.com/playmodes
       x: https://twitter.com/PlaymodesStudio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: 3FX
     url: https://www.3fx.com/
@@ -507,7 +507,7 @@ studios:
       linkedin: https://www.linkedin.com/company/3fx-inc-
       x: https://twitter.com/3fxinc
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Light Sail VR
     url: https://www.lightsailvr.com/
@@ -524,7 +524,7 @@ studios:
     social:
       instagram: https://instagram.com/lightsailvr
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: MadMicrobe Studios
     url: https://www.madmicrobe.com/
@@ -547,7 +547,7 @@ studios:
       vimeo: https://vimeo.com/madmicrobe
       x: https://x.com/MadMicrobe
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Iregular
     url: https://www.iregular.io/en
@@ -563,7 +563,7 @@ studios:
       vimeo: https://vimeo.com/iregular
       behance: https://www.behance.net/iregular
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: CAST PHARMA
     url: https://www.cast-pharma.com/
@@ -581,7 +581,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/cast-pharma/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: 3DforScience
     url: https://3dforscience.com/
@@ -600,7 +600,7 @@ studios:
       linkedin: https://www.linkedin.com/company/3dforscience-global-scientific-communications/
       x: https://x.com/3dforscience_
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: The Scan Truck
     url: https://www.thescantruck.com/
@@ -617,7 +617,7 @@ studios:
       - episodic
       - games
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Deep3DStudio
     url: https://www.deep3dstudio.com/
@@ -639,7 +639,7 @@ studios:
       artstation: https://www.artstation.com/deep3dstudio
       x: https://twitter.com/deep3dstudio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Hatch Studios
     url: https://hatchstudios.com/
@@ -661,7 +661,7 @@ studios:
       linkedin: https://www.linkedin.com/company/hatch-studios-ltd/
       x: https://twitter.com/HatchStudios
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Thought Café
     url: https://www.thoughtcafe.ca/
@@ -684,7 +684,7 @@ studios:
     social:
       instagram: http://instagram.com/thoughtcafe
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Animost
     url: https://animost.com/
@@ -700,7 +700,7 @@ studios:
       - games
     size: small
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Espadaysantacruz
     url: https://www.espadaysantacruz.com/
@@ -715,7 +715,7 @@ studios:
     social:
       vimeo: https://vimeo.com/espadaysantacruz
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: P.I.C.S.
     url: https://www.pics.tokyo/
@@ -734,7 +734,7 @@ studios:
     notable:
       - Shibuya River Street Illumination
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Limbic Media
     url: https://limbicmedia.ca/
@@ -748,7 +748,7 @@ studios:
       instagram: https://www.instagram.com/limbicmedia/
       vimeo: https://vimeo.com/limbicmedia
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Green Street Pictures
     url: https://www.greenstreetpictures.com/
@@ -765,7 +765,7 @@ studios:
     social:
       instagram: https://www.instagram.com/greenstreetpictures/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: ART+COM Studios
     url: https://artcom.de/
@@ -780,7 +780,7 @@ studios:
       - experiential
     founded: 1988
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Law Animator
     url: https://lawanimator.com/
@@ -794,7 +794,7 @@ studios:
     social:
       instagram: https://www.instagram.com/lawanimator/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:41:09.969Z'
   - name: Seven Arcs
     url: https://7arcs.co.jp/
@@ -812,7 +812,7 @@ studios:
       - Magical Girl Lyrical Nanoha
     notes: Address in Musashino, Tokyo on company page.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.142Z'
   - name: studio A-CAT
     url: https://a-cat.co.jp/
@@ -829,7 +829,7 @@ studios:
       x: https://x.com/acat_jp
     notes: Site states office in Kunitachi, Tokyo.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.142Z'
   - name: Actas
     url: https://actas-inc.co.jp/
@@ -851,7 +851,7 @@ studios:
       x: https://x.com/Actas_Animation
     notes: Suginami, Tokyo address on company page. Bandai Namco Filmworks group.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.142Z'
   - name: The Answer Studio
     url: https://www.answerstudio.co.jp/
@@ -869,7 +869,7 @@ studios:
       youtube: https://www.youtube.com/channel/UCyskIVbK6dwvekl6WvwexsQ
     notes: Suginami, Tokyo address on company page; Wikidata founding 2004 not confirmed on site.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.142Z'
   - name: Ashi Productions
     url: https://ashipro.jp/
@@ -889,7 +889,7 @@ studios:
       youtube: https://www.youtube.com/@ashipro1224
     notes: Suginami, Tokyo address on company page.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.142Z'
   - name: Bibury Animation Studios
     url: https://bibury-st.com/
@@ -907,5 +907,5 @@ studios:
       - The Quintessential Quintuplets 2
     notes: Mitaka, Tokyo address on homepage.
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.142Z'

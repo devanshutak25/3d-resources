@@ -20,7 +20,7 @@ entries:
     readme_tags:
       - PBR
       - Subscription
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing_last_verified: '2026-12-13'
   - name: Quixel Megascans + Bridge
@@ -43,7 +43,7 @@ entries:
     readme_tags:
       - Scanned
       - Free with UE
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free on Fab
   - name: Texture Box
@@ -55,7 +55,7 @@ entries:
     readme_tags:
       - Mixed
       - Pro Textures
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       tech:
@@ -89,7 +89,7 @@ entries:
       - Scans
       - Atlases
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.463Z'
   - name: GameTextures
     url: https://www.gametextures.com/
@@ -112,5 +112,5 @@ entries:
       - PBR Materials
       - Game-Ready
     added_at: '2026-11-08T19:03:24.582Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok

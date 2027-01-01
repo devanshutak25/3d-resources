@@ -19,7 +19,7 @@ studios:
     social:
       x: https://x.com/iguanabee
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.681Z'
   - name: Teravision Games
     url: https://teravisiongames.com/
@@ -41,7 +41,7 @@ studios:
       instagram: https://www.instagram.com/teravisiongames
       x: https://x.com/TeravisionGames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.687Z'
   - name: R-Next
     url: https://r-next.com.co/
@@ -60,7 +60,7 @@ studios:
       x: https://x.com/RNextStudios
       instagram: https://www.instagram.com/rnextstudios
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.694Z'
   - name: Dreams Uncorporated
     url: https://uncorporated.co/
@@ -79,7 +79,7 @@ studios:
       linkedin: https://www.linkedin.com/company/dreams-uncorporated
       x: https://x.com/d_uncorporated
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.702Z'
   - name: Efecto Studios
     url: https://www.efectostudios.com/
@@ -97,7 +97,7 @@ studios:
     social:
       x: https://x.com/efectostudios
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.709Z'
   - name: C2 Game Studio
     url: https://www.c2gamestudio.com/
@@ -113,7 +113,7 @@ studios:
     notable:
       - 'ASTOR: Blade of the Monolith'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.716Z'
   - name: Sunna Entertainment
     url: https://www.sunnaentertainment.com/
@@ -132,7 +132,7 @@ studios:
     social:
       instagram: https://instagram.com/sunnastudio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.723Z'
   - name: Fair Play Labs
     url: https://fairplaylabs.com/
@@ -155,7 +155,7 @@ studios:
       instagram: https://www.instagram.com/fairplaylabs
       linkedin: https://www.linkedin.com/company/fair-play-labs
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.730Z'
   - name: Green Lava Studios
     url: https://www.greenlavastudios.com/
@@ -171,8 +171,8 @@ studios:
       - Fenix Rage
       - My Name is Mayo
       - Mr. Massagy
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.737Z'
     social:
       instagram: https://www.instagram.com/greenlavastudio/
@@ -196,7 +196,7 @@ studios:
     social:
       x: https://x.com/EnsenaSoft
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.745Z'
   - name: Halberd Studios
     url: https://www.halberdstudios.com/
@@ -216,7 +216,7 @@ studios:
       x: https://x.com/halberdstudios
       instagram: https://www.instagram.com/halberdstudios
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.752Z'
   - name: Ogre Pixel
     url: https://ogrepixel.com/
@@ -234,7 +234,7 @@ studios:
       instagram: https://www.instagram.com/ogrepixel
       x: https://x.com/ogrepixel
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.759Z'
   - name: 1 Simple Game
     url: https://www.1simplegame.com/
@@ -253,7 +253,7 @@ studios:
     social:
       x: https://x.com/1simplegame
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.766Z'
   - name: Chihuas Games
     url: https://www.chihuasgames.com/
@@ -271,7 +271,7 @@ studios:
     social:
       instagram: https://www.instagram.com/chihuasgames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.773Z'
   - name: HyperBeard
     url: https://hyperbeard.com/
@@ -292,7 +292,7 @@ studios:
       x: https://x.com/hyperbeard
       instagram: https://www.instagram.com/hyperbeardg_
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.782Z'
   - name: Lienzo
     url: https://www.lienzo.mx/
@@ -313,7 +313,7 @@ studios:
       x: https://x.com/LienzoMx
       instagram: https://www.instagram.com/lienzomx
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.789Z'
   - name: Bamtang Games
     url: https://www.bamtang.com/
@@ -333,7 +333,7 @@ studios:
       - 'Looney Tunes: Wacky World of Sports'
     founded: 2002
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.797Z'
   - name: LEAP Game Studios
     url: https://leapgs.com/
@@ -355,7 +355,7 @@ studios:
       instagram: https://www.instagram.com/leapgamestudios
       linkedin: https://www.linkedin.com/company/leap-game-studios
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.805Z'
   - name: Batovi Games Studio
     url: https://batovi.com/web2/
@@ -377,7 +377,7 @@ studios:
       x: https://x.com/BatoviGames
       instagram: https://www.instagram.com/batovigames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.812Z'
   - name: Pomelo Games
     url: https://www.pomelogames.com/
@@ -400,7 +400,7 @@ studios:
       x: https://x.com/pomelogames
       instagram: https://www.instagram.com/pomelogames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.819Z'
   - name: Capricia Productions
     url: https://www.capriciaproductions.com/
@@ -420,7 +420,7 @@ studios:
       x: https://x.com/capriciaproduct
       instagram: https://www.instagram.com/capriciaproductions
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.835Z'
   - name: Suncrash
     url: https://suncrash.com/
@@ -438,7 +438,7 @@ studios:
     social:
       x: https://x.com/suncrashstudio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.842Z'
   - name: Happy Juice Games
     url: https://www.happyjuice.games/
@@ -457,7 +457,7 @@ studios:
       x: https://x.com/HappyJuiceGames
       instagram: https://www.instagram.com/happyjuicegames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.850Z'
   - name: Clover Bite
     url: https://www.cloverbite.com/
@@ -474,7 +474,7 @@ studios:
       - Grime
     founded: 2014
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.858Z'
   - name: Nomadroid
     url: https://nomadroid.co/
@@ -496,7 +496,7 @@ studios:
       instagram: https://www.instagram.com/nomadroid_studio
       x: https://x.com/nomadroid
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.866Z'
   - name: Semaphore
     url: https://www.semaphorelab.com/
@@ -516,7 +516,7 @@ studios:
       - Badiya
     careers: https://www.semaphorelab.com/careers
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.874Z'
   - name: Table Knight Games
     url: https://tableknightgames.com/
@@ -535,7 +535,7 @@ studios:
       linkedin: https://www.linkedin.com/company/tableknightgames
       x: https://x.com/TableKnightGame
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.882Z'
   - name: Indie Glue
     url: https://indieglue.com/
@@ -552,7 +552,7 @@ studios:
     social:
       x: https://x.com/indiegluedev
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.889Z'
   - name: DarkArts Studios
     url: https://www.darkarts.co.za/
@@ -568,7 +568,7 @@ studios:
       - Bunny Bash
       - Vulture
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.897Z'
     social:
       youtube: https://www.youtube.com/@darkarts-studios/
@@ -588,7 +588,7 @@ studios:
       - Desktop Dungeons
       - Drawkanoid
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.906Z'
   - name: Clockwork Acorn
     url: https://clockworkacorn.com/
@@ -606,7 +606,7 @@ studios:
       linkedin: https://www.linkedin.com/company/clockwork-acorn
       x: https://x.com/ClockworkAcorn
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.914Z'
   - name: Ubisoft Abu Dhabi
     url: https://www.ubisoft.com/en-us/company/careers/locations/abu-dhabi
@@ -624,7 +624,7 @@ studios:
     founded: 2011
     careers: https://www.ubisoft.com/en-us/company/careers/
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.922Z'
     social:
       linkedin: https://www.linkedin.com/company/ubisoft-abu-dhabi/
@@ -647,7 +647,7 @@ studios:
       x: https://x.com/instinctgames
       linkedin: https://www.linkedin.com/company/instinct-games
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.930Z'
   - name: Qene Games
     url: https://qenetech.com/
@@ -669,7 +669,7 @@ studios:
       instagram: https://www.instagram.com/qenegames
       linkedin: https://www.linkedin.com/company/qene-games
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.938Z'
   - name: Lucid Labs
     url: https://lucidlabs.in/
@@ -691,7 +691,7 @@ studios:
       instagram: https://instagram.com/wearelucidlabs
       x: https://x.com/wearelucidlabs
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.947Z'
   - name: StudioKrew
     url: https://studiokrew.com/
@@ -710,7 +710,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/studio-krew
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.955Z'
   - name: GameShastra
     url: https://www.gameshastra.com/
@@ -729,7 +729,7 @@ studios:
     founded: 2006
     careers: https://www.gameshastra.com/careers.html
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.963Z'
   - name: Xigma Games
     url: https://www.xigmagames.com/
@@ -752,7 +752,7 @@ studios:
       linkedin: https://www.linkedin.com/company/xigma-games
       x: https://x.com/xigmagames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.972Z'
   - name: Studio Oleomingus
     url: https://oleomingus.com/
@@ -767,7 +767,7 @@ studios:
     social:
       instagram: https://www.instagram.com/studio.oleomingus
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.980Z'
   - name: iXie Gaming
     url: https://www.ixiegaming.com/
@@ -785,7 +785,7 @@ studios:
     social:
       instagram: https://www.instagram.com/ixiegaming
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.988Z'
   - name: Motion Miracles
     url: https://motionmiracles.com/
@@ -808,7 +808,7 @@ studios:
       x: https://x.com/motion_miracles
       instagram: https://www.instagram.com/motion.miracles
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:49.996Z'
   - name: DotGEARS
     url: https://dotgears.com/
@@ -825,7 +825,7 @@ studios:
       - Flappy Bird
     founded: 2012
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.005Z'
   - name: Amanotes
     url: https://www.amanotes.com/
@@ -846,7 +846,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/amanotes
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.014Z'
   - name: VNG
     url: https://vng.com.vn/
@@ -863,7 +863,7 @@ studios:
     founded: 2004
     size: large
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.023Z'
     social:
       linkedin: https://www.linkedin.com/company/vng-corporation/
@@ -886,7 +886,7 @@ studios:
       x: https://x.com/yangyangmobile
       instagram: https://www.instagram.com/yangyangmobile
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.031Z'
   - name: AppSir Games
     url: https://www.appsirgames.com/
@@ -907,7 +907,7 @@ studios:
       x: https://x.com/AppSirGames
       instagram: https://www.instagram.com/AppSirGames
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.040Z'
   - name: Squeaky Wheel Studio
     url: https://www.squeakywheel.ph/
@@ -925,7 +925,7 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/squeaky-wheel-studio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.048Z'
   - name: Masshive Media
     url: https://www.masshive-media.com/
@@ -946,7 +946,7 @@ studios:
       x: https://x.com/masshivemedia
       instagram: https://www.instagram.com/masshivemedia
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.057Z'
   - name: GameChanger Studio
     url: https://gamechangerstudio.net/
@@ -968,5 +968,5 @@ studios:
       instagram: https://www.instagram.com/gchangerstudio
       linkedin: https://www.linkedin.com/company/gamechanger-studio
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.066Z'

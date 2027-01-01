@@ -16,7 +16,7 @@ studios:
       linkedin: https://www.linkedin.com/company/headnought/
     added_at: '2026-11-08T20:25:13.687Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: HypeHype
     url: https://hypehype.com/
     description: Mobile game creation platform and studio, creators of BADLAND and Rumble Stars, backed by Supercell.
@@ -34,8 +34,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/hypehypeinc
     added_at: '2026-11-08T20:25:13.688Z'
-    url_status: ok
-    url_last_verified: '2026-12-02'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
   - name: Psyon Games
     url: https://psyongames.com/
     description: Applied game studio making research-based health games for awareness, diagnosis and therapy.
@@ -55,7 +55,7 @@ studios:
       linkedin: https://www.linkedin.com/company/psyon-games/
     added_at: '2026-11-08T20:25:13.689Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Phantom Gamelabs
     url: https://phantomgamelabs.com/
     description: Mobile developer of co-op action RPGs; Riftbusters launched globally in September 2025.
@@ -71,7 +71,7 @@ studios:
       linkedin: https://www.linkedin.com/company/phantom-gamelabs
     added_at: '2026-11-08T20:25:13.690Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Traplight
     url: https://www.traplightgames.com/
     description: Mobile studio making physics racing and multiplayer games, plus brand collaborations and co-development.
@@ -87,7 +87,7 @@ studios:
       linkedin: https://www.linkedin.com/company/traplight-ltd-/
     added_at: '2026-11-08T20:25:13.691Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Lightheart Entertainment
     url: https://www.lightheart.games/
     description: Mobile developer of arcade action shooters such as Mr. Autofire.
@@ -104,7 +104,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lightheartentertainment/
     added_at: '2026-11-08T20:25:13.692Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Manic Nova Games
     url: https://www.manicnovagames.com/
     description: Small indie studio, maker of The Mighty Claw.
@@ -117,7 +117,7 @@ studios:
       - The Mighty Claw
     added_at: '2026-11-08T20:25:13.693Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: VRKiwi
     url: https://vrkiwi.org/
     description: VR game developer and publisher, maker of the Cave Digger series.
@@ -134,7 +134,7 @@ studios:
       - Cave Digger 2
     added_at: '2026-11-08T20:25:13.694Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/vrkiwi
   - name: Seven Stars
@@ -150,7 +150,7 @@ studios:
       - Merge Castaways
     added_at: '2026-11-08T20:25:13.695Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Playsome Games
     url: https://www.playsome.fi/
     description: Small mobile team of veterans; its first title is the puzzle hero collector Friends & Dragons.
@@ -165,7 +165,7 @@ studios:
       - Friends & Dragons
     added_at: '2026-11-08T20:25:13.696Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Kitka Games
     url: https://kitkagames.com/
     description: 'Mobile developer focused on multiplayer games such as Battle Guys: Royale.'
@@ -180,7 +180,7 @@ studios:
       - 'Battle Guys: Royale'
     added_at: '2026-11-08T20:25:13.697Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Latchback Games
     url: https://latchbackgames.com/
     description: Mobile studio behind the roguelite card game Break the Beyond.
@@ -196,7 +196,7 @@ studios:
       - Break the Beyond
     added_at: '2026-11-08T20:25:13.698Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Antiproto
     url: https://antiproto.com/
     description: Game and web development studio making PC survival and action games.
@@ -214,7 +214,7 @@ studios:
       - Crash Landed
     added_at: '2026-11-08T20:25:13.699Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Still Running
     url: https://stillrunning.fi/
     description: 'Independent studio known for Morbid: The Seven Acolytes and Zombie Kill of the Week: Reborn.'
@@ -232,7 +232,7 @@ studios:
       - 'Zombie Kill of the Week: Reborn'
     added_at: '2026-11-08T20:25:13.700Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Fuzzy House
     url: https://www.fuzzyhouse.com/
     description: Maker of digital toys and apps for preschoolers.
@@ -252,7 +252,7 @@ studios:
       instagram: https://www.instagram.com/fuzzyhouse/
     added_at: '2026-11-08T20:25:13.701Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Savannah Entertainment
     url: https://savannah.dk/
     description: Developer of games, apps and series for children.
@@ -269,7 +269,7 @@ studios:
       - Prinsessen og fyrtøjet
     added_at: '2026-11-08T20:25:13.702Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Those Eyes
     url: https://www.thoseeyes.dk/
     description: Studio making video games, books and animation with a focus on play and humor.
@@ -289,7 +289,7 @@ studios:
       linkedin: https://www.linkedin.com/company/thoseeyes/
     added_at: '2026-11-08T20:25:13.703Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Kong Orange
     url: https://www.kongorange.com/
     description: Digital studio making games, comics and music experiences, including the stop-motion co-op game Out of Words.
@@ -303,7 +303,7 @@ studios:
       - Heartbeats
     added_at: '2026-11-08T20:25:13.704Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Niila Games
     url: http://niila.io/
     description: Independent studio known for the narrative game Stilstand.
@@ -320,7 +320,7 @@ studios:
       instagram: https://www.instagram.com/niilagames/
     added_at: '2026-11-08T20:25:13.705Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Invisible Walls
     url: https://www.invisiblewalls.co/
     description: Studio making social multiplayer games and co-developing Deep Rock Galactic content with Ghost Ship Games.
@@ -340,7 +340,7 @@ studios:
       - 'Aporia: Beyond the Valley'
     added_at: '2026-11-08T20:25:13.706Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Octato
     url: https://octato.dk/
     description: Studio behind the puzzle platformer Airhead.
@@ -357,7 +357,7 @@ studios:
       - Airhead
     added_at: '2026-11-08T20:25:13.707Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Funday Games
     url: https://www.fundaygames.dk/
     description: 'Developer of PC games including Deep Rock Galactic: Survivor and Northgard Battlegrounds.'
@@ -374,7 +374,7 @@ studios:
       - Northgard Battlegrounds
     added_at: '2026-11-08T20:25:13.708Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: FlatPonies
     url: https://www.flatponies.com/
     description: Game studio in the VRUnicorns family making PC games such as Rebots.
@@ -391,7 +391,7 @@ studios:
       - Scratch The Cat
     added_at: '2026-11-08T20:25:13.709Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Italic
     url: https://www.midnightgirlgame.com/italic
     description: Small indie company, maker of the 2D point-and-click adventure Midnight Girl.
@@ -407,7 +407,7 @@ studios:
       - Midnight Girl
     added_at: '2026-11-08T20:25:13.710Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Galdra Studios
     url: https://galdrastudios.com/
     description: Team focused on interactive storytelling, maker of the Arcadia Fallen visual novels.
@@ -423,7 +423,7 @@ studios:
       - Arcadia Fallen II
     added_at: '2026-11-08T20:25:13.711Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Indoor Sunglasses
     url: https://indoor-sunglasses.com/
     description: Studio making exploration games built on player curiosity.
@@ -438,7 +438,7 @@ studios:
       - Feed the Forest
     added_at: '2026-11-08T20:25:13.712Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Professional Villains
     url: https://professionalvillains.com/
     description: Indie studio making horror and adventure games for PC.
@@ -454,7 +454,7 @@ studios:
       - Unsound Love
     added_at: '2026-11-08T20:25:13.713Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Teacup Games
     url: https://teacupgames.com/
     description: Five-person indie studio making adventure games for PC and consoles.
@@ -468,7 +468,7 @@ studios:
       - Hell Dive
     added_at: '2026-11-08T20:25:13.714Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Ugly Duckling Games
     url: https://uglyducklinggames.com/
     description: Developer of learning games for schools, including Drama Studio.
@@ -480,7 +480,7 @@ studios:
       - Drama Studio
     added_at: '2026-11-08T20:25:13.715Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: MiniMo
     url: https://minimo.dk/
     description: 'Developer of casual family games such as the party game MiniMo: Crazy Chase.'
@@ -496,7 +496,7 @@ studios:
       - 'MiniMo: Match to Catch'
     added_at: '2026-11-08T20:25:13.716Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Endroad
     url: https://www.the-endroad.com/
     description: Independent Nantes game studio making action games, including licensed titles.
@@ -514,7 +514,7 @@ studios:
       - Court of the Dead
     added_at: '2026-11-08T20:25:13.717Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: ZDT Studio
     url: https://zedrimetim.com/
     description: Paris game studio behind the 3D platform adventure Darwin's Paradox!, starring an octopus.
@@ -533,7 +533,7 @@ studios:
       instagram: https://www.instagram.com/zdt_paris/
     added_at: '2026-11-08T20:25:13.718Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: SciFunGames
     url: https://scifungames.com/
     description: Studio making video games built on real science, starting with the particle physics adventure Exographer.
@@ -551,7 +551,7 @@ studios:
       linkedin: https://www.linkedin.com/company/scifungames
     added_at: '2026-11-08T20:25:13.719Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Ludogram
     url: https://ludogram.io/
     description: Lille game studio making narrative, multiplayer and multiplatform games.
@@ -571,7 +571,7 @@ studios:
       linkedin: https://www.linkedin.com/company/ludogram
     added_at: '2026-11-08T20:25:13.720Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Spooky Games
     url: https://www.spooky.games/
     description: Nantes indie studio making strategy and management games since 2017.
@@ -591,7 +591,7 @@ studios:
       instagram: https://www.instagram.com/spookygames.studio/
     added_at: '2026-11-08T20:25:13.721Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: I am a Dog Studio
     url: https://www.cibogame.com/
     description: Strasbourg indie studio behind the 2D adventure game Cosmic Holidays.
@@ -609,7 +609,7 @@ studios:
       instagram: https://www.instagram.com/i_am_a_dog_studio/
     added_at: '2026-11-08T20:25:13.722Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Les Crafteurs
     url: https://www.les-crafteurs.com/
     description: Lille indie studio of four creators, makers of the toaster sports game Toasterball.
@@ -626,7 +626,7 @@ studios:
       instagram: https://www.instagram.com/studiocrafteurs
     added_at: '2026-11-08T20:25:13.723Z'
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Lozange Lab
     url: https://www.lozange-lab.com/
     description: Metz studio making indie games and interactive installations since 2014.
@@ -646,7 +646,7 @@ studios:
       instagram: https://www.instagram.com/lozange.lab/
     added_at: '2026-11-08T20:25:13.724Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Lugludum
     url: https://lugludum.com/
     description: Lyon indie studio making games for PC, Steam Deck and the Playdate handheld.
@@ -665,7 +665,7 @@ studios:
       linkedin: https://www.linkedin.com/company/lugludum
     added_at: '2026-11-08T20:25:13.725Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Carpool Studio
     url: https://www.carpoolstudio.com/
     description: Paris game studio with a second site in Castelnau-le-Lez, developing competitive and co-op multiplayer games.
@@ -686,7 +686,7 @@ studios:
       linkedin: https://www.linkedin.com/company/carpool-studio
     added_at: '2026-11-08T20:25:13.726Z'
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Playrion
     url: https://www.playrion.com/
     description: Paris mobile game developer making aviation management and simulation games.
@@ -707,7 +707,7 @@ studios:
       linkedin: https://www.linkedin.com/company/playrion
     added_at: '2026-11-08T20:25:13.727Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: PowerZ
     url: https://powerz.tech/
     description: Paris studio behind PowerZ, an ad-free 3D learning adventure game teaching math and STEM to kids aged 6 and up.
@@ -724,7 +724,7 @@ studios:
       - 'PowerZ: The Learning Game'
     added_at: '2026-11-08T20:25:13.728Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Two Buttons
     url: https://twobuttons.games/
     description: Toulouse indie studio founded in 2022, maker of the chess-inspired puzzle game Take the King!
@@ -743,7 +743,7 @@ studios:
       linkedin: https://www.linkedin.com/company/twobuttons/
     added_at: '2026-11-08T20:25:13.729Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Wild Wits Games
     url: https://wildwits.games/
     description: Independent Rennes studio behind the narrative RPG Sovereign Tower.
@@ -761,7 +761,7 @@ studios:
       linkedin: https://www.linkedin.com/company/wild-wits-games/
     added_at: '2026-11-08T20:25:13.730Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Flying Oak Games
     url: https://flying-oak.com/
     description: Metz studio making action games with a focus on game feel since 2014.
@@ -779,7 +779,7 @@ studios:
       - Neurovoider
     added_at: '2026-11-08T20:25:13.731Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Kalank Games
     url: https://kalank.games/
     description: Independent game studio founded in 2017, developing its own games and co-developing projects for partners.
@@ -798,7 +798,7 @@ studios:
       linkedin: https://www.linkedin.com/company/kalankgames/
     added_at: '2026-11-08T20:25:13.732Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Runes Studio
     url: https://runes-studio.com/
     description: Game studio developing the action game Wardens of Avalon, published by The Arcade Crew.
@@ -810,7 +810,7 @@ studios:
       - pc
     added_at: '2026-11-08T20:25:13.733Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Hallucinations Studio
     url: https://hallucinations-studio.com/
     description: Lyon studio making VR and PC games and offering game and VR development services.
@@ -828,7 +828,7 @@ studios:
       - Robots Haven
     added_at: '2026-11-08T20:25:13.734Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Opal Games
     url: https://opalgames.fr/
     description: Independent studio founded in Paris in 2017 that designs, develops and publishes its own games and does work for hire.
@@ -845,7 +845,7 @@ studios:
     founded: 2017
     added_at: '2026-11-08T20:25:13.735Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Nextale Games
     url: https://nextalegames.com/
     description: Montpellier indie studio making story and strategy games, also offering development services.
@@ -865,4 +865,4 @@ studios:
       linkedin: https://www.linkedin.com/company/nextale-games/
     added_at: '2026-11-08T20:25:13.736Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'

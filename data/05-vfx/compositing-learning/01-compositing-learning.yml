@@ -16,7 +16,7 @@ entries:
     readme_tags:
       - Gizmo Library
       - Community
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - software-reference/vfx-compositing-software
@@ -39,7 +39,7 @@ entries:
     readme_tags:
       - Nuke
       - Pro Comp
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: CompositingMentor
     url: https://compositingmentor.com/
@@ -60,7 +60,7 @@ entries:
     readme_tags:
       - Mentorship
       - Nuke
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Foundry Learn (Nuke)
     url: https://learn.foundry.com/nuke
@@ -81,7 +81,7 @@ entries:
     readme_tags:
       - Official
       - Foundry
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Steve Wright Training
     url: https://stevewright.com/
@@ -102,7 +102,7 @@ entries:
     readme_tags:
       - Comp Theory
       - Pro
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     deprecated: true
     notes: Domain parked, redirects to a /lander sale page. His FX Ecademy training site has also closed (checked 2026-12-13).
@@ -126,7 +126,7 @@ entries:
     readme_tags:
       - Career Track
       - Allan McKay
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     deprecated: true
     notes: Domain serves only the Nexcess hosting placeholder, inner pages 404; Wayback shows the same placeholder on 2026-06-01 (checked 2026-12-13).
@@ -149,7 +149,7 @@ entries:
     readme_tags:
       - Canon
       - Routledge
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: 'Book: The Art and Science of Digital Compositing (Brinkmann, 2nd ed.)'
     url: https://shop.elsevier.com/books/the-art-and-science-of-digital-compositing/brinkmann/978-0-12-370638-6
@@ -170,7 +170,7 @@ entries:
     readme_tags:
       - Canon
       - Brinkmann
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: 'Book: Compositing Visual Effects in After Effects (Lee Lanier)'
     url: https://www.routledge.com/Compositing-Visual-Effects-in-After-Effects-Essential-Techniques/Lanier/p/book/9781138803282
@@ -191,7 +191,7 @@ entries:
     readme_tags:
       - Applied
       - Routledge
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Befores & Afters
     url: https://beforesandafters.com/
@@ -207,7 +207,7 @@ entries:
     readme_tags:
       - Ian Failes
       - Breakdowns
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - learning-community-industry/inspiration-showcase
@@ -225,7 +225,7 @@ entries:
     readme_tags:
       - Interviews
       - Per-film
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: 8-bit to Half Float CopyCat (Moving Image Arts)
     url: https://movingimagearts.com/8-bit-to-half-float-copycat/
@@ -248,7 +248,7 @@ entries:
     readme_tags:
       - Nuke
       - CopyCat
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Compositing Academy
     url: https://www.compositingacademy.com/
@@ -269,7 +269,7 @@ entries:
     readme_tags:
       - Nuke
       - Courses
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Cinefex (archive)
     url: https://www.cinefex.com/
@@ -285,7 +285,7 @@ entries:
     readme_tags:
       - Archive
       - Print Canon
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     url_status: unreachable
     deprecated: true
   - name: VFX Voice
@@ -304,7 +304,7 @@ entries:
     dual_listed_in:
       - learning-community-industry/communities-forums
     url_status: redirect
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.548Z'
   - name: VES On-Set VFX Data Collection and Usage Guide
     url: https://ves-on-set-data.org/
@@ -325,7 +325,7 @@ entries:
       - VES
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.898Z'
   - name: Fixed in Post
     url: https://www.fixedinpost.com/
@@ -343,7 +343,7 @@ entries:
     readme_tags:
       - Fusion
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.904Z'
   - name: Digital Production
     url: https://digitalproduction.com/
@@ -361,7 +361,7 @@ entries:
     readme_tags:
       - VFX News
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.909Z'
   - name: Corridor Crew
     url: https://www.youtube.com/@CorridorCrew
@@ -372,7 +372,7 @@ entries:
     readme_tags:
       - Animation
       - VFX
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:

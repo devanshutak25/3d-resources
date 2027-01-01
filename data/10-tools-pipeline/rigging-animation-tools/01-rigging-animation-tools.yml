@@ -21,7 +21,7 @@ entries:
     readme_tags:
       - Auto-Rig
       - Retargeting
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: $50 one-time; Lite $25
     pricing_last_verified: '2026-12-13'
@@ -48,7 +48,7 @@ entries:
     readme_tags:
       - Procedural Rig
       - Houdini
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: EasyMocap
     url: https://github.com/zju3dv/EasyMocap?tab=readme-ov-file
@@ -56,7 +56,7 @@ entries:
     description: Toolbox for markerless human motion capture and novel view synthesis from RGB videos.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -77,7 +77,7 @@ entries:
     description: Operational code-driven rigging tool for Autodesk Maya.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -101,7 +101,7 @@ entries:
     description: Open-source wrap deformer for Maya that binds one mesh to another, faster than the built-in wrap.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -127,7 +127,7 @@ entries:
     description: Onion Skin Renderer for Maya.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -153,7 +153,7 @@ entries:
     description: Free application designed for fast and easy character rigging.
     license: Free
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -170,7 +170,7 @@ entries:
     description: A complete character skinning & animation library for the web.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -188,7 +188,7 @@ entries:
     description: FREE & open-source web application to animate your 3D models. Supports humanoid, four-legged, and bird creatures.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -207,7 +207,7 @@ entries:
     description: Dockable Maya toolbar of selection-aware animation tools for tweening, key manipulation, and workflow cleanup.
     license: Paid
     entry_type: plugin
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -241,7 +241,7 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-10-05T08:51:07.070Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -267,7 +267,7 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-10-05T08:51:07.071Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -292,7 +292,7 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-10-05T08:51:07.073Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -318,7 +318,7 @@ entries:
       tech:
         - blender-addon
     added_at: '2026-10-05T08:51:07.074Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -343,7 +343,7 @@ entries:
       tech:
         - maya
     added_at: '2026-10-05T08:51:07.075Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -368,7 +368,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.077Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Non-Commercial
@@ -393,7 +393,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.078Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -417,7 +417,7 @@ entries:
       tech:
         - maya
     added_at: '2026-10-05T08:51:07.080Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -442,7 +442,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.082Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Subscription
@@ -467,7 +467,7 @@ entries:
       tech:
         - physics
     added_at: '2026-10-05T08:51:07.083Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -492,7 +492,7 @@ entries:
       tech:
         - maya
     added_at: '2026-10-05T08:51:07.085Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Subscription
@@ -513,7 +513,7 @@ entries:
       tech:
         - maya
     added_at: '2026-10-05T08:51:07.086Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -544,7 +544,7 @@ entries:
       - Blender
       - Retargeting
     notes: Supports Blender 3.6-5.2. Includes foot lock and blending tools.
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: BlenRig 6 (Blender)
     url: https://github.com/jpbouza/BlenRig
@@ -570,7 +570,7 @@ entries:
     readme_tags:
       - Rigging
     notes: Rig system, not a ready character. Also on Superhive.
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Rigify (Blender)
     url: https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/index.html
@@ -596,7 +596,7 @@ entries:
         - blender
     readme_tags:
       - Rigging
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: CC Auto Setup (3ds Max)
     url: https://www.reallusion.com/auto-setup/3ds-max/download.html
@@ -618,7 +618,7 @@ entries:
     readme_tags:
       - Character Pipeline
     notes: Requires Reallusion login. Pipeline tool, not standalone rig.
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Expy Kit
     url: https://github.com/pKrime/Expy-Kit
@@ -642,7 +642,7 @@ entries:
     readme_tags:
       - Retargeting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.957Z'
   - name: Dreamwall Picker
     url: https://github.com/DreamWall-Animation/dwpicker
@@ -667,7 +667,7 @@ entries:
       - Picker
       - Maya
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.960Z'
   - name: Rokoko Studio Live for Blender
     url: https://github.com/Rokoko/rokoko-studio-live-blender
@@ -694,7 +694,7 @@ entries:
       - Mocap
       - Live Link
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.962Z'
   - name: Armature
     url: https://adrianmelian.itch.io/armature
@@ -718,7 +718,7 @@ entries:
       - Auto-Rig
       - USD
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.343Z'
   - name: ActionForge
     url: https://actionforge.app/
@@ -743,7 +743,7 @@ entries:
       - Retargeting
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.737Z'
   - name: KeyFlow
     url: https://keyflow.tools/
@@ -766,7 +766,7 @@ entries:
       - Animation Tools
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.884Z'
   - name: Character Control Rig (Poly Hammer)
     url: https://www.polyhammer.com/character-control-rig-addon
@@ -794,7 +794,7 @@ entries:
       - modeling-sculpting-texturing/blender-plugins-addons
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.886Z'
   - name: Mansur Rig
     url: https://github.com/asaf-b/Mansur-Rig
@@ -816,5 +816,5 @@ entries:
       - Maya
       - Auto-Rig
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.919Z'

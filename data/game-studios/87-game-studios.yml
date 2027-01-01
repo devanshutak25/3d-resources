@@ -14,7 +14,7 @@ studios:
       - The Caribou Trail
     added_at: '2026-12-30T06:53:30.617Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Only By Midnight
     url: https://www.onlybymidnight.com/
     description: Develops PC games including the card-based strategy game Ctrl Alt Deal and the arcade shooter Curved Space.
@@ -30,7 +30,7 @@ studios:
       - Curved Space
     added_at: '2026-12-30T06:53:30.618Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Hilltop Studios
     url: https://www.hilltop.so/
     description: Creates narrative games that combine investigation with puzzles and resource management.
@@ -47,7 +47,7 @@ studios:
       - Lil' Guardsman
     added_at: '2026-12-30T06:53:30.619Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Ho Games Studio
     url: https://hogames.ca/
     description: Makes psychological horror games, including Am I Nima, in which players combine words to convince a mother they are her daughter.
@@ -63,7 +63,7 @@ studios:
       - Am I Nima
     added_at: '2026-12-30T06:53:30.620Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: HeartLoop Games
     url: https://heartloopgames.com/
     description: Develops Poly Fighter, a single-player roguelike fighting game where players learn new moves after each victory.
@@ -78,7 +78,7 @@ studios:
       - Poly Fighter
     added_at: '2026-12-30T06:53:30.621Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Paralives Studio
     url: https://www.paralives.com/
     description: Develops Paralives, a life simulation game where players build homes and manage the lives of their inhabitants.
@@ -94,7 +94,7 @@ studios:
       - Paralives
     added_at: '2026-12-30T06:53:30.622Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Evil Trout Inc.
     url: https://eviltrout.com/
     description: Creates mystery games in which players use clues to solve puzzles and reconstruct events.
@@ -109,7 +109,7 @@ studios:
       - The Incident at Galley House
     added_at: '2026-12-30T06:53:30.623Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: SUPERBOX
     url: https://superboxgo.com/
     description: Develops mobile puzzle games and idle RPGs, including match-three games for Android and iOS.
@@ -125,8 +125,8 @@ studios:
       - Jewels Uncharted
       - Paradise Jewel
     added_at: '2026-12-30T06:53:30.624Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
   - name: PLAYHARD
     url: https://playhardlab.com/
     description: Makes mobile management games in which players expand factories and automate production.
@@ -142,7 +142,7 @@ studios:
       - Factory Inc.
     added_at: '2026-12-30T06:53:30.625Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Buff Studio
     url: https://www.buffstudio.com/
     description: Creates narrative adventures and choice-driven stories for PC, consoles and mobile devices.
@@ -162,7 +162,7 @@ studios:
       - 7Days
     added_at: '2026-12-30T06:53:30.626Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Team Tapas
     url: https://teamtapas.com/
     description: Develops mobile RPGs that combine fantasy adventures with cooking and fishing.
@@ -178,7 +178,7 @@ studios:
       - A Girl Adrift
     added_at: '2026-12-30T06:53:30.627Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Super Awesome
     url: https://www.superawesome.co.kr/
     description: Develops mobile puzzle games featuring licensed characters and original drawing mechanics.
@@ -195,7 +195,7 @@ studios:
       - Hamster Town
     added_at: '2026-12-30T06:53:30.628Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DHGAMES
     url: https://www.dhgames.com/cn/index.html
     description: Develops idle role-playing games and strategy games for mobile devices.
@@ -211,7 +211,7 @@ studios:
       - Infinite Magicraid
     added_at: '2026-12-30T06:53:30.629Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Gala Sports
     url: https://www.galasports.com/
     description: Builds mobile sports simulations with real-time football and baseball matches.
@@ -232,7 +232,7 @@ studios:
       - MLB Clutch Hit Baseball
     added_at: '2026-12-30T06:53:30.630Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: GOAT Games
     url: https://www.goatgames.com/
     description: Develops and publishes mobile fantasy RPGs and strategy games for international audiences.
@@ -250,7 +250,7 @@ studios:
       - Dungeon Hunter 6
     added_at: '2026-12-30T06:53:30.631Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Gameduchy
     url: https://www.gameduchy.com/
     description: Makes mobile role-playing games built around collecting mechs and assembling combat squads.
@@ -266,7 +266,7 @@ studios:
       - Iron Saga
     added_at: '2026-12-30T06:53:30.632Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: MoreFun Studios
     url: https://morefunstudios.com/
     description: Develops tactical extraction shooters for mobile devices and PC.
@@ -283,7 +283,7 @@ studios:
       - 'Arena Breakout: Infinite'
     added_at: '2026-12-30T06:53:30.633Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Minidragon
     url: https://www.minidragon.net/
     description: Creates mobile games including a virtual pet simulator where players draw and trade pixel-art pets.
@@ -300,7 +300,7 @@ studios:
       - Pixel Petz
     added_at: '2026-12-30T06:53:30.634Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Lakoo
     url: https://lakoo.com/
     description: Develops online role-playing games for iOS and Android, including the open-world MMORPG Teon.
@@ -317,7 +317,7 @@ studios:
       - Empire Online
     added_at: '2026-12-30T06:53:30.635Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Noxy Games
     url: https://noxygames.com/lanota/
     description: Makes mobile rhythm games that pair musical challenges with illustrated stories.
@@ -333,7 +333,7 @@ studios:
       - Lanota
     added_at: '2026-12-30T06:53:30.636Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Selkies Interactive
     url: https://www.selkiesinteractive.com/
     description: Creates underwater narrative adventures in which players explore flooded landscapes and recover memories.
@@ -348,7 +348,7 @@ studios:
       - Echoes of Mora
     added_at: '2026-12-30T06:53:30.637Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Slow Bros.
     url: https://slow-bros.com/
     description: Builds narrative games using physical sets and handmade characters scanned into 3D environments.
@@ -363,7 +363,7 @@ studios:
       - Harold Halibut
     added_at: '2026-12-30T06:53:30.638Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: ByteRockers' Games
     url: https://www.byterockers.games/
     description: Develops PC games including rhythm-based combat games and turn-based strategy titles.
@@ -379,7 +379,7 @@ studios:
       - Solnox - Grimoire of Seasons
     added_at: '2026-12-30T06:53:30.639Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Dionic Software
     url: https://dionicsoftware.com/
     description: Makes sandbox building games and colony simulations with resource management and factory automation.
@@ -396,7 +396,7 @@ studios:
       - InfraSpace
     added_at: '2026-12-30T06:53:30.640Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Gentlymad Studios
     url: https://gentlymad.org/
     description: Develops survival city builders in which players manage settlements in a post-apocalyptic world.
@@ -412,7 +412,7 @@ studios:
       - Endzone 2
     added_at: '2026-12-30T06:53:30.641Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: LAB132
     url: https://lab132.com/
     description: Develops racing platformers and space station management games and provides technical support to other studios.
@@ -430,7 +430,7 @@ studios:
       - orbit.industries
     added_at: '2026-12-30T06:53:30.642Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Claymore Game Studios
     url: https://claymore-games.com/
     description: Develops real-time tactics games for PC and consoles featuring squad-based stealth missions.
@@ -447,7 +447,7 @@ studios:
       - 'Commandos: Origins'
     added_at: '2026-12-30T06:53:30.643Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: com8com1 Software
     url: https://www.com8com1.com/
     description: Makes action games including side-scrolling platformers and arcade shooters.
@@ -462,7 +462,7 @@ studios:
       - Go! Go! Mister Chickums
     added_at: '2026-12-30T06:53:30.644Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Positive Impact Games
     url: https://www.positive-games.com/
     description: Develops cozy games about restoring ecosystems and caring for wildlife.
@@ -478,7 +478,7 @@ studios:
       - The Regreening
     added_at: '2026-12-30T06:53:30.645Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Salt Castle Studio
     url: https://www.saltcastlestudio.com/
     description: Develops mobile games and multiplayer party games for PC and consoles.
@@ -497,7 +497,7 @@ studios:
       - Cats & Plates
     added_at: '2026-12-30T06:53:30.646Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Simuverse Interactive
     url: https://www.simuverse.at/de/home.html
     description: Develops rail and ski resort simulators, including subway driving games for PC and consoles.
@@ -514,7 +514,7 @@ studios:
       - SubwaySim 2
     added_at: '2026-12-30T06:53:30.647Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DU&I
     url: https://duandigames.com/
     description: Makes animal-themed spatial puzzles and customizable virtual spaces for focused work.
@@ -530,7 +530,7 @@ studios:
       - Virtual Cottage 2
     added_at: '2026-12-30T06:53:30.648Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Horizont Computergrafik
     url: https://horizontcomputergrafik.com/
     description: Creates tactical games in which players wire together electronic modules to control turn-based battles.
@@ -546,7 +546,7 @@ studios:
       - Rogue Voltage
     added_at: '2026-12-30T06:53:30.649Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Wither Studios
     url: https://witherstudios.com/
     description: Creates horror adventures and side-scrolling platformers for PC and mobile devices.
@@ -563,7 +563,7 @@ studios:
       - Crowman & Wolfboy
     added_at: '2026-12-30T06:53:30.650Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: BlackFoot Studios
     url: https://blackfootstudios.com/
     description: Develops tactical first-person shooters with squad-based missions and customizable weapons.
@@ -578,7 +578,7 @@ studios:
       - GROUND BRANCH
     added_at: '2026-12-30T06:53:30.651Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Good Dog Studios
     url: https://www.gooddogstudios.com/
     description: Develops a management simulation in which players run martial arts gyms and train students.
@@ -592,7 +592,7 @@ studios:
       - pc
     added_at: '2026-12-30T06:53:30.652Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Tearcell Game Studio
     url: https://tearcellgames.com/
     description: Makes narrative point-and-click horror games for PC.
@@ -606,7 +606,7 @@ studios:
       - Somnipathy
     added_at: '2026-12-30T06:53:30.653Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Portable Moose
     url: https://portablemoose.com/
     description: Develops episodic horror adventures about supernatural mysteries for PC and consoles.
@@ -622,7 +622,7 @@ studios:
       - Sally Face
     added_at: '2026-12-30T06:53:30.654Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Bowlcut Studios
     url: https://bowlcutstudios.com/
     description: Builds multiplayer arena games in which wizards draft spells and compete in team battles.
@@ -637,7 +637,7 @@ studios:
       - MageQuit
     added_at: '2026-12-30T06:53:30.655Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: OtherSide Entertainment
     url: https://otherside-e.com/
     description: Develops stealth games with solo and cooperative heists.
@@ -653,7 +653,7 @@ studios:
       - Thick as Thieves
     added_at: '2026-12-30T06:53:30.656Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Computer Lunch
     url: https://games.computerlunch.com/
     description: Makes science games that let players explore evolution, technology and natural history.
@@ -672,7 +672,7 @@ studios:
       - 'Cell to Singularity: Evolution Never Ends'
     added_at: '2026-12-30T06:53:30.657Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Solecismic Software
     url: https://www.solecismic.com/
     description: Develops text-based American football simulations covering roster management, contracts and play calling.
@@ -689,7 +689,7 @@ studios:
       - Front Office Football Nine
     added_at: '2026-12-30T06:53:30.658Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Sports Mogul
     url: https://www.sportsmogul.com/
     description: Creates baseball and American football simulations where players manage professional teams across seasons.
@@ -704,7 +704,7 @@ studios:
       - Football Mogul
     added_at: '2026-12-30T06:53:30.659Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Wolverine Studios
     url: https://wolverinestudios.com/
     description: Develops college and professional sports management simulations with recruiting, drafting and coaching.
@@ -720,7 +720,7 @@ studios:
       - 'Draft Day Sports: College Basketball'
     added_at: '2026-12-30T06:53:30.660Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Burgos Games
     url: https://store.steampowered.com/developer/BurgosGames
     description: Makes puzzle platformers that switch between 2D and 3D perspectives.
@@ -734,7 +734,7 @@ studios:
       - Neko Ghost, Jump!
     added_at: '2026-12-30T06:53:30.661Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: The Artistocrats
     url: https://www.the-artistocrats.com/
     description: Develops military strategy games with real-time battles and turn-based campaigns.
@@ -750,7 +750,7 @@ studios:
       - 'Order of Battle: World War II'
     added_at: '2026-12-30T06:53:30.662Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Funtomata
     url: https://www.funtomata.com/
     description: Makes point-and-click adventures that help children explore emotions through stories and puzzles.
@@ -766,7 +766,7 @@ studios:
       - 'Asfalia: Panic at the Mansion'
     added_at: '2026-12-30T06:53:30.663Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Arpentor Studio
     url: https://arpentor.studio/
     description: Develops strategy games that combine deckbuilding with city management.
@@ -781,7 +781,7 @@ studios:
       - Dawnmaker
     added_at: '2026-12-30T06:53:30.664Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Gaminho
     url: https://www.gaminho.com/
     description: Makes mobile sports management games about running football, basketball and tennis teams.
@@ -799,7 +799,7 @@ studios:
       - Idle Five
     added_at: '2026-12-30T06:53:30.665Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Dual Cat
     url: https://www.dualcat.io/
     description: Develops and publishes casual mobile games including drink-making simulations, runners and puzzles.
@@ -816,4 +816,4 @@ studios:
       - Jelly Fill
     added_at: '2026-12-30T06:53:30.666Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'

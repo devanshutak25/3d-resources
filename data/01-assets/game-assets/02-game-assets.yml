@@ -16,7 +16,7 @@ entries:
       - Freemium
     best_for: 2D pixel-art games
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     pricing_last_verified: '2026-11-05'
   - name: HorizonX Game Assets
     url: https://horizonx.so/game-assets
@@ -38,7 +38,7 @@ entries:
     best_for: Game UI mockups
     notes: Vendor-submitted (HorizonX team, 2026-11-30). Site names only Figma and HTML/CSS formats; no FBX/GLB/engine packages listed. Per-asset provenance and AI-training/redistribution terms not stated.
     url_status: ok
-    url_last_verified: '2026-11-30'
+    url_last_verified: '2027-01-01'
     pricing_last_verified: '2026-11-30'
   - name: Polyfork
     url: https://polyfork.dev/
@@ -58,3 +58,5 @@ entries:
       - Low-Poly
       - Freemium
     best_for: Matching low-poly sets for game scenes
+    url_last_verified: '2027-01-01'
+    url_status: ok

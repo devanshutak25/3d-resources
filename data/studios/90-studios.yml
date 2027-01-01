@@ -11,7 +11,7 @@ studios:
       - motion-design
     added_at: '2026-12-30T06:15:44.830Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: 3apes
     url: https://www.3apes.sk/
     description: Creates 3D projection mapping, LED installations, motion capture animation and virtual reality games for events.
@@ -24,7 +24,7 @@ studios:
       - mocap
     added_at: '2026-12-30T06:15:44.831Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: '3e8'
     url: https://3e8.studio/
     description: Builds interactive exhibits and audiovisual sculptures that combine spatial sound with multi-surface projection.
@@ -42,7 +42,7 @@ studios:
       - City in the Cloud - Data on the Ground
     added_at: '2026-12-30T06:15:44.832Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: 17K
     url: https://www.17k.de/
     description: Develops media software, projection mapping and interactive installations for exhibitions.
@@ -58,7 +58,7 @@ studios:
     founded: 2014
     added_at: '2026-12-30T06:15:44.833Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Garamantis
     url: https://www.garamantis.com/
     description: Develops custom software and layered interactive displays for corporate showrooms and exhibitions.
@@ -69,8 +69,8 @@ studios:
       - interactive
       - experiential
     added_at: '2026-12-30T06:15:44.834Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
   - name: gemelo
     url: https://www.gemelo.de/
     description: Builds multitouch tables, augmented reality exhibits and projection systems for museums and science centres.
@@ -83,7 +83,7 @@ studios:
       - xr
     added_at: '2026-12-30T06:15:44.835Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Tapart
     url: https://tapart.me/
     description: Creates touchscreen atlases and interactive maps that let museum visitors explore local history.
@@ -97,7 +97,7 @@ studios:
       - Wie schrijft geschiedenis?
     added_at: '2026-12-30T06:15:44.836Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DROPSTUFF MEDIA
     url: https://dropstuff.nl/
     description: Develops interactive installations and shared XR experiences for museums, festivals and public spaces.
@@ -110,7 +110,7 @@ studios:
       - xr
     added_at: '2026-12-30T06:15:44.837Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Studio Wotto
     url: https://studiowotto.com/
     description: Builds sensor-driven musical installations, video synthesizers and web games for museums, schools and performers.
@@ -122,7 +122,7 @@ studios:
       - experiential
     added_at: '2026-12-30T06:15:44.838Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Structurals
     url: https://www.structurals.ch/
     description: Combines projection mapping, lasers and motorized sculptures with custom TouchDesigner systems for live audiovisual shows.
@@ -137,7 +137,7 @@ studios:
       - Nest
     added_at: '2026-12-30T06:15:44.839Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Arcanel
     url: https://www.arcanel.ch/
     description: Scans buildings in 3D and creates animated projection mapping shows synchronized to sound.
@@ -151,7 +151,7 @@ studios:
       - scanning
     added_at: '2026-12-30T06:15:44.840Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: OMAi
     url: https://www.omai.at/
     description: Creates live drawings, projected animations and interactive stage scenery for concerts, theatre and public spaces.
@@ -168,7 +168,7 @@ studios:
       - Allez Hop
     added_at: '2026-12-30T06:15:44.841Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: IVAR Studios
     url: https://ivar.studio/
     description: Creates fulldome films, WebXR experiences and interactive museum installations using photogrammetry and 3D scanning.
@@ -186,7 +186,7 @@ studios:
       - Dome Conductor
     added_at: '2026-12-30T06:15:44.842Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: SMASH
     url: https://smash.studio/
     description: Creates audiovisual shows for buildings and arenas and interactive exhibits such as a gesture-controlled orchestra in a projection dome.
@@ -200,7 +200,7 @@ studios:
       - Dome Conductor
     added_at: '2026-12-30T06:15:44.843Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: KonTai
     url: https://www.kontai.art/
     description: Combines real-time visuals, holographic projection and spatial audio in interactive installations and live performances.
@@ -212,7 +212,7 @@ studios:
       - experiential
     added_at: '2026-12-30T06:15:44.844Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: YOKE
     url: https://www.yoke.dk/
     description: Designs interactive museum exhibitions with layered soundscapes, touchscreens and virtual reality.
@@ -227,7 +227,7 @@ studios:
       - The Sound of Copenhagen
     added_at: '2026-12-30T06:15:44.845Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: The Farm
     url: https://mediafarm.dk/
     description: Builds real-time 3D museum apps and interactive exhibits and animates medical and scientific subjects.
@@ -243,7 +243,7 @@ studios:
       - medical-science
     added_at: '2026-12-30T06:15:44.846Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: i.LAB MEDIA
     url: https://www.ilab-korea.com/
     description: Builds sensor-driven exhibits, projection mapping and immersive media installations for museums and brand spaces.
@@ -259,7 +259,7 @@ studios:
       - LUMIDAS
     added_at: '2026-12-30T06:15:44.847Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Aframe
     url: https://a-frame.kr/
     description: Produces kinetic displays, projection mapping and interactive installations for brands and trade shows.
@@ -279,7 +279,7 @@ studios:
       - OLED Chandelier
     added_at: '2026-12-30T06:15:44.848Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Studio Artech
     url: https://www.studio-artech.com/
     description: Creates media art, interactive installations and show control systems for retail spaces and public events.
@@ -297,7 +297,7 @@ studios:
       - ENDLESS FLOW
     added_at: '2026-12-30T06:15:44.849Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Tactile
     url: https://www.tactile.co.jp/
     description: Designs projection mapping for restaurants, weddings, office entrances and exhibition pavilions.
@@ -310,7 +310,7 @@ studios:
       - brand
     added_at: '2026-12-30T06:15:44.850Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: HITOHATA, INC.
     url: https://www.hitohata.jp/
     description: Produces architectural projection mapping and immersive art exhibitions for heritage sites and cultural institutions.
@@ -329,7 +329,7 @@ studios:
       - MEGURU MUSEUM
     added_at: '2026-12-30T06:15:44.851Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: anno lab
     url: https://annolab.com/
     description: Creates interactive science exhibits, pavilion installations and outdoor projection shows.
@@ -345,7 +345,7 @@ studios:
       - Biosensory Dome
     added_at: '2026-12-30T06:15:44.852Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: THINK AND SENSE
     url: https://thinkandsense.com/
     description: Develops interactive installations and exhibition systems for art venues and brand spaces.
@@ -361,7 +361,7 @@ studios:
       - SHO-O
     added_at: '2026-12-30T06:15:44.853Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: JKD Collective
     url: https://jkdcollective.jp/
     description: Produces audiovisual installations, soundscapes and branded films for exhibitions and campaigns.
@@ -378,7 +378,7 @@ studios:
       - 'EXPO 2025 OSAKA: SOUNDSCAPE'
     added_at: '2026-12-30T06:15:44.854Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: ambr
     url: https://ambr.co.jp/
     description: Develops virtual exhibitions, branded Roblox experiences and social spaces for avatars.
@@ -398,7 +398,7 @@ studios:
       - 'gogh: Focus with Your Avatar'
     added_at: '2026-12-30T06:15:44.855Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: TASKO Inc.
     url: https://tasko.jp/
     description: Designs kinetic displays, motorized screens and show control systems for exhibitions and live performances.
@@ -414,7 +414,7 @@ studios:
       - Coded Fireplace
     added_at: '2026-12-30T06:15:44.856Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: W.I.P Labs
     url: https://wipcollective.in/
     description: Creates projection-mapped environments, sound installations and live coded visuals for festivals and public spaces.
@@ -428,7 +428,7 @@ studios:
       - Bamboo Ears
     added_at: '2026-12-30T06:15:44.857Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Zero Distance
     url: https://zerodistance.io/
     description: Builds corporate experience centers with gesture controls, object recognition and multi-user touch displays.
@@ -442,7 +442,7 @@ studios:
       - brand
     added_at: '2026-12-30T06:15:44.858Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: 4Brains Technologies
     url: https://www.4brains.in/
     description: Develops interactive software and synchronizes LED content with moving stage structures for brands and event agencies.
@@ -461,7 +461,7 @@ studios:
       - Nexus Pillars
     added_at: '2026-12-30T06:15:44.859Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Indian Roar
     url: https://indianroar.com/
     description: Creates motion-controlled games, touch walls and projection mapping for brand activations and live events.
@@ -478,7 +478,7 @@ studios:
       - Phi Commerce at Global Fintech Fest 2025
     added_at: '2026-12-30T06:15:44.860Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: TECTIX
     url: https://tectix.in/
     description: Builds gesture-controlled games, interactive walls and augmented reality experiences for brand events.
@@ -494,7 +494,7 @@ studios:
       - Amazon Export Connect 2024
     added_at: '2026-12-30T06:15:44.861Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Nebuloid Tech Studio
     url: https://www.nebuloidtechstudio.com/
     description: Develops interactive games, touchscreen kiosks and digital exhibits for trade shows and cultural pavilions.
@@ -511,7 +511,7 @@ studios:
       - National Book Trust FILBo pavilion
     added_at: '2026-12-30T06:15:44.862Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Studio Z
     url: https://studioz.com.bd/
     description: Produces architectural projection mapping, laser shows and live LED visuals for concerts and brand launches.
@@ -525,7 +525,7 @@ studios:
     founded: 2018
     added_at: '2026-12-30T06:15:44.863Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Anthem Studios
     url: https://studio.anthem.lk/
     description: Creates virtual showrooms, cultural VR experiences and interactive games for companies and heritage sites.
@@ -543,7 +543,7 @@ studios:
       - Ambuluwawa Heritage VR
     added_at: '2026-12-30T06:15:44.864Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: EggyStudio
     url: https://www.eggystudio.com/
     description: Develops augmented reality games, browser-based AR campaigns and virtual reality apps for brands and educators.
@@ -562,7 +562,7 @@ studios:
       - Alchroma
     added_at: '2026-12-30T06:15:44.865Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Hoola
     url: https://hoola.studio/
     description: Produces architectural projection mapping and permanent sound and light shows for heritage sites and brands.
@@ -583,7 +583,7 @@ studios:
       - Noor Mahal Projection Mapping
     added_at: '2026-12-30T06:15:44.866Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Ocupus
     url: https://ocupus.in/
     description: Creates projection shows, sensor-driven installations and live visuals for festivals, museums and brands.
@@ -600,7 +600,7 @@ studios:
       - Odia Literature Festival
     added_at: '2026-12-30T06:15:44.867Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Art Attack Animation
     url: https://artattackanimation.com/
     description: Produces animated brand films, architectural projection mapping and interactive projections for events.
@@ -618,7 +618,7 @@ studios:
       - Gateway of India 3D Mapping
     added_at: '2026-12-30T06:15:44.868Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: ON Projeções
     url: https://onprojecoes.com.br/
     description: Designs projection mapping, interactive lighting and immersive audiovisual installations for exhibitions and brand venues.
@@ -633,7 +633,7 @@ studios:
       - Portugal Pavilion at Expo 2025 Osaka
     added_at: '2026-12-30T06:15:44.869Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: voidXR Studio
     url: https://www.voidxr.studio/
     description: Builds interactive exhibits, projection mapping shows and immersive installations for museums, entertainment venues and brands.
@@ -651,7 +651,7 @@ studios:
       - Suite Diego Rivera
     added_at: '2026-12-30T06:15:44.870Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Realidad 360 Argentina
     url: https://www.realidad360.com.ar/
     description: Produces 360-degree video, virtual reality experiences and touchscreen installations for events and brands.
@@ -668,7 +668,7 @@ studios:
       - Agro Activa 2024
     added_at: '2026-12-30T06:15:44.871Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DISTORXION
     url: https://distorxion.com.ar/
     description: Creates laser performances, projection mapping and synchronized lighting for concerts, clubs and festivals.
@@ -684,7 +684,7 @@ studios:
       - Underclub
     added_at: '2026-12-30T06:15:44.872Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Antídoto
     url: https://www.antidotodesign.com.br/
     description: Develops custom event games, interactive projections and augmented reality exhibits for brands.
@@ -701,7 +701,7 @@ studios:
       - Festival Mobi 11 anos
     added_at: '2026-12-30T06:15:44.873Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Estúdio Laborg
     url: https://estudiolaborg.com.br/
     description: Produces audiovisual installations, interactive maps and projected scenery for museums and exhibitions.
@@ -718,7 +718,7 @@ studios:
       - Vozes da Várzea
     added_at: '2026-12-30T06:15:44.874Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: INTUS
     url: https://www.intus.tv/
     description: Creates interactive installations and virtual and augmented reality experiences for brands and live events.
@@ -736,7 +736,7 @@ studios:
       - Porsche Taycan
     added_at: '2026-12-30T06:15:44.875Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: PlayOut
     url: https://playout.com.br/
     description: Develops custom games, touchscreen kiosks and virtual reality experiences for corporate events.
@@ -751,7 +751,7 @@ studios:
       - brand
     added_at: '2026-12-30T06:15:44.876Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Mirage lab
     url: https://miragelab.com.br/
     description: Builds branded games, augmented reality apps and interactive exhibits for consumer brands.
@@ -769,7 +769,7 @@ studios:
       - Exposição Toyota
     added_at: '2026-12-30T06:15:44.877Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Deeplab Project
     url: https://www.deeplabproject.com/
     description: Designs interactive exhibitions and multisensory simulators for museums and corporate visitor spaces.
@@ -789,7 +789,7 @@ studios:
       - HStern
     added_at: '2026-12-30T06:15:44.878Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Interativa
     url: https://interativa.io/
     description: Creates branded quizzes, interactive LED displays and augmented reality experiences for trade shows and events.
@@ -804,4 +804,4 @@ studios:
       - brand
     added_at: '2026-12-30T06:15:44.879Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'

@@ -19,7 +19,7 @@ entries:
     readme_tags:
       - Original Impl
       - INRIA
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     pricing: Free for research and evaluation; commercial use needs Inria consent
     pricing_last_verified: '2026-12-13'
@@ -42,7 +42,7 @@ entries:
     readme_tags:
       - Dynamic Scenes
       - 4D
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     stale: true
     last_pushed: '2024-10-27'
@@ -67,7 +67,7 @@ entries:
     readme_tags:
       - Desktop App
       - GPL-3.0
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Brush
     url: https://github.com/ArthurBrussee/brush
@@ -91,7 +91,7 @@ entries:
     readme_tags:
       - Open Source
       - Reconstruction
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: MegaSaM
     url: https://github.com/mega-sam/mega-sam
@@ -102,7 +102,7 @@ entries:
     readme_tags:
       - SfM
       - Casual Video
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -122,7 +122,7 @@ entries:
     description: Taichi-based implementation (Apache-2.0).
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -144,7 +144,7 @@ entries:
     description: Warp/Python-based implementation (AGPL-3.0).
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -164,7 +164,7 @@ entries:
     description: Differentiable point-based rendering framework for Gaussian Splatting.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -184,7 +184,7 @@ entries:
     description: Cross-platform, high performance 3DGS renderer in C++ and Vulkan Compute, supporting Windows, macOS, Linux, iOS, and visionOS.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -206,7 +206,7 @@ entries:
     description: Cross-platform, high performance 3DGS renderer in C++ and Vulkan Compute/Graphics.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -227,7 +227,7 @@ entries:
     description: WebGL Viewer for 4D Gaussians (based on SpaceTime Gaussian) with demo here.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -247,7 +247,7 @@ entries:
     description: Viewer that allows you to edit the rendering code during runtime or to display multiple scenes at once.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -266,7 +266,7 @@ entries:
     description: Conversion scripts for different 3DGS conventions.
     license: Open Source
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -284,7 +284,7 @@ entries:
     description: A modular differential gaussian rasterization library.
     license: Free NC
     entry_type: tool
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       workflow:
@@ -306,7 +306,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: HuggingFace introductory guide to 3D Gaussian Splatting.
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -320,7 +320,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Curated implementation of Vanilla 3DGS in PyTorch.
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -334,7 +334,7 @@ entries:
     added_at: '2026-04-19T17:29:43.000Z'
     description: Summary of Gaussian-splatting head-avatar techniques (Towards Data Science).
     entry_type: reference
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     tags:
       output:
@@ -362,7 +362,7 @@ entries:
       tech:
         - gaussian-splatting
     added_at: '2026-10-05T08:51:07.440Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -389,7 +389,7 @@ entries:
       - After Effects
     best_for: Splat scans in After Effects
     pricing: Free (MIT)
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: 3DGS Render (KIRI)
     url: https://www.kiriengine.app/3d-tools/3dgs-render
@@ -409,7 +409,7 @@ entries:
         - gaussian-splatting
         - blender-addon
     added_at: '2026-10-05T08:51:07.445Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -432,7 +432,7 @@ entries:
       workflow:
         - rendering
     added_at: '2026-10-05T08:51:07.447Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -454,7 +454,7 @@ entries:
       tech:
         - gaussian-splatting
     added_at: '2026-10-05T08:51:07.449Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -476,7 +476,7 @@ entries:
         - gaussian-splatting
         - photogrammetry
     added_at: '2026-10-05T08:51:07.452Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -499,7 +499,7 @@ entries:
       workflow:
         - rendering
     added_at: '2026-10-05T08:51:07.454Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -520,7 +520,7 @@ entries:
       workflow:
         - rendering
     added_at: '2026-10-05T08:51:07.456Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -541,7 +541,7 @@ entries:
       tech:
         - gaussian-splatting
     added_at: '2026-10-05T08:51:07.458Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -563,7 +563,7 @@ entries:
         - gaussian-splatting
         - photogrammetry
     added_at: '2026-10-05T08:51:07.460Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -585,7 +585,7 @@ entries:
         - gpu
         - photogrammetry
     added_at: '2026-10-05T08:51:07.462Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Non-Commercial
@@ -609,7 +609,7 @@ entries:
     readme_tags:
       - Image-to-Splat
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.300Z'
   - name: Shape of Motion
     url: https://github.com/vye16/shape-of-motion
@@ -630,7 +630,7 @@ entries:
       - 4D
       - Dynamic Splats
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.329Z'
   - name: Awesome 4DGS
     url: https://github.com/awesome-4dgs/awesome-4dgs
@@ -650,7 +650,7 @@ entries:
       - 4DGS
       - Papers
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.331Z'
   - name: Blender 3DGS/4DGS Viewer Node
     url: https://github.com/mediastormDev/Blender-3DGS-4DGS-Viewer-Node
@@ -675,7 +675,7 @@ entries:
       - 4DGS
       - Blender
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.525Z'
   - name: Gaussian-Splat-Lite
     url: https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite
@@ -699,7 +699,7 @@ entries:
       - 3DGS
       - Three.js
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.528Z'
   - name: ml-sharp-web
     url: https://ml-sharp-web.vercel.app/
@@ -720,7 +720,7 @@ entries:
     readme_tags:
       - Image to Splat
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.530Z'
   - name: GaussianSplats3D
     url: https://github.com/mkkellogg/GaussianSplats3D
@@ -742,7 +742,7 @@ entries:
       - 3DGS
       - Three.js
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.557Z'
   - name: WebGL Gaussian Splat Viewer
     url: https://antimatter15.com/splat/
@@ -764,7 +764,7 @@ entries:
       - 3DGS
       - Viewer
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.560Z'
   - name: gsplat.js
     url: https://github.com/huggingface/gsplat.js
@@ -786,7 +786,7 @@ entries:
       - 3DGS
       - JavaScript
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.562Z'
   - name: OOOSplat
     url: https://github.com/ooolabdev/ooosplat
@@ -812,7 +812,7 @@ entries:
       - 3DGS
       - Video to Splat
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.570Z'
   - name: Photos to Gaussian Splat
     url: https://antoinemopa.github.io/splatting-rs/
@@ -834,7 +834,7 @@ entries:
     readme_tags:
       - Photos to Splat
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.585Z'
   - name: Blurry
     url: https://www.useblurry.com/
@@ -858,7 +858,7 @@ entries:
       - 3DGS
       - Hosting
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.589Z'
   - name: Reall3dViewer
     url: https://github.com/reall3d-com/Reall3dViewer
@@ -881,7 +881,7 @@ entries:
       - 3DGS
       - Streaming
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.592Z'
   - name: Radix
     url: https://sparkjs.dev/radix/
@@ -904,7 +904,7 @@ entries:
       - 3DGS
       - WebGPU
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.595Z'
   - name: Splatline
     url: https://github.com/jaskirat1616/Splatline
@@ -925,7 +925,7 @@ entries:
     readme_tags:
       - Video to Splat
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.597Z'
   - name: msplat (Metal)
     url: https://github.com/rayanht/msplat
@@ -947,7 +947,7 @@ entries:
       - 3DGS
       - Apple Silicon
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.600Z'
   - name: Unity Gaussian Splatting (aras-p)
     url: https://github.com/aras-p/UnityGaussianSplatting
@@ -979,7 +979,7 @@ entries:
       - game-development/unity-engine-resources
     year: 2023
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.797Z'
   - name: MLSLabsRenderer-Pro
     url: https://github.com/mlslabs/MLSLabsGaussianSplattingRenderer-UE
@@ -1009,7 +1009,7 @@ entries:
       - game-development/unreal-engine-resources
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.800Z'
   - name: Vulkan Gaussian Splatting (nvpro-samples)
     url: https://github.com/nvpro-samples/vk_gaussian_splatting
@@ -1037,7 +1037,7 @@ entries:
       - NVIDIA
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.801Z'
   - name: VRChat Gaussian Splatting
     url: https://github.com/MichaelMoroz/VRChatGaussianSplatting
@@ -1064,7 +1064,7 @@ entries:
       - game-development/xr-ar-vr
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.802Z'
   - name: Carveout
     url: https://github.com/smallfly/Carveout
@@ -1085,7 +1085,7 @@ entries:
       - Segmentation
     year: 2026
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.804Z'
   - name: Gauss Cannon
     url: https://github.com/warpgatelabs/gauss-cannon
@@ -1110,5 +1110,5 @@ entries:
       - modeling-sculpting-texturing/blender-plugins-addons
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.805Z'

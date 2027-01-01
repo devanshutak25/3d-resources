@@ -17,7 +17,7 @@ entries:
     readme_tags:
       - Production-Reliable
       - PBR
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -38,7 +38,7 @@ entries:
     readme_tags:
       - Clean Quads
       - Sculpt-level
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -59,7 +59,7 @@ entries:
     readme_tags:
       - 3D ControlNet
       - Free Tier
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -83,7 +83,7 @@ entries:
     readme_tags:
       - Microsoft
       - PBR + Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -104,7 +104,7 @@ entries:
     readme_tags:
       - Luma
       - Integrated
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -127,7 +127,7 @@ entries:
     readme_tags:
       - Hybrid AI+Artist
       - Production
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -150,7 +150,7 @@ entries:
       - Text→3D
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unique3D
     url: https://github.com/AiuniAI/Unique3D
@@ -171,7 +171,7 @@ entries:
     readme_tags:
       - Single-Image
       - NeurIPS
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -194,7 +194,7 @@ entries:
     readme_tags:
       - Fast
       - Textured Mesh
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -217,7 +217,7 @@ entries:
     readme_tags:
       - Fast
       - Image→3D
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -240,7 +240,7 @@ entries:
     readme_tags:
       - Open Source
       - Fast
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -262,7 +262,7 @@ entries:
     readme_tags:
       - Stability AI
       - Open Weights
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -287,7 +287,7 @@ entries:
     readme_tags:
       - Coarse→Refined
       - Open Source
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     stale: true
     last_pushed: '2024-03-10'
@@ -311,7 +311,7 @@ entries:
     readme_tags:
       - Procedural
       - Parametric
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: redirect
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -335,7 +335,7 @@ entries:
     readme_tags:
       - Previz
       - No-code
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -362,7 +362,7 @@ entries:
       - ai-ml-for-cg/3d-generation
     notes: Tencent community license excludes the EU, UK and South Korea.
     added_at: '2026-10-05T08:51:06.963Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -386,7 +386,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.968Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -410,7 +410,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.972Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -434,7 +434,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.975Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -458,7 +458,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.978Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -481,7 +481,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.981Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Non-Commercial
@@ -508,7 +508,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.984Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -536,7 +536,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.986Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Paid
@@ -563,7 +563,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.988Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -588,7 +588,7 @@ entries:
       - ai-ml-for-cg/3d-generation
     notes: Tencent community license excludes the EU, UK and South Korea.
     added_at: '2026-10-05T08:51:06.990Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Free
@@ -613,7 +613,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.992Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Open Source
@@ -640,7 +640,7 @@ entries:
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
     added_at: '2026-10-05T08:51:06.995Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
     readme_tags:
       - Freemium
@@ -669,7 +669,7 @@ entries:
       - Image-to-3D
       - Local
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.230Z'
   - name: AssetFurnace
     url: https://assetfurnace.com/
@@ -696,7 +696,7 @@ entries:
       - Text-to-3D
       - Auto-Rig
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.235Z'
   - name: Open3DStudio
     url: https://github.com/FishWoWater/Open3DStudio
@@ -724,7 +724,7 @@ entries:
       - Self-Hosted
       - Image-to-3D
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.241Z'
   - name: Stable Fast 3D (SF3D)
     url: https://github.com/Stability-AI/stable-fast-3d
@@ -745,7 +745,7 @@ entries:
     readme_tags:
       - Image-to-3D
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.294Z'
   - name: TRELLIS.2 for Apple Silicon
     url: https://github.com/shivampkumar/trellis-mac
@@ -771,7 +771,7 @@ entries:
       - Image-to-3D
       - Mac
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.303Z'
   - name: Trify3D
     url: https://trify3d.com/
@@ -798,7 +798,7 @@ entries:
       - Multi-Engine
       - GLB
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-07T09:03:11Z'
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
@@ -823,7 +823,7 @@ entries:
         - subscription
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Hunyuan3D-Omni (Tencent)
     url: https://github.com/Tencent-Hunyuan/Hunyuan3D-Omni
@@ -850,7 +850,7 @@ entries:
       - ai-ml-for-cg/3d-generation
     year: 2025
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.452Z'
   - name: Image3D
     url: https://image3d.io/
@@ -868,7 +868,7 @@ entries:
         - ai-generative
         - subscription
     added_at: '2026-11-10T11:10:44.134Z'
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
     url_status: ok
   - name: Seele AI
     url: https://www.seeles.ai/3d-generator
@@ -887,5 +887,5 @@ entries:
       platform:
         - web
     pricing_last_verified: '2026-12-23'
-    url_last_verified: '2026-12-23'
+    url_last_verified: '2027-01-01'
     url_status: ok

@@ -15,7 +15,7 @@ studios:
       - Bounty Star
     added_at: '2026-11-09T02:47:52.804Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Burst2Flame Games
     url: https://www.burst2flame.com/
     description: Indie studio focused on online co-op games, including the turn-based RPG Stolen Realm.
@@ -32,7 +32,7 @@ studios:
       - Stolen Realm Survivors
     added_at: '2026-11-09T02:47:52.805Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Dreamlit
     url: https://www.dreamlit.games/
     description: Studio making Towers of Aghasba, an open-world game about building villages and growing ecosystems.
@@ -48,7 +48,7 @@ studios:
       - Towers of Aghasba
     added_at: '2026-11-09T02:47:52.806Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Reflection Games
     url: https://www.reflection.games/
     description: Studio that made the mobile strategy game Rift Wars.
@@ -63,7 +63,7 @@ studios:
       - Rift Wars
     added_at: '2026-11-09T02:47:52.807Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Big Red Button Entertainment
     url: https://brbent.com/
     description: Southern California co-development studio founded in 2009 that builds games and real-time tools for publishers and media companies.
@@ -79,7 +79,7 @@ studios:
       linkedin: https://www.linkedin.com/company/big-red-button-entertainment-inc.
     added_at: '2026-11-09T02:47:52.808Z'
     url_status: ok
-    url_last_verified: '2026-12-02'
+    url_last_verified: '2027-01-01'
   - name: Boomfire Games
     url: https://store.steampowered.com/search/?developer=Boomfire%20Games
     description: Developer of The Creepy Syndrome, Cards of the Dead and the upcoming Cards after Midnight.
@@ -100,7 +100,7 @@ studios:
     social:
       instagram: https://www.instagram.com/boomfiregames
     url_status: ok
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Eneida Games
     url: https://store.steampowered.com/publisher/eneidagames
@@ -119,7 +119,7 @@ studios:
     social:
       instagram: https://www.instagram.com/hydra_games_official
     url_status: ok
-    url_last_verified: '2026-12-13'
+    url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: BattleKart
     url: https://www.battlekart.com/
@@ -133,8 +133,8 @@ studios:
       - BattleRace
       - BattleSnake
     added_at: '2026-12-30T05:38:43.676Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
   - name: DIVR Labs
     url: https://www.divrlabs.com/
     description: Develops free-roaming VR adventures and cooperative shooters for arenas, including dinosaur expeditions and zombie survival games.
@@ -150,7 +150,7 @@ studios:
       - Last Stand
     added_at: '2026-12-30T05:38:43.677Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Enhance
     url: https://enhance-experience.com/
     description: Co-developed Lumines Arise with Monstars, synchronizing falling blocks, music and shifting visual effects in a rhythm puzzle game.
@@ -169,7 +169,7 @@ studios:
       - Lumines Arise
     added_at: '2026-12-30T05:38:43.678Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/enhance_experience
     careers: https://enhance-experience.com/jobs
@@ -186,8 +186,8 @@ studios:
     notable:
       - 'After-H: Battle Arena'
     added_at: '2026-12-30T05:38:43.679Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/evagg_en
   - name: Fennec Labs
@@ -204,7 +204,7 @@ studios:
       - RE:COIL
     added_at: '2026-12-30T05:38:43.680Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Hero Zone VR
     url: https://www.herozonevr.com/
     description: Develops free-roaming multiplayer games for VR arcades, including the cooperative zombie shooter Dead Ahead.
@@ -219,7 +219,7 @@ studios:
       - Dead Ahead
     added_at: '2026-12-30T05:38:43.681Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: HOLOGATE
     url: https://www.hologate.com/
     description: Creates multiplayer VR arena games, including the Zombyte series in which teams defend against waves of infected enemies.
@@ -235,7 +235,7 @@ studios:
       - Zombyte 2.0
     added_at: '2026-12-30T05:38:43.682Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Immersive Gamebox
     url: https://www.immersivegamebox.com/
     description: Develops group games for interactive rooms where players use body movements and touch-sensitive walls to solve challenges.
@@ -247,8 +247,8 @@ studios:
     notable:
       - Alien Aptitude Test
     added_at: '2026-12-30T05:38:43.683Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
   - name: Inowize
     url: https://inowize.com/
     description: Creates multiplayer games for the Arkadia VR Arena and interactive rooms, including the zombie escape game Mutagen.
@@ -263,7 +263,7 @@ studios:
       - Mutagen
     added_at: '2026-12-30T05:38:43.684Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/inowizetech
       linkedin: https://www.linkedin.com/company/inowize
@@ -283,7 +283,7 @@ studios:
       - Deadwood Valley
     added_at: '2026-12-30T05:38:43.685Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Valo Motion
     url: https://www.valomotion.com/
     description: Creates motion-tracked games for climbing walls, trampolines and mixed-reality arenas. Groundfall challenges players to stay on a shrinking floor.
@@ -296,7 +296,7 @@ studios:
       - Groundfall
     added_at: '2026-12-30T05:38:43.686Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: VEX Solutions
     url: https://www.vex-solutions.com/
     description: Builds multiplayer VR games for entertainment centers, including a cooperative kitchen game where players prepare orders together.
@@ -311,7 +311,7 @@ studios:
       - Kitchen Panic!
     added_at: '2026-12-30T05:38:43.687Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Virtuix
     url: https://virtuix.com/
     description: Develops multiplayer shooters for its Omni VR treadmills, letting players walk and run in any direction during team battles.
@@ -327,7 +327,7 @@ studios:
       - Dead Zone
     added_at: '2026-12-30T05:38:43.688Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/virtuixomni
     careers: https://virtuix.com/careers
@@ -346,7 +346,7 @@ studios:
       - Alien Infection
     added_at: '2026-12-30T05:38:43.689Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       linkedin: https://www.linkedin.com/company/vrcave
       instagram: https://www.instagram.com/vrcave
@@ -365,7 +365,7 @@ studios:
       - Atlantis
     added_at: '2026-12-30T05:38:43.690Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
     social:
       instagram: https://www.instagram.com/vrilliant_studios
       linkedin: https://www.linkedin.com/company/vrilliantswitzerland
@@ -385,7 +385,7 @@ studios:
       - 'HUXLEY 2: The Adventure Begins'
     added_at: '2026-12-30T06:15:44.819Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Lazarus Studios
     url: https://lazarusstudios.nl/
     description: Develops free-roam VR games for arcades, including team shooters, cooperative archery and party games.
@@ -401,7 +401,7 @@ studios:
       - Partolli
     added_at: '2026-12-30T06:15:44.820Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: CharacterBank
     url: https://character-bank.com/
     description: Develops fantasy role-playing games for VR headsets.
@@ -418,7 +418,7 @@ studios:
       - Knights of Fiona
     added_at: '2026-12-30T06:15:44.821Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: UNIVRS
     url: https://univrs.jp/
     description: Develops VR action games based on anime franchises.
@@ -434,7 +434,7 @@ studios:
       - 'Attack on Titan VR: Unbreakable'
     added_at: '2026-12-30T06:15:44.822Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Devs United Games
     url: https://devsunitedgames.com/
     description: Develops VR fishing simulations that recreate real fishing locations.
@@ -449,8 +449,8 @@ studios:
     notable:
       - Real VR Fishing
     added_at: '2026-12-30T06:15:44.823Z'
-    url_status: ok
-    url_last_verified: '2026-12-30'
+    url_status: redirect
+    url_last_verified: '2027-01-01'
   - name: Dark Matter Game Production
     url: https://darkmattergame.net/
     description: Develops educational math games for children and mobile arcade games.
@@ -469,7 +469,7 @@ studios:
       - Sprite Ninja Run
     added_at: '2026-12-30T06:15:44.824Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Aurecas Games
     url: https://www.aurecas.com/
     description: Develops mobile strategy and tower defense games.
@@ -483,7 +483,7 @@ studios:
       - 'Space Defense: Idle Tower TD'
     added_at: '2026-12-30T06:15:44.825Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Devcats
     url: https://www.devcatsgames.com/
     description: Makes cat-themed hidden object and puzzle games that promote animal rescue and adoption.
@@ -497,7 +497,7 @@ studios:
       - A Building Full of Cats 2
     added_at: '2026-12-30T06:15:44.826Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Berzah Games
     url: https://www.berzahgames.com/
     description: Develops PC action games inspired by Turkic mythology and builds VR training simulations.
@@ -513,7 +513,7 @@ studios:
       - URUZ "Return of The Er Kishi"
     added_at: '2026-12-30T06:15:44.827Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Red Horizon
     url: https://www.redhorizon.net/en
     description: Develops VR action games and interactive flight simulations for therapists.
@@ -530,7 +530,7 @@ studios:
       - Black Trail VR
     added_at: '2026-12-30T06:15:44.828Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Eat Pant Games
     url: https://www.eatpantgames.com/
     description: Develops 3D adventure platformers for PC and consoles.
@@ -545,7 +545,7 @@ studios:
       - Teeto
     added_at: '2026-12-30T06:15:44.829Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Hesperus Games
     url: https://www.hesperusgames.com/
     description: Makes detective games in which players cross-reference documents to solve mysteries.
@@ -559,7 +559,7 @@ studios:
       - A Case of Fraud
     added_at: '2026-12-30T06:15:44.830Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DreamStone
     url: https://www.dreamstonevr.com/
     description: Develops casual mobile games including aquarium simulations, arcade shooters and puzzles.
@@ -576,7 +576,7 @@ studios:
       - Bubble Sweepers
     added_at: '2026-12-30T06:15:44.831Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Studio Surgical Scalpels
     url: https://www.surgicalscalpels.com/
     description: Develops science fiction shooters for PC, including the zero-gravity multiplayer game Boundary.
@@ -591,7 +591,7 @@ studios:
       - Boundary
     added_at: '2026-12-30T06:15:44.832Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Motionlab Interactive
     url: https://www.motionlabinteractive.co.uk/
     description: Develops mobile darts simulations, timing puzzles and arcade games.
@@ -608,7 +608,7 @@ studios:
       - 50 Loops
     added_at: '2026-12-30T06:15:44.833Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: 501 Fun
     url: https://www.501fun.com/
     description: Develops augmented reality darts, virtual archery and interactive miniature golf games for entertainment venues.
@@ -623,7 +623,7 @@ studios:
       - Interactive Mini Golf
     added_at: '2026-12-30T06:15:44.834Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: DB Creations
     url: https://dbcreations.studio/
     description: Develops augmented and virtual reality games, including real-time strategy games for Meta Quest.
@@ -638,7 +638,7 @@ studios:
       - Crystal Commanders
     added_at: '2026-12-30T06:15:44.835Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: FarBridge
     url: https://farbridge.com/
     description: Develops and co-develops games for virtual reality headsets, computers, consoles and mobile devices.
@@ -659,7 +659,7 @@ studios:
       - 'Homeworld: Vast Reaches'
     added_at: '2026-12-30T06:15:44.836Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Gimzat
     url: https://www.gimzat.com/
     description: Makes mobile arcade games in which players steer through obstacles at high speed.
@@ -674,7 +674,7 @@ studios:
       - Speed Maze - The Galaxy Run
     added_at: '2026-12-30T06:53:30.557Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Tafra Games
     url: https://www.tafragames.com/
     description: Develops mobile action games about fighting waves of zombies and monsters.
@@ -688,7 +688,7 @@ studios:
       - Zombie Survivor!
     added_at: '2026-12-30T06:53:30.558Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Xiden Games
     url: https://xidengames.com/
     description: Builds action games for Android and Windows based on West African mythology.
@@ -705,7 +705,7 @@ studios:
       - 'Sango: The Thunder God'
     added_at: '2026-12-30T06:53:30.559Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Talent Digital
     url: https://www.talentdigital.art/
     description: Develops fighting and multiplayer party games for PC and mobile.
@@ -721,7 +721,7 @@ studios:
       - Super Dragon Punch Force 3
     added_at: '2026-12-30T06:53:30.560Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Chroma Pixel Games
     url: https://chromapixelgames.com/
     description: Makes action-adventure games and educational games for learners across Africa.
@@ -737,7 +737,7 @@ studios:
       - mobile
     added_at: '2026-12-30T06:53:30.561Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Keme Games
     url: https://kemegames.com/
     description: Creates casual Android games including hidden-object and sorting puzzles.
@@ -753,7 +753,7 @@ studios:
       - 'Find Bun: Hidden Objects'
     added_at: '2026-12-30T06:53:30.562Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Atlas Fox Studios
     url: https://atlasfoxstudios.com/
     description: Creates multiplayer mobile games including hide-and-seek and forest survival games.
@@ -769,7 +769,7 @@ studios:
       - The Forest Hates You
     added_at: '2026-12-30T06:53:30.563Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: Boda Games Studio
     url: https://boda.games/
     description: Makes drifting, car combat and police chase games for Android and iOS inspired by Gulf street culture.
@@ -784,7 +784,7 @@ studios:
       - 'Trouble Maker: Police Escape'
     added_at: '2026-12-30T06:53:30.564Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: NewGates Studio
     url: https://newgates.itch.io/
     description: Creates puzzle and action games for mobile and PC, including the kitten puzzle game Yarn Trail.
@@ -802,7 +802,7 @@ studios:
       - Recoil
     added_at: '2026-12-30T06:53:30.565Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
   - name: IKRO Games
     url: https://ikro.games/
     description: Makes simulation, puzzle and arcade games for mobile and PC, and builds custom games for brands.
@@ -822,4 +822,4 @@ studios:
       - 'Business Goat: Simulator Life'
     added_at: '2026-12-30T06:53:30.566Z'
     url_status: ok
-    url_last_verified: '2026-12-30'
+    url_last_verified: '2027-01-01'
