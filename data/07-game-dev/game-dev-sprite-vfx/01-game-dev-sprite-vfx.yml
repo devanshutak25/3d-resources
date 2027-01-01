@@ -800,3 +800,39 @@ entries:
       platform:
         - web
     license: Open Source
+  - name: Origin Córdoba 3D Model to Sprite Sheet
+    url: https://www.origincordoba.com/tools/model-to-sprite-sheet
+    added_at: '2027-01-01T07:30:00.000Z'
+    description: Browser tool that records an animated GLB, glTF, FBX or OBJ model from 1, 4 or 8 directions into a sprite sheet, with optional normal map, outlines and pixel art look, plus Godot, Unity and Phaser files.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+        - rendering
+      output:
+        - games
+      platform:
+        - web
+      tech:
+        - real-time
+    readme_tags:
+      - 3D to 2D
+      - Free
+    best_for: Turning rigged 3D characters into 2D game sprites
+  - name: Origin Córdoba Sprite Sheet Maker
+    url: https://www.origincordoba.com/tools/sprite-sheet-maker
+    added_at: '2027-01-01T07:30:00.000Z'
+    description: Browser tool that turns a GIF or short video into a sprite sheet, finding the loop and removing the background, with Godot 4, Unity and Phaser or PixiJS export files.
+    license: Free
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+      output:
+        - games
+      platform:
+        - web
+    readme_tags:
+      - GIF to Sheet
+      - Free
