@@ -449,6 +449,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.683Z'
+    archived: true
   - name: Sedulous Engine
     url: https://github.com/SedulousWorks/SedulousEngine
     description: 3D engine and editor written in the Beef language with Vulkan/D3D12 rendering, Jolt physics, WebGPU web export and an MCP host for AI agents.
@@ -703,3 +704,5 @@ entries:
       platform:
         - web
     license: Open Source
+    stale: true
+    last_pushed: '2023-05-28'

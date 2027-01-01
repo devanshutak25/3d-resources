@@ -465,6 +465,8 @@ entries:
         - rendering
       platform:
         - web
+    stale: true
+    last_pushed: '2024-04-21'
   - name: ShaderFrog
     url: https://shaderfrog.com/
     added_at: '2026-04-19T17:29:43.000Z'

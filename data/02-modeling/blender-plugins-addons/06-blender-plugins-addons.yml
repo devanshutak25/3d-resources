@@ -608,6 +608,8 @@ entries:
       tech:
         - blender-addon
         - pbr
+    stale: true
+    last_pushed: '2023-12-12'
   - name: Super Res Render
     url: https://pidgeontools.gumroad.com/l/SuperResRender
     added_at: '2026-04-19T17:15:03.000Z'

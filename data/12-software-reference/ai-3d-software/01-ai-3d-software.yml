@@ -221,6 +221,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
+    stale: true
+    last_pushed: '2025-01-03'
   - name: TripoSR
     url: https://github.com/VAST-AI-Research/TripoSR
     added_at: '2026-04-16T19:59:30.000Z'
@@ -747,6 +749,8 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.294Z'
+    stale: true
+    last_pushed: '2025-01-22'
   - name: TRELLIS.2 for Apple Silicon
     url: https://github.com/shivampkumar/trellis-mac
     description: Port of Microsoft's TRELLIS.2 image-to-3D model from CUDA to PyTorch MPS, producing GLB meshes with baked PBR textures on Macs.
