@@ -601,7 +601,7 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
   - name: Bihou
-    url: https://www.bihou.biz/
+    url: https://www.bihou.com/
     description: Anime background art and art-setting studio, now part of the CoMix Wave Films group.
     hq:
       city: Tokyo
@@ -614,8 +614,8 @@ studios:
       - film
     founded: 1993
     added_at: '2026-11-08T22:14:00.568Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: 100studio
     url: https://100studio.jp/
     description: Digital anime studio run by HIKE, making animation for TV, film, streaming, games and music videos.

@@ -4,6 +4,9 @@ Internal work log for the catalog, newest first. Moved out of `project.md` §11 
 (entries kept verbatim). New entries go at the top. `project.md` §11 keeps only what is still open.
 Shorter dated decisions live in `memory/decisions.md`.
 
+- 2027-01-02: **January maintenance (#139, #141 through #144).** Updated Cosindra and added Tanglement. Reviewed 21 suggestions from the digest. Added 12, grouped Asset Forge Deluxe with Asset Forge, skipped six already listed tools and two news articles. Verified 50 existing product prices and applied the January freshness branch metadata. Reviewed 14 release notices. No obsolete version pins found.
+- Repointed 35 resource and studio URLs, recovered 28 links and deprecated five dead resources. Updated or added 10 careers links and removed 22 broken, unrelated or compromised ones. Suppressed eight studio homepages pending manual review. Broken studio homepages are also omitted while the remaining directory information stays available.
+
 - 2026-12-30: **Game studio directory.** Added 282 game studios across 63 countries and updated 141 existing listings. The game directory now has 4,511 studios, including 17 marked closed. The two directories contain 9,186 listings.
 
 - 2026-12-30: **VFX, motion design and CG studios.** Added 288 production studios in 72 countries. Filled missing discipline tags on 306 existing listings and added 32 social links to 17 of those studios. The two directories now contain 8,904 listings.

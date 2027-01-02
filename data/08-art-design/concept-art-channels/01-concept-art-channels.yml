@@ -35,13 +35,13 @@ entries:
       tech:
         - ai-generative
   - name: Awesome Illustrations
-    url: https://awesome-illustrations.vercel.app/
+    url: https://awesome-illustrations.mrpeker.com/
     added_at: '2026-04-19T17:15:03.000Z'
     description: Curated awesome-list of illustration resources, tools, and references.
     entry_type: reference
     license: Free
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
     tags:
       workflow:
         - concept

@@ -116,7 +116,7 @@ entries:
     description: 3ds Max plugin for procedural modeling and animation of trees, grass and ivy, with growth and wind and Unreal export.
     license: Paid
     entry_type: plugin
-    pricing: $325 individual license
+    pricing: Personal $24.95/mo
     tags:
       workflow:
         - modeling
@@ -134,6 +134,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:35:14.955Z'
+    pricing_last_verified: '2027-01-02'
   - name: FloorGenerator
     url: https://cg-source.com/FloorGenerator
     description: 3ds Max plugin that builds floors from individual boards in many patterns for archviz.
@@ -236,7 +237,7 @@ entries:
   - name: UV Unfoldr
     url: https://sargisstg.gumroad.com/l/uv-unfoldr
     description: 'Maya-style UV editor for 3ds Max 2022-2027 on top of Unwrap UVW: unfold and optimize brushes, straighten shells, shape-aware packer and texel density tools.'
-    pricing: $39
+    pricing: From $39
     license: Paid
     entry_type: plugin
     tags:
@@ -257,6 +258,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.627Z'
+    pricing_last_verified: '2027-01-02'
   - name: MarkingForge
     url: https://forgeplugins.tech/markingforge/
     description: Maya-style marking menus, gesture dials and hotbox for 3ds Max 2025-2027, with a menu editor, custom MAXScript commands and studio deploy script.
@@ -351,8 +353,8 @@ entries:
     readme_tags:
       - Cloth Folds
     year: 2026
-    url_status: unreachable
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-08T19:03:24.631Z'
   - name: Thinkbox MX Community Builds
     url: https://www.frogsinspace.at/?p=3926

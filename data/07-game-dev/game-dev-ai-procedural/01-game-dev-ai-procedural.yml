@@ -104,7 +104,7 @@ entries:
         - procedural
         - opensource-alt
   - name: Talus
-    url: https://talus.tersa.tech/
+    url: https://talus.tersalabs.com/
     description: Small diffusion model that generates 4 km game terrain heightmaps in the browser and exports 16-bit PNG, Unity RAW or OBJ.
     license: Open Source
     entry_type: tool
@@ -123,8 +123,8 @@ entries:
     readme_tags:
       - Terrain
       - Heightmap
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T18:36:11.500Z'
   - name: Planet Workshop
     url: https://carlpilot.itch.io/planet-workshop

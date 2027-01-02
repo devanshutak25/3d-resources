@@ -323,6 +323,8 @@ entries:
       - Mac
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing: $9.99/mo or $59.99/year
+    pricing_last_verified: '2027-01-02'
   - name: WriterDuet
     url: https://writerduet.com/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -707,7 +709,7 @@ entries:
   - name: Shot Designer
     url: https://www.hollywoodcamerawork.com/shot-designer.html
     description: Camera blocking app that links overhead diagrams, shot lists, animated previews and storyboards; free for one scene, Pro €19.99.
-    pricing: Free (1 scene); Pro €19.99
+    pricing: Free, Pro €19.99
     license: Freemium
     entry_type: software
     tags:
@@ -731,6 +733,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.497Z'
+    pricing_last_verified: '2027-01-02'
   - name: Previs Pro
     url: https://www.previspro.com/
     description: 3D storyboard and previs app for Mac, iPad and iPhone with real sensor formats, AR virtual camera, LiDAR sets, animatics and script import.

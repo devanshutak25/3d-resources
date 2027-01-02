@@ -82,7 +82,7 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
   - name: Navegante
-    url: https://www.navegante-entertainment.com/
+    url: https://navegante.studio/
     description: 'Mexican game studio that made the hand-drawn adventure Greak: Memories of Azur for Team17 and is developing Greak 2.'
     hq:
       country: Mexico
@@ -95,8 +95,8 @@ studios:
       - 'Greak: Memories of Azur'
       - 'Greak 2: Alliance of the Storms'
     added_at: '2026-11-09T02:47:52.509Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: OUTRISE studios
     url: https://outrisestudios.com/
     description: Mexican studio working in film, advertising and interactive media that made the PC game Donut Riders.

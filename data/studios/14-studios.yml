@@ -37,7 +37,6 @@ studios:
       - Aquaman and the Lost Kingdom
       - F1 23
     added_at: '2026-10-30T21:40:17.280Z'
-    careers: https://www.audiomotion.com/jobs/
     url_status: redirect
     url_last_verified: '2027-01-01'
   - name: Imaginarium Studios
@@ -455,7 +454,7 @@ studios:
       instagram: https://www.instagram.com/darcstudio_/
       linkedin: https://www.linkedin.com/company/darcstudio/
   - name: Methanoia
-    url: https://methanoia.com/
+    url: https://methanoiastudio.com/
     description: Buenos Aires creative agency doing architectural visualisation stills and animation, architectural design and branding for developers and architects.
     hq:
       city: Buenos Aires
@@ -472,8 +471,8 @@ studios:
       - Park Ave Tower
       - Canary Wharf
     added_at: '2026-10-30T21:40:17.280Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     social:
       instagram: https://www.instagram.com/methanoia.studio/
       linkedin: https://www.linkedin.com/company/methanoia

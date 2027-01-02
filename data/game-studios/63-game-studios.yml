@@ -845,7 +845,7 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
   - name: Holyday Studios
-    url: https://holydaygames.com/
+    url: https://holydaystudios.com/
     description: Idle game developer and publisher behind Firestone Idle RPG, on PC, mobile and web.
     hq:
       city: Nicosia
@@ -863,8 +863,8 @@ studios:
     social:
       youtube: https://www.youtube.com/channel/UCXZ1LfmVrTgPLt-o-SJbghg
     added_at: '2026-11-08T20:25:13.984Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Horns Up Games
     url: https://hornsup.games/
     description: Indie studio founded by Sabaton's bassist, making Lord of Metal, a heavy music festival management sim.

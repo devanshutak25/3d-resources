@@ -54,6 +54,7 @@ Essential Godot addons.
 - [Gut](https://github.com/bitwes/Gut). Unit testing framework for GDScript.
 - [HEGo](https://github.com/peterprickarz/hego). GDExtension that runs Houdini Digital Assets inside Godot 4 through Houdini Engine for procedural content.
 - [LimboAI](https://github.com/limbonaut/limboai). Behavior trees and state machines.
+- [NatureBlocks](https://bukkbeek.itch.io/natureblocks) <span class="lic-pill lic-paid">Paid</span>. Godot terrain editor with river drawing, biome tools and over 500 trees, plants and other nature assets.
 - [Orchestrator](https://github.com/CraterCrash/godot-orchestrator). Visual scripting add-on for Godot 4.2+ with a graph editor and hundreds of nodes for game logic.
 - [Phantom Camera](https://github.com/ramokz/phantom-camera). Dynamic camera system (Cinemachine-inspired).
 - [PixelRope](https://github.com/Lost-Rabbit-Digital/lrd_pixel_rope_physics). Godot 4.4+ addon in pure GDScript that simulates pixel-perfect 2D Verlet ropes with grabbing, breaking, dynamic anchors and two-way coupling with physics bodies.
@@ -584,7 +585,7 @@ AR/VR/XR SDKs, frameworks, tools, and references across ARKit, ARCore, WebXR, an
 | [ALVR](https://github.com/alvr-org/ALVR) | Open-source app that streams SteamVR games from a Windows or Linux PC to Quest, Pico, Vive Focus or Vision Pro headsets over Wi-Fi. | Free (MIT) | Open source | PC VR Streaming |  |
 | [Effect House (TikTok)](https://effecthouse.tiktok.com/) | TikTok AR effect authoring app with visual and TypeScript scripting. |  | Free | Free · TikTok | TikTok AR effects |
 | [encantar.js](https://encantar.dev/) | GPU-accelerated augmented reality library for the web that runs in iOS, Android and desktop browsers without WebXR support. |  | Open source |  |  |
-| [Lens Studio (Snap)](https://ar.snap.com/lens-studio) | Snap AR authoring app for Snapchat Lenses, web AR and Spectacles. |  | Free | Free · Snapchat | Snapchat AR lenses |
+| [Lens Studio (Snap)](https://lensstudio.com/) | Snap AR authoring app for Snapchat Lenses, web AR and Spectacles. |  | Free | Free · Snapchat | Snapchat AR lenses |
 | [Mattercraft (Zappar)](https://zap.works/mattercraft/) | Browser-based visual editor built on three.js for world, face and image-tracked WebAR, WebXR headset scenes and 3D websites, with one-click Zapworks hosting. | Free trial; paid plans | Paid | WebAR · No-Code |  |
 | [Monado](https://monado.freedesktop.org/) | Open-source OpenXR runtime with VR hardware drivers for Linux, plus Android and simulated-device support on Windows. | Free | Open source | OpenXR Runtime |  |
 | [Open Brush](https://openbrush.app/) | Free, community-led successor to Tilt Brush for room-scale 3D painting in VR; available for Quest and on Steam, Viveport and itch.io.<br><small class="see-also">See also: <a href="12-software-reference.md#3d-software-free">Software Reference → 3D Software: Free</a></small> | Free | Open source | VR Painting · Tilt Brush |  |
@@ -980,22 +981,22 @@ Sprite animation, 2D VFX, texture packers.
 | [Pixel Composer](https://makham.itch.io/pixel-composer) | Node-based 2D VFX and compositing for pixel art.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | <span title="Pricing checked 2026-12-13">Free source (MIT); $15 build on itch.io</span> | Open source | Node-based · Pixel VFX | Pixel art effects, game VFX |
 | [Pixelator](http://pixelatorapp.com) | Turn any image into pixel art.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | Price not recorded | Paid | Image→Pixel · Conversion | Image→pixel art |
 | [Pixelorama](https://orama-interactive.itch.io/pixelorama) | Free pixel art editor (made in Godot).<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> |  | Open source | Pixel Art · Godot-built | Pixel art for games |
-| [PixelOver](https://pixelover.io/) | Convert artwork to pixel art with animation, bone rigging, and pixel-perfect transforms.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | ~$20 (free demo) | Paid | Artwork→Pixel · Rigging | Artwork → pixel art conversion |
+| [PixelOver](https://pixelover.io/) | Convert artwork to pixel art with animation, bone rigging, and pixel-perfect transforms.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | <span title="Pricing checked 2027-01-02">$19.99 one-time, free demo</span> | Paid | Artwork→Pixel · Rigging | Artwork → pixel art conversion |
 | [Pixen](https://pixenapp.com/) | Native pixel art and animation editor for macOS, iPhone and iPad, with iCloud sync and Apple Pencil support.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a>, <a href="08-art-design-visual-storytelling.md#drawing--painting-for-3d-artists">Art, Design & Visual Storytelling → Drawing & Painting for 3D Artists</a></small> | Price not recorded | Paid |  |  |
-| [Pixor](https://frakassets.itch.io/pixor) | Renderer that turns animated 3D models into pixel-art sprite sheets in 4, 8 or 16 directions with fixed pixel scale, palettes, outlines and a CLI for batches. | $19.99 (free browser demo) | Paid | 3D to Pixel Art |  |
+| [Pixor](https://frakassets.itch.io/pixor) | Renderer that turns animated 3D models into pixel-art sprite sheets in 4, 8 or 16 directions with fixed pixel scale, palettes, outlines and a CLI for batches. | <span title="Pricing checked 2027-01-02">$19.99</span> | Paid | 3D to Pixel Art |  |
 | [Pro Motion](https://www.cosmigo.com/pixel_animation_software) | Paid with trial, works on Windows. Advanced features tailored to creating pixel art for games.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | Price not recorded | Paid |  |  |
 | [PyxelEdit](https://pyxeledit.com/) | Pixel art editor for tilesets, levels, animations.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | Price not recorded | Paid | Tilesets · Pixel Art | Pixel art tilesets/levels |
 | [SkelForm](https://skelform.org/) | 2D skeletal animation editor with IK, mesh deformation, styles and PSD import; exports sheets and video and offers runtimes for game integration.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | Free (GPL-3.0) | Open source | Skeletal 2D · Spine Alternative |  |
 | [SlotVFX](https://slotvfx.com/) | Desktop editor for 2D game particles, Spine animation, win sequences and UI transitions, with AI-assisted authoring. Early access. | Price not recorded | Free tier |  |  |
 | [SpriteMancer](https://codemanu.itch.io/spritemancer) | 2D VFX and sprite animation.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | Price not recorded | Paid | 2D VFX · Sprites | 2D game VFX |
 | [TexturePacker](https://www.codeandweb.com/texturepacker) | Sprite sheet packing, multi-engine export.<br><small class="see-also">See also: <a href="12-software-reference.md#2d--animation-software">Software Reference → 2D & Animation Software</a></small> | Price not recorded | Paid | Sprite Sheets · Multi-Engine | Sprite sheet packing |
-| [Top Down Sprite Maker](https://flinkerflitzer.itch.io/tdsm) | Desktop app that builds customizable top-down pixel art characters and exports animated sprite sheets without drawing. | $10 | Paid | Pixel Art · Sprites |  |
+| [Top Down Sprite Maker](https://flinkerflitzer.itch.io/tdsm) | Desktop app that builds customizable top-down pixel art characters and exports animated sprite sheets without drawing. | <span title="Pricing checked 2027-01-02">$10</span> | Paid | Pixel Art · Sprites |  |
 
 **Related:**
+- [AsePoly](https://voidori.itch.io/asepoly) <span class="lic-pill lic-paid">Paid</span>. Build and texture 3D models from sprites inside Aseprite.
 - [Blender To Pixels](https://astropulse.itch.io/blender-to-pixels). Tool by Astropulse that turns 3D models and animations built in Blender into pixel art.
 - [Cheetah Texture Packer](https://github.com/scriptum/Cheetah-Texture-Packer). High efficient and fast 2D bin packing tool.
 - [Ez Sprite Sheet](https://github.com/z64me/EzSpriteSheet). Creates sprite sheets from animated GIFs.
-- [Fusion Character Animator](http://loopengo.free.fr/). Small tool for Clickteam Fusion 2.5 to facilitate the animation of 2D character sprites for developers.
 - [GameShipKit](https://gameshipkit.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Browser tools for indie game devs, including 2D sprite rigging, sprite normal maps, an autotile generator and a 2D shader effect maker with Godot 4 and Unity export.
 - [GlueIT](https://github.com/Kavex/GlueIT) <span class="lic-pill lic-unknown" title="No license recorded for this entry">License unspecified</span>. Free Simple Spritesheet Tool.
 - [Kavex's Spritesheet Maker](https://github.com/Kavex/Spritesheet-Maker). Free spritesheet maker to replace GlueIT. Has much newer export formats.
@@ -1004,6 +1005,7 @@ Sprite animation, 2D VFX, texture packers.
 - [Libgdx Texture Packer](https://github.com/libgdx/libgdx/wiki/Texture-packer). Texture Packer built into Libgdx.
 - [LWF](https://gree.github.io/lwf/). Lightweight SWF. LWF is an animation engine which can play animation data converted from FLASH contents in HTML5, Unity, Cocos2d-x, iOS UIKit.
 - [Make Your Own Pixel Art](https://nostarch.com/pixelart) <span class="lic-pill lic-paid">Paid</span>. Walks you step-by-step through the available tools, pixel art techniques, the importance of shapes, colors, shading, and how to turn your art into animation.
+- [Memao Sprite Sheet Creator](https://sleeping-robot-games.itch.io/sprite-sheet-creator) <span class="lic-pill lic-paid">Paid</span>. Customize pixel characters and export their animations as PNG sprite sheets.
 - [Nebula Forge](https://nebulakit.itch.io/nebula-forge). Browser generator for procedural space backgrounds with a live volumetric preview and PNG export.
 - [NixieFX](https://github.com/azakhary/nixie-fx). Open-source particle effect runtime for PixiJS and Three.js, paired with a browser editor for authoring effects.
 - [Owlboy](https://www.owlboygame.com/). Explore a detailed steampunk world in the clouds. With it's range of endearing animations and expressions the world and it's characters come to life.
@@ -1011,6 +1013,7 @@ Sprite animation, 2D VFX, texture packers.
 - [PixelCraft](https://rgab1508.github.io/PixelCraft/). Open source and free, works in the browser. Easy to try out in the browser and as a PWA offline.
 - [pixeldudesmaker](https://0x72.itch.io/pixeldudesmaker). Small pixel-art character generator, with basic animation.
 - [pixelfx](https://github.com/patch-gg/pixelfx). MIT library of 244 code-driven pixel art effects (fire, explosions, magic, weather, pickups) with a browser gallery, recolor and mirror controls, sprite sheet export and a Claude Code skill for making new ones.
+- [PixZels](https://pixel-salvaje.itch.io/pixzels) <span class="lic-pill lic-paid">Paid</span>. Build pixel models from orthographic views and export OBJ files or directional and isometric sprites.
 - [ShoeBox](https://renderhjs.net/shoebox/). Adobe Air based app with game and ui related tools.
 - [SimplePixelArt](https://simplepixelart.com/). Browser pixel art editor with a sprite slicer, palette tools and a tileset maker that exports auto-tile sets to Godot 4 and Tiled.
 - [Sprite Fusion Pixel Snapper](https://www.spritefusion.com/pixel-snapper). Tool that snaps messy or AI-generated pixel art onto a consistent pixel grid, online or as a desktop build.
@@ -1054,7 +1057,7 @@ WFC, noise, procedural pipelines, economy design.
 - [Machinations](https://machinations.io/) <span class="lic-pill lic-paid">Paid</span>. Visual tool for designing and simulating game economies.
 - [Procedural GL JS](https://github.com/felixpalmer/procedural-gl-js). Based on Three.js, this framework is dedicated to generating a 3D Map experience on a web service.
 - [Recast &amp; Detour](https://github.com/recastnavigation/recastnavigation). Navigation-mesh toolset for games: Recast builds navmeshes, Detour runs pathfinding queries and DetourCrowd handles agent avoidance and crowds.
-- [Talus](https://talus.tersa.tech/). Small diffusion model that generates 4 km game terrain heightmaps in the browser and exports 16-bit PNG, Unity RAW or OBJ.
+- [Talus](https://talus.tersalabs.com/). Small diffusion model that generates 4 km game terrain heightmaps in the browser and exports 16-bit PNG, Unity RAW or OBJ.
 - [Terrain Studio (ProceduralTerrains)](https://github.com/ZyFou/ProceduralTerrains). Browser terrain generator on Three.js with tile, infinite and planet modes; exports GLB/OBJ meshes, height and splat maps, and Unity, Unreal and Godot presets.
 - [TerrainSR](https://huggingface.co/joe-gibbs/terrainsr). Super-resolution model that adds realistic detail to low-resolution terrain heightmaps; trained on 100 m to 10 m pairs without built-up areas.<br><small class="see-also">See also: <a href="09-ai-ml-for-cg.md#open-source-models-huggingface">AI & Machine Learning for CG → Open-Source Models (HuggingFace)</a></small>
 - [Wave Function Collapse](https://github.com/mxgmn/WaveFunctionCollapse). Procedural generation from example patterns.
@@ -1213,7 +1216,7 @@ Recurring game jams.
 | Software | Description | Pricing | License | Tags | Best For |
 |---|---|---|---|---|---|
 | [A-Frame](https://aframe.io/) | An easy web framework for building 3D/AR/VR experiences. |  | Open source | WebXR · JavaScript | Web AR/VR experiences |
-| [Armory3D](https://armory3d.org/) | Blender-integrated Haxe game engine. |  | Open source | Blender-Integrated · Haxe | Blender-integrated game engine |
+| [Armory3D](https://armory3d.com/) | Blender-integrated Haxe game engine. |  | Open source | Blender-Integrated · Haxe | Blender-integrated game engine |
 | [Axmol](https://github.com/axmolengine/axmol) | MIT-licensed C++ and Lua engine for 2D and 3D games on mobile, desktop and WebAssembly. Continues Cocos2d-x 4.0. |  | Open source |  |  |
 | [Babylon.js](https://www.babylonjs.com/) | JavaScript 3D engine/framework for browser games and apps. |  | Open source | Browser · JavaScript | Browser 3D apps/games |
 | [Bevy](https://bevy.org/) | Rust data-driven ECS game engine. |  | Open source | Rust · ECS | ECS architecture, data-driven games |
@@ -1288,7 +1291,7 @@ Recurring game jams.
 | [Turbulenz](https://github.com/turbulenz/turbulenz_engine) | HTML5 2D and 3D game framework for browsers, desktop and mobile. Last updated in 2023. |  | Open source |  |  |
 | [UPBGE (GitHub)](https://github.com/UPBGE/upbge) | Integrated game engine in Blender. |  | Open source | Blender-Integrated · Python | Blender-integrated game engine |
 | [UPBGE (site)](https://upbge.org/) | Open-source 3D game engine forked from old Blender Game Engine, deployed with Blender itself. |  | Open source |  |  |
-| [Urho3D](https://urho3d.github.io/) | Cross-platform rendering and game engine. |  | Open source | C++ · Cross-Platform | Cross-platform 2D/3D |
+| [Urho3D](https://github.com/urho3d/Urho3D) | Cross-platform rendering and game engine. |  | Open source | C++ · Cross-Platform | Cross-platform 2D/3D |
 | [ursina](https://www.ursinaengine.org/) | A game engine powered by Python and Panda3D. |  | Open source | Python · Prototyping | Easy Python game prototyping |
 | [VOID](https://github.com/Shmellyorc/Void) | Modular 2D game framework for .NET with an XNA-style API, SDL3 platform layer, OpenGL renderer, pathfinding and LDtk level import. | Free (MIT) | Open source | C# · 2D |  |
 | [Whitestorm.js (GitHub)](https://github.com/WhitestormJS/whs.js) | 3D JavaScript framework for building apps and games. |  | Open source | JavaScript · Browser | Browser 3D apps |

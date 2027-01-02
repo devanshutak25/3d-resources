@@ -120,6 +120,8 @@ entries:
         - linux
       tech:
         - blender-addon
+    pricing: €49
+    pricing_last_verified: '2027-01-02'
   - name: Speedflow
     url: https://pitiwazou.gumroad.com/l/speedflow
     added_at: '2026-04-19T17:15:03.000Z'
@@ -142,6 +144,8 @@ entries:
         - linux
       tech:
         - blender-addon
+    pricing: From $20
+    pricing_last_verified: '2027-01-02'
   - name: Poly Source
     url: https://derksen.gumroad.com/l/polysource
     added_at: '2026-04-19T17:15:03.000Z'
@@ -187,6 +191,8 @@ entries:
         - linux
       tech:
         - blender-addon
+    pricing: From €20
+    pricing_last_verified: '2027-01-02'
   - name: Brush Manager for Blender
     url: https://tingjoybits.gumroad.com/l/zLBPz
     added_at: '2026-04-19T17:15:03.000Z'
@@ -608,6 +614,8 @@ entries:
       tech:
         - blender-addon
         - pbr
+    stale: true
+    last_pushed: '2023-12-12'
   - name: Super Res Render
     url: https://pidgeontools.gumroad.com/l/SuperResRender
     added_at: '2026-04-19T17:15:03.000Z'

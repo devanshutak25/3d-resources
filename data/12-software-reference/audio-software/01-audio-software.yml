@@ -702,8 +702,8 @@ entries:
     readme_tags:
       - Atmos
       - Reference
-    url_last_verified: '2027-01-01'
-    url_status: unreachable
+    url_last_verified: '2027-01-02'
+    url_status: ok
   - name: Flux Spat Revolution
     url: https://www.flux.audio/project/spat-revolution/
     added_at: '2026-05-22T16:39:01.000Z'
@@ -838,7 +838,7 @@ entries:
     url: https://www.renoise.com/
     added_at: '2026-08-03T19:44:41.000Z'
     description: Tracker-style DAW with sample-level editing and per-line command control.
-    pricing: $75 perpetual
+    pricing: $88 plus local taxes
     license: Paid
     entry_type: software
     best_for: Tracker workflow production
@@ -856,6 +856,7 @@ entries:
       - Perpetual
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing_last_verified: '2027-01-02'
   - name: Furnace
     url: https://tildearrow.org/furnace/
     added_at: '2026-12-07T00:00:00.000Z'
@@ -900,7 +901,7 @@ entries:
     url_last_verified: '2027-01-01'
     url_status: ok
   - name: Surge XT
-    url: https://surge-synthesizer.github.io/
+    url: https://surge-synth-team.org/surge-xt/
     added_at: '2026-08-03T19:44:41.000Z'
     description: Open-source hybrid synthesizer with wavetable, FM, and subtractive engines.
     license: Open Source
@@ -918,7 +919,7 @@ entries:
     readme_tags:
       - Open Source
       - Synth
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: ok
   - name: Vital
     url: https://vital.audio/

@@ -671,7 +671,7 @@ studios:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-05T16:21:04.148Z'
   - name: ESI Design
-    url: https://esidesign.com/
+    url: https://esi.nbbj.com/
     description: New York experience design studio turning spaces into immersive environments through storytelling, media and technology.
     hq:
       city: New York
@@ -684,8 +684,8 @@ studios:
       instagram: https://www.instagram.com/esidesign/
       linkedin: https://www.linkedin.com/company/esidesign/
     notes: Now an NBBJ studio.
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-05T16:21:04.148Z'
   - name: Two Bit Circus
     url: https://twobitcircus.com/

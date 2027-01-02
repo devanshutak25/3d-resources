@@ -223,7 +223,7 @@ entries:
       tech:
         - opensource-alt
   - name: OpenAssetIO
-    url: https://docs.openassetio.org/
+    url: https://openassetio.github.io/OpenAssetIO
     description: Open API that connects DCC tools to asset management systems through one interface.
     license: Open Source
     entry_type: tool
@@ -236,7 +236,7 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.415Z'
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: ok
     readme_tags:
       - Open Source

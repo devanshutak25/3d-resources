@@ -201,7 +201,7 @@ entries:
   - name: HammUEr
     url: https://nte.itch.io/hammuer
     description: Unreal plugin that imports Hammer VMF, Doom 3 and idTech MAP levels as meshes, with builds for UE 4.25 to 5.8; in maintenance mode.
-    pricing: $42
+    pricing: From $42
     license: Paid
     entry_type: plugin
     tags:
@@ -220,6 +220,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.700Z'
+    pricing_last_verified: '2027-01-02'
   - name: Anvil Level Design
     url: https://github.com/alexjhetherington/anvil-level-design
     description: TrenchBroom-inspired Blender add-on for level blockout with texture application, UV lock, hotspot mapping, box and cut tools, and glTF export.

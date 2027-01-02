@@ -1,6 +1,6 @@
 entries:
   - name: Zero Density
-    url: https://www.zerodensity.tv/
+    url: https://zerodensity.io/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Real-time VFX engine for broadcast and virtual production.
     license: Paid
@@ -17,8 +17,8 @@ entries:
     readme_tags:
       - Real-time VFX
       - Broadcast
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
     dual_listed_in:
       - vfx-compositing-virtual-production/virtual-production
   - name: disguise

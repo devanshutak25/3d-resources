@@ -18,7 +18,7 @@ Real-time engines and hardware stacks for virtual production.
 | [Pixotope](https://www.pixotope.com/) | Real-time AR and virtual studio platform built on Unreal Engine.<br><small class="see-also">See also: <a href="12-software-reference.md#virtual-production-software">Software Reference → Virtual Production Software</a></small> | Price not recorded | Paid | VP Software · Real-time | Virtual production |
 | [VirtuCamera 2](https://virtucamera.com/) | Phone app that streams 6DoF camera motion over Wi-Fi to Blender, Maya, Houdini, Cinema 4D, 3ds Max and Nuke and records it as camera keyframes.<br><small class="see-also">See also: <a href="12-software-reference.md#virtual-production-software">Software Reference → Virtual Production Software</a></small> | $19.99 perpetual; Pro from $9.99/mo | Paid | Virtual Camera |  |
 | [Vizrt](https://www.vizrt.com/) | Real-time broadcast graphics and virtual studio platform.<br><small class="see-also">See also: <a href="12-software-reference.md#virtual-production-software">Software Reference → Virtual Production Software</a></small> | Price not recorded | Paid | Broadcast · Graphics | Broadcast graphics |
-| [Zero Density](https://www.zerodensity.tv/) | Real-time VFX engine for broadcast and virtual production.<br><small class="see-also">See also: <a href="12-software-reference.md#virtual-production-software">Software Reference → Virtual Production Software</a></small> | Price not recorded | Paid | Real-time VFX · Broadcast | Broadcast VP |
+| [Zero Density](https://zerodensity.io/) | Real-time VFX engine for broadcast and virtual production.<br><small class="see-also">See also: <a href="12-software-reference.md#virtual-production-software">Software Reference → Virtual Production Software</a></small> | Price not recorded | Paid | Real-time VFX · Broadcast | Broadcast VP |
 
 **Related:**
 - [Antilatency](https://antilatency.com/) <span class="lic-pill lic-paid">Paid</span>. Inside-out IMU plus optical tracking system for VR, virtual production camera tracking and mocap, with multi-target tracking over areas up to 100x100 m.<br><small class="see-also">See also: <a href="12-software-reference.md#virtual-production-software">Software Reference → Virtual Production Software</a></small>
@@ -62,7 +62,7 @@ Tech art breakdowns, procedural art, and tutorials.
 - [Tech Art Resources: Graphics](https://guerilla-tactics.com/hats/graphics/). Annotated link list for technical artists covering shaders, rendering fundamentals, graphics math and optimization.
 - [Tech-Artists.Org](https://www.tech-artists.org/). Long-running forum for technical artists with boards for rigging, coding, tools, VFX, Maya and pipelines, plus job listings.
 - [Visual Tech Art](https://www.youtube.com/@VisualTechArt). YouTube channel with technical art tutorials, mostly Unreal Engine shaders and materials.
-- [Volumetric Noise (Compositing Academy)](https://www.compositingacademy.com/volumetric-noise) <span class="lic-pill lic-paid">Paid</span>. Nuke plugin that raymarches procedural 3D noise into fog, smoke and cloud volumes with a directional light, depth or P-pass occlusion and motion blur.<br><small class="see-also">See also: <a href="12-software-reference.md#vfx--compositing-software">Software Reference → VFX & Compositing Software</a></small>
+- [Volumetric Noise (Compositing Academy)](https://vfxassets.com/a/volumetricnoise) <span class="lic-pill lic-paid">Paid</span>. Nuke plugin that raymarches procedural 3D noise into fog, smoke and cloud volumes with a directional light, depth or P-pass occlusion and motion blur.<br><small class="see-also">See also: <a href="12-software-reference.md#vfx--compositing-software">Software Reference → VFX & Compositing Software</a></small>
 - [xComp](https://github.com/gugenstudio/xComp). Viewer for comparing rendered image versions side by side.
 - [ZibraGDS](https://www.zibra.ai/zibragds) <span class="lic-pill lic-paid">Paid</span>. Unreal Engine plugin that compresses animated geometry caches (destruction, cloth, liquids) by roughly 80 to 92% and plays them back in real time.<br><small class="see-also">See also: <a href="07-game-development.md#unreal-engine-resources">Game Development → Unreal Engine: Resources</a></small>
 
@@ -156,7 +156,7 @@ Nuke creators, comp theory books, VFX breakdown sites, and industry magazines.
 | [Smode](https://www.smode.io/en/) | Real-time 2D/3D creation, compositing, and video-mapping engine. | Price not recorded | Paid | Real-time · Video Mapping |  |
 | [VirtuCamera 2](https://virtucamera.com/) | Phone app that streams 6DoF camera motion over Wi-Fi to Blender, Maya, Houdini, Cinema 4D, 3ds Max and Nuke and records it as camera keyframes. | $19.99 perpetual; Pro from $9.99/mo | Paid | Virtual Camera |  |
 | [Vizrt](https://www.vizrt.com/) | Real-time broadcast graphics and virtual studio platform. | Price not recorded | Paid | Broadcast · Graphics | Broadcast graphics |
-| [Zero Density](https://www.zerodensity.tv/) | Real-time VFX engine for broadcast and virtual production. | Price not recorded | Paid | Real-time VFX · Broadcast | Broadcast VP |
+| [Zero Density](https://zerodensity.io/) | Real-time VFX engine for broadcast and virtual production. | Price not recorded | Paid | Real-time VFX · Broadcast | Broadcast VP |
 
 ---
 

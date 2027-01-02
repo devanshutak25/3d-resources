@@ -60,3 +60,90 @@ entries:
     best_for: Matching low-poly sets for game scenes
     url_last_verified: '2027-01-01'
     url_status: ok
+  - name: EffectBlocks
+    url: https://bukkbeek.itch.io/effectblocks
+    description: Collection of 300 visual effects for Godot 4.6 and later, with a free demo.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - fx
+      platform:
+        - win
+        - linux
+      output:
+        - games
+    pricing: $14.99
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.733Z'
+  - name: Fantasy RPG Interior Pack
+    url: https://franuka.itch.io/fantasy-rpg-interior-pack
+    description: Pixel art tiles, furniture and animated light sources for fantasy interiors.
+    license: Paid
+    entry_type: asset-source
+    tags:
+      workflow:
+        - texturing
+      platform:
+        - web
+      output:
+        - games
+    pricing: $3.99
+    pricing_last_verified: '2027-01-02'
+    notes: Credit the artist with a link as specified on the pack page.
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.740Z'
+  - name: KayKit Dungeon Pack
+    url: https://kaylousberg.itch.io/kaykit-dungeon-pack
+    description: Over 200 modular low-poly dungeon props and building pieces in FBX, glTF and OBJ formats.
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - web
+      output:
+        - games
+    pricing: Free CC0 base pack, optional paid extras
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.744Z'
+  - name: KayKit Skeletons
+    url: https://kaylousberg.itch.io/kaykit-skeletons
+    description: Four free rigged and animated low-poly skeleton characters with accessories and basic movement animations.
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      output:
+        - games
+    pricing: Free CC0 base pack, optional paid extras
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.749Z'
+  - name: Tiny RPG Character Asset Pack 02
+    url: https://zerie.itch.io/tiny-rpg-character-asset-pack-02
+    description: Animated pixel art characters with movement, attack and hit animations for RPGs.
+    license: Freemium
+    entry_type: asset-source
+    tags:
+      workflow:
+        - animation
+      platform:
+        - web
+      output:
+        - games
+    pricing: Two characters free, 20 in the paid pack
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.763Z'

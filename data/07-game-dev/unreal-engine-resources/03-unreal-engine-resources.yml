@@ -583,6 +583,8 @@ entries:
       - audio
     pricing: Free; embedding the engine in commercial software needs a license
     pricing_last_verified: '2026-12-13'
+    stale: true
+    last_pushed: '2025-01-08'
   - name: Runtime Speech Recognizer
     url: https://github.com/gtreshchev/RuntimeSpeechRecognizer
     added_at: '2026-04-19T17:29:43.000Z'

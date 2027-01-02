@@ -258,6 +258,8 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:55:47.768Z'
+    site_hidden: true
+    notes: 2027-01-02 Unrelated gambling links on the homepage.
   - name: 3-Fold Games
     url: https://www.3foldgames.uk/
     description: Developer of Before I Forget.
@@ -530,7 +532,6 @@ studios:
       - Commandos 3 HD Remaster
       - Deer Drive Legends
     founded: 2000
-    careers: https://www.raylightgames.com/careers-2/
     social:
       youtube: https://www.youtube.com/channel/UCpzud6wuwSlg35rWaMmctrg
     url_status: redirect

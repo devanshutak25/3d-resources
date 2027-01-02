@@ -133,9 +133,14 @@ function closedYearError(s, thisYear = new Date().getFullYear()) {
   return '';
 }
 
+// A successful HTTP response from a parked domain must not clear an editorial hold.
+function publishSite(s) {
+  return !s.closed && !s.site_hidden && s.url_status !== 'broken';
+}
+
 function placeLabel(p) {
   if (!p) return '';
   return p.city ? `${p.city}, ${p.country}` : p.country;
 }
 
-module.exports = { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, decadeOf, REGIONS, COUNTRY_REGION, regionOf, studioSlugs, closedYearError, placeLabel };
+module.exports = { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, decadeOf, REGIONS, COUNTRY_REGION, regionOf, studioSlugs, closedYearError, publishSite, placeLabel };

@@ -519,6 +519,7 @@ entries:
       - sdk
     stale: true
     last_pushed: '2021-11-05'
+    archived: true
   - name: Reign Unity Plugin
     url: https://github.com/reignstudios/Reign-Unity-Plugin5
     added_at: '2026-04-19T17:15:03.000Z'

@@ -406,7 +406,7 @@ studios:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:32:38.132Z'
   - name: KingsIsle Entertainment
-    url: https://www.kingsisle.com/wp/
+    url: https://www.kingsisle.com/
     description: Online games studio behind Wizard101 and Pirate101.
     hq:
       city: Austin
@@ -423,8 +423,8 @@ studios:
     social:
       x: https://x.com/kingsisle
       instagram: https://www.instagram.com/kingsisle/
-    url_status: broken
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T20:32:38.145Z'
   - name: Archetype Entertainment
     url: https://www.archetype-entertainment.com/en-US/
@@ -767,7 +767,7 @@ studios:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:32:38.352Z'
   - name: Ubisoft Montréal
-    url: https://montreal.ubisoft.com/
+    url: https://montreal.ubisoft.com/en/
     description: Ubisoft's largest studio, home of Assassin's Creed, Rainbow Six Siege and Far Cry.
     hq:
       city: Montreal
@@ -784,9 +784,10 @@ studios:
       - Far Cry 5
       - 'Prince of Persia: The Sands of Time'
     founded: 1997
-    url_status: broken
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T20:32:38.366Z'
+    careers: https://www.ubisoft.com/en-us/company/careers/locations/montreal
   - name: Ubisoft Québec
     url: https://quebec.ubisoft.com/
     description: Ubisoft studio that led Assassin's Creed Odyssey and Assassin's Creed Shadows.

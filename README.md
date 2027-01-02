@@ -5,9 +5,9 @@
 [![Validate](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml/badge.svg)](https://github.com/devanshutak25/3d-resources/actions/workflows/validate.yml)
 [![Live site](https://img.shields.io/badge/live%20site-3d.devanshutak.xyz-7c3aed)](https://3d.devanshutak.xyz)
 
-> **5,001 catalog entries** for 3D artists, animators, VFX teams and game developers. Find free and paid software, models, textures, HDRIs, plugins and tutorials for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine.
+> **5,014 catalog entries** for 3D artists, animators, VFX teams and game developers. Find free and paid software, models, textures, HDRIs, plugins and tutorials for Blender, Houdini, Cinema 4D, Maya, ZBrush and Unreal Engine.
 
-> The catalog keeps 132 deprecated entries for reference. Browse active resources below or explore [interactive studios](https://3d.devanshutak.xyz/studios/?d=interactive), [audiovisual studios](https://3d.devanshutak.xyz/studios/?q=audiovisual) and [projection mapping teams](https://3d.devanshutak.xyz/studios/?q=projection%20mapping).
+> The catalog keeps 137 deprecated entries for reference. Browse active resources below or explore [interactive studios](https://3d.devanshutak.xyz/studios/?d=interactive), [audiovisual studios](https://3d.devanshutak.xyz/studios/?q=audiovisual) and [projection mapping teams](https://3d.devanshutak.xyz/studios/?q=projection%20mapping).
 
 > 🔍 **Looking for something specific?** Use the interactive site at **[3d.devanshutak.xyz](https://3d.devanshutak.xyz)**. Search and filter by License · Platform · Workflow · Output.
 
@@ -19,14 +19,14 @@ Curated by [Devanshu Tak](https://devanshutak.xyz) · built with Claude · [Sugg
 
 Models, textures, HDRIs, audio, stock. Everything downloadable.
 
-**[Open all 389 entries](catalog/01-assets-libraries.md)**
+**[Open all 395 entries](catalog/01-assets-libraries.md)**
 
 - [Model Libraries: Free &amp; General](catalog/01-assets-libraries.md#model-libraries-free--general) (38)
 - [Model Libraries: Specialized](catalog/01-assets-libraries.md#model-libraries-specialized) (40)
 - [Model Libraries: Architecture &amp; Furniture](catalog/01-assets-libraries.md#model-libraries-architecture--furniture) (20)
 - [Asset Marketplaces](catalog/01-assets-libraries.md#asset-marketplaces) (14)
 - [Free Asset Giveaways](catalog/01-assets-libraries.md#free-asset-giveaways) (6)
-- [Software-Specific Asset Libraries](catalog/01-assets-libraries.md#software-specific-asset-libraries) (17)
+- [Software-Specific Asset Libraries](catalog/01-assets-libraries.md#software-specific-asset-libraries) (18)
 - [HDRIs](catalog/01-assets-libraries.md#hdris) (14)
 - [Textures &amp; Materials: Free PBR Libraries](catalog/01-assets-libraries.md#textures--materials-free-pbr-libraries) (31)
 - [Textures: Specialized](catalog/01-assets-libraries.md#textures-specialized) (15)
@@ -36,7 +36,7 @@ Models, textures, HDRIs, audio, stock. Everything downloadable.
 - [Audio: SFX &amp; Music Libraries](catalog/01-assets-libraries.md#audio-sfx--music-libraries) (36)
 - [Fonts](catalog/01-assets-libraries.md#fonts) (30)
 - [Icons](catalog/01-assets-libraries.md#icons) (32)
-- [Game Assets](catalog/01-assets-libraries.md#game-assets) (53)
+- [Game Assets](catalog/01-assets-libraries.md#game-assets) (58)
 
 ## Modeling, Sculpting &amp; Texturing
 
@@ -44,7 +44,7 @@ Learning per 3D application, plus texturing and material-authoring tools. Render
 
 **[Open all 473 entries](catalog/02-modeling-sculpting-texturing.md)**
 
-- [Blender: Plugins &amp; Addons](catalog/02-modeling-sculpting-texturing.md#blender-plugins--addons) (249)
+- [Blender: Plugins &amp; Addons](catalog/02-modeling-sculpting-texturing.md#blender-plugins--addons) (248)
 - [Blender: Tutorials](catalog/02-modeling-sculpting-texturing.md#blender-tutorials) (22)
 - [Houdini: Getting Started](catalog/02-modeling-sculpting-texturing.md#houdini-getting-started) (9)
 - [Houdini: Essential Learning Resources](catalog/02-modeling-sculpting-texturing.md#houdini-essential-learning-resources) (21)
@@ -60,19 +60,19 @@ Learning per 3D application, plus texturing and material-authoring tools. Render
 - [Cinema 4D: Tips &amp; Workflows](catalog/02-modeling-sculpting-texturing.md#cinema-4d-tips--workflows) (2)
 - [3ds Max: Plugins](catalog/02-modeling-sculpting-texturing.md#3ds-max-plugins) (24)
 - [Fusion 360: Learning](catalog/02-modeling-sculpting-texturing.md#fusion-360-learning) (5)
-- [Material Creation Tools](catalog/02-modeling-sculpting-texturing.md#material-creation-tools) (32)
+- [Material Creation Tools](catalog/02-modeling-sculpting-texturing.md#material-creation-tools) (33)
 
 ## Animation &amp; Rigging
 
 Technical animation, rigging, motion capture. Animation principles and theory are under Art, Design &amp; Visual Storytelling.
 
-**[Open all 241 entries](catalog/03-animation-rigging.md)**
+**[Open all 238 entries](catalog/03-animation-rigging.md)**
 
-- [Animation: Channels &amp; Tutorials](catalog/03-animation-rigging.md#animation-channels--tutorials) (35)
+- [Animation: Channels &amp; Tutorials](catalog/03-animation-rigging.md#animation-channels--tutorials) (33)
 - [AI Motion Capture &amp; Animation](catalog/03-animation-rigging.md#ai-motion-capture--animation) (39)
 - [Mocap &amp; Animation Libraries](catalog/03-animation-rigging.md#mocap--animation-libraries) (41)
 - [Mocap Datasets](catalog/03-animation-rigging.md#mocap-datasets) (44)
-- [Character Rigs: Maya](catalog/03-animation-rigging.md#character-rigs-maya) (37)
+- [Character Rigs: Maya](catalog/03-animation-rigging.md#character-rigs-maya) (36)
 - [Character Rigs: Other Apps](catalog/03-animation-rigging.md#character-rigs-other-apps) (51)
 
 ## Lighting, Rendering &amp; Shaders
@@ -113,10 +113,10 @@ Motion graphics tools, inspiration, AE / Fusion learning, and video editing. Sto
 
 Engines, per-engine resources, game dev tools, game assets (also under Assets &amp; Libraries), design theory, learning, communities, and jams. Engine software tables are under Software Reference.
 
-**[Open all 1042 entries](catalog/07-game-development.md)**
+**[Open all 1045 entries](catalog/07-game-development.md)**
 
 - [Godot: Official Resources](catalog/07-game-development.md#godot-official-resources) (9)
-- [Godot: Key Plugins &amp; Addons](catalog/07-game-development.md#godot-key-plugins--addons) (38)
+- [Godot: Key Plugins &amp; Addons](catalog/07-game-development.md#godot-key-plugins--addons) (39)
 - [Godot: Learning](catalog/07-game-development.md#godot-learning) (11)
 - [Godot: Communities](catalog/07-game-development.md#godot-communities) (6)
 - [Unity Engine: Resources](catalog/07-game-development.md#unity-engine-resources) (471)
@@ -126,7 +126,7 @@ Engines, per-engine resources, game dev tools, game assets (also under Assets &a
 - [Game Dev Tools: Dialogue &amp; Narrative](catalog/07-game-development.md#game-dev-tools-dialogue--narrative) (14)
 - [Game Dev Tools: Audio Middleware](catalog/07-game-development.md#game-dev-tools-audio-middleware) (9)
 - [Game Dev Tools: Networking &amp; Multiplayer](catalog/07-game-development.md#game-dev-tools-networking--multiplayer) (19)
-- [Game Dev Tools: Sprite &amp; VFX](catalog/07-game-development.md#game-dev-tools-sprite--vfx) (57)
+- [Game Dev Tools: Sprite &amp; VFX](catalog/07-game-development.md#game-dev-tools-sprite--vfx) (59)
 - [Game Dev Tools: AI &amp; Procedural Generation](catalog/07-game-development.md#game-dev-tools-ai--procedural-generation) (18)
 - [Game Dev Tools: Physics Engines](catalog/07-game-development.md#game-dev-tools-physics-engines) (16)
 - [Game Dev Tools: Version Control](catalog/07-game-development.md#game-dev-tools-version-control) (6)
@@ -214,13 +214,13 @@ Cross-cutting learning hubs, communities, inspiration showcases, industry contex
 
 Every application in one place with license, pricing, platform and tags. Topic sections show the same tables next to their tutorials.
 
-**[Open all 1024 entries](catalog/12-software-reference.md)**
+**[Open all 1026 entries](catalog/12-software-reference.md)**
 
 - [3D Software: Free](catalog/12-software-reference.md#3d-software-free) (29)
 - [3D Software: Free Tier](catalog/12-software-reference.md#3d-software-free-tier) (11)
-- [3D Software: Paid](catalog/12-software-reference.md#3d-software-paid) (42)
+- [3D Software: Paid](catalog/12-software-reference.md#3d-software-paid) (43)
 - [CAD Software](catalog/12-software-reference.md#cad-software) (28)
-- [2D &amp; Animation Software](catalog/12-software-reference.md#2d--animation-software) (60)
+- [2D &amp; Animation Software](catalog/12-software-reference.md#2d--animation-software) (61)
 - [VFX &amp; Compositing Software](catalog/12-software-reference.md#vfx--compositing-software) (51)
 - [Render Engines](catalog/12-software-reference.md#render-engines) (44)
 - [Video Editing Software](catalog/12-software-reference.md#video-editing-software) (45)

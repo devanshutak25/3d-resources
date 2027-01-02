@@ -229,7 +229,7 @@ entries:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:50:36.381Z'
   - name: XfrogPlants
-    url: https://xfrog.com/
+    url: https://www.xfrog.net/
     description: Library of about 8,000 3D plant models for archviz.
     license: Paid
     entry_type: asset-source
@@ -242,8 +242,8 @@ entries:
         - web
     readme_tags:
       - Vegetation
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T18:50:36.382Z'
   - name: CADMAPPER
     url: https://cadmapper.com/

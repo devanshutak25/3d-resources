@@ -223,6 +223,8 @@ entries:
     readme_tags:
       - Maya
       - Animation Toolbar
+    pricing: $39/year or $79 perpetual
+    pricing_last_verified: '2027-01-02'
   - name: CloudRig
     url: https://extensions.blender.org/add-ons/cloudrig/
     description: Blender Studio rig generator that builds production character rigs from a metarig.
@@ -701,7 +703,7 @@ entries:
     description: Windows app that fits a skeleton to a character mesh and auto-generates skin weights locally with an AI solver, exporting one USD file for Maya or Unreal.
     license: Freemium
     entry_type: software
-    pricing: Free for personal use and commercial use under $100k/yr; $149 per artist one-time
+    pricing: Free below $100k annual revenue, otherwise $149 per artist with one year of updates
     tags:
       workflow:
         - rigging
@@ -720,6 +722,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.343Z'
+    pricing_last_verified: '2027-01-02'
   - name: ActionForge
     url: https://actionforge.app/
     description: Browser-based Mixamo alternative that auto-rigs GLB/FBX characters, layers and retimes clips, and exports with Unreal, Mixamo and Reallusion skeletons; CC0 library.

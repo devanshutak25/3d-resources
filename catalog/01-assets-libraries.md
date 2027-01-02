@@ -117,7 +117,7 @@ Arch-viz, furniture, and BIM asset libraries.
 - [SketchUp Texture Club](https://www.sketchuptextureclub.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Archviz library of free tileable textures, 3D models and material packs, with an optional supporter membership.<br><small class="see-also">See also: <a href="01-assets-libraries.md#textures--materials-free-pbr-libraries">Assets & Libraries → Textures & Materials: Free PBR Libraries</a></small>
 - [Syncronia](https://www.syncronia.com/en) <span class="lic-pill lic-unknown" title="No license recorded for this entry">License unspecified</span>. Portal for manufacturer CAD and BIM objects used in architecture and interior design.
 - [Viz-People](https://www.viz-people.com) <span class="lic-pill lic-unknown" title="No license recorded for this entry">License unspecified</span>. Archviz scenes, 3D people, vegetation, HDRIs.
-- [XfrogPlants](https://xfrog.com/) <span class="lic-pill lic-paid">Paid</span>. Library of about 8,000 3D plant models for archviz.
+- [XfrogPlants](https://www.xfrog.net/) <span class="lic-pill lic-paid">Paid</span>. Library of about 8,000 3D plant models for archviz.
 
 ### Asset Marketplaces
 
@@ -169,6 +169,7 @@ Official asset libraries tied to specific DCCs.
 - [Singularity Production Files (Blender Studio)](https://studio.blender.org/films/singularity/) <span class="lic-pill lic-paid">Paid</span>. Production assets, frames and encodes from Blender Studio's 2026 painterly space short, released under CC BY.
 - [Substance 3D Assets](https://substance3d.adobe.com/assets/) <span class="lic-pill lic-paid">Paid</span>. Adobe PBR material library. Free tier plus paid library.<br><small class="see-also">See also: <a href="01-assets-libraries.md#textures--materials-free-pbr-libraries">Assets & Libraries → Textures & Materials: Free PBR Libraries</a></small>
 - [Substance 3D Community Assets](https://substance3d.adobe.com/community-assets). Free user-made Substance materials, filters and tools.<br><small class="see-also">See also: <a href="11-learning-community-industry.md#3d-communities--forums">Learning, Community & Industry → 3D Communities & Forums</a></small>
+- [Tanglement Free Toon Materials for Blender](https://tanglement.ai/free-toon-materials/). Six AI-assisted materials for Blender 5.2 LTS or later give models cel shading, manga ink, hatching, halftone, paint or drawn water effects in EEVEE and Cycles.
 - [ZBrush Download Center](https://www.maxon.net/en/zbrush-plugins). Maxon download page for free ZBrush plugins and add-on resources.
 
 ### HDRIs
@@ -300,7 +301,7 @@ Free and archival video footage sources.
 - [ActionVFX Practice](https://www.actionvfx.com/practice-footage). Free practice VFX footage.
 - [ARRI Camera Sample Footage](https://www.arri.com/en/learn-help/learn-help-camera-system/camera-sample-footage-reference-image). Downloadable ALEXA and AMIRA sample clips in ARRIRAW, ARRICORE and ProRes, plus EXR reference images for workflow and look tests.
 - [Coverr](https://coverr.co/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Free HD and 4K stock video, music and image library cleared for commercial use without attribution, plus paid AI tools.
-- [FootageCrate](https://footagecrate.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Library of 10,000 VFX stock elements on transparent backgrounds: explosions, fire, smoke, debris, muzzle flashes and lens flares.
+- [FootageCrate](https://www.productioncrate.com/vfx) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Library of 10,000 VFX stock elements on transparent backgrounds: explosions, fire, smoke, debris, muzzle flashes and lens flares.
 - [FX Elements](https://fxelements.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 4K VFX stock footage of explosions, fire, smoke and other elements shot on black or green screen, sold by subscription with 130+ free clips.
 - [Hollywood Camera Work Tracking Plates](https://www.hollywoodcamerawork.com/tracking-plates.html). About 60 free HD plates for practicing planar tracking, matchmoving, object removal, crowd replication and keying.<br><small class="see-also">See also: <a href="10-tools-pipeline-utilities.md#matchmoving--camera-tracking">Tools, Pipeline & Utilities → Matchmoving & Camera Tracking</a></small>
 - [Internet Archive / Prelinger](https://archive.org/). Public-domain archival footage.
@@ -373,7 +374,7 @@ Font libraries, pairing tools, and type references.
 - [Future Fonts](https://www.futurefonts.com/) <span class="lic-pill lic-paid">Paid</span>. Buy in-progress fonts directly from indie designers at lower early-access prices.
 - [Geist](https://vercel.com/font). Sans, mono and pixel typeface family from Vercel, released as variable fonts under the OFL.
 - [Google Fonts](https://fonts.google.com/). Largest free open-source font library; SIL OFL / Apache licensed.
-- [Indestructible Type](https://indestructibletype.com/). Open-source foundry by Owen Earl; variable font families like Jost, Besley, Bodoni.
+- [Indestructible Type](https://indestructible-type.github.io/Home.html). Open-source foundry by Owen Earl; variable font families like Jost, Besley, Bodoni.
 - [Lilex](https://github.com/mishamyrt/Lilex). Programming font with ligatures.
 - [Lost Type Co-op](https://www.losttype.com/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Pay-what-you-want type foundry running since 2011, with all font sale proceeds going to each typeface's designer.
 - [MyFonts](https://www.myfonts.com/) <span class="lic-pill lic-paid">Paid</span>. Long-running premium font marketplace; perpetual desktop, web, app licenses.
@@ -440,6 +441,8 @@ Free and paid game-ready asset sources. Also listed under Game Development.
 - [Craftpix](https://craftpix.net/freebies/) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. 2D game assets, free and paid.
 - [Cup Nooble](https://cupnooble.itch.io/). Creator of the Sprout Lands pixel art packs, cozy farming style.
 - [Cute Fantasy RPG - 16x16 top down pixel art asset pack](https://kenmi-art.itch.io/cute-fantasy-rpg). 16x16 assets for your top-down game.
+- [EffectBlocks](https://bukkbeek.itch.io/effectblocks) <span class="lic-pill lic-paid">Paid</span>. Collection of 300 visual effects for Godot 4.6 and later, with a free demo.
+- [Fantasy RPG Interior Pack](https://franuka.itch.io/fantasy-rpg-interior-pack) <span class="lic-pill lic-paid">Paid</span>. Pixel art tiles, furniture and animated light sources for fantasy interiors.
 - [Free - Pixel Art Asset Pack - Topdown Tileset - 16x16 Sprites](https://anokolisa.itch.io/free-pixel-art-asset-pack-topdown-tileset-rpg-16x16-sprites). 500 sprites, 3 heroes, 8 enemies, 50 weapons.
 - [Free Game Assets](https://www.freegameassets.com/). Curated free 2D/3D/audio assets.
 - [Fx Effects Pixel Art #91 - 64x64 | 32x32](https://fx-express.itch.io/fx-effects-pixel-art-91-64x64-32x32) <span class="lic-pill lic-paid">Paid</span>. RPG pixel-art FX effects pack. 64x64 and 32x32.
@@ -453,6 +456,8 @@ Free and paid game-ready asset sources. Also listed under Game Development.
 - [Kay Lousberg](https://kaylousberg.com/). CC0 low-poly game assets.
 - [KayKit - Character Pack : Adventurers](https://kaylousberg.itch.io/kaykit-adventurers). 3D low-poly rigged and animated character game assets.
 - [KayKit - Forest Nature Pack](https://kaylousberg.itch.io/kaykit-forest). 3D stylized low-poly trees, rocks, and grass.
+- [KayKit Dungeon Pack](https://kaylousberg.itch.io/kaykit-dungeon-pack) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Over 200 modular low-poly dungeon props and building pieces in FBX, glTF and OBJ formats.
+- [KayKit Skeletons](https://kaylousberg.itch.io/kaykit-skeletons) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Four free rigged and animated low-poly skeleton characters with accessories and basic movement animations.
 - [Kenney](https://kenney.nl/). CC0 game assets ("Asset Jesus").
 - [Kenney Game Assets All-in-1](https://kenney.itch.io/kenney-game-assets) <span class="lic-pill lic-paid">Paid</span>. 60,000+ game assets including 2D sprites and 3D models.
 - [Liberated Pixel Cup assets](https://lpc.opengameart.org). Free graphic assets from the Liberated Pixel Cup (LPC) on the OpenGameArt forums.
@@ -478,6 +483,7 @@ Free and paid game-ready asset sources. Also listed under Game Development.
 - [Tech Dungeon: Roguelite - Asset Pack](https://trevor-pupkin.itch.io/tech-dungeon-roguelite). Animated top-down assets for a futuristic project.
 - [Tilemancer](https://led.itch.io/tilemancer). Procedural tile creator for pixel-art games.
 - [Tiny Farm RPG - Asset Pack](https://maevedevs.itch.io/farm-rpg). Pixel-art farming RPG asset pack.
+- [Tiny RPG Character Asset Pack 02](https://zerie.itch.io/tiny-rpg-character-asset-pack-02) <span class="lic-pill lic-freemium" title="Free tier with paid upgrades">Free tier</span>. Animated pixel art characters with movement, attack and hit animations for RPGs.
 - [Tiny RPG Character Asset Pack v1.03](https://zerie.itch.io/tiny-rpg-character-asset-pack). 20 animated pixel-art characters for your game.
 - [Universal Animation Library](https://quaternius.itch.io/universal-animation-library). 120+ animations ready to retarget in any engine.
 - [UnluckyStudio](https://unluckystudio.com/category/freegameart/). Free game art for 2D games.

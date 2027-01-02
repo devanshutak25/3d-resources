@@ -490,7 +490,7 @@ entries:
         - linux
         - vr
   - name: Lens Studio (Snap)
-    url: https://ar.snap.com/lens-studio
+    url: https://lensstudio.com/
     description: Snap AR authoring app for Snapchat Lenses, web AR and Spectacles.
     license: Free
     entry_type: software
@@ -501,8 +501,8 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.152Z'
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
     readme_tags:
       - Free
       - Snapchat

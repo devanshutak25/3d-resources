@@ -409,8 +409,8 @@ entries:
         - win
         - mac
     added_at: '2026-10-05T08:51:07.135Z'
-    url_last_verified: '2027-01-01'
-    url_status: unreachable
+    url_last_verified: '2027-01-02'
+    url_status: redirect
     readme_tags:
       - Subscription
       - BIM

@@ -517,7 +517,7 @@ entries:
     description: Godot level-design plugin for browsing, grouping and placing 3D assets on grids, surfaces or terrain.
     license: Paid
     entry_type: plugin
-    pricing: $26.99
+    pricing: From $26.99
     tags:
       workflow:
         - modeling
@@ -535,6 +535,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.635Z'
+    pricing_last_verified: '2027-01-02'
   - name: Golem (formerly GodotHub)
     url: https://github.com/Rykode/Golem
     description: Desktop launcher for Godot that installs and switches engine versions per project, with templates, Git tools and export helpers.
@@ -709,3 +710,21 @@ entries:
     added_at: '2026-12-12T01:59:29.000Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+  - name: NatureBlocks
+    url: https://bukkbeek.itch.io/natureblocks
+    description: Godot terrain editor with river drawing, biome tools and over 500 trees, plants and other nature assets.
+    license: Paid
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - win
+        - linux
+      output:
+        - games
+    pricing: $24.99
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.754Z'

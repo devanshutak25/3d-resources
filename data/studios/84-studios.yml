@@ -632,7 +632,7 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
   - name: PSBL
-    url: https://possibleproductions.com/
+    url: https://psbl.co/
     description: Concert visuals and live event production studio creating tour screen content and stage visuals for touring artists.
     hq:
       city: Los Angeles
@@ -655,8 +655,8 @@ studios:
       instagram: https://www.instagram.com/psbl.co
       linkedin: https://www.linkedin.com/company/psbl-co
     added_at: '2026-11-09T02:47:52.675Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Pixis
     url: https://pixisdrones.com/
     description: Drone light show company staging branded shows for sports teams, agencies and major events.

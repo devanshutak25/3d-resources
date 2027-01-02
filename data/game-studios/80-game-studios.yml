@@ -107,7 +107,7 @@ studios:
     url_status: redirect
     url_last_verified: '2027-01-01'
   - name: Hyperhug
-    url: https://hyperhug.io/
+    url: https://hyperhug.com/
     description: 'Limassol game publisher and developer with 100M+ players, maker of the multiplayer survival shooter Oxide: Survival Island.'
     hq:
       city: Limassol
@@ -120,8 +120,8 @@ studios:
     notable:
       - 'Oxide: Survival Island'
     added_at: '2026-11-09T02:47:52.561Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Kiki Games
     url: https://www.kikigames.fun/
     description: PC simulation game studio in Antalya making store and collection sims such as Supercar Collection Simulator.

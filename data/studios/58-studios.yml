@@ -53,7 +53,7 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
   - name: Crealys
-    url: https://www.crealys.mu/
+    url: https://www.crealys.co/
     description: Real estate and hospitality branding agency with in-house CGI and architectural visualization.
     hq:
       city: Grand Baie
@@ -65,8 +65,8 @@ studios:
       - real-estate
       - brand
     added_at: '2026-11-06T14:26:06.214Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Bobak Studio
     url: https://bobak.studio/
     description: Archviz studio making CGI stills, aerials and animation for real estate developers and architects.

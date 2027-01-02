@@ -829,11 +829,11 @@ entries:
     url_status: ok
   - name: Cosindra MotionSmith Free Animations
     url: https://cosindra.ai/motionsmith/free-animations
-    description: Gallery of 1,224 AI-generated character animations on the UE5 Manny skeleton with root motion, as FBX, GLB or BVH. A free account downloads the best take of 5 a day.
+    description: Over 1,400 AI-generated UE5 Manny animations with root motion in FBX, GLB or BVH. Free accounts can download one take each of five different motions per day for personal or commercial projects without credit. No standalone redistribution.
     license: Freemium
     entry_type: asset-source
-    pricing: Best take of 5 animations a day free with account; other takes from $9.99/mo
-    pricing_last_verified: '2026-12-23'
+    pricing: Free account downloads one take each of up to 5 different motions per day, paid plans from $9.99/mo
+    pricing_last_verified: '2027-01-02'
     tags:
       workflow:
         - animation
@@ -848,7 +848,7 @@ entries:
     readme_tags:
       - AI
       - FBX
-    notes: Vendor email suggestion 2026-11-20. Public beta, Terms governed by Turkish law. Commercial use allowed on every plan per pricing page; no standalone license for gallery clips.
+    notes: The library license permits personal and commercial projects without attribution. Do not redistribute standalone clips or include them in asset packs. See https://cosindra.ai/terms#library-license for terms and pack-specific exceptions.
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-20T12:00:00.000Z'

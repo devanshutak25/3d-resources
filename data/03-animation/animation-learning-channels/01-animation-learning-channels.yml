@@ -127,7 +127,7 @@ entries:
     description: Interactive web explainer of the 12 principles of animation.
     entry_type: reference
     license: Free
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: broken
     tags:
       workflow:
@@ -136,6 +136,8 @@ entries:
         - web
       skill:
         - beginner
+    deprecated: true
+    notes: 2027-01-02 Plumcat removed the article and its blog index (HTTP 404).
   - name: AJ Picard
     url: https://www.youtube.com/channel/UCVRJy3snLdtIgSrPQZyXLtg
     added_at: '2026-04-19T19:05:38.000Z'
@@ -277,13 +279,15 @@ entries:
     description: Plumcat Studio article on using Rive for interactive animation.
     entry_type: reference
     license: Free
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: broken
     tags:
       workflow:
         - animation
       platform:
         - web
+    deprecated: true
+    notes: 2027-01-02 Plumcat removed the article and its blog index (HTTP 404).
   - name: Flutter SVG Animations with Rive (Reso Coder)
     url: https://resocoder.com/2021/08/27/flutter-svg-animations-with-rive/
     added_at: '2026-04-19T17:15:03.000Z'

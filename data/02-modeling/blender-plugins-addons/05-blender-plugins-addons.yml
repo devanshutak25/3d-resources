@@ -540,7 +540,7 @@ entries:
     description: Blender addon that renders a model from every needed direction frame by frame and packs a pixel-art sprite sheet with JSON and a Godot 4 SpriteFrames file.
     license: Freemium
     entry_type: plugin
-    pricing: Free Lite / $9.99
+    pricing: Free Lite, $9.99 full version
     tags:
       workflow:
         - rendering
@@ -560,6 +560,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.624Z'
+    pricing_last_verified: '2027-01-02'
   - name: Game Rig Tools
     url: https://cgdive.itch.io/game-rig-tools
     description: CGDive Blender addon that builds game-ready deform rigs and exports rigged, animated characters to Unreal, Unity and Godot.
@@ -639,7 +640,7 @@ entries:
   - name: Animatica Marionette
     url: https://animatica.ai/marionette
     description: Blender add-on that poses characters by dragging hands, feet or hips while a local pose model moves the body; edits motion with trails and smoothing brushes.
-    pricing: $59 perpetual (indie)
+    pricing: $59 indie license
     license: Paid
     entry_type: plugin
     tags:
@@ -663,6 +664,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.609Z'
+    pricing_last_verified: '2027-01-02'
   - name: MetaWrap
     url: https://www.metawrap.ai/
     description: Blender add-on suite that wraps scanned, sculpted or AI heads and bodies onto MetaHuman topology, transfers textures, adds grooms and pushes results to Unreal.
@@ -691,6 +693,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.610Z'
+    pricing_last_verified: '2027-01-02'
   - name: Ichno
     url: https://extensions.blender.org/add-ons/ichno/
     description: 'Blender extension that generates technical drawings in one click: orthographic, isometric and section views with dimensions, title block and bill of materials as PDF/SVG.'

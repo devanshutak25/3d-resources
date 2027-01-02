@@ -97,8 +97,8 @@ studios:
       instagram: https://instagram.com/mouyonstudio
       vimeo: https://vimeo.com/mouyon
     added_at: '2026-11-09T00:44:05.365Z'
-    url_status: unreachable
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Estudio Ciprés
     url: https://estudiocipres.com/
     description: Video production studio making 3D and VFX, motion graphics, 2D and full CG animation, AI content and live show visuals for advertising.
@@ -481,7 +481,7 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
   - name: NonStop Studios
-    url: https://nonstoptv.tv/
+    url: https://www.nonstoptv.com/
     description: Audiovisual production group with sound stages, post-production and an in-house AI and VFX team for streaming series and films.
     hq:
       country: Argentina
@@ -498,8 +498,8 @@ studios:
       - Granizo (Netflix)
       - Barrabrava (Prime Video)
     added_at: '2026-11-09T00:44:05.386Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Estudio Ánimo
     url: https://estudioanimo.tv/
     description: CGI and AI creative studio making high-end 3D product visualization images and videos for brands without physical shoots.

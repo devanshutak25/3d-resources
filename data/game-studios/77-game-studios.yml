@@ -17,8 +17,8 @@ studios:
       - Builder Simulator
       - Chornobyl Liquidators
     added_at: '2026-11-09T02:47:52.404Z'
-    url_status: unreachable
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Frozen Way
     url: https://frozenwaygames.com/
     description: Kraków game developer and publisher of simulation games, co-developer of Builder Simulator and Chornobyl Liquidators.

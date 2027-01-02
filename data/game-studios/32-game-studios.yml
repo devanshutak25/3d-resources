@@ -683,7 +683,6 @@ studios:
       - Football Cup 2022
       - Zombie Hill Racing
     founded: 2005
-    careers: https://www.inlogic.sk/jobs/
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:55:47.768Z'
@@ -1029,8 +1028,8 @@ studios:
       - Forced
     founded: 2010
     careers: https://betadwarf.com/career
-    url_status: broken
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T20:55:47.768Z'
   - name: Ubisoft Milan
     url: https://www.ubisoft.com/en-us/company/careers/locations/milan

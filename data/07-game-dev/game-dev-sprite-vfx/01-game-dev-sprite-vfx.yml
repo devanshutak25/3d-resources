@@ -303,8 +303,8 @@ entries:
     description: Small tool for Clickteam Fusion 2.5 to facilitate the animation of 2D character sprites for developers.
     license: Free
     entry_type: tool
-    url_last_verified: '2027-01-01'
-    url_status: ok
+    url_last_verified: '2027-01-02'
+    url_status: broken
     tags:
       workflow:
         - animation
@@ -312,6 +312,8 @@ entries:
         - games
       platform:
         - win
+    deprecated: true
+    notes: 2027-01-02 The original page redirects to a disconnected Wix site.
   - name: Cheetah Texture Packer
     url: https://github.com/scriptum/Cheetah-Texture-Packer
     added_at: '2026-04-16T21:13:44.000Z'
@@ -469,6 +471,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.544Z'
+    pricing_last_verified: '2027-01-02'
   - name: Coolifier
     url: https://polyshades.itch.io/coolifier
     description: Stylization tool that applies chains of 30+ non-AI filters to OBJ, GLB or FBX models, sprites and UI with real-time preview, plus texture ripping and tiling.
@@ -494,7 +497,7 @@ entries:
     description: Renderer that turns animated 3D models into pixel-art sprite sheets in 4, 8 or 16 directions with fixed pixel scale, palettes, outlines and a CLI for batches.
     license: Paid
     entry_type: software
-    pricing: $19.99 (free browser demo)
+    pricing: $19.99
     tags:
       workflow:
         - rendering
@@ -510,6 +513,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.622Z'
+    pricing_last_verified: '2027-01-02'
   - name: Blender To Pixels
     url: https://astropulse.itch.io/blender-to-pixels
     description: Tool by Astropulse that turns 3D models and animations built in Blender into pixel art.
@@ -800,3 +804,60 @@ entries:
       platform:
         - web
     license: Open Source
+  - name: AsePoly
+    url: https://voidori.itch.io/asepoly
+    description: Build and texture 3D models from sprites inside Aseprite.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+    pricing: $10
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.674Z'
+  - name: Memao Sprite Sheet Creator
+    url: https://sleeping-robot-games.itch.io/sprite-sheet-creator
+    description: Customize pixel characters and export their animations as PNG sprite sheets.
+    license: Paid
+    entry_type: tool
+    tags:
+      workflow:
+        - animation
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+    pricing: $19.99 for saving and export, free web demo
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.683Z'
+  - name: PixZels
+    url: https://pixel-salvaje.itch.io/pixzels
+    description: Build pixel models from orthographic views and export OBJ files or directional and isometric sprites.
+    license: Paid
+    entry_type: tool
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+    pricing: $15 desktop version, browser preview
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.696Z'

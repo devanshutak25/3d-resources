@@ -265,6 +265,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.615Z'
+    pricing_last_verified: '2027-01-02'
   - name: Yoink!
     url: https://realduende.itch.io/yoink
     description: Desktop tool that rips textures from photos, correcting perspective even on curved surfaces, with custom palette quantization for stylized game textures.
@@ -285,6 +286,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.632Z'
+    pricing_last_verified: '2027-01-02'
   - name: RGBA Texture Packer (ShareTextures)
     url: https://www.sharetextures.com/tools/texture-packer.html
     description: Browser tool that packs any grayscale maps (AO, roughness, metallic, opacity) into the R, G, B and A channels of one texture, detecting map types from filenames.
@@ -352,3 +354,23 @@ entries:
     added_at: '2026-11-10T11:10:44.261Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+  - name: Pixel8r
+    url: https://actiondawg.itch.io/pixel8r2
+    description: Substance tools for reducing color palettes and creating pixel art textures.
+    license: Paid
+    entry_type: plugin
+    tags:
+      workflow:
+        - texturing
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+    pricing: $35 per seat
+    pricing_last_verified: '2027-01-02'
+    notes: Check compatibility with your Substance version before buying.
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.724Z'

@@ -293,7 +293,7 @@ entries:
     description: Web service that turns a text prompt, photo or sketch into a multi-part parametric CAD model checked for 3D printing, with an assembly guide and optional print-and-ship (France only).
     license: Freemium
     entry_type: tool
-    pricing: 2,000 free credits at signup, plans from $29/mo
+    pricing: Free to start, plans from $29/mo
     tags:
       workflow:
         - modeling
@@ -310,6 +310,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T08:21:25.000Z'
+    pricing_last_verified: '2027-01-02'
   - name: Idol (Speridlabs)
     url: https://huggingface.co/speridlabs/idol
     description: Image-to-3D model that turns one picture of an object into a Gaussian splat of up to 1M Gaussians as standard 3DGS .ply; 7.2 GB VRAM, under 2 s.

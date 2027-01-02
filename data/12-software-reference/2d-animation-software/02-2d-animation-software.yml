@@ -342,6 +342,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.475Z'
+    pricing_last_verified: '2027-01-02'
   - name: RoughAnimator
     url: https://www.roughanimator.com/
     description: Hand-drawn frame-by-frame animation app with onion skin, unlimited layers, audio import for lip sync and video import for rotoscoping.
@@ -367,6 +368,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.476Z'
+    pricing_last_verified: '2027-01-02'
   - name: Looom
     url: https://www.iorama.studio/looom
     description: iPad and iPhone flipbook animation app with BPM-based timing and SVG vector output that imports into Animate and After Effects.
@@ -594,3 +596,20 @@ entries:
       - Particle Effects
     url_last_verified: '2027-01-01'
     url_status: ok
+  - name: Clipnote Studio
+    url: https://calcium-chan.itch.io/clipnote
+    description: Draw and share short frame-by-frame animations on Windows.
+    license: Freemium
+    entry_type: software
+    tags:
+      workflow:
+        - animation
+      platform:
+        - win
+      output:
+        - generalist
+    pricing: Free, optional $5 supporter license for themes
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.769Z'

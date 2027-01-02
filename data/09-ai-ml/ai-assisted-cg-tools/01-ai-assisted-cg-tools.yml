@@ -383,13 +383,13 @@ entries:
         - rendering
         - concept
   - name: UneeQ Digital Humans
-    url: https://www.digitalhumans.com/
+    url: https://www.uneeq.com/
     added_at: '2026-04-19T17:29:43.000Z'
     description: Cloud platform for real-time interactive digital humans.
     license: Paid
     entry_type: software
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
     tags:
       tech:
         - ai-generative

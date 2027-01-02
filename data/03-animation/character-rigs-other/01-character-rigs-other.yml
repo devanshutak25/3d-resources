@@ -798,7 +798,7 @@ entries:
     url_last_verified: '2027-01-01'
     url_status: ok
   - name: Unity-Chan (Unity)
-    url: https://unity-chan.com/download/index.php
+    url: https://unity3d.jp/unity-chan/
     added_at: '2026-10-05T12:00:00.000Z'
     description: Unity Technologies Japan's free anime character with humanoid rig, animations, facial blendshapes and voices.
     license: Free
@@ -818,8 +818,8 @@ entries:
     readme_tags:
       - Anime
     notes: 'Unity-Chan License: free incl. commercial with guideline conditions.'
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
   - name: Robot Kyle (Unity)
     url: https://assetstore.unity.com/packages/3d/characters/robots/robot-kyle-urp-4696
     added_at: '2026-10-05T12:00:00.000Z'

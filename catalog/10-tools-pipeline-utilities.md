@@ -341,7 +341,7 @@ Auto-rig, retargeting, and animation middleware.
 
 | Software | Description | Pricing | License | Tags | Best For |
 |---|---|---|---|---|---|
-| [Armature](https://adrianmelian.itch.io/armature) | Windows app that fits a skeleton to a character mesh and auto-generates skin weights locally with an AI solver, exporting one USD file for Maya or Unreal. | Free for personal use and commercial use under $100k/yr; $149 per artist one-time | Free tier | Auto-Rig · USD |  |
+| [Armature](https://adrianmelian.itch.io/armature) | Windows app that fits a skeleton to a character mesh and auto-generates skin weights locally with an AI solver, exporting one USD file for Maya or Unreal. | <span title="Pricing checked 2027-01-02">Free below $100k annual revenue, otherwise $149 per artist with one year of updates</span> | Free tier | Auto-Rig · USD |  |
 
 **Related:**
 - [AccuRIG](https://actorcore.reallusion.com/auto-rig). Free application designed for fast and easy character rigging.
@@ -421,7 +421,7 @@ Assorted CG utilities and specialty tools.
 | [OBS Studio](https://obsproject.com/) | Free screen recording/streaming. Essential for tutorials.<br><small class="see-also">See also: <a href="12-software-reference.md#misc-3d-utilities-software">Software Reference → Misc 3D Utilities Software</a></small> |  | Open source | Recording · Streaming | Screen recording, streaming |
 | [Photopea](https://www.photopea.com/) | Free browser-based Photoshop alternative with full PSD support.<br><small class="see-also">See also: <a href="12-software-reference.md#misc-3d-utilities-software">Software Reference → Misc 3D Utilities Software</a>, <a href="08-art-design-visual-storytelling.md#design-tools">Art, Design & Visual Storytelling → Design Tools</a></small> |  | Free | PSD · Browser | Quick PSD editing |
 | [Pixie](https://github.com/blkdev2/pixie?tab=readme-ov-file) | Pixie is a photorealistic renderer that uses a Pixar's RenderMan-like interface.<br><small class="see-also">See also: <a href="12-software-reference.md#misc-3d-utilities-software">Software Reference → Misc 3D Utilities Software</a></small> |  | Open source | RenderMan-like · Renderer |  |
-| [PSXIFY](https://lil-qk.itch.io/psxify) | Desktop tool that converts high-poly models with PBR texture sets into PS1-style assets with a few hundred triangles and one small palette-limited atlas. | $12 | Paid | PS1 Style · Low Poly |  |
+| [PSXIFY](https://lil-qk.itch.io/psxify) | Desktop tool that converts high-poly models with PBR texture sets into PS1-style assets with a few hundred triangles and one small palette-limited atlas. | <span title="Pricing checked 2027-01-02">$12</span> | Paid | PS1 Style · Low Poly |  |
 | [ShareX](https://getsharex.com/) | Free Windows screen capture with recording and annotation.<br><small class="see-also">See also: <a href="12-software-reference.md#misc-3d-utilities-software">Software Reference → Misc 3D Utilities Software</a></small> |  | Open source | Screen Capture · Windows | Screen capture, annotation |
 | [Storm HydroFX](https://storm-vfx.com/) | Real-time liquid and fluid simulation tool.<br><small class="see-also">See also: <a href="12-software-reference.md#misc-3d-utilities-software">Software Reference → Misc 3D Utilities Software</a></small> | Price not recorded | Paid | Fluids · FX | Fluid simulation |
 | [tlRender](https://github.com/grizzlypeak3d/tlRender) | Timeline render, is an early stage project for rendering editorial timelines.<br><small class="see-also">See also: <a href="12-software-reference.md#misc-3d-utilities-software">Software Reference → Misc 3D Utilities Software</a></small> |  | Open source | Timeline · Editorial |  |
@@ -584,7 +584,7 @@ Interchange formats and standards.
 - [MDL](https://github.com/NVIDIA/MDL-SDK). Material Definition Language SDK (NVIDIA).
 - [OIIO (OpenImageIO)](https://github.com/AcademySoftwareFoundation/OpenImageIO). ASWF CLI tools, 100+ formats. VFX pipeline standard.<br><small class="see-also">See also: <a href="10-tools-pipeline-utilities.md#conversion-tools">Tools, Pipeline & Utilities → Conversion Tools</a></small>
 - [Open Color IO](https://opencolorio.org/). Color management solution for motion picture production. Open source.
-- [OpenAssetIO](https://docs.openassetio.org/). Open API that connects DCC tools to asset management systems through one interface.
+- [OpenAssetIO](https://openassetio.github.io/OpenAssetIO). Open API that connects DCC tools to asset management systems through one interface.
 - [OpenEXR](https://www.openexr.com/). High dynamic range image format for visual effects, from ILM.
 - [OpenPBR](https://github.com/AcademySoftwareFoundation/OpenPBR). Standardized uber-shader for PBR (Autodesk + Adobe).
 - [OpenPBR BSDF (Adobe)](https://github.com/adobe/openpbr-bsdf). Adobe's single-header reference implementation of the OpenPBR 1.1.1 BSDF from its Eclair renderer, with evaluate/sample/PDF code that targets C++, GLSL, CUDA, MSL or Slang.<br><small class="see-also">See also: <a href="04-lighting-rendering-shaders.md#rendering--shader-theory">Lighting, Rendering & Shaders → Rendering & Shader Theory</a></small>

@@ -58,13 +58,14 @@ studios:
       - 'The Walking Dead: Onslaught'
       - 'Alien: Rogue Incursion'
     founded: 2013
-    careers: https://survios.com/studio/careers/
     social:
       instagram: https://instagram.com/survios
       x: https://x.com/survios
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:51.066Z'
+    site_hidden: true
+    notes: 2027-01-02 Unrelated steroid and gambling links on the site and careers page.
   - name: Soul Assembly
     url: https://soulassembly.com/
     description: VR and XR game developer working on licensed and original titles.

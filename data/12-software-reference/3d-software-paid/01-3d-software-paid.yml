@@ -967,10 +967,11 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.617Z'
+    pricing_last_verified: '2027-01-02'
   - name: Silo
     url: https://nevercenter.com/silo/
     description: Polygon and subdivision modeler with live LSCM UV unwrapping, a topology brush and GoZ link; ships with the Unreal-based Milo renderer.
-    pricing: $159 perpetual (1 yr updates)
+    pricing: $159 for Silo and Milo
     license: Paid
     entry_type: software
     tags:
@@ -995,6 +996,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.614Z'
+    pricing_last_verified: '2027-01-02'
   - name: ArcGIS CityEngine
     url: https://www.esri.com/en-us/arcgis/products/esri-cityengine/overview
     description: Esri's rule-based procedural city generator for urban planning, VFX and games; builds cities from GIS or synthetic data and exports FBX, Alembic and USD.
@@ -1022,3 +1024,22 @@ entries:
     url_status: redirect
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.653Z'
+  - name: Asset Forge
+    url: https://kenney.itch.io/assetforge
+    description: Assemble 3D models from modular blocks and render them as sprites for games.
+    license: Paid
+    entry_type: software
+    tags:
+      workflow:
+        - modeling
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - games
+    pricing: $19.95, Deluxe $39.95
+    pricing_last_verified: '2027-01-02'
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.707Z'

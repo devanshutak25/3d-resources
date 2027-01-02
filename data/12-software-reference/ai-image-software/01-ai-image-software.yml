@@ -405,6 +405,8 @@ entries:
         - web
     dual_listed_in:
       - ai-ml-for-cg/image-generation
+    pricing: Credit packs from $10
+    pricing_last_verified: '2027-01-02'
   - name: Poly
     url: https://poly.app/
     added_at: '2026-04-16T19:59:30.000Z'

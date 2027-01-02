@@ -660,7 +660,7 @@ entries:
     url: https://pixelover.io/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Convert artwork to pixel art with animation, bone rigging, and pixel-perfect transforms.
-    pricing: ~$20 (free demo)
+    pricing: $19.99 one-time, free demo
     license: Paid
     entry_type: software
     best_for: Artwork → pixel art conversion
@@ -681,6 +681,7 @@ entries:
     url_status: ok
     dual_listed_in:
       - game-development/game-dev-sprite-vfx
+    pricing_last_verified: '2027-01-02'
   - name: LibreSprite
     url: https://libresprite.github.io/
     added_at: '2026-04-16T21:13:44.000Z'

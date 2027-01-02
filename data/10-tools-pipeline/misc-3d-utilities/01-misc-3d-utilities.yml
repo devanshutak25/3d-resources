@@ -767,6 +767,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.613Z'
+    pricing_last_verified: '2027-01-02'
   - name: CGE Sculpt
     url: https://cgelementary.gumroad.com/l/CGESculpt
     description: GPU sculpting plugin inside Maya with multires and sculpt layers, cloth and pose brushes, trim tools, radial symmetry and an SDF system.

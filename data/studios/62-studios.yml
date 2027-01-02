@@ -926,6 +926,8 @@ studios:
     added_at: '2026-11-08T20:25:13.728Z'
     url_status: ok
     url_last_verified: '2027-01-01'
+    site_hidden: true
+    notes: 2027-01-02 Unrelated gambling links on the homepage.
   - name: Glow Animation
     url: https://www.theglow.es/
     description: Production company specialised in animation, motion graphics and VFX, behind the animated feature Buñuel en el laberinto de las tortugas.

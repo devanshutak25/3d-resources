@@ -197,7 +197,7 @@ function buildFull(sectionsFile, bySection, lastUpdated) {
 
 // Studio directories (data/studios/, data/game-studios/): the full file lists every studio.
 function buildStudios() {
-  const { DISCIPLINES, SEGMENTS, placeLabel } = require('./lib/studios');
+  const { DISCIPLINES, SEGMENTS, publishSite, placeLabel } = require('./lib/studios');
   const dirs = [
     ['studios', 'Studios directory', 'animation, VFX, motion design, CG, arch viz, interactive, audiovisual and projection mapping studios with location, disciplines and careers pages.', s => s.disciplines.map(d => DISCIPLINES[d] || d)],
     ['game-studios', 'Game studios directory', 'game developers (AAA, indie, mobile, co-dev, VR) with location, platforms, parent company and notable games.', s => s.segments.map(d => SEGMENTS[d] || d)]
@@ -210,7 +210,8 @@ function buildStudios() {
     if (!studios.length) continue;
     lines.push(`## ${title}`, '', `> ${studios.length.toLocaleString()} ${what}`, '', `Directory: ${SITE_URL}/${kind}/`, '');
     for (const s of studios) {
-      const name = s.closed ? `${clean(s.name)} (closed ${s.closed})` : `[${clean(s.name)}](${s.url})`;
+      const name = s.closed ? `${clean(s.name)} (closed ${s.closed})` :
+        publishSite(s) ? `[${clean(s.name)}](${s.url})` : clean(s.name);
       lines.push(`- ${name}: ${clean(s.description)} (${placeLabel(s.hq)}; ${tags(s).join(', ')})`);
     }
     lines.push('');

@@ -706,7 +706,7 @@ studios:
     url_last_verified: '2027-01-01'
     url_status: ok
   - name: Crazy Maple Studio
-    url: https://www.crazymaplestudio.com/
+    url: https://crazymaplestudios.com
     description: San Francisco studio making interactive story apps, such as Chapters.
     hq:
       city: San Francisco
@@ -723,8 +723,8 @@ studios:
       linkedin: https://www.linkedin.com/company/crazy-maple-studio-inc/
       x: https://x.com/CMapleStudio
     added_at: '2026-11-05T18:39:02.474Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: lowiro
     url: https://lowiro.com/
     description: London studio behind Arcaea, a story-driven rhythm game for mobile and Nintendo Switch.

@@ -12,7 +12,7 @@ const { execSync } = require('child_process');
 const catalog = require('./lib/catalog');
 const { pageShell, SITE_URL, REPO_URL, escHtml } = require('./lib/page-shell');
 const { isSafeHref, safeJsonLd } = require('./lib/html-safe');
-const { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, REGIONS, regionOf, decadeOf, studioSlugs, placeLabel } = require('./lib/studios');
+const { DISCIPLINES, MARKETS, SEGMENTS, PLATFORMS, SIZES, REGIONS, regionOf, decadeOf, studioSlugs, publishSite, placeLabel } = require('./lib/studios');
 
 const SITE_DIR = path.join(__dirname, '..', '_site');
 const FIRST = 48;
@@ -91,13 +91,14 @@ function cardHtml(s, id, games) {
   }
   // A closed studio gets no links: expired domains and handles are taken over by spam sites.
   if (!s.closed) {
-    const main = [extLink(s.url, 'Site', 'mdi-web', 'no-ext-icon')];
+    const main = publishSite(s) ? [extLink(s.url, 'Site', 'mdi-web', 'no-ext-icon')] : [];
     if (s.careers) main.push(extLink(s.careers, 'Careers', 'mdi-briefcase-outline', 'no-ext-icon'));
     if (s.reel) main.push(extLink(s.reel, 'Reel', 'mdi-play-circle-outline', 'no-ext-icon'));
     const social = Object.keys(SOCIAL).filter(k => s.social && s.social[k]).map(k => socialLink(s.social[k], k));
-    rows.push(`<div class="studio-links"><span>${main.join('')}</span>${social.length ? `<span class="studio-social">${social.join('')}</span>` : ''}</div>`);
+    if (main.length || social.length) rows.push(`<div class="studio-links"><span>${main.join('')}</span>${social.length ? `<span class="studio-social">${social.join('')}</span>` : ''}</div>`);
   }
-  const name = s.closed ? `${escHtml(s.name)} <span class="disc-pill d-closed">Closed ${s.closed}</span>` : extLink(s.url, s.name);
+  const name = s.closed ? `${escHtml(s.name)} <span class="disc-pill d-closed">Closed ${s.closed}</span>` :
+    publishSite(s) ? extLink(s.url, s.name) : escHtml(s.name);
   return `<article class="studio-card" id="${id}">
   <h3 class="studio-name">${name}</h3>
   <p class="studio-loc"><i class="mdi mdi-map-marker-outline" aria-hidden="true"></i>${escHtml(placeLabel(s.hq))}</p>
@@ -228,7 +229,7 @@ function itemListLd(studios, cfg) {
     itemListElement: studios.map((s, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      item: { '@type': 'Organization', name: s.name, ...(s.closed ? { dissolutionDate: String(s.closed) } : { url: s.url }), address: { '@type': 'PostalAddress', addressCountry: s.hq.country } }
+      item: { '@type': 'Organization', name: s.name, ...(s.closed ? { dissolutionDate: String(s.closed) } : publishSite(s) ? { url: s.url } : {}), address: { '@type': 'PostalAddress', addressCountry: s.hq.country } }
     }))
   };
 }

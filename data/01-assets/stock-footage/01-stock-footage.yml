@@ -87,7 +87,7 @@ entries:
       platform:
         - web
   - name: FootageCrate
-    url: https://footagecrate.com/
+    url: https://www.productioncrate.com/vfx
     description: 'Library of 10,000 VFX stock elements on transparent backgrounds: explosions, fire, smoke, debris, muzzle flashes and lens flares.'
     license: Freemium
     entry_type: asset-source
@@ -102,8 +102,8 @@ entries:
         - web
     readme_tags:
       - VFX Elements
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T18:50:36.398Z'
   - name: FX Elements
     url: https://fxelements.com/

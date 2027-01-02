@@ -356,6 +356,8 @@ entries:
       - Effects
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing: Free, Pro $12/mo
+    pricing_last_verified: '2027-01-02'
   - name: LottieFiles
     url: https://lottiefiles.com/
     added_at: '2026-06-21T19:32:23.000Z'

@@ -97,7 +97,7 @@ studios:
       vimeo: https://vimeo.com/squidsvisualarts
       youtube: https://www.youtube.com/channel/UCTzySTbd2n2wkfuqc43qoyg
   - name: Sparks Animation Studio
-    url: https://sparks.studio/
+    url: https://www.sparks-studios.org/
     description: Abu Dhabi studio producing 2D and 3D animation, motion design and media content for regional clients.
     hq:
       city: Abu Dhabi
@@ -111,8 +111,8 @@ studios:
       - brand
     size: small
     added_at: '2026-10-31T05:09:10.961Z'
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: Exodo Animation Studios
     url: https://www.exodoanimation.com/
     description: Jalisco 3D character animation and concept art studio making game trailers, commercials and original IP for clients such as Lego and Hi-Rez.
@@ -222,7 +222,6 @@ studios:
     size: mid
     founded: 2009
     added_at: '2026-10-31T05:09:10.961Z'
-    careers: https://boxelstudio.com/join-us/
     url_status: unreachable
     url_last_verified: '2027-01-01'
     social:

@@ -298,6 +298,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.901Z'
+    pricing_last_verified: '2027-01-02'
   - name: Puppet Pin (Tangenten)
     url: https://tangenten.gumroad.com/l/PuppetPinTool
     description: Fusion node for Resolve that builds a mesh from a cutout and poses it with up to 48 pins, IK/FK chains and wind, wiggle and spring deformers.

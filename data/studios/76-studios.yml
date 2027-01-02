@@ -916,8 +916,8 @@ studios:
     social:
       linkedin: https://www.linkedin.com/company/lanterns-studios
     added_at: '2026-11-09T00:44:05.506Z'
-    url_status: unreachable
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
   - name: YUGEN Studio
     url: https://yugen-studio.com/en
     description: Tunis design studio making motion graphics, 3D visuals and brand identities for businesses.

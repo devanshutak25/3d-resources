@@ -411,6 +411,8 @@ entries:
         - linux
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing: $15
+    pricing_last_verified: '2027-01-02'
   - name: CamRig Pro
     url: https://shirmanor.gumroad.com/l/camrigpro
     added_at: '2026-04-27T10:57:58.000Z'
@@ -433,6 +435,8 @@ entries:
         - linux
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing: From $25
+    pricing_last_verified: '2027-01-02'
   - name: VEX Manager
     url: https://shirmanor.gumroad.com/l/vex_manager_v1
     added_at: '2026-04-27T10:57:58.000Z'
@@ -458,6 +462,8 @@ entries:
       - modeling-sculpting-texturing/houdini-vex-coding
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing: From $20
+    pricing_last_verified: '2027-01-02'
   - name: Wormhole Content Browser
     url: https://wormholetools.gumroad.com/l/whbrowser
     added_at: '2026-04-19T17:15:03.000Z'
@@ -832,6 +838,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.637Z'
+    pricing_last_verified: '2027-01-02'
   - name: Fibric Toolset
     url: https://www.fibrictoolset.com/
     description: Curve-based procedural clothing system for Houdini that builds knitted and woven fabric with stitches, fuzz and damage, plus a Husk procedural that tears and burns cloth at render time.

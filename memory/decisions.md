@@ -344,3 +344,8 @@ Architectural / structural decisions w/ rationale + date.
 ## 2026-12-30 game studio discovery round 13
 - Excluded Neith Owl Games because staffing estimates conflicted, Violet Saint because of a certificate mismatch, SandCastles Studio for injected gambling links and VIVUGA for casino games. Under the Stairs returned a CAPTCHA, so its homepage status is unset.
 - Kept distinct developers with shared credits after checking the games. Archiact closed in 2024. Four additions qualified on staff size without a listed release.
+
+## 2027-01-02 January maintenance
+- Applied the flag-only diff from f31efe0 to main. The digest counts are totals, with nine newly stale and four newly archived. Reviewed release versions without changing compatibility minimums or claiming add-on testing.
+- Hid parked or suspicious studio sites separately from closure status. Keep timeouts for retry. Verified 50 of 548 products missing a pricing check date. The remaining 498 stay unverified.
+- Added Tanglement without tracking parameters, corrected Cosindra and added 12 digest resources. Five broken entries were deprecated, preserving their source rows.

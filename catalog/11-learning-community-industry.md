@@ -451,7 +451,7 @@ Salary data and studio review spreadsheets.
 - [Motion Design Salaries in 2026 (School of Motion)](https://www.schoolofmotion.com/blog/motion-design-salaries-in-2026-your-complete-guide-to-what-you-can-earn-and-how-to-earn-more). Salary guide for motion designers: pay by level and region from BLS, Glassdoor and others, plus community-sourced freelance day rates.
 - [SaltyAnimators Salary Collection](https://docs.google.com/spreadsheets/d/1hLki-RUHJXgYj_RJKWlwUXfrWUWEi9yIcyLzEifxYrY/edit). Crowdsourced Google Sheet where animators share salaries, studios and roles across the industry.
 - [The Rookies](https://www.therookies.co/). Portfolio community for emerging artists in games, film and animation; runs the annual Rookie Awards and publishes school rankings.<br><small class="see-also">See also: <a href="11-learning-community-industry.md#3d-communities--forums">Learning, Community & Industry → 3D Communities & Forums</a></small>
-- [Video Game Layoffs Tracker](https://videogamelayoffs.com/). Running table of game-industry layoffs and studio closures by date, headcount and parent company, with source links and yearly totals.
+- [Video Game Layoffs Tracker](https://publish.obsidian.md/vg-layoffs/). Running table of game-industry layoffs and studio closures by date, headcount and parent company, with source links and yearly totals.
 
 ### Industry Trends 2025-2026
 

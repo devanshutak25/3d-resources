@@ -431,6 +431,8 @@ studios:
     added_at: '2026-11-09T00:44:05.377Z'
     url_status: ok
     url_last_verified: '2027-01-01'
+    site_hidden: true
+    notes: 2027-01-02 Redirects to a domain parking page.
   - name: Kreativitas Studio
     url: https://www.kreativitasstudio.com/
     description: Mobile studio making hypercasual and hybrid-casual games such as Snake Ball Bounce and Emoji Sort.

@@ -946,7 +946,7 @@ entries:
     description: AI color grading app that balances and shot-matches timelines, then pushes grades back to Resolve, Premiere, Final Cut or Avid.
     license: Paid
     entry_type: software
-    pricing: From $49/mo, 14-day trial
+    pricing: $49/mo or $390/year before discounts
     tags:
       workflow:
         - color-grading
@@ -963,6 +963,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.420Z'
+    pricing_last_verified: '2027-01-02'
   - name: Lattice
     url: https://videovillage.com/lattice/
     description: macOS LUT editor that previews, resizes, combines, reverses and converts LUTs between formats.

@@ -452,8 +452,8 @@ studios:
       - The Wandering Earth II
       - Moon Man
     added_at: '2026-10-30T21:40:17.280Z'
-    url_status: unreachable
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     social:
       vimeo: https://vimeo.com/morevfx
       youtube: https://www.youtube.com/@MOREVFX
@@ -801,7 +801,7 @@ studios:
     social:
       vimeo: https://vimeo.com/uppas
   - name: FIN VFX
-    url: https://www.findesign.com.au/
+    url: https://www.fin-vfx.com/
     description: Sydney VFX studio for feature film, episodic and advertising work, with studios in Melbourne and on the Gold Coast.
     hq:
       city: Sydney
@@ -824,9 +824,9 @@ studios:
       - 'Alien: Earth'
       - M3GAN
     added_at: '2026-10-30T21:40:17.280Z'
-    careers: https://www.findesign.com.au/careers
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    careers: https://www.fin-vfx.com/careers
+    url_status: ok
+    url_last_verified: '2027-01-02'
     social:
       instagram: https://www.instagram.com/fin_vfx/
       linkedin: https://www.linkedin.com/company/fin-vfx
@@ -1267,7 +1267,6 @@ studios:
       - Central Park
       - The Great North
     added_at: '2026-10-30T21:40:17.280Z'
-    careers: https://jobs.lever.co/bentoboxent
     url_status: ok
     url_last_verified: '2027-01-01'
     social:

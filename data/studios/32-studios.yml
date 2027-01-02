@@ -57,7 +57,7 @@ studios:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:30:23.320Z'
   - name: hypertecture
-    url: https://hypertecture.com/
+    url: https://www.hypertecture.net/
     description: Design and CGI firm making architectural visualization and computer simulations of the built environment.
     hq:
       city: Brooklyn
@@ -69,7 +69,7 @@ studios:
     markets:
       - real-estate
     url_status: ok
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T20:30:23.360Z'
   - name: RENDEREXPO
     url: https://www.renderexpo.com/

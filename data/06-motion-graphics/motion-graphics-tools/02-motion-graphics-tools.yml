@@ -37,7 +37,7 @@ entries:
     description: After Effects panel from broadcastGEMs that bundles 24+ scripts for anchor points, align and distribute, layer swapping and keyframe orchestration.
     license: Paid
     entry_type: plugin
-    pricing: $29.90
+    pricing: From $29.90
     tags:
       workflow:
         - animation
@@ -49,6 +49,7 @@ entries:
     added_at: '2026-11-10T11:10:44.483Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing_last_verified: '2027-01-02'
   - name: Renderly 2
     url: https://madebyloop.co.uk/after-effects-scripts/renderly-2-after-effects/
     description: After Effects script that defines render sections inside a comp and batch renders several comps with reusable output settings.
@@ -155,6 +156,7 @@ entries:
     added_at: '2026-11-10T11:10:44.490Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing_last_verified: '2027-01-02'
   - name: Fast Bokeh Pro
     url: https://www.rowbyte.com/fast-bokeh
     description: Rowbyte After Effects plugin that produces depth-of-field bokeh blur from a depth map, with custom iris shapes and GPU acceleration.
@@ -175,6 +177,7 @@ entries:
     added_at: '2026-11-10T11:10:44.491Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing_last_verified: '2027-01-02'
   - name: Extrude
     url: https://www.plugineverything.com/extrude
     description: Plugin Everything effect that extrudes live text, shape layers and mask paths in After Effects with directional, vanishing-point and 3D camera modes.
@@ -227,6 +230,7 @@ entries:
     added_at: '2026-11-10T11:10:44.495Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing_last_verified: '2027-01-02'
   - name: ORB
     url: https://www.videocopilot.net/orb/
     description: Free Video Copilot plugin for After Effects that renders 3D spheres and planets with a physically based shader, reflection maps and AE lights.
@@ -357,6 +361,8 @@ entries:
     added_at: '2026-11-10T11:10:44.507Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing: $99
+    pricing_last_verified: '2027-01-02'
   - name: Rive Analyzer
     url: https://nano-step.github.io/rive-analyzer/
     description: Browser tool that inventories a .riv file and grades it A to F against a best-practice rule set. Runs client-side.

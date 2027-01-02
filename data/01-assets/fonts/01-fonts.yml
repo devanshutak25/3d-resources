@@ -151,7 +151,7 @@ entries:
       platform:
         - web
   - name: Indestructible Type
-    url: https://indestructibletype.com/
+    url: https://indestructible-type.github.io/Home.html
     added_at: '2026-05-17T08:15:35.000Z'
     description: Open-source foundry by Owen Earl; variable font families like Jost, Besley, Bodoni.
     license: Open Source
@@ -159,7 +159,7 @@ entries:
     readme_tags:
       - Variable Fonts
       - Open Source
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: ok
     tags:
       output:

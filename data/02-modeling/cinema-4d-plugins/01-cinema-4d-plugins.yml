@@ -280,7 +280,7 @@ entries:
   - name: EDGY
     url: https://corneliusdammrich.gumroad.com/l/edgy
     description: 'Cinema 4D and Blender plugin that cuts real geometric wear into watertight meshes: chips, cracked corners, craters, fractures and buildup, maskable with Fields or vertex groups.'
-    pricing: $15 (both hosts)
+    pricing: $15 for both hosts
     license: Paid
     entry_type: plugin
     tags:
@@ -307,6 +307,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.668Z'
+    pricing_last_verified: '2027-01-02'
   - name: KeyTool Pro (Animoore)
     url: https://animoore.studio/articles/keytool-pro-v1-for-cinema4d
     description: Free Cinema 4D keyframe utility with bounce, elastic and ease presets, copy/paste ease, reverse, align, offset and randomize tools for selected keys.

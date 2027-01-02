@@ -683,7 +683,7 @@ entries:
     description: Blender plugins to view 3D models from World of Tanks.
     license: Open Source
     entry_type: plugin
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: broken
     tags:
       tech:
@@ -696,6 +696,8 @@ entries:
         - linux
       output:
         - games
+    deprecated: true
+    notes: 2027-01-02 Bitbucket returns HTTP 410 for the original repository.
   - name: FaceBuilder
     url: https://keentools.io/download/facebuilder-for-blender
     added_at: '2026-04-19T17:15:03.000Z'

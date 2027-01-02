@@ -170,6 +170,7 @@
       "type": "string",
       "format": "date-time"
     },
+    "site_hidden": { "type": "boolean", "description": "Keep a parked or compromised homepage offline until manually reviewed." },
     "url_status": {
       "enum": [
         "ok",

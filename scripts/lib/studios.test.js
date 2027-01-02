@@ -97,6 +97,18 @@ t('closed studio card: pill, age stops, no links, not in the careers filter', ()
   assert(live.j === 1 && live.h.includes('href="https://dead.example/jobs"') && !live.h.includes('Closed'));
 });
 
+t('broken and held homepages disappear without implying closure', () => {
+  for (const flags of [{ url_status: 'broken' }, { site_hidden: true, url_status: 'ok' }]) {
+    const s = { ...open, ...flags, url: 'https://parked.example/' };
+    const card = record(s, 's-test', false);
+    assert(!card.h.includes('parked.example') && !card.h.includes('Closed'));
+    assert(card.j === 1 && card.h.includes('Careers'));
+    const org = itemListLd([s], { crumb: 'Studios' }).itemListElement[0].item;
+    assert(!('url' in org) && !('dissolutionDate' in org));
+  }
+  assert(studios.publishSite({ ...open, url_status: 'unreachable' }));
+});
+
 t('closed studio in structured data: dissolution year, no url', () => {
   const [a, b] = itemListLd([closed, open], { crumb: 'Studios' }).itemListElement.map(x => x.item);
   assert(a.dissolutionDate === '2023' && !('url' in a));

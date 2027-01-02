@@ -139,6 +139,8 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:25:50.596Z'
+    site_hidden: true
+    notes: 2027-01-02 Unrelated pharmacy links on the homepage.
   - name: Melonhead Games
     url: https://melonheadgames.com.au/
     description: Studio behind the parkour game Rooftop Renegade.
@@ -249,8 +251,8 @@ studios:
       - 'The Last Stand: Aftermath'
     social:
       x: https://x.com/ConArtistGames
-    url_status: unreachable
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T20:25:50.654Z'
   - name: Killerfish Games
     url: http://killerfishgames.com/

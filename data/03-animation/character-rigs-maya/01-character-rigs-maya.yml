@@ -21,9 +21,10 @@ entries:
         - maya
     readme_tags:
       - Rig Directory
-    notes: 'Static table by Animation Methods LLC: rig name, artist, link. Free and paid sections. Site says new rigs now go to getrigs.com. Also hosts its own rigs (Jack Barrel, Soldier, face rigs).'
-    url_last_verified: '2027-01-01'
+    notes: 'Static table by Animation Methods LLC: rig name, artist, link. Free and paid sections. Site says new rigs now go to getrigs.com. Also hosts its own rigs (Jack Barrel, Soldier, face rigs). 2027-01-02 The old rig index is offline. Animation Methods now directs users to GetRigs, listed separately.'
+    url_last_verified: '2027-01-02'
     url_status: broken
+    deprecated: true
   - name: GetRigs
     url: https://getrigs.com/
     added_at: '2026-10-05T12:00:00.000Z'

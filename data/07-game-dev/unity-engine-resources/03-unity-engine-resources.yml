@@ -633,6 +633,7 @@ entries:
       - attributes
     stale: true
     last_pushed: '2016-04-23'
+    archived: true
   - name: Serialized Parameter Unity
     url: https://github.com/tsubaki/SerializedParameter_Unity
     added_at: '2026-04-19T17:15:03.000Z'
@@ -915,6 +916,8 @@ entries:
     readme_tags:
       - narrative
       - interactive-fiction
+    stale: true
+    last_pushed: '2025-01-16'
   - name: GameFramework (EllanJiang)
     url: https://github.com/EllanJiang/GameFramework
     added_at: '2026-04-19T17:15:03.000Z'

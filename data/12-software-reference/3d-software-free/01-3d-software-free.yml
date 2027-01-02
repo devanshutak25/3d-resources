@@ -392,7 +392,7 @@ entries:
     url_last_verified: '2027-01-01'
     url_status: ok
   - name: Bforartists
-    url: https://www.bforartists.de/
+    url: https://www.bforartists.co/
     description: Open-source Blender fork with a menu and toolbar driven interface.
     license: Open Source
     entry_type: software
@@ -408,8 +408,8 @@ entries:
         - mac
         - linux
     added_at: '2026-10-05T08:51:07.102Z'
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
     readme_tags:
       - Open Source
       - Blender Fork

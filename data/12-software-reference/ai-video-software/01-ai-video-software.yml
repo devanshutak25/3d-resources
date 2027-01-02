@@ -357,8 +357,8 @@ entries:
     readme_tags:
       - Pre-production
       - Storyboards
-    url_last_verified: '2027-01-01'
-    url_status: unreachable
+    url_last_verified: '2027-01-02'
+    url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
     pricing: Free tier; Lite $15/mo, Standard $35/mo, Pro $125/mo
@@ -405,6 +405,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/video-generation
+    pricing: Free, Starter $49/mo
+    pricing_last_verified: '2027-01-02'
   - name: Mootion
     url: https://www.mootion.com/
     added_at: '2026-06-14T22:09:48.000Z'
@@ -656,6 +658,8 @@ entries:
       - Freemium
       - iPhone
     best_for: Mobile CG compositing
+    pricing: Free starter credits, Plus $14.99/mo
+    pricing_last_verified: '2027-01-02'
   - name: Cuebric
     url: https://cuebric.com/
     description: AI tool that turns images into layered 2.5D environments for LED-wall virtual production.

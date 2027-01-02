@@ -76,6 +76,8 @@ entries:
         - motion-graphics
       platform:
         - web
+    pricing: $129 one-time
+    pricing_last_verified: '2027-01-02'
   - name: Jitter
     url: https://jitter.video/
     added_at: '2026-05-21T15:18:32.000Z'
@@ -422,6 +424,7 @@ entries:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T18:36:11.407Z'
+    pricing_last_verified: '2027-01-02'
   - name: Motion Studio (Mt. Mograph)
     url: https://mtmograph.com/products/motion
     description: Extension with 80+ tools for easing, anchor points, layer management and color, running inside After Effects, Premiere Pro, Illustrator and DaVinci Resolve.
@@ -962,7 +965,7 @@ entries:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.915Z'
   - name: Citron (Animator NOW)
-    url: https://animatornow.com/citron/
+    url: https://citrongraph.com/
     description: 'Maya-style graph editor panel for After Effects: edit many property curves at once with tangent handles, lattice cage, speed graph and exact value entry.'
     pricing: $69 perpetual
     license: Paid
@@ -980,8 +983,8 @@ entries:
     readme_tags:
       - After Effects
       - Graph Editor
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-08T19:03:24.916Z'
   - name: Anubis
     url: https://battleaxe.co/anubis
@@ -1000,6 +1003,7 @@ entries:
     added_at: '2026-11-10T11:10:44.470Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+    pricing_last_verified: '2027-01-02'
   - name: Buttcapper
     url: https://battleaxe.co/buttcapper
     description: Free Battle Axe script that changes stroke caps and joins on selected paths, layers or the whole comp at once.

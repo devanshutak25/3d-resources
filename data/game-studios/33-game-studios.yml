@@ -717,6 +717,8 @@ studios:
     url_status: ok
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:55:47.768Z'
+    site_hidden: true
+    notes: 2027-01-02 Expired registration landing page.
   - name: Broken Rules
     url: https://brokenrul.es/
     description: Developer of And Yet It Moves and Old Man's Journey.

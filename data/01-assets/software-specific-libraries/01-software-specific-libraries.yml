@@ -322,3 +322,21 @@ entries:
     added_at: '2026-11-10T11:10:44.209Z'
     url_last_verified: '2027-01-01'
     url_status: ok
+  - name: Tanglement Free Toon Materials for Blender
+    url: https://tanglement.ai/free-toon-materials/
+    description: Six AI-assisted materials for Blender 5.2 LTS or later give models cel shading, manga ink, hatching, halftone, paint or drawn water effects in EEVEE and Cycles.
+    license: Free
+    entry_type: asset-source
+    tags:
+      workflow:
+        - look-dev
+      platform:
+        - win
+        - mac
+        - linux
+      output:
+        - generalist
+    notes: Blender 5.2 LTS or later. The bundled licence permits personal and commercial projects without credit. Do not redistribute or resell the materials as a pack, template or library.
+    url_status: ok
+    url_last_verified: '2027-01-02'
+    added_at: '2027-01-02T10:58:30.664Z'

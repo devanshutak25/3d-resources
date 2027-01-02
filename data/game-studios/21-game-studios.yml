@@ -191,7 +191,7 @@ studios:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: NanaOn-Sha
-    url: http://www.nanaon-sha.com/
+    url: https://www.nanaon-sha.co.jp/
     description: Tokyo studio led by Masaya Matsuura, creator of PaRappa the Rapper.
     hq:
       city: Tokyo
@@ -206,7 +206,7 @@ studios:
       - UmJammer Lammy
     founded: 1993
     url_status: ok
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-02T20:35:19.369Z'
   - name: Studio Pixel
     url: https://studiopixel.jp/

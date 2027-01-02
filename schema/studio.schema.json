@@ -73,6 +73,7 @@
       }
     },
     "added_at": { "type": "string", "format": "date-time" },
+    "site_hidden": { "type": "boolean", "description": "Keep a parked or compromised homepage offline until manually reviewed." },
     "url_status": { "enum": ["ok", "redirect", "broken", "unreachable"] },
     "url_last_verified": { "type": "string", "format": "date" },
     "notes": { "type": "string", "maxLength": 500 }

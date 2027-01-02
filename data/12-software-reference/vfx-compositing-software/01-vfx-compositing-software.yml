@@ -1078,7 +1078,7 @@ entries:
     url_last_verified: '2027-01-01'
     added_at: '2026-11-08T19:03:24.895Z'
   - name: Volumetric Noise (Compositing Academy)
-    url: https://www.compositingacademy.com/volumetric-noise
+    url: https://vfxassets.com/a/volumetricnoise
     description: Nuke plugin that raymarches procedural 3D noise into fog, smoke and cloud volumes with a directional light, depth or P-pass occlusion and motion blur.
     pricing: $99 solo perpetual; studio tiers $350 to $3,500
     license: Paid
@@ -1103,8 +1103,8 @@ entries:
     dual_listed_in:
       - vfx-compositing-virtual-production/tech-art
     year: 2026
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-08T19:03:24.896Z'
     pricing_last_verified: '2026-12-13'
   - name: DespillMadness

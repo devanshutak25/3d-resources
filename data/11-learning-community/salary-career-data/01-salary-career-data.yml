@@ -42,7 +42,7 @@ entries:
       platform:
         - web
   - name: Video Game Layoffs Tracker
-    url: https://videogamelayoffs.com/
+    url: https://publish.obsidian.md/vg-layoffs/
     description: Running table of game-industry layoffs and studio closures by date, headcount and parent company, with source links and yearly totals.
     pricing: Free
     license: Free
@@ -55,8 +55,8 @@ entries:
     readme_tags:
       - Layoffs
       - Career Data
-    url_status: redirect
-    url_last_verified: '2027-01-01'
+    url_status: ok
+    url_last_verified: '2027-01-02'
     added_at: '2026-11-08T19:03:24.541Z'
   - name: Hitmarker
     url: https://hitmarker.net/

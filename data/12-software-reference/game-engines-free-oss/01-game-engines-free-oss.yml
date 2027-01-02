@@ -351,7 +351,7 @@ entries:
     url_last_verified: '2027-01-01'
     url_status: ok
   - name: Armory3D
-    url: https://armory3d.org/
+    url: https://armory3d.com/
     added_at: '2026-04-16T19:59:30.000Z'
     description: Blender-integrated Haxe game engine.
     license: Open Source
@@ -370,8 +370,8 @@ entries:
     readme_tags:
       - Blender-Integrated
       - Haxe
-    url_last_verified: '2027-01-01'
-    url_status: redirect
+    url_last_verified: '2027-01-02'
+    url_status: ok
   - name: A-Frame
     url: https://aframe.io/
     added_at: '2026-04-16T21:13:44.000Z'
@@ -520,7 +520,7 @@ entries:
     url_last_verified: '2027-01-01'
     url_status: ok
   - name: Urho3D
-    url: https://urho3d.github.io/
+    url: https://github.com/urho3d/Urho3D
     added_at: '2026-04-16T21:13:44.000Z'
     description: Cross-platform rendering and game engine.
     license: Open Source
@@ -538,7 +538,7 @@ entries:
     readme_tags:
       - C++
       - Cross-Platform
-    url_last_verified: '2027-01-01'
+    url_last_verified: '2027-01-02'
     url_status: ok
   - name: ursina
     url: https://www.ursinaengine.org/
@@ -1062,3 +1062,5 @@ entries:
       - Browser
     url_last_verified: '2027-01-01'
     url_status: ok
+    stale: true
+    last_pushed: '2025-01-01'
