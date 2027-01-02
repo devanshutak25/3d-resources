@@ -706,3 +706,16 @@ entries:
     license: Open Source
     stale: true
     last_pushed: '2023-05-28'
+  - name: Space3d
+    url: https://space3d.dev/
+    added_at: '2027-01-02T11:50:54Z'
+    description: Rust 3D game engine with a scene editor and WebGPU rendering in the browser.
+    license: Open Source
+    entry_type: software
+    best_for: Testing gameplay at fixed simulation ticks
+    tags:
+      workflow: [rendering]
+      output: [games]
+      platform: [win, mac, linux, web]
+      tech: [webgpu, opensource-alt]
+    readme_tags: [Rust, WebGPU]
